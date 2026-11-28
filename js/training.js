@@ -488,9 +488,12 @@ function wireTrainingSyncSection(payload) {
   if (form) {
     form.addEventListener('submit', ev => {
       ev.preventDefault();
-      const url = document.getElementById('training-sync-url').value.trim();
-      const token = document.getElementById('training-sync-token').value.trim();
-      if (!url || !token) return;
+      const urlEl = document.getElementById('training-sync-url');
+      const tokenEl = document.getElementById('training-sync-token');
+      const url = urlEl ? urlEl.value.trim() : '';
+      const token = tokenEl ? tokenEl.value.trim() : '';
+      if (!url) { if (urlEl) urlEl.focus(); return; }
+      if (!token) { if (tokenEl) tokenEl.focus(); return; }
       saveTrainingSyncConfig(url, token);
       renderTrainingZone(payload);
       triggerTrainingSync(payload);

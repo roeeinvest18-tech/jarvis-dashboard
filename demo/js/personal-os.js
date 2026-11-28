@@ -94,7 +94,32 @@ try {
   osFeedbackRatings = {};
 }
 
+function osHydrateFeedbackRatings() {
+  try {
+    if (typeof DAILY === 'undefined' || typeof DAILY.settings !== 'function') return;
+    const remote = (DAILY.settings() || {}).feedback_ratings;
+    if (!remote || typeof remote !== 'object') return;
+    let changed = false;
+    Object.entries(remote).forEach(([key, val]) => {
+      if (!val || typeof val !== 'object') return;
+      const local = osFeedbackRatings[key];
+      const rTs = String(val.timestamp || '');
+      const lTs = String((local && local.timestamp) || '');
+      if (!local || rTs >= lTs) {
+        if (!local || local.score !== val.score || rTs > lTs) {
+          osFeedbackRatings[key] = val;
+          changed = true;
+        }
+      }
+    });
+    if (changed) {
+      try { localStorage.setItem('jarvis:feedback:ratings', JSON.stringify(osFeedbackRatings)); } catch (e) {}
+    }
+  } catch (e) {}
+}
+
 function osSaveRating(type, id, score, title, metadata) {
+  osHydrateFeedbackRatings();
   const key = type + ':' + id;
   osFeedbackRatings[key] = {
     type: type,
@@ -108,7 +133,7 @@ function osSaveRating(type, id, score, title, metadata) {
     localStorage.setItem('jarvis:feedback:ratings', JSON.stringify(osFeedbackRatings));
   } catch (e) {}
 
-  // Sync to Railway daily_store if available
+  // Sync to Railway / Cloudflare daily_store if available
   try {
     if (typeof DAILY !== 'undefined' && typeof DAILY.saveSettings === 'function') {
       DAILY.saveSettings({ feedback_ratings: osFeedbackRatings });
@@ -117,6 +142,7 @@ function osSaveRating(type, id, score, title, metadata) {
 }
 
 function osRatingWidgetHtml(type, id, title, metadata) {
+  osHydrateFeedbackRatings();
   const FB_S = STRINGS.feedback;
   const key = type + ':' + id;
   const current = (osFeedbackRatings[key] && osFeedbackRatings[key].score) || 0;

@@ -2611,7 +2611,13 @@ function wireWorkoutZone() {
     form.addEventListener('submit', ev => {
       ev.preventDefault();
       const collected = workoutCollectForm();
-      if (!collected) return;
+      if (!collected) {
+        const status = document.getElementById('wk-log-status');
+        if (status) status.textContent = 'Log at least one set first.';
+        const firstInput = form.querySelector('[data-wk-key]');
+        if (firstInput) firstInput.focus();
+        return;
+      }
       const date = workoutCurrentDate();
       const existing = workoutEditingId
         ? WORKOUT.session(workoutEditingId) : (WORKOUT.sessionsOn(date)[0] || null);
