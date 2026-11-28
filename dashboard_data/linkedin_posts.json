@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T16:06:03.163228+00:00",
+  "generated_at": "2026-11-28T22:24:42.869423+00:00",
   "stats": {
     "total_drafted": 4,
     "cyber_count": 2,
@@ -7,92 +7,92 @@
   },
   "posts": [
     {
-      "id": "post-1-1795881963",
-      "topic": "חולשת זיכרון קריטית ב GnuPG דרך מפתחות OpenPGP זדוניים",
+      "id": "post-1-1795904682",
+      "topic": "College Board data breach involving AI-powered tools",
       "category": "cyber_soc",
-      "source_url": "https://www.schneier.com/blog/archives/2026/11/friday-squid-blogging-giant-squid-in-newfoundland.html",
-      "source_platform": "Schneier on Security (Cryptography, Security & AI)",
-      "posted_at": "Updated 2026-11-28 (Auto)",
-      "credibility_score": "10/10",
-      "credibility_rationale": "נבחר על בסיס העדפת משמש קודמת ברמה גבוהה מאוד, המספקת עומק ארכיטקטוני אמיתי בניתוח חולשות קריפטוגרפיות.",
-      "key_takeaways": [
-        "מפתחות OpenPGP זדוניים עלולים לנצל חולשות זיכרון במנגנוני פיענוח.",
-        "חובה לעדכן חבילות GnuPG בסביבות ייצור ובשרתי מפתחות פנימיים.",
-        "בדיקת אינטגריטי לכל קובץ מפתח חיצוני היא קריטית למניעת הידבקות."
-      ],
-      "post_angle": "זווית מהשטח / SOC & Ops: פתיחה מתוך ניתוח לוגים או תרחיש קריפטוגרפי אמיתי בשטח ומעקב אחרי איומי זיכרון.",
-      "opening_hook": "כשמפתח הצפנה תמים לכאורה מתחיל להתנהג מוזר בזיכרון, אנליסט ה SOC המנוסה יודע שמדובר ביותר מסתם שגיאת תצורה.",
-      "linkedin_post": "כשמפתח הצפנה תמים לכאורה מתחיל להתנהג מוזר בזיכרון, אנליסט ה SOC המנוסה יודע שמדובר ביותר מסתם שגיאת תצורה.\n\nניתוח מעמיק של התנהגות GnuPG מראה איך מפתחות OpenPGP זדוניים שתוכננו בקפידה מסוגלים לנצל חולשות זיכרון עמוקות בעת עיבוד מבני נתונים מורכבים.\n\nבפועל, מה שזה אומר לצוותי האבטחה ביום־יום הוא שאי אפשר לסמוך יותר על אינטגריטי של מפתחות חיצוניים בלי לעבור בדיקות עומק בסביבת בדיקות מבודדת.\n\nמדובר בסכנה שקטה שחומקת מתחת לרדאר של כלי SIEM סטנדרטיים כי היא מתבצעת בשלב פענוח הלגיטימציה של המפתח.\n\nהחובה המיידית של כל צוות תשתיות היא לבצע Patch מהיר לכל מערכות הלינוקס בארגון שמשתמשות בספריות הללו.\n\nאיך צוות ה SOC שלכם מתמודד עם זיהוי חריגות במבני מפתחות קריפטוגרפיים לפני שהן מגיעות לייצור?\n\n#CyberSecurity #SOC #GnuPG #InfoSec #OpenPGP",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1795881963/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1795881963/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Schneier on Security:\nhttps://www.schneier.com/blog/archives/2026/11/friday-squid-blogging-giant-squid-in-newfoundland.html",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Schneier on Security: מפתחות OpenPGP זדוניים עלולים לנצל חולשות זיכרון במנגנוני פיענוח."
-    },
-    {
-      "id": "post-2-1795881963",
-      "topic": "כלי העזר Q-Dir ו DesktopOK ל Windows שוחדו להפצת Python RAT",
-      "category": "cyber_soc",
-      "source_url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+      "source_url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
       "source_platform": "BleepingComputer (Security & Incidents)",
       "posted_at": "Updated 2026-11-28 (Auto)",
       "credibility_score": "9/10",
-      "credibility_rationale": "מקור אמין המדווח על שרשרת אספקה פגועה של כלים מוכרים למנהלי מערכות, עם נתונים טכניים קונקרטיים.",
+      "credibility_rationale": "Direct reporting from a reputable security news outlet citing official statements from the affected organization.",
       "key_takeaways": [
-        "אתרי ההורדה הרשמיים של Q-Dir ו DesktopOK נפגעו והפיצו קבצי התקנה נושאי Python RAT.",
-        "המתקינים הזדוניים חתומים דיגיטלית באמצעות תעודות לגיטימיות של המפתח המקורי Nenad Hrg.",
-        "הנוזקה מייצרת משימות מתוזמנות ומבצעת איסוף מידע מקיף על תהליכי אבטחה פעילים."
+        "Threat actors used AI tools to discover vulnerabilities in account signup pages.",
+        "The attack led to unauthorized password resets and access to user registration data.",
+        "A separate breach at a third-party vendor was linked to the same campaign."
       ],
-      "post_angle": "פירוק מנגנון הנדסי: צלילה לנתון טכני מתוך המקור והסבר מדויק איך הקוד פועל מתחת למכסה המנוע.",
-      "opening_hook": "כלי ניהול קבצים קטנים שמהנדסי מערכת מתקינים בעיניים עצומות הפכו לאחרונה לדלת אחורית שקטה.",
-      "linkedin_post": "כלי ניהול קבצים קטנים שמהנדסי מערכת מתקינים בעיניים עצומות הפכו לאחרונה לדלת אחורית שקטה.\n\nבדיקות של חברת האבטחה ASEC חשפו שקבצי ההתקנה של Q-Dir ו DesktopOK באתר SoftwareOK עברו שינוי זדוני כך שהם מפיצים Python RAT עיקש.\n\nבפועל, מה שזה אומר לצוותי ה IT וה SOC הוא שחתימה דיגיטלית תקפה כבר אינה ערובה מוחלטת לבטיחות התוכנה, שכן תעודות רשמיות נוצלו לרעה.\n\nהנוזקה מקימה משימות מתוזמנות בתוך מערכת ההפעלה, אוספת את רשימת תהליכי האבטחה הפעילים ומאפשרת הרצת פקודות מרחוק בלי לעורר חשד.\n\nאם התקנתם או עדכנתם את הכלים האלה לאחרונה, המערכת שלכם חייבת לעבור סריקה יסודית ללא קשר לגרסה הספציפית שהורדתם.\n\nאיך הארגון שלכם מוודא שכלים נלווים של מנהלי מערכות עוברים בדיקת אינטגריטי קפדנית לפני ריצה?\n\n#SupplyChain #CyberSecurity #Python #SysAdmin #SOC",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1795881963-q-dir-deskt/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1795881963-q-dir-deskt/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:\nhttps://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך BleepingComputer: אתרי ההורדה הרשמיים של Q-Dir ו DesktopOK נפגעו והפיצו קבצי התקנה נושאי Python RAT."
+      "post_angle": "SOC & Ops: Analyzing the shift in attacker methodology where AI is used for automated vulnerability discovery rather than just phishing.",
+      "opening_hook": "המתקפה על College Board היא תזכורת כואבת לכך שהאוטומציה של התוקפים כבר מזמן לא עוצרת בפישינג בסיסי.",
+      "linkedin_post": "המתקפה על College Board היא תזכורת כואבת לכך שהאוטומציה של התוקפים כבר מזמן לא עוצרת בפישינג בסיסי.\n\nהתוקפים השתמשו בכלים מבוססי AI כדי לסרוק ולמצוא חולשות ספציפיות בדפי הרישום של המערכת, מה שאיפשר להם לבצע איפוס סיסמאות המוני ולגשת למידע רגיש.\n\nבפועל, זה אומר שצוותי ה SOC צריכים להפסיק להסתכל רק על התנהגות משתמשים חריגה ולעבור לניטור אקטיבי של ניסיונות ניצול חולשות בנקודות קצה של אפליקציות ווב.\n\nאם המערכות שלכם מאפשרות יצירת משתמשים או איפוס סיסמאות, אתם צריכים להניח שהבוטים כבר בודקים את ה API שלכם.\n\nזה הזמן לבחון מחדש את ה Rate Limiting ואת הגישה לניטור חריגות בבקשות HTTP, כי הכלים של התוקפים הופכים למתוחכמים ומהירים הרבה יותר ממה שחשבנו.\n\nאיך אתם מזהים סריקה אוטומטית כזו לפני שהיא הופכת לפריצה מלאה?\n\n#CyberSecurity #SOC #ThreatHunting #InfoSec",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1795904682-college-board-data-br/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1795904682-college-board-data-br/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:\nhttps://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך BleepingComputer: Threat actors used AI tools to discover vulnerabilities in account signup pages."
     },
     {
-      "id": "post-3-1795881963",
-      "topic": "פיתוח סוכנים קוליים בשפות אזוריות עם CUGA",
+      "id": "post-2-1795904682",
+      "topic": "The shift toward code-driven AI illustrations",
       "category": "ai_agents",
-      "source_url": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
-      "source_platform": "Hugging Face Blog (AI Models & Engineering)",
-      "posted_at": "Updated 2026-11-28 (Auto)",
-      "credibility_score": "9/10",
-      "credibility_rationale": "מקור מוביל מבית IBM Research המתאר פתרון ארכיטקטוני אמיתי לבעיות הטמעת סוכני AI בשפות שאינן אנגלית.",
-      "key_takeaways": [
-        "שימוש במוח מבוסס טקסט של CUGA ומעטפות קול חיצוניות לייצור סוכן קולי בשפות שונות.",
-        "אתגר אחזור מידע חוצה־שפות דורש מודל הטמעה רב לשוני כמו intfloat/multilingual-e5-large.",
-        "הפרדת השכבות מאפשרת להחליף ספקי דיבור בלי לפגוע بلוגיקה המרכזית של הסוכן."
-      ],
-      "post_angle": "לקח לבוני מערכות ואוטומציות: חיבור בין אתגר מחקרי להחלטת תכנון קונקרטית של מפתחים.",
-      "opening_hook": "לבנות סוכן AI קולי שמדבר בשפות אזוריות זה נשמע פשוט עד שנתקעים בקיר של אחזור מידע חוצה שפות.",
-      "linkedin_post": "לבנות סוכן AI קולי שמדבר בשפות אזוריות זה נשמע פשוט עד שנתקעים בקיר של אחזור מידע חוצה שפות.\n\nצוות המחקר של IBM שבנה את הסוכן הקולי בעזרת מסגרת CUGA גילה שמודל הטמעה סטנדרטי שלא תומך בריבוי שפות הופך שאילתות בשפות כמו הינדי לוקטורים חסרי משמעות.\n\nבפועל, מה שזה אומר למפתחי סוכנים הוא שהמערכת תחזיר תוצאות שגויות בשקט מוחלט, בלי לזרוק שגיאה ובלי להרים דגל אדום למשתמש.\n\nהפתרון הדרוש בארכיטקטורה הוא שילוב מודל הטמעה רב לשוני ייעודי ששומר על משמעות סמנטית מדויקת בין שפות שונות לפני שהשאילתות מגיעות ל LLM.\n\nבצורה הזו אפשר לשמור על מוח טקסטואלי אחיד ולהחליף את שכבות הדיבור בקלות דרך ה SDK.\n\nהאם הארכיטקטורה של הסוכנים שלכם בנויה להתמודד עם הטמעות רב לשוניות מורכבות?\n\n#AIAgents #LLM #MachineLearning #Developers #ArtificialIntelligence",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1795881963/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1795881963/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Hugging Face Blog:\nhttps://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Hugging Face Blog: שימוש במוח מבוסס טקסט של CUGA ומעטפות קול חיצוניות לייצור סוכן קולי בשפות שונות."
-    },
-    {
-      "id": "post-4-1795881963",
-      "topic": "כלי הגיבוי החדש sqlite3_rsync לסביבות SQLite מוקטנות",
-      "category": "ai_agents",
-      "source_url": "https://simonwillison.net/2026/Nov/26/sqlite3-rsync/",
+      "source_url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
       "source_platform": "Simon Willison (AI Agents & LLM Architecture)",
       "posted_at": "Updated 2026-11-28 (Auto)",
       "credibility_score": "9/10",
-      "credibility_rationale": "ניתוח טכני מדויק מאת סיימון ויליסון על כלי עזר חדשני לניהול מסדי נתונים מוצקים.",
+      "credibility_rationale": "Expert analysis from a well-known researcher in the field of LLM engineering.",
       "key_takeaways": [
-        "כלי sqlite3_rsync מאפשר העתקת סנכרון של מסד נתונים דרך חיבור SSH ללא צורך ביצירת עותק מקומי מלא.",
-        "הפרוטוקול עובד על ידי החלפת חותמות קריפטוגרפיות עבור עמודות ודפי מידע בין המקור ליעד.",
-        "אידיאלי עבור שרתים דלי משאבים שבהם נפח הדיסק הפנוי קטן ממחצית נפח המסד הנוכחי."
+        "Code-driven generation SVG/HTML/CSS is superior to pixel-based image models for iterative design.",
+        "AI models can now perform visual reasoning and generate editable code artifacts.",
+        "Integration with coding agent environments allows for complex, reproducible visual outputs."
       ],
-      "post_angle": "זווית סקפטית / Reality Check: אתגור הנחות יסוד בשוק סביב ניהול גיבויים במסדי נתונים קטנים בלי הייפ.",
-      "opening_hook": "הנחת היסוד שצריך פי שניים מקום בדיסק כדי לגבות מסד נתונים פשוט הפסיקה להיות רלוונטית בסביבות מודרניות.",
-      "linkedin_post": "הנחת היסוד שצריך פי שניים מקום בדיסק כדי לגבות מסד נתונים פשוט הפסיקה להיות רלוונטית בסביבות מודרניות.\n\nהכלי sqlite3_rsync מציג גישה שונה לחלוטין שבה השרת המעתיק שולח חותמות קריפטוגרפיות עבור דפי מידע ולא את הקובץ כולו.\n\nבפועל, מה שזה אומר למפתחים זה שאפשר לבצע גיבוי וסנכרון מלא דרך חיבור SSH גם כשהמופע שלכם מנוצל מעל תשעים אחוז בלי קריסה.\n\nפרוטוקול העבודה משווה רק את הדפים ששנונים בפועל ודורש תוספת מינימלית של רוחב פס ברשת בלבד.\n\nזו דוגמה מצוינת לכלי שפתר צוואר בקבוק כלכלי והנדסי אמיתי עבור מערכות קטנות שרצים עליהן בסיסי נתונים עמוסים.\n\nאילו פתרונות גיבוי מותאמים לשרתים דלי משאבים אתם משלבים בארכיטקטורה שלכם כיום?\n\n#SQLite #Databases #DeveloperTools #CloudArchitecture #Backend",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1795881963-sqlite/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1795881963-sqlite/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Simon Willison:\nhttps://simonwillison.net/2026/Nov/26/sqlite3-rsync/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Simon Willison: כלי sqlite3_rsync מאפשר העתקת סנכרון של מסד נתונים דרך חיבור SSH ללא צורך ביצירת עותק מקומי מלא."
+      "post_angle": "פירוק מנגנון הנדסי: הבנת המעבר ממודלים של יצירת תמונה Pixel-based למודלים של יצירת קוד Code-driven ככלי עבודה הנדסי.",
+      "opening_hook": "הגיע הזמן להפסיק להתייחס לתוצרי AI ויזואליים כאל תמונות בלבד ולהתחיל לראות בהם קוד שניתן לתחזק.",
+      "linkedin_post": "הגיע הזמן להפסיק להתייחס לתוצרי AI ויזואליים כאל תמונות בלבד ולהתחיל לראות בהם קוד שניתן לתחזק.\n\nהמעבר למודלים שמייצרים SVG או HTML ו CSS משנה את כללי המשחק עבור מפתחים, כי במקום לקבל קובץ פיקסלים סופי ובלתי ניתן לעריכה, אנחנו מקבלים ארטיפקט הנדסי שאפשר לשנות ולדייק.\n\nבתכלס, זה אומר שסוכני AI יכולים היום לבצע משימות עיצוב מורכבות תוך כדי שהם מריצים קוד שניתן לביקורת ולשינוי, מה שמפחית משמעותית את הניחושים בתוצאות.\n\nכשסוכן AI מייצר עבורכם ממשק או גרפיקה, אל תסתכלו רק על התוצאה הסופית אלא על הקוד שמאחוריה.\n\nהיכולת לערוך את ה SVG או ה Canvas באופן ישיר היא מה שהופך את הכלים האלו מצעצועים למכונות עבודה אמיתיות.\n\nהאם אתם כבר משלבים יצירת קוד ויזואלי בתהליכי הפיתוח שלכם?\n\n#AI #LLM #SoftwareEngineering #AgenticAI",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1795904682-the-shift-toward-code/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1795904682-the-shift-toward-code/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Simon Willison:\nhttps://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Simon Willison: Code-driven generation SVG/HTML/CSS is superior to pixel-based image models for iterative design."
+    },
+    {
+      "id": "post-3-1795904682",
+      "topic": "The economic reality of infrastructure fragility",
+      "category": "cyber_soc",
+      "source_url": "https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html",
+      "source_platform": "Schneier on Security (Cryptography, Security & AI)",
+      "posted_at": "Updated 2026-11-28 (Auto)",
+      "credibility_score": "10/10",
+      "credibility_rationale": "Analysis by Bruce Schneier, a leading expert in security and infrastructure resilience.",
+      "key_takeaways": [
+        "Recent infrastructure outages are driven by economic factors rather than cyberattacks.",
+        "Centralization and lack of investment in resilience create fragile systems.",
+        "Security and redundancy are often sacrificed for short-term profit."
+      ],
+      "post_angle": "זווית סקפטית: ערעור על ההנחה שכל תקלה טכנולוגית היא מתקפת סייבר, והצבעה על הכשלים המבניים והכלכליים.",
+      "opening_hook": "כשמערכות קורסות, הנטייה הראשונה שלנו היא לחפש את התוקף, אבל לפעמים התשובה הרבה יותר משעממת ומפחידה בו זמנית.",
+      "linkedin_post": "כשמערכות קורסות, הנטייה הראשונה שלנו היא לחפש את התוקף, אבל לפעמים התשובה הרבה יותר משעממת ומפחידה בו זמנית.\n\nניתוח של אירועי השבתה אחרונים מראה שהבעיה היא לא תמיד קוד זדוני, אלא מערכות ישנות ומרכזיות שפשוט לא קיבלו את ההשקעה הנדרשת בתחזוקה וביציבות.\n\nבפועל, זה אומר שצוותי ה SOC צריכים להבדיל בין אירועי אבטחה לבין כשלים הנדסיים שנובעים מחיסכון בעלויות.\n\nהתשתית הטכנולוגית שלנו שברירית לא בגלל מחסור בטכנולוגיה, אלא בגלל ששרידות וגיבויים הם הוצאות שלא מייצרות רווח מיידי.\n\nכשאנחנו בונים מערכות, אנחנו חייבים לשאול את עצמנו אם אנחנו בונים משהו שיחזיק מעמד או משהו שרק נראה עובד עד התקלה הבאה.\n\nהאם אנחנו באמת משקיעים ב Resilience או רק בפיצ'רים חדשים?\n\n#Infrastructure #CyberResilience #Engineering #SOC",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1795904682-the-economic-reality/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1795904682-the-economic-reality/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Schneier on Security:\nhttps://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Schneier on Security: Recent infrastructure outages are driven by economic factors rather than cyberattacks."
+    },
+    {
+      "id": "post-4-1795904682",
+      "topic": "Scientists' responsibility when delegating to AI agents",
+      "category": "ai_agents",
+      "source_url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
+      "source_platform": "Hugging Face Blog (AI Models & Engineering)",
+      "posted_at": "Updated 2026-11-28 (Auto)",
+      "credibility_score": "9/10",
+      "credibility_rationale": "Research-based insights from the Allen Institute for AI, focusing on responsible AI development.",
+      "key_takeaways": [
+        "Delegating research to AI does not absolve scientists of responsibility.",
+        "Verification of AI-assisted methods and results is critical for reproducibility.",
+        "Ethical norms in science must extend to how AI agents conduct research."
+      ],
+      "post_angle": "לקח לבוני מערכות ואוטומציות: חיבור בין אחריות מקצועית לבין תכנון סוכני AI שניתנים לביקורת ושקיפות.",
+      "opening_hook": "כשאנחנו בונים סוכני AI שמבצעים משימות אוטונומיות, אנחנו לא יכולים להרשות לעצמנו להפוך לתיבת תהודה של תוצאות ללא ביקורת.",
+      "linkedin_post": "כשאנחנו בונים סוכני AI שמבצעים משימות אוטונומיות, אנחנו לא יכולים להרשות לעצמנו להפוך לתיבת תהודה של תוצאות ללא ביקורת.\n\nמחקרים מראים שגם כשהסוכן מבצע את העבודה, האחריות על המתודולוגיה והתוצאות נשארת אצל המפתח או החוקר.\n\nבתכלס, זה אומר שכל אוטומציה מבוססת סוכן חייבת לכלול מנגנוני שקיפות שמאפשרים להבין מהם הכלים שבהם הסוכן השתמש ואיך הוא הגיע למסקנות שלו.\n\nאם אנחנו לא יכולים לשחזר את התהליך שהסוכן עבר, אנחנו לא יכולים לסמוך על התוצאה הסופית שלו.\n\nבבניית מערכות כאלו, השאלה היא לא רק האם הסוכן עובד, אלא האם אנחנו יכולים להסביר למה הוא עבד ככה.\n\nאיך אתם מבטיחים שהסוכנים שלכם נשארים תחת בקרה הנדסית הדוקה?\n\n#AI #AgenticSystems #EngineeringEthics #Automation",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1795904682-scientists-responsibi/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1795904682-scientists-responsibi/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Hugging Face Blog:\nhttps://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Hugging Face Blog: Delegating research to AI does not absolve scientists of responsibility."
     }
   ]
 }

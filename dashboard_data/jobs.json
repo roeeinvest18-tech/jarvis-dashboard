@@ -1,34 +1,14 @@
 {
-  "generated_at": "2026-11-28T16:05:30.979054+00:00",
+  "generated_at": "2026-11-28T22:23:14.008216+00:00",
   "stats": {
     "total_scanned": 16,
     "matched_count": 11,
     "ai_count": 3,
-    "cyber_count": 1,
+    "cyber_count": 0,
     "scraping_count": 0,
-    "web_count": 7
+    "web_count": 8
   },
   "jobs": [
-    {
-      "id": "jobicy-164605",
-      "title": "Threat Intelligence Analyst, Crypto (Transnational Crime Organizations) (TRM Labs)",
-      "platform": "Jobicy (Live Cloud)",
-      "track": "cyber_soc",
-      "url": "https://jobicy.com/jobs/164605-threat-intelligence-analyst-crypto-transnational-crime-organizations",
-      "posted_at": "2026-11-28",
-      "budget": "Remote / Contract",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 86,
-      "skills": [
-        "Threat",
-        "Cybersecurity"
-      ],
-      "first_seen_at": "2026-11-28T16:05:30.979054+00:00",
-      "poc_blueprint": "Architecture: Python ingestion pipeline coupled with a Next.js analytics dashboard and Elastic SIEM rules. 3-Step MVP: 1. Connect API endpoints for wallet labeling, 2. Build Python regex and heuristic alert filters, 3. Render flagged threat clusters in a dashboard. Flow: Raw Blockchain Feeds -> Python Normalizer & Heuristics -> Interactive Alert Dashboard",
-      "client_problem": "The client needs a threat intelligence analyst to investigate and disrupt transnational cryptocurrency crime.",
-      "proposal_draft": "I saw you are expanding your threat intelligence operations for tracking illicit crypto activity. I have hands-on Tier 1 SOC analysis experience and can spin up automated Python scripts to parse on-chain threat feeds efficiently. How are you currently ingesting and correlating alerts from multiple blockchain data sources?\n\nBest,\nRoee"
-    },
     {
       "id": "hn-50445335",
       "title": "HN Contract: Full Stack Engineer + UI/UX & SaaS specialist",
@@ -46,28 +26,28 @@
       ],
       "first_seen_at": "2026-11-25T12:41:28.331591+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs a full-stack engineer and UI/UX specialist to build custom SaaS applications and web interfaces.",
-      "proposal_draft": "I saw you are looking for a full stack engineer with strong UI/UX capabilities for SaaS builds. I build responsive web apps using Next.js and Tailwind, ensuring clean interfaces and solid backend logic. Are you leaning toward a specific component library or starting from a custom Figma design system?\n\nBest,\nRoee"
+      "client_problem": "A full stack engineer and SaaS specialist needs to showcase their portfolio, resume, and project brief tool to potential clients.",
+      "proposal_draft": "Saw your post looking for a full stack engineer and UI/UX specialist. I regularly build custom Next.js web apps and interactive dashboards with clean interfaces. Are you leaning towards React or vanilla TypeScript for your portfolio frontend stack?\nBest,\nRoee"
     },
     {
-      "id": "wwr-733605773",
-      "title": "Smartsheet: Software Engineer II, AI Experience (Remote Eligible)",
-      "platform": "WeWorkRemotely (Live Cloud)",
+      "id": "jobicy-164710",
+      "title": "AI Support Engineer - Toronto (Weekend Shift) (OpenAI)",
+      "platform": "Jobicy (Live Cloud)",
       "track": "ai_automation",
-      "url": "https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-ii-ai-experience-remote-eligible",
-      "posted_at": "Sat, 28 Nov 2026",
+      "url": "https://jobicy.com/jobs/164710-ai-support-engineer-toronto-weekend-shift",
+      "posted_at": "2026-11-28",
       "budget": "Remote / Contract",
       "budget_type": "remote",
       "budget_val": 0,
-      "match_score": 81,
+      "match_score": 78,
       "skills": [
         "Ai",
-        "Ai Agent"
+        "Openai"
       ],
-      "first_seen_at": "2026-11-28T16:05:30.979054+00:00",
+      "first_seen_at": "2026-11-28T22:23:14.008216+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs a software engineer to build AI agent workflows that automate manual tasks and surface insights.",
-      "proposal_draft": "I build custom AI agents and n8n automation workflows that connect LLMs to existing enterprise tools. I can help set up secure API integrations to handle task orchestration reliably. Which primary task queue or LLM provider are you targeting for this integration?\n\nBest,\nRoee"
+      "client_problem": "An AI support engineer is needed to resolve complex customer issues and provide technical guidance for OpenAI deployments during weekend shifts.",
+      "proposal_draft": "Your weekend shift role handling complex AI support caught my eye. I build custom AI apps and Python workflows, so I am very familiar with API rate limits and model parameters. Are you handling these escalations through custom ticketing dashboards or standard support software?\nBest,\nRoee"
     },
     {
       "id": "remotive-2091179",
@@ -86,51 +66,71 @@
       ],
       "first_seen_at": "2026-11-25T17:54:22.888857+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs a full-stack developer with expertise in custom WordPress themes and plugins.",
-      "proposal_draft": "I build and maintain custom WordPress plugins and themes with clean PHP and modern JavaScript frontends. I can help optimize your deployment pipeline and resolve backend bottlenecks. Do you have existing test environments set up for staging plugin updates?\n\nBest,\nRoee"
+      "client_problem": "A full stack WordPress developer is needed for custom theme and plugin development over a five-month contract.",
+      "proposal_draft": "I saw you are looking for a fullstack WordPress developer for custom themes and plugins. I often build tailored web applications and integrate custom backend logic into existing platforms. Do you have a specific starter theme or framework you prefer to build on top of?\nBest,\nRoee"
     },
     {
-      "id": "jobicy-164598",
-      "title": "WordPress Advanced Support Guide (GoDaddy)",
+      "id": "jobicy-164671",
+      "title": "Senior Front-End Engineer (Next.js/React) - Real Estate (Truelogic)",
       "platform": "Jobicy (Live Cloud)",
       "track": "web_dashboards",
-      "url": "https://jobicy.com/jobs/164598-wordpress-advanced-support-guide",
+      "url": "https://jobicy.com/jobs/164671-senior-front-end-engineer-next-js-react-real-estate-2",
       "posted_at": "2026-11-28",
       "budget": "Remote / Contract",
       "budget_type": "remote",
       "budget_val": 0,
-      "match_score": 75,
+      "match_score": 74,
       "skills": [
-        "Wordpress"
+        "Next.Js",
+        "React"
       ],
-      "first_seen_at": "2026-11-28T16:05:30.979054+00:00",
+      "first_seen_at": "2026-11-28T22:23:14.008216+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs an advanced WordPress support guide to troubleshoot complex technical issues.",
-      "proposal_draft": "I have extensive experience troubleshooting complex WordPress plugin conflicts and server configuration errors. I can jump in to resolve tickets quickly while maintaining clean documentation. What ticketing system are you using to track these support escalations?\n\nBest,\nRoee"
+      "client_problem": "A senior front-end engineer with Next.js and React expertise is needed to deliver digital transformation solutions for real estate tech.",
+      "proposal_draft": "Your opening for a senior Next.js and React frontend engineer fits my stack well. I build responsive dashboards and user interfaces using Tailwind and React. Are you utilizing server-side rendering or static generation for your core real estate listings?\nBest,\nRoee"
     },
     {
-      "id": "wwr-333027278",
-      "title": "3Y Health: AI Product Engineer",
+      "id": "arbeitnow-senior-frontend-developer-react-typescript-designsystem-web-components-barrierefreiheit-stuttgart-139110",
+      "title": "Senior Frontend Developer React/TypeScript – Designsystem, Web Components, Barrierefreiheit (m/w/d) (Rockstardevelopers GmbH)",
+      "platform": "Arbeitnow Remote (Live Cloud)",
+      "track": "web_dashboards",
+      "url": "https://www.arbeitnow.com/jobs/companies/rockstardevelopers-gmbh/senior-frontend-developer-react-typescript-designsystem-web-components-barrierefreiheit-stuttgart-139110",
+      "posted_at": "Recent",
+      "budget": "Remote",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 74,
+      "skills": [
+        "React",
+        "Frontend"
+      ],
+      "first_seen_at": "2026-11-28T22:23:14.008216+00:00",
+      "poc_blueprint": "",
+      "client_problem": "A senior frontend developer with React, TypeScript, and web components experience is needed for enterprise mobility projects.",
+      "proposal_draft": "I saw your requirement for a senior React and TypeScript developer with a focus on design systems and web components. I regularly build modular component libraries and scalable frontend interfaces. How are you currently handling accessibility testing in your component pipeline?\nBest,\nRoee"
+    },
+    {
+      "id": "wwr-210767042",
+      "title": "Smartsheet: Software Engineer II, AI Experience (Remote Eligible)",
       "platform": "WeWorkRemotely (Live Cloud)",
       "track": "ai_automation",
-      "url": "https://weworkremotely.com/remote-jobs/3y-health-ai-product-engineer",
-      "posted_at": "Fri, 27 Nov 2026",
+      "url": "https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-ii-ai-experience-remote-eligible",
+      "posted_at": "Sat, 28 Nov 2026",
       "budget": "Remote / Contract",
       "budget_type": "remote",
       "budget_val": 0,
-      "match_score": 70,
+      "match_score": 67,
       "skills": [
         "Ai",
-        "Ai Agent",
-        "Workflow"
+        "Ai Agent"
       ],
-      "first_seen_at": "2026-11-27T17:22:24.450843+00:00",
+      "first_seen_at": "2026-11-28T16:05:30.979054+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs an AI product engineer to build an AI-native operating system for healthcare practices.",
-      "proposal_draft": "I build AI-driven applications and custom workflow automations tailored to operational platforms. I can help integrate LLM parsers for processing unstructured clinical and billing data securely. Are you planning to host models locally or route requests through managed APIs like OpenAI?\n\nBest,\nRoee"
+      "client_problem": "A software engineer is needed to build AI experiences and orchestrate AI agents for automated work management.",
+      "proposal_draft": "Your work uniting human teams with AI agents sounds like a great engineering challenge. I build autonomous AI agents and Python workflows that automate manual processes. Are you orchestrating these agents using custom n8n pipelines or native microservices?\nBest,\nRoee"
     },
     {
-      "id": "wwr-714331392",
+      "id": "wwr-37389738",
       "title": "Reddit: Frontend Engineer, Ads Campaign Manager",
       "platform": "WeWorkRemotely (Live Cloud)",
       "track": "web_dashboards",
@@ -145,11 +145,11 @@
       ],
       "first_seen_at": "2026-11-25T12:41:28.331591+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs a frontend engineer to build and optimize ad campaign management interfaces.",
-      "proposal_draft": "I build high-performance frontend interfaces using Next.js and Tailwind with a heavy focus on data-heavy dashboards. I can help streamline your campaign creation workflows and UI state management. Are you managing state via React Context or a dedicated library like Redux?\n\nBest,\nRoee"
+      "client_problem": "A frontend engineer is needed to build and optimize interfaces for the Reddit Ads Campaign Manager.",
+      "proposal_draft": "I saw you are looking for a frontend engineer to work on the Ads Campaign Manager interface. I build high-performance data dashboards and interactive web apps in React. What state management library are you using for handling complex campaign forms?\nBest,\nRoee"
     },
     {
-      "id": "wwr-230330854",
+      "id": "wwr-710294094",
       "title": "Upstart: Frontend Software Engineer, Personal Loans",
       "platform": "WeWorkRemotely (Live Cloud)",
       "track": "web_dashboards",
@@ -164,11 +164,11 @@
       ],
       "first_seen_at": "2026-11-25T12:41:28.331591+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs a frontend software engineer to build web experiences for a personal loan platform.",
-      "proposal_draft": "I build responsive, clean frontend applications using React and TypeScript with an emphasis on user experience. I can help implement accessible form components for complex financial workflows. What testing framework are you currently using for frontend components?\n\nBest,\nRoee"
+      "client_problem": "A frontend software engineer is needed to build user interfaces that reduce the complexity of personal loans and digital borrowing.",
+      "proposal_draft": "Your opening for a frontend engineer in personal loans caught my attention. I specialize in building clean, intuitive dashboards and web applications using React and Next.js. How are you managing form validation steps across your borrowing flows?\nBest,\nRoee"
     },
     {
-      "id": "wwr-926641415",
+      "id": "wwr-749262952",
       "title": "Pinterest: Machine Learning Engineer II, Responsible AI",
       "platform": "WeWorkRemotely (Live Cloud)",
       "track": "ai_automation",
@@ -183,11 +183,11 @@
       ],
       "first_seen_at": "2026-11-25T12:41:28.331591+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs a machine learning engineer to build responsible AI models and recommendation features.",
-      "proposal_draft": "I build Python-based AI workflows and classification pipelines designed for reliable real-time execution. I can help set up evaluation metrics to catch edge cases before deployment. What datasets are you currently using to benchmark your responsible AI filters?\n\nBest,\nRoee"
+      "client_problem": "A machine learning engineer is needed to develop responsible AI systems and machine learning models for visual discovery platforms.",
+      "proposal_draft": "I saw your posting for a machine learning engineer focused on responsible AI. I build and deploy custom AI agents and Python automation pipelines. Are you evaluating model fairness using automated evaluation scripts or manual review loops?\nBest,\nRoee"
     },
     {
-      "id": "wwr-202873734",
+      "id": "wwr-529275348",
       "title": "Carrot: Manager, Product Design",
       "platform": "WeWorkRemotely (Live Cloud)",
       "track": "web_dashboards",
@@ -202,8 +202,8 @@
       ],
       "first_seen_at": "2026-11-27T23:54:12.685380+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs a product design manager to lead global digital fertility and family care platforms.",
-      "proposal_draft": "I design intuitive user interfaces and dashboards in Figma with a strong focus on seamless user workflows. I can help translate complex clinical requirements into clean, scalable design systems. Are your current design systems built primarily in Figma with custom token exports?\n\nBest,\nRoee"
+      "client_problem": "A product design manager is needed to lead intelligent care orchestration and global family care platform experiences.",
+      "proposal_draft": "Your product design leadership role focused on care orchestration looks very interesting. I design intuitive user interfaces and admin dashboards with a strong focus on usability. What design system framework are your product teams currently standardizing on?\nBest,\nRoee"
     },
     {
       "id": "remotive-2091212",
@@ -221,8 +221,8 @@
       ],
       "first_seen_at": "2026-11-27T17:22:24.450843+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs a German-speaking product specialist to support DACH region SaaS customers.",
-      "proposal_draft": "I have a strong technical background in SaaS platforms and enjoy troubleshooting workflow issues directly with users. I can help bridge the gap between technical bugs and clear customer communication. Are your support workflows handled primarily via chat or structured ticketing queues?\n\nBest,\nRoee"
+      "client_problem": "A German-speaking product specialist is needed to help B2B SaaS customers get the most out of a global cloud platform.",
+      "proposal_draft": "I saw you are looking for a German-speaking product specialist with a strong background in B2B SaaS platforms. I have extensive experience working with cloud tools and technical workflows. Are you providing technical onboarding support via live chat or scheduled video sessions?\nBest,\nRoee"
     }
   ]
 }
