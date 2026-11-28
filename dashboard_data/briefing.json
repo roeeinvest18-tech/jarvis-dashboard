@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T16:06:06.270608+00:00",
+  "generated_at": "2026-11-28T22:08:42.716577+00:00",
   "date": "2026-11-28",
   "market": {
     "regime": "DEFENSIVE",
@@ -56,10 +56,10 @@
     "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1795881963/"
   },
   "painpoint": {
-    "title_en": "Emergency Shift Replacement and Audit Trail Coordination",
-    "title_he": "ניהול ותיאור החלפת משמרות חירום בעסקים",
-    "validation_score": 88,
-    "weekend_mvp_verdict_en": "Build immediately. This is an acute daily pain that business owners will pay for instantly to prevent shift collapse.",
+    "title_en": "Database ID to Admin Panel URL Analytics Automation",
+    "title_he": "אוטומציית קישור מזהי מסד נתוני מערכת לקישורי ממשק ניהול",
+    "validation_score": 85,
+    "weekend_mvp_verdict_en": "Very easy to build as a Chrome extension and delivers immediate value to engineering teams",
     "mvp_live_url": ""
   },
   "labs_builds": [
