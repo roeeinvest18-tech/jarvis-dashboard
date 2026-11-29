@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; connect-src 'self' https://*.workers.dev https://*.up.railway.app; object-src 'none'; base-uri 'self'; frame-ancestors 'none'">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>phpAfterShell vulnerability and WAF detection limits — Publish Pack</title>
+  <title>מתקפת שרשרת אספקה על כלי ניהול קבצים דרך קוד Python RAT — Publish Pack</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -22,24 +22,28 @@
 
       <section class="card" dir="rtl">
         <h2 style="margin:0 0 8px; font-size:1rem;">2. פוסט מוכן + תגובה ראשונה</h2>
-        <pre id="post-body">לא כל מתקפת RCE קריטית תיתפס במלואה אך ורק ברמת ה WAF המערכתי.
+        <pre id="post-body">הורדתם לאחרונה כלי ניהול קבצים מוכר מהאתר הרשמי שלהם?
 
-כשחברת depthfirst חשפה את פגיעות phpAfterShell במסגרת טיפול בברירת המחדל של PHP, ראינו שוב עד כמה חשוב להבין את מגבלות שכבת ההגנה החיצונית.
+ייתכן שהכנסתם סוס טרויאני למערכת.
 
-בפועל, מתקפות כאלו מנוצלות דרך נתיבים שלא תמיד עוברים תחת העין של חוקי ה WAF הקיימים.
+חוקרי אבטחה חשפו השבוע מתקפת שרשרת אספקה חמורה שבה קבצי ההתקנה של כלי שירות פופולריים כמו Q-Dir ו DesktopOK שונו ישירות בשרתי המקור.
 
-בתכלס, עבור צוותי ה SOC והאבטחה ביום־יום, זה אומר שחוקי חסימה אוטומטיים הם בלם ראשוני קריטי, אבל הם לעולם לא תחליף לעדכון גרסה מלא והפעלה מחדש של השרתים.
+התוקפים השתמשו בתוכנה לגיטימית כדי להריץ במקביל חבילת Python RAT המאפשרת שליטה מלאה, צילום מסך והרצת פקודות מערכת.
 
-המערכות שלנו חייבות לשלב בין ניטור אירועי אבטחה בזמן אמת לבין מעקב הדוק אחרי פאצ&#x27;ים ברמת התשתית כדי לסגור את הפרצות האמיתיות.
+בתכלס, עבור צוותי אבטחה ומפתחי אוטומציות, זה אומר שאסור לתת אמון עיוור בקבצים שמגיעים ממקורות צד שלישי, אפילו אם הם נראים אמינים וחתומים לכאורה.
 
-#CyberSecurity #SOC #WebSecurity #VulnerabilityManagement #Cloudflare</pre>
+ההגנה הטובה ביותר במקרה הזה היא להטיל ספק במנגנוני העדכון האוטומטיים ולשלב בקרות של אימות חתימות קריפטוגרפיות בכל צינור ה CI/CD שלכם.
+
+שילוב של ניטור משימות מתוזמנות חריגות במערכות הקצה הוא כבר מזמן לא המלצה אלא חובה אבטחתית ראשונה במעלה.
+
+#SupplyChainSecurity #CyberSecurity #Python #DevSecOps #Malware #SOC</pre>
         <div class="btns" dir="ltr">
           <button type="button" id="btn-copy-post">Copy Post Text</button>
           <button type="button" class="ghost" id="btn-copy-comment">Copy 1st Comment Link</button>
         </div>
         <p style="font-size:12px; color:var(--ink2); margin:14px 0 4px;">תגובה ראשונה (לשמירה על חשיפה אורגנית):</p>
-        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך Cloudflare Blog:
-https://blog.cloudflare.com/phpaftershell-waf-protection/</pre>
+        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך The Hacker News:
+https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html</pre>
         <div id="pack-status" dir="ltr" style="font-size:13px; color:#5ec28f; min-height:20px; margin-top:8px;"></div>
       </section>
     </div>
