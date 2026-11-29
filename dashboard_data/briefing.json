@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T16:08:50.439715+00:00",
+  "generated_at": "2026-11-29T22:09:34.194601+00:00",
   "date": "2026-11-29",
   "market": {
     "regime": "DEFENSIVE",
@@ -56,10 +56,10 @@
     "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1795968529/"
   },
   "painpoint": {
-    "title_en": "Multi-Session Account Sync and Orchestration Tool for Distributed AI Agents",
-    "title_he": "מערכת ניהול סשנים וסנכרון חשבונות מרובים עבור סוכני בינה מלאכותית מבוזרים",
-    "validation_score": 92,
-    "weekend_mvp_verdict_en": "Go for it - massive demand in a scorching hot market with extremely high willingness to pay.",
+    "title_en": "Interactive Digital Planners & Custom Productivity Templates for Tablets",
+    "title_he": "יומן דיגיטלי אינטראקטיבי ותבניות פריון מותאמות אישית לטאבלטים",
+    "validation_score": 90,
+    "weekend_mvp_verdict_en": "Open Etsy shop, create 5 distinct planner collections with automated Gumroad/Etsy delivery, and launch viral Pinterest pins.",
     "mvp_live_url": ""
   },
   "labs_builds": [
