@@ -1,13 +1,29 @@
 {
-  "generated_at": "2026-11-28T22:24:44.081294+00:00",
+  "generated_at": "2026-11-29T15:22:26.225449+00:00",
   "stats": {
     "total_live": 21,
     "saas_mvp": 1,
-    "ecom_kit": 0,
+    "ecom_kit": 1,
     "job_poc": 0,
-    "content_pack": 20
+    "content_pack": 19
   },
   "builds": [
+    {
+      "id": "ecom-ai-powered-advanced-dropshipping-manage",
+      "slug": "ecom-ai-powered-advanced-dropshipping-manage",
+      "kind": "ecom_kit",
+      "track": "ecommerce",
+      "title": "AI-Powered Advanced Dropshipping Management & Support",
+      "summary": "Retail $99 · 90% margin · Max CAC $51",
+      "score": 83,
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-ai-powered-advanced-dropshipping-manage/",
+      "source_id": "pp-ecom-ai-powered-advanced-dropshipping-man",
+      "status": "live",
+      "human_gate_required": true,
+      "files_count": 6,
+      "created_at": "2026-11-29T15:22:26.213421+00:00",
+      "updated_at": "2026-11-29T15:22:26.213421+00:00"
+    },
     {
       "id": "post-post-4-1795904682-scientists-responsibi",
       "slug": "post-post-4-1795904682-scientists-responsibi",
@@ -327,22 +343,6 @@
       "files_count": 5,
       "created_at": "2026-11-26T17:39:13.938484+00:00",
       "updated_at": "2026-11-26T17:39:13.938484+00:00"
-    },
-    {
-      "id": "post-post-1-1795714753-nginx2root-vulnerabil",
-      "slug": "post-post-1-1795714753-nginx2root-vulnerabil",
-      "kind": "content_pack",
-      "track": "cyber_soc",
-      "title": "nginx2root vulnerabilities and Cloudflare protection",
-      "summary": "כשאנליסט ב SOC רואה התראת זיכרון בשרת פרוקסי מרכזי, הדופק מיד עולה.",
-      "score": 90,
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1795714753-nginx2root-vulnerabil/",
-      "source_id": "post-1-1795714753",
-      "status": "live",
-      "human_gate_required": true,
-      "files_count": 5,
-      "created_at": "2026-11-26T17:39:13.914571+00:00",
-      "updated_at": "2026-11-26T17:39:13.914571+00:00"
     }
   ]
 }
