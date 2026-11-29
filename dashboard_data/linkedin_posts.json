@@ -1,98 +1,98 @@
 {
-  "generated_at": "2026-11-28T22:24:42.869423+00:00",
+  "generated_at": "2026-11-29T16:08:49.205477+00:00",
   "stats": {
     "total_drafted": 4,
-    "cyber_count": 2,
-    "ai_count": 2
+    "cyber_count": 3,
+    "ai_count": 1
   },
   "posts": [
     {
-      "id": "post-1-1795904682",
-      "topic": "College Board data breach involving AI-powered tools",
+      "id": "post-1-1795968529",
+      "topic": "חולשת צד שלישי בשרשרת האספקה של New Balance Japan דרך שירות KARTE",
       "category": "cyber_soc",
-      "source_url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+      "source_url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
       "source_platform": "BleepingComputer (Security & Incidents)",
-      "posted_at": "Updated 2026-11-28 (Auto)",
+      "posted_at": "Updated 2026-11-29 (Auto)",
       "credibility_score": "9/10",
-      "credibility_rationale": "Direct reporting from a reputable security news outlet citing official statements from the affected organization.",
+      "credibility_rationale": "מדובר בדיווח מקיף ומבוסס על תקרית אבטחה חמורה שפגעה במאות חברות יפניות דרך פלטפורמת ניתוח שיווקי חיצונית.",
       "key_takeaways": [
-        "Threat actors used AI tools to discover vulnerabilities in account signup pages.",
-        "The attack led to unauthorized password resets and access to user registration data.",
-        "A separate breach at a third-party vendor was linked to the same campaign."
+        "חשיפת 3.74 מיליון רשומות לקוחות של New Balance Japan עקב פריצה לספק חיצוני בשם KARTE.",
+        "הפגיעה התרחבה למעל 570 חברות נוספות ביפן שהשתמשו באותה מערכת.",
+        "המידע שנחשף כלל כתובות אימייל ונתוני גלישה אך לא כלל סיסמאות או פרטי אשראי ישירים."
       ],
-      "post_angle": "SOC & Ops: Analyzing the shift in attacker methodology where AI is used for automated vulnerability discovery rather than just phishing.",
-      "opening_hook": "המתקפה על College Board היא תזכורת כואבת לכך שהאוטומציה של התוקפים כבר מזמן לא עוצרת בפישינג בסיסי.",
-      "linkedin_post": "המתקפה על College Board היא תזכורת כואבת לכך שהאוטומציה של התוקפים כבר מזמן לא עוצרת בפישינג בסיסי.\n\nהתוקפים השתמשו בכלים מבוססי AI כדי לסרוק ולמצוא חולשות ספציפיות בדפי הרישום של המערכת, מה שאיפשר להם לבצע איפוס סיסמאות המוני ולגשת למידע רגיש.\n\nבפועל, זה אומר שצוותי ה SOC צריכים להפסיק להסתכל רק על התנהגות משתמשים חריגה ולעבור לניטור אקטיבי של ניסיונות ניצול חולשות בנקודות קצה של אפליקציות ווב.\n\nאם המערכות שלכם מאפשרות יצירת משתמשים או איפוס סיסמאות, אתם צריכים להניח שהבוטים כבר בודקים את ה API שלכם.\n\nזה הזמן לבחון מחדש את ה Rate Limiting ואת הגישה לניטור חריגות בבקשות HTTP, כי הכלים של התוקפים הופכים למתוחכמים ומהירים הרבה יותר ממה שחשבנו.\n\nאיך אתם מזהים סריקה אוטומטית כזו לפני שהיא הופכת לפריצה מלאה?\n\n#CyberSecurity #SOC #ThreatHunting #InfoSec",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1795904682-college-board-data-br/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1795904682-college-board-data-br/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:\nhttps://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך BleepingComputer: Threat actors used AI tools to discover vulnerabilities in account signup pages."
+      "post_angle": "זווית מהשטח המנתחת את הסיכון הסמוי באינטגרציות צד שלישי שיושבות ישירות על אתרי החברה.",
+      "opening_hook": "החברה שלך יכולה להיות מוגנת לגמרי, אבל מספיק שספק צד שלישי קטן באתר ייפרץ כדי שמיליוני רשומות דליפות החוצה.",
+      "linkedin_post": "החברה שלך יכולה להיות מוגנת לגמרי, אבל מספיק שספק צד שלישי קטן באתר ייפרץ כדי שמיליוני רשומות דליפות החוצה.\n\nבמקרה של New Balance Japan, תקיפה על פלטפורמת ניתוח השיווק KARTE חשפה מעל שלושה מיליון וחצי רשומות של לקוחות אונליין.\n\nהאירוע הזה לא נשאר נקודתי והשפיע מידית על למעלה מחמש מאות חברות שונות באותו אזור מסחר.\n\nבפועל, מה שזה אומר לצוותי ה SOC וניהול הסיכונים הוא שהperimeter הארגוני מזמן מזמן כבר לא נגמר בשרתים הפנימיים שלנו.\n\nברגע שאנחנו מטמיעים סקריפטים וכלים חיצוניים בדפי הלקוח מבלי לבקר אותם הדוקות, אנחנו מייצרים נקודת כשל מרכזית שקשה מאוד לפקח עליה בזמן אמת.\n\nכשספק כזה חוטף פגיעה, הנתונים של הלקוחות שלנו חשופים עוד לפני שהספקפינו את הלוגים הראשונים אצלנו במערכות ה SIEM.\n\nחובה להמשיך להגדיל את רמת הפיקוח על כל שירות צד שלישי שנוגע במידע משתמשים ברשת.\n\nהאם מערכות ה Monitoring שלכם מסוגלות לזהות חריגה בפעילות של סקריפטים חיצוניים באתר?\n\n#CyberSecurity #SOC #SupplyChain #DataProtection #InfoSec",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1795968529/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1795968529/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:\nhttps://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך BleepingComputer: חשיפת 3.74 מיליון רשומות לקוחות של New Balance Japan עקב פריצה לספק חיצוני בשם KARTE."
     },
     {
-      "id": "post-2-1795904682",
-      "topic": "The shift toward code-driven AI illustrations",
+      "id": "post-2-1795968529",
+      "topic": "שימוש בנתוני צד אפס וכלים אוטומטיים לפיתוח סוכני AI לניתוח שווקים",
       "category": "ai_agents",
-      "source_url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-      "source_platform": "Simon Willison (AI Agents & LLM Architecture)",
-      "posted_at": "Updated 2026-11-28 (Auto)",
+      "source_url": "https://openai.com/business/customer-stories/intentful-dots",
+      "source_platform": "OpenAI (AI Releases & Research)",
+      "posted_at": "Updated 2026-11-29 (Auto)",
       "credibility_score": "9/10",
-      "credibility_rationale": "Expert analysis from a well-known researcher in the field of LLM engineering.",
+      "credibility_rationale": "תיאור מקרה אמיתי ורשמי מתוך אתר OpenAI המתאר עבודה מעשית של צוות פיתוח עם סוכנים חכמים.",
       "key_takeaways": [
-        "Code-driven generation SVG/HTML/CSS is superior to pixel-based image models for iterative design.",
-        "AI models can now perform visual reasoning and generate editable code artifacts.",
-        "Integration with coding agent environments allows for complex, reproducible visual outputs."
+        "חברת Intentful נעזרה בסוכן חכם כדי לאסוף נתונים ולבנות הצעות מחיר מורכבות תוך שעות בודדות במקום ימים.",
+        "הסוכן התחבר לנתוני מכירות פנימיים דרך תוספים וניתח אלפי כתובות אתרים לפי קריטריונים מדויקים.",
+        "שילוב אוטומציה מדויקת בתהליכי מחקר מפנה זמן קריטי למפתחים ולמקבלי החלטות להתמקד באסטרטגיה."
       ],
-      "post_angle": "פירוק מנגנון הנדסי: הבנת המעבר ממודלים של יצירת תמונה Pixel-based למודלים של יצירת קוד Code-driven ככלי עבודה הנדסי.",
-      "opening_hook": "הגיע הזמן להפסיק להתייחס לתוצרי AI ויזואליים כאל תמונות בלבד ולהתחיל לראות בהם קוד שניתן לתחזק.",
-      "linkedin_post": "הגיע הזמן להפסיק להתייחס לתוצרי AI ויזואליים כאל תמונות בלבד ולהתחיל לראות בהם קוד שניתן לתחזק.\n\nהמעבר למודלים שמייצרים SVG או HTML ו CSS משנה את כללי המשחק עבור מפתחים, כי במקום לקבל קובץ פיקסלים סופי ובלתי ניתן לעריכה, אנחנו מקבלים ארטיפקט הנדסי שאפשר לשנות ולדייק.\n\nבתכלס, זה אומר שסוכני AI יכולים היום לבצע משימות עיצוב מורכבות תוך כדי שהם מריצים קוד שניתן לביקורת ולשינוי, מה שמפחית משמעותית את הניחושים בתוצאות.\n\nכשסוכן AI מייצר עבורכם ממשק או גרפיקה, אל תסתכלו רק על התוצאה הסופית אלא על הקוד שמאחוריה.\n\nהיכולת לערוך את ה SVG או ה Canvas באופן ישיר היא מה שהופך את הכלים האלו מצעצועים למכונות עבודה אמיתיות.\n\nהאם אתם כבר משלבים יצירת קוד ויזואלי בתהליכי הפיתוח שלכם?\n\n#AI #LLM #SoftwareEngineering #AgenticAI",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1795904682-the-shift-toward-code/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1795904682-the-shift-toward-code/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Simon Willison:\nhttps://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Simon Willison: Code-driven generation SVG/HTML/CSS is superior to pixel-based image models for iterative design."
+      "post_angle": "פירוק מנגנון הנדסי של שילוב סוכן AI בתהליכי עבודה ארגוניים מורכבים.",
+      "opening_hook": "יש הבדל עצום בין סוכן AI שעונה על שאלות כלליות לבין סוכן שרץ עמוק בתוך מערכות הנתונים של העסק.",
+      "linkedin_post": "יש הבדל עצום בין סוכן AI שעונה על שאלות כלליות לבין סוכן שרץ עמוק בתוך מערכות הנתונים של העסק.\n\nצוותים שבונים כיום סוכנים מתקדמים מבינים שהערך האמיתי מגיע כשהמערכת יודעת לשאוב נתונים מתוך גיליונות, לנתח היסטוריית עסקאות קודמות ולהרים תמחור מורכב באופן אוטומטי.\n\nבמקום לבזבז ימים ארוכים על מחקר ידני ואיסוף מידע, המפתח מגדיר את הכללים והסוכן מבצע את הסריקה הראשונית במקומנו.\n\nבפועל, מה שזה אומר למפתחי מערכות ובוני סוכנים הוא שצריך להשקיע הרבה יותר בארכיטקטורה של גישה למידע פנימי בצורה מבוקרת.\n\nהכלים כבר מספיק חזקים כדי לסנן אלפי כתובות אתרים ולמצוא התאמות מדויקות, אבל האחריות שלנו היא לספק להם את הcontext הנכון והבטוח.\n\nהגיע הזמן להפסיק להתייחס לזה כאל גימיק נחמד ולהתחיל לשלב סוכנים כיחידות עבודה עצמאיות בפייפליין הפיתוח.\n\nאילו משימות רוטיניות בצוות שלכם אתם מתכננים להעביר לסוכן הבא שתפתחו?\n\n#AIAgents #ArtificialIntelligence #Automation #Developers #Tech",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1795968529/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1795968529/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך OpenAI:\nhttps://openai.com/business/customer-stories/intentful-dots",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך OpenAI: חברת Intentful נעזרה בסוכן חכם כדי לאסוף נתונים ולבנות הצעות מחיר מורכבות תוך שעות בודדות במקום ימים."
     },
     {
-      "id": "post-3-1795904682",
-      "topic": "The economic reality of infrastructure fragility",
+      "id": "post-3-1795968529",
+      "topic": "השקת ממשקי API חדשים לניטור הדארק ווב ומניעת עקיפת MFA",
       "category": "cyber_soc",
-      "source_url": "https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html",
+      "source_url": "https://www.schneier.com/blog/archives/2026/11/we-get-the-infrastructure-we-pay-for.html",
       "source_platform": "Schneier on Security (Cryptography, Security & AI)",
-      "posted_at": "Updated 2026-11-28 (Auto)",
-      "credibility_score": "10/10",
-      "credibility_rationale": "Analysis by Bruce Schneier, a leading expert in security and infrastructure resilience.",
+      "posted_at": "Updated 2026-11-29 (Auto)",
+      "credibility_score": "8/10",
+      "credibility_rationale": "דירוג גבוה המבוסס על כלי אבטחה מעשיים שצוותי SOC ומודיעין איומים יכולים לשלב ישירות במערכות שלהם.",
       "key_takeaways": [
-        "Recent infrastructure outages are driven by economic factors rather than cyberattacks.",
-        "Centralization and lack of investment in resilience create fragile systems.",
-        "Security and redundancy are often sacrificed for short-term profit."
+        "השקת שירותי API עצמאיים לחיפוש בדארק ווב הממוקדים באישורי גישה גנובים ועוגיות סשן.",
+        "הבדלה ברורה בין אימייל ארגוני שדלף בשירות חיצוני לבין אישורים ששימשו ישירות לכניסה למערכות החברה.",
+        "כלים ממוקדים לזיהוי עקיפת מנגנוני אימות רב שלבי באמצעות גניבת Session Cookies על ידי תוכנות זדוניות."
       ],
-      "post_angle": "זווית סקפטית: ערעור על ההנחה שכל תקלה טכנולוגית היא מתקפת סייבר, והצבעה על הכשלים המבניים והכלכליים.",
-      "opening_hook": "כשמערכות קורסות, הנטייה הראשונה שלנו היא לחפש את התוקף, אבל לפעמים התשובה הרבה יותר משעממת ומפחידה בו זמנית.",
-      "linkedin_post": "כשמערכות קורסות, הנטייה הראשונה שלנו היא לחפש את התוקף, אבל לפעמים התשובה הרבה יותר משעממת ומפחידה בו זמנית.\n\nניתוח של אירועי השבתה אחרונים מראה שהבעיה היא לא תמיד קוד זדוני, אלא מערכות ישנות ומרכזיות שפשוט לא קיבלו את ההשקעה הנדרשת בתחזוקה וביציבות.\n\nבפועל, זה אומר שצוותי ה SOC צריכים להבדיל בין אירועי אבטחה לבין כשלים הנדסיים שנובעים מחיסכון בעלויות.\n\nהתשתית הטכנולוגית שלנו שברירית לא בגלל מחסור בטכנולוגיה, אלא בגלל ששרידות וגיבויים הם הוצאות שלא מייצרות רווח מיידי.\n\nכשאנחנו בונים מערכות, אנחנו חייבים לשאול את עצמנו אם אנחנו בונים משהו שיחזיק מעמד או משהו שרק נראה עובד עד התקלה הבאה.\n\nהאם אנחנו באמת משקיעים ב Resilience או רק בפיצ'רים חדשים?\n\n#Infrastructure #CyberResilience #Engineering #SOC",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1795904682-the-economic-reality/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1795904682-the-economic-reality/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Schneier on Security:\nhttps://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Schneier on Security: Recent infrastructure outages are driven by economic factors rather than cyberattacks."
+      "post_angle": "זווית סקפטית / Reality Check על האשליה שאימות דו שלבי לבדו מגן לחלוטין על הארגון.",
+      "opening_hook": "אתה יכול להפעיל את מנגנון האימות הכי קשוח שיש בארגון, ועדיין לאבד שליטה על החשבון ברגע שתוכנה זדונית גונבת את עוגיית הסשן.",
+      "linkedin_post": "אתה יכול להפעיל את מנגנון האימות הכי קשוח שיש בארגון, ועדיין לאבד שליטה על החשבון ברגע שתוכנה זדונית גונבת את עוגיית הסשן.\n\nתוקפים כיום לא חייבים לנחש סיסמאות או להתמודד עם אתגר ה MFA פנים אל פנים, כי הם פשוט מעתיקים סשן פעיל ומדלגים על הבדיקה לחלוטין.\n\nהכלים החדשים שיוצאים לשוק לאיתור מידע בדארק ווב מראים בבירור שהזירה עברה לניטור זהויות ונתוני גישה ברמת המכשיר.\n\nבפועל, מה שזה אומר לאנליסטי SOC ביום־יום הוא שצריך להפסיק להסתמך רק על התרעות כניסה רגילות ולהתחיל לנטר חריגות בהתנהגות סשנים וזהויות לא אנושיות.\n\nאם התוקף נכנס עם עוגייה תקפה, הלוגים הרגילים ייראו לגיטימיים לחלוטין עד שלא נזהה את חוסר ההתאמה בהקשר המכשיר.\n\nההגנה האמיתית דורשת מאיתנו לשלב מודיעין איומים חיצוני עם בדיקות פנימיות הדוקות של תוקף סשנים.\n\nהאם צוות האבטחה שלכם יודע לזהות מתי סשן לגיטימי נחטף ומשמש לגישה מרחוק?\n\n#CyberSecurity #SOC #ThreatIntel #MFA #InfoSec",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1795968529-api/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1795968529-api/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Schneier on Security:\nhttps://www.schneier.com/blog/archives/2026/11/we-get-the-infrastructure-we-pay-for.html",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Schneier on Security: השקת שירותי API עצמאיים לחיפוש בדארק ווב הממוקדים באישורי גישה גנובים ועוגיות סשן."
     },
     {
-      "id": "post-4-1795904682",
-      "topic": "Scientists' responsibility when delegating to AI agents",
-      "category": "ai_agents",
-      "source_url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
-      "source_platform": "Hugging Face Blog (AI Models & Engineering)",
-      "posted_at": "Updated 2026-11-28 (Auto)",
-      "credibility_score": "9/10",
-      "credibility_rationale": "Research-based insights from the Allen Institute for AI, focusing on responsible AI development.",
+      "id": "post-4-1795968529",
+      "topic": "אתגרים בכלכלה ובתשתיות המחשוב שמשפיעים על עמידות מערכות האבטחה",
+      "category": "cyber_soc",
+      "source_url": "https://www.schneier.com/blog/archives/2026/11/we-get-the-infrastructure-we-pay-for.html",
+      "source_platform": "Schneier on Security (Cryptography, Security & AI)",
+      "posted_at": "Updated 2026-11-29 (Auto)",
+      "credibility_score": "8/10",
+      "credibility_rationale": "ניתוח ארכיטקטוני מעמיק של ברוס שנייר על ההשלכות הכלכליות של חולשות תשתיות מחשוב ואבטחה.",
       "key_takeaways": [
-        "Delegating research to AI does not absolve scientists of responsibility.",
-        "Verification of AI-assisted methods and results is critical for reproducibility.",
-        "Ethical norms in science must extend to how AI agents conduct research."
+        "התשתיות הממוחשבות עליהן אנו נסמכים בנויות על מערכות ישנות שעברו Patches רבים וסובלות משבריריות.",
+        "שיקולים כלכליים וקיצוץ יעילות מוגזם מובילים לסילוק רכיבי עמידות חיוניים כמו יתירות ובדיקות אבטחה.",
+        "מערכות מרוכזות המנוהלות ללא תמיכה מספקת יוצרות נקודות כשל יחידות שפוגעות בכלל המשק."
       ],
-      "post_angle": "לקח לבוני מערכות ואוטומציות: חיבור בין אחריות מקצועית לבין תכנון סוכני AI שניתנים לביקורת ושקיפות.",
-      "opening_hook": "כשאנחנו בונים סוכני AI שמבצעים משימות אוטונומיות, אנחנו לא יכולים להרשות לעצמנו להפוך לתיבת תהודה של תוצאות ללא ביקורת.",
-      "linkedin_post": "כשאנחנו בונים סוכני AI שמבצעים משימות אוטונומיות, אנחנו לא יכולים להרשות לעצמנו להפוך לתיבת תהודה של תוצאות ללא ביקורת.\n\nמחקרים מראים שגם כשהסוכן מבצע את העבודה, האחריות על המתודולוגיה והתוצאות נשארת אצל המפתח או החוקר.\n\nבתכלס, זה אומר שכל אוטומציה מבוססת סוכן חייבת לכלול מנגנוני שקיפות שמאפשרים להבין מהם הכלים שבהם הסוכן השתמש ואיך הוא הגיע למסקנות שלו.\n\nאם אנחנו לא יכולים לשחזר את התהליך שהסוכן עבר, אנחנו לא יכולים לסמוך על התוצאה הסופית שלו.\n\nבבניית מערכות כאלו, השאלה היא לא רק האם הסוכן עובד, אלא האם אנחנו יכולים להסביר למה הוא עבד ככה.\n\nאיך אתם מבטיחים שהסוכנים שלכם נשארים תחת בקרה הנדסית הדוקה?\n\n#AI #AgenticSystems #EngineeringEthics #Automation",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1795904682-scientists-responsibi/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1795904682-scientists-responsibi/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Hugging Face Blog:\nhttps://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Hugging Face Blog: Delegating research to AI does not absolve scientists of responsibility."
+      "post_angle": "לקח לבוני מערכות ואוטומציות המקשר בין תכנון ארכיטקטוני נכון לבין עמידות אמיתית מול תקיפות.",
+      "opening_hook": "אנחנו בונים את המערכות הכי מתקדמות בעולם על גבי תשתיות רעועות שמחוזקות בטלאים זמניים שלא תוכננו להחזיק מעמד.",
+      "linkedin_post": "אנחנו בונים את המערכות הכי מתקדמות בעולם על גבי תשתיות רעועות שמחוזקות בטלאים זמניים שלא תוכננו להחזיק מעמד.\n\nהתשתיות של בנקים, חברות תעופה וגופים קריטיים נשענות לא פעם על קוד ישן שמתוחזק בצורה מינימלית רק כדי להמשיך להריץ את העסק.\n\nברגע שמחפשים רק רווח מהיר ומסירים כל רכיב של יתירות או בדיקה כי הוא נחשב לבזבוז, מקבלים מערכות שבריריות שקורסות בבת אחת.\n\nבפועל, מה שזה אומר לצוותי הפיתוח והארכיטקטורה הוא שאי אפשר להמשיך לבנות אוטומציות וכלים חדשים בלי להשקיע ביסודות יציבים ובבדיקות עומק.\n\nאבטחה, חוסן ויכולת התאוששות הם לא תוספת נחמדה לסוף הפרויקט אלא העוגן המרכזי שמונע מהמערכת לקרוס תחת התקפה או תקלה אקראית.\n\nאם הארכיטקטורה בנויה כך שנקודת כשל אחת שוברת את הכל, שום כלי AI לא יציל אותה.\n\nאיך אתם מוודאים שהמערכות שאתם מפתחים היום לא יהיו חובות השבירה של מחר?\n\n#Architecture #CyberSecurity #DevSecOps #Reliability #Engineering",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1795968529/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1795968529/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Schneier on Security:\nhttps://www.schneier.com/blog/archives/2026/11/we-get-the-infrastructure-we-pay-for.html",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Schneier on Security: התשתיות הממוחשבות עליהן אנו נסמכים בנויות על מערכות ישנות שעברו Patches רבים וסובלות משבריריות."
     }
   ]
 }

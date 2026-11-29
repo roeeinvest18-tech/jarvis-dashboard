@@ -1,14 +1,36 @@
 {
-  "generated_at": "2026-11-28T22:23:14.008216+00:00",
+  "generated_at": "2026-11-29T16:08:25.306342+00:00",
   "stats": {
-    "total_scanned": 16,
-    "matched_count": 11,
-    "ai_count": 3,
-    "cyber_count": 0,
+    "total_scanned": 21,
+    "matched_count": 14,
+    "ai_count": 6,
+    "cyber_count": 2,
     "scraping_count": 0,
-    "web_count": 8
+    "web_count": 6
   },
   "jobs": [
+    {
+      "id": "arbeitnow-remote-detection-security-automation-engineer-bonn-178409",
+      "title": "Detection & Security Automation Engineer (m/w/d) (virtual7 GmbH)",
+      "platform": "Arbeitnow Remote (Live Cloud)",
+      "track": "cyber_soc",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-detection-security-automation-engineer-bonn-178409",
+      "posted_at": "Recent",
+      "budget": "Remote",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 84,
+      "skills": [
+        "Detection",
+        "Soc",
+        "Siem",
+        "Threat"
+      ],
+      "first_seen_at": "2026-11-29T16:08:25.306342+00:00",
+      "poc_blueprint": "",
+      "client_problem": "The client needs a Detection and Security Automation Engineer to build and optimize security monitoring and incident response pipelines.",
+      "proposal_draft": "Hey. I saw you need support with detection engineering and security workflow automation for public sector projects. I build automated SOC pipelines using Python and n8n alongside SIEM alerting systems. Are you currently using Elastic or Splunk for your primary event log ingestion? Best,\nRoee"
+    },
     {
       "id": "hn-50445335",
       "title": "HN Contract: Full Stack Engineer + UI/UX & SaaS specialist",
@@ -26,28 +48,68 @@
       ],
       "first_seen_at": "2026-11-25T12:41:28.331591+00:00",
       "poc_blueprint": "",
-      "client_problem": "A full stack engineer and SaaS specialist needs to showcase their portfolio, resume, and project brief tool to potential clients.",
-      "proposal_draft": "Saw your post looking for a full stack engineer and UI/UX specialist. I regularly build custom Next.js web apps and interactive dashboards with clean interfaces. Are you leaning towards React or vanilla TypeScript for your portfolio frontend stack?\nBest,\nRoee"
+      "client_problem": "The client needs a full stack engineer with strong UI/UX and SaaS development expertise to build web applications.",
+      "proposal_draft": "Hey. I build full-stack web applications and interactive dashboards using Next.js, Python, and modern Tailwind interfaces. I handle everything from database schema design to polished Figma-to-code UI development. What specific UI framework or component library are you leaning toward for the frontend? Best,\nRoee"
     },
     {
-      "id": "jobicy-164710",
-      "title": "AI Support Engineer - Toronto (Weekend Shift) (OpenAI)",
+      "id": "jobicy-164858",
+      "title": "LLM Engineer — Post-Training (Remote - UK) (EverAI)",
       "platform": "Jobicy (Live Cloud)",
       "track": "ai_automation",
-      "url": "https://jobicy.com/jobs/164710-ai-support-engineer-toronto-weekend-shift",
-      "posted_at": "2026-11-28",
+      "url": "https://jobicy.com/jobs/164858-llm-engineer-post-training-remote-uk",
+      "posted_at": "2026-11-29",
       "budget": "Remote / Contract",
       "budget_type": "remote",
       "budget_val": 0,
       "match_score": 78,
       "skills": [
-        "Ai",
-        "Openai"
+        "Llm",
+        "Ai"
       ],
-      "first_seen_at": "2026-11-28T22:23:14.008216+00:00",
+      "first_seen_at": "2026-11-29T16:08:25.306342+00:00",
       "poc_blueprint": "",
-      "client_problem": "An AI support engineer is needed to resolve complex customer issues and provide technical guidance for OpenAI deployments during weekend shifts.",
-      "proposal_draft": "Your weekend shift role handling complex AI support caught my eye. I build custom AI apps and Python workflows, so I am very familiar with API rate limits and model parameters. Are you handling these escalations through custom ticketing dashboards or standard support software?\nBest,\nRoee"
+      "client_problem": "The client needs an LLM engineer focused on post-training to enhance large-scale AI companionship models.",
+      "proposal_draft": "Hey. I build custom AI apps and fine-tuned LLM workflows using Python and open-source model libraries. I can help optimize model alignment and response latency for high-throughput environments. What specific framework are you using for your current post-training and RLHF pipelines? Best,\nRoee"
+    },
+    {
+      "id": "jobicy-164846",
+      "title": "LLM Engineer — Post-Training (Remote - Netherlands) (EverAI)",
+      "platform": "Jobicy (Live Cloud)",
+      "track": "ai_automation",
+      "url": "https://jobicy.com/jobs/164846-llm-engineer-post-training-remote-netherlands",
+      "posted_at": "2026-11-29",
+      "budget": "Remote / Contract",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 78,
+      "skills": [
+        "Llm",
+        "Ai"
+      ],
+      "first_seen_at": "2026-11-29T16:08:25.306342+00:00",
+      "poc_blueprint": "",
+      "client_problem": "The client needs an LLM engineer focused on post-training to enhance large-scale AI companionship models.",
+      "proposal_draft": "Hey. I build custom AI apps and fine-tuned LLM workflows using Python and open-source model libraries. I can help optimize model alignment and response latency for high-throughput environments. What specific framework are you using for your current post-training and RLHF pipelines? Best,\nRoee"
+    },
+    {
+      "id": "jobicy-164844",
+      "title": "LLM Engineer — Post-Training (Remote - Poland) (EverAI)",
+      "platform": "Jobicy (Live Cloud)",
+      "track": "ai_automation",
+      "url": "https://jobicy.com/jobs/164844-llm-engineer-post-training-remote-poland",
+      "posted_at": "2026-11-29",
+      "budget": "Remote / Contract",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 78,
+      "skills": [
+        "Llm",
+        "Ai"
+      ],
+      "first_seen_at": "2026-11-29T16:08:25.306342+00:00",
+      "poc_blueprint": "",
+      "client_problem": "The client needs an LLM engineer focused on post-training to enhance large-scale AI companionship models.",
+      "proposal_draft": "Hey. I build custom AI apps and fine-tuned LLM workflows using Python and open-source model libraries. I can help optimize model alignment and response latency for high-throughput environments. What specific framework are you using for your current post-training and RLHF pipelines? Best,\nRoee"
     },
     {
       "id": "remotive-2091179",
@@ -66,51 +128,108 @@
       ],
       "first_seen_at": "2026-11-25T17:54:22.888857+00:00",
       "poc_blueprint": "",
-      "client_problem": "A full stack WordPress developer is needed for custom theme and plugin development over a five-month contract.",
-      "proposal_draft": "I saw you are looking for a fullstack WordPress developer for custom themes and plugins. I often build tailored web applications and integrate custom backend logic into existing platforms. Do you have a specific starter theme or framework you prefer to build on top of?\nBest,\nRoee"
+      "client_problem": "The client needs a full-stack WordPress developer to build custom themes and plugins.",
+      "proposal_draft": "Hey. I build custom web interfaces, plugins, and dynamic integrations with clean PHP and JavaScript codebases. I can easily take over theme development and optimize your site architecture. Are you building these custom themes from scratch or modifying an existing boilerplate? Best,\nRoee"
     },
     {
-      "id": "jobicy-164671",
-      "title": "Senior Front-End Engineer (Next.js/React) - Real Estate (Truelogic)",
+      "id": "jobicy-164842",
+      "title": "LLM Engineer — Post-Training (Remote - Germany) (EverAI)",
       "platform": "Jobicy (Live Cloud)",
-      "track": "web_dashboards",
-      "url": "https://jobicy.com/jobs/164671-senior-front-end-engineer-next-js-react-real-estate-2",
-      "posted_at": "2026-11-28",
+      "track": "ai_automation",
+      "url": "https://jobicy.com/jobs/164842-llm-engineer-post-training-remote-germany",
+      "posted_at": "2026-11-29",
       "budget": "Remote / Contract",
       "budget_type": "remote",
       "budget_val": 0,
-      "match_score": 74,
+      "match_score": 78,
       "skills": [
-        "Next.Js",
-        "React"
+        "Llm",
+        "Ai"
       ],
-      "first_seen_at": "2026-11-28T22:23:14.008216+00:00",
+      "first_seen_at": "2026-11-29T16:08:25.306342+00:00",
       "poc_blueprint": "",
-      "client_problem": "A senior front-end engineer with Next.js and React expertise is needed to deliver digital transformation solutions for real estate tech.",
-      "proposal_draft": "Your opening for a senior Next.js and React frontend engineer fits my stack well. I build responsive dashboards and user interfaces using Tailwind and React. Are you utilizing server-side rendering or static generation for your core real estate listings?\nBest,\nRoee"
+      "client_problem": "The client needs an LLM engineer focused on post-training to enhance large-scale AI companionship models.",
+      "proposal_draft": "Hey. I build custom AI apps and fine-tuned LLM workflows using Python and open-source model libraries. I can help optimize model alignment and response latency for high-throughput environments. What specific framework are you using for your current post-training and RLHF pipelines? Best,\nRoee"
     },
     {
-      "id": "arbeitnow-senior-frontend-developer-react-typescript-designsystem-web-components-barrierefreiheit-stuttgart-139110",
-      "title": "Senior Frontend Developer React/TypeScript – Designsystem, Web Components, Barrierefreiheit (m/w/d) (Rockstardevelopers GmbH)",
-      "platform": "Arbeitnow Remote (Live Cloud)",
-      "track": "web_dashboards",
-      "url": "https://www.arbeitnow.com/jobs/companies/rockstardevelopers-gmbh/senior-frontend-developer-react-typescript-designsystem-web-components-barrierefreiheit-stuttgart-139110",
-      "posted_at": "Recent",
-      "budget": "Remote",
+      "id": "jobicy-164840",
+      "title": "LLM Engineer — Post-Training (Remote - France) (EverAI)",
+      "platform": "Jobicy (Live Cloud)",
+      "track": "ai_automation",
+      "url": "https://jobicy.com/jobs/164840-llm-engineer-post-training-remote-france",
+      "posted_at": "2026-11-29",
+      "budget": "Remote / Contract",
       "budget_type": "remote",
       "budget_val": 0,
-      "match_score": 74,
+      "match_score": 78,
       "skills": [
-        "React",
-        "Frontend"
+        "Llm",
+        "Ai"
       ],
-      "first_seen_at": "2026-11-28T22:23:14.008216+00:00",
+      "first_seen_at": "2026-11-29T16:08:25.306342+00:00",
       "poc_blueprint": "",
-      "client_problem": "A senior frontend developer with React, TypeScript, and web components experience is needed for enterprise mobility projects.",
-      "proposal_draft": "I saw your requirement for a senior React and TypeScript developer with a focus on design systems and web components. I regularly build modular component libraries and scalable frontend interfaces. How are you currently handling accessibility testing in your component pipeline?\nBest,\nRoee"
+      "client_problem": "The client needs an LLM engineer focused on post-training to enhance large-scale AI companionship models.",
+      "proposal_draft": "Hey. I build custom AI apps and fine-tuned LLM workflows using Python and open-source model libraries. I can help optimize model alignment and response latency for high-throughput environments. What specific framework are you using for your current post-training and RLHF pipelines? Best,\nRoee"
     },
     {
-      "id": "wwr-210767042",
+      "id": "remoteok-1138233",
+      "title": "Threat Intelligence Analyst, Crypto (Transnational Crime Organizations) (TRM Labs)",
+      "platform": "RemoteOK (Live Cloud)",
+      "track": "cyber_soc",
+      "url": "https://remoteOK.com/remote-jobs/remote-threat-intelligence-analyst-crypto-transnational-crime-organizations-trm-labs-1138233",
+      "posted_at": "2026-11-28",
+      "budget": "$85,770-$168,333/yr",
+      "budget_type": "remote",
+      "budget_val": 168333,
+      "match_score": 75,
+      "skills": [
+        "Threat"
+      ],
+      "first_seen_at": "2026-11-29T16:08:25.306342+00:00",
+      "poc_blueprint": "",
+      "client_problem": "The client needs a threat intelligence analyst to investigate cryptocurrency transactions and disrupt transnational crime networks.",
+      "proposal_draft": "Hey. I work with security intelligence, log analysis, and threat tracking using Python and custom automation scripts. I can help parse blockchain data and correlate threat indicators effectively. Are you primarily using Graphistry or custom Python notebooks for network graph visualization? Best,\nRoee"
+    },
+    {
+      "id": "jobicy-164880",
+      "title": "Manager, CCR Analytics (Tala)",
+      "platform": "Jobicy (Live Cloud)",
+      "track": "web_dashboards",
+      "url": "https://jobicy.com/jobs/164880-manager-ccr-analytics",
+      "posted_at": "2026-11-29",
+      "budget": "Remote / Contract",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 75,
+      "skills": [
+        "Analytics"
+      ],
+      "first_seen_at": "2026-11-29T16:08:25.306342+00:00",
+      "poc_blueprint": "",
+      "client_problem": "The client needs an analytics manager to oversee credit risk data pipelines and operational reporting.",
+      "proposal_draft": "Hey. I build interactive analytics dashboards and automated data pipelines using Python and SQL. I can help streamline your risk intelligence reporting and metric tracking. What BI tool or frontend charting library are your current dashboards built on? Best,\nRoee"
+    },
+    {
+      "id": "remoteok-1138232",
+      "title": "Data Scientist, Enterprise Analytics (GitLab)",
+      "platform": "RemoteOK (Live Cloud)",
+      "track": "web_dashboards",
+      "url": "https://remoteOK.com/remote-jobs/remote-data-scientist-enterprise-analytics-gitlab-1138232",
+      "posted_at": "2026-11-27",
+      "budget": "Remote / Competitive",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 75,
+      "skills": [
+        "Analytics"
+      ],
+      "first_seen_at": "2026-11-29T16:08:25.306342+00:00",
+      "poc_blueprint": "",
+      "client_problem": "The client needs a data scientist to manage and scale enterprise analytics infrastructure for DevSecOps.",
+      "proposal_draft": "Hey. I build data processing pipelines and interactive analytics tools using Python and modern web frameworks. I can help turn complex telemetry data into actionable internal dashboards. What database backend are you currently querying for enterprise analytics? Best,\nRoee"
+    },
+    {
+      "id": "wwr-499639776",
       "title": "Smartsheet: Software Engineer II, AI Experience (Remote Eligible)",
       "platform": "WeWorkRemotely (Live Cloud)",
       "track": "ai_automation",
@@ -126,11 +245,11 @@
       ],
       "first_seen_at": "2026-11-28T16:05:30.979054+00:00",
       "poc_blueprint": "",
-      "client_problem": "A software engineer is needed to build AI experiences and orchestrate AI agents for automated work management.",
-      "proposal_draft": "Your work uniting human teams with AI agents sounds like a great engineering challenge. I build autonomous AI agents and Python workflows that automate manual processes. Are you orchestrating these agents using custom n8n pipelines or native microservices?\nBest,\nRoee"
+      "client_problem": "The client needs a software engineer to build AI-powered user experiences and workflow automation agents.",
+      "proposal_draft": "Hey. I build custom AI agents and workflow automations using Python and n8n integrations. I can help connect LLM capabilities directly into user task management flows. Are you orchestrating these AI agents via LangChain or direct API calls? Best,\nRoee"
     },
     {
-      "id": "wwr-37389738",
+      "id": "wwr-213236197",
       "title": "Reddit: Frontend Engineer, Ads Campaign Manager",
       "platform": "WeWorkRemotely (Live Cloud)",
       "track": "web_dashboards",
@@ -145,11 +264,11 @@
       ],
       "first_seen_at": "2026-11-25T12:41:28.331591+00:00",
       "poc_blueprint": "",
-      "client_problem": "A frontend engineer is needed to build and optimize interfaces for the Reddit Ads Campaign Manager.",
-      "proposal_draft": "I saw you are looking for a frontend engineer to work on the Ads Campaign Manager interface. I build high-performance data dashboards and interactive web apps in React. What state management library are you using for handling complex campaign forms?\nBest,\nRoee"
+      "client_problem": "The client needs a frontend engineer to build and scale high-traffic advertising campaign management interfaces.",
+      "proposal_draft": "Hey. I build high-performance frontend interfaces and interactive dashboards using Next.js, React, and Tailwind CSS. I focus on clean component architecture and smooth UI interactions for campaign tools. Are you currently using Tailwind or a custom design system for your component library? Best,\nRoee"
     },
     {
-      "id": "wwr-710294094",
+      "id": "wwr-217364090",
       "title": "Upstart: Frontend Software Engineer, Personal Loans",
       "platform": "WeWorkRemotely (Live Cloud)",
       "track": "web_dashboards",
@@ -164,65 +283,8 @@
       ],
       "first_seen_at": "2026-11-25T12:41:28.331591+00:00",
       "poc_blueprint": "",
-      "client_problem": "A frontend software engineer is needed to build user interfaces that reduce the complexity of personal loans and digital borrowing.",
-      "proposal_draft": "Your opening for a frontend engineer in personal loans caught my attention. I specialize in building clean, intuitive dashboards and web applications using React and Next.js. How are you managing form validation steps across your borrowing flows?\nBest,\nRoee"
-    },
-    {
-      "id": "wwr-749262952",
-      "title": "Pinterest: Machine Learning Engineer II, Responsible AI",
-      "platform": "WeWorkRemotely (Live Cloud)",
-      "track": "ai_automation",
-      "url": "https://weworkremotely.com/remote-jobs/pinterest-machine-learning-engineer-ii-responsible-ai",
-      "posted_at": "Mon, 23 Nov 2026",
-      "budget": "Remote / Contract",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 64,
-      "skills": [
-        "Ai"
-      ],
-      "first_seen_at": "2026-11-25T12:41:28.331591+00:00",
-      "poc_blueprint": "",
-      "client_problem": "A machine learning engineer is needed to develop responsible AI systems and machine learning models for visual discovery platforms.",
-      "proposal_draft": "I saw your posting for a machine learning engineer focused on responsible AI. I build and deploy custom AI agents and Python automation pipelines. Are you evaluating model fairness using automated evaluation scripts or manual review loops?\nBest,\nRoee"
-    },
-    {
-      "id": "wwr-529275348",
-      "title": "Carrot: Manager, Product Design",
-      "platform": "WeWorkRemotely (Live Cloud)",
-      "track": "web_dashboards",
-      "url": "https://weworkremotely.com/remote-jobs/carrot-manager-product-design",
-      "posted_at": "Sun, 22 Nov 2026",
-      "budget": "Remote / Contract",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 64,
-      "skills": [
-        "Product Design"
-      ],
-      "first_seen_at": "2026-11-27T23:54:12.685380+00:00",
-      "poc_blueprint": "",
-      "client_problem": "A product design manager is needed to lead intelligent care orchestration and global family care platform experiences.",
-      "proposal_draft": "Your product design leadership role focused on care orchestration looks very interesting. I design intuitive user interfaces and admin dashboards with a strong focus on usability. What design system framework are your product teams currently standardizing on?\nBest,\nRoee"
-    },
-    {
-      "id": "remotive-2091212",
-      "title": "Produktspezialist:in (German-speaking) (Creative Force)",
-      "platform": "Remotive (Live Cloud)",
-      "track": "web_dashboards",
-      "url": "https://remotive.com/remote-jobs/customer-service/produktspezialist-in-german-speaking-2091212",
-      "posted_at": "2026-11-25",
-      "budget": "Remote / Contract",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 61,
-      "skills": [
-        "Responsive"
-      ],
-      "first_seen_at": "2026-11-27T17:22:24.450843+00:00",
-      "poc_blueprint": "",
-      "client_problem": "A German-speaking product specialist is needed to help B2B SaaS customers get the most out of a global cloud platform.",
-      "proposal_draft": "I saw you are looking for a German-speaking product specialist with a strong background in B2B SaaS platforms. I have extensive experience working with cloud tools and technical workflows. Are you providing technical onboarding support via live chat or scheduled video sessions?\nBest,\nRoee"
+      "client_problem": "The client needs a frontend software engineer to build web applications for an AI-powered lending marketplace.",
+      "proposal_draft": "Hey. I build responsive web applications and fintech user interfaces using React, Next.js, and modern CSS. I can help build clean borrower flows and interactive financial dashboards. Are your current frontend forms managed with React Hook Form and Zod validation? Best,\nRoee"
     }
   ]
 }
