@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T22:29:21.872687+00:00",
-  "date": "2026-11-29",
+  "generated_at": "2026-11-30T18:49:06.771888+00:00",
+  "date": "2026-11-30",
   "market": {
     "regime": "DEFENSIVE",
     "top3": [
@@ -56,13 +56,20 @@
     "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1795991360/"
   },
   "painpoint": {
-    "title_en": "Interactive Digital Planners & Custom Productivity Templates for Tablets",
-    "title_he": "יומן דיגיטלי אינטראקטיבי ותבניות פריון מותאמות אישית לטאבלטים",
-    "validation_score": 90,
-    "weekend_mvp_verdict_en": "Open Etsy shop, create 5 distinct planner collections with automated Gumroad/Etsy delivery, and launch viral Pinterest pins.",
+    "title_en": "Managing Multiple AI Agent Sessions Across Local Machines and VMs",
+    "title_he": "קושי בניהול והזדהות מרובת סוכני AI בסביבות עבודה שונות",
+    "validation_score": 85,
+    "weekend_mvp_verdict_en": "Go ahead and build this weekend due to high demand among AI developers.",
     "mvp_live_url": ""
   },
   "labs_builds": [
+    {
+      "slug": "ecom-pet-memorial-gifts-with-ai-portrait-gen",
+      "kind": "ecom_kit",
+      "title": "Pet Memorial Gifts with AI Portrait Generator",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-pet-memorial-gifts-with-ai-portrait-gen/",
+      "status": "live"
+    },
     {
       "slug": "post-post-4-1795991360",
       "kind": "content_pack",
@@ -82,13 +89,6 @@
       "kind": "content_pack",
       "title": "משחקי הוכחות מתמטיות ואלגוריתמי מטריצות בקרב מעבדות ה AI",
       "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1795991360/",
-      "status": "live"
-    },
-    {
-      "slug": "post-post-1-1795991360",
-      "kind": "content_pack",
-      "title": "חולשת זיכרון קריטית ב GnuPG דרך מפתחות OpenPGP זדוניים",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1795991360/",
       "status": "live"
     }
   ]
