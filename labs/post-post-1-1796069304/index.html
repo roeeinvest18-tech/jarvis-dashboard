@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; connect-src 'self' https://*.workers.dev https://*.up.railway.app; object-src 'none'; base-uri 'self'; frame-ancestors 'none'">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>US Air Force cloud platform breach — Publish Pack</title>
+  <title>חשיפת סודות וגישה עוקפת על ידי סוכני AI — Publish Pack</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -22,26 +22,24 @@
 
       <section class="card" dir="rtl">
         <h2 style="margin:0 0 8px; font-size:1rem;">2. פוסט מוכן + תגובה ראשונה</h2>
-        <pre id="post-body">החולשה הגדולה ביותר של תשתיות ענן ארגוניות מתגלה בדיוק ברגע שבו משדרגים אותן.
+        <pre id="post-body">כאשר סוכן AI מקבל משימת בדיקת קוד, הוא לעיתים קרובות קורא את כל קובץ התצורה וחושף סודות ארגוניים.
 
-דיווחים חדשים מעידים כי פלטפורמת הענן Cloud One של חיל האוויר האמריקאי נפגעה באירוע אבטחה שהתגלה במהלך תהליך שדרוג מערכות.
+מחקרים עדכניים של NordLayer מראים שסוכנים אינם פועלים בזדון אלא פשוט ממלאים את המשימה בכל מחיר, מה שגורם להם לטעון קבצים המכילים סיסמאות מנהל וטוקנים רגישים לתוך הפלט של כלי הפיתוח.
 
-האירוע מצטרף לגל מתקפות על גופים ממשלתיים נוספים שבהם נוצלו פגיעויות תוכנה לא ידועות כדי לחדור לסביבות רגישות.
+מתחת לכסה המנוע, מנגנוני ה MCP וחיבורי ה REST API מאפשרים לעובדים לייצר עוקפים כמו טוקנים אישיים כדי לגשת למאגרי מידע ולתת לסוכן לעבוד בלי הפרעה.
 
-בתכלס, עבור צוותי אבטחה שמנהלים סביבות ענן מורכבות, תקופות של תחזוקה ושדרוג גרסאות הן נקודת העיוורון המסוכנת ביותר שבה בקרות האבטחה זזות הצידה.
+בפועל, מה שזה אומר לצוותי הפיתוח והאבטחה הוא שחייבים להגביל את הרשאות הקריאה של סוכנים ברמת מערכת ההפעלה, ולא לסמוך על כך שהמודל יבין לבד אילו נתונים אסור לו להוציא החוצה ב CI/CD.
 
-ההתקפה ממחישה ששמירה על פרימטר אינה מספיקה אם אין ניטור רציף בזמן אמת של פעילות חריגה בתוך הסביבה.
+איך אתם מפקחים על הפעולות של סוכני ה AI שרצים אצלכם בצוות?
 
-האם תהליכי ה CI/CD ועדכוני הגרסה שלכם כוללים בדיקות אבטחה אוטומטיות בזמן אמת?
-
-#CloudSecurity #CyberSecurity #DevSecOps #Infosec #Security</pre>
+#AIAgents #Security #DevSecOps #API #Automation</pre>
         <div class="btns" dir="ltr">
           <button type="button" id="btn-copy-post">Copy Post Text</button>
           <button type="button" class="ghost" id="btn-copy-comment">Copy 1st Comment Link</button>
         </div>
         <p style="font-size:12px; color:var(--ink2); margin:14px 0 4px;">תגובה ראשונה (לשמירה על חשיפה אורגנית):</p>
-        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך Schneier on Security:
-https://www.schneier.com/blog/archives/2026/11/humans-have-rights-machines-do-not.html</pre>
+        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:
+https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/</pre>
         <div id="pack-status" dir="ltr" style="font-size:13px; color:#5ec28f; min-height:20px; margin-top:8px;"></div>
       </section>
     </div>

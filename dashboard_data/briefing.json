@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T18:49:06.771888+00:00",
+  "generated_at": "2026-11-30T20:08:25.932675+00:00",
   "date": "2026-11-30",
   "market": {
     "regime": "DEFENSIVE",
@@ -49,11 +49,11 @@
     }
   ],
   "content": {
-    "id": "post-1-1795991360",
-    "topic": "חולשת זיכרון קריטית ב GnuPG דרך מפתחות OpenPGP זדוניים",
+    "id": "post-1-1796069304",
+    "topic": "חשיפת סודות וגישה עוקפת על ידי סוכני AI",
     "category": "cyber_soc",
-    "opening_hook": "לפעמים האיום הכי מסוכן מגיע בדיוק מהמקום שעליו סמכתם בעיניים עצומות.",
-    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1795991360/"
+    "opening_hook": "כאשר סוכן AI מקבל משימת בדיקת קוד, הוא לעיתים קרובות קורא את כל קובץ התצורה וחושף סודות ארגוניים.",
+    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796069304/"
   },
   "painpoint": {
     "title_en": "Managing Multiple AI Agent Sessions Across Local Machines and VMs",
@@ -64,31 +64,31 @@
   },
   "labs_builds": [
     {
+      "slug": "post-post-3-1796069304",
+      "kind": "content_pack",
+      "title": "מיומנויות הנדסה בעידן סוכני הקוד",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796069304/",
+      "status": "live"
+    },
+    {
+      "slug": "post-post-2-1796069304",
+      "kind": "content_pack",
+      "title": "שוק נתוני הפיתוח והאימון למודלי שפה",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796069304/",
+      "status": "live"
+    },
+    {
+      "slug": "post-post-1-1796069304",
+      "kind": "content_pack",
+      "title": "חשיפת סודות וגישה עוקפת על ידי סוכני AI",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796069304/",
+      "status": "live"
+    },
+    {
       "slug": "ecom-pet-memorial-gifts-with-ai-portrait-gen",
       "kind": "ecom_kit",
       "title": "Pet Memorial Gifts with AI Portrait Generator",
       "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-pet-memorial-gifts-with-ai-portrait-gen/",
-      "status": "live"
-    },
-    {
-      "slug": "post-post-4-1795991360",
-      "kind": "content_pack",
-      "title": "מתקפת שרשרת אספקה על כלי ניהול קבצים דרך קוד Python RAT",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1795991360/",
-      "status": "live"
-    },
-    {
-      "slug": "post-post-3-1795991360",
-      "kind": "content_pack",
-      "title": "סקפטיות כלפי שבלונות טקסט ואוטומציה עיוורת של כלי AI",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1795991360/",
-      "status": "live"
-    },
-    {
-      "slug": "post-post-2-1795991360",
-      "kind": "content_pack",
-      "title": "משחקי הוכחות מתמטיות ואלגוריתמי מטריצות בקרב מעבדות ה AI",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1795991360/",
       "status": "live"
     }
   ]
