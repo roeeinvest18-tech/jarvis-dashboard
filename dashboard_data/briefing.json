@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T05:42:58.400920+00:00",
+  "generated_at": "2026-12-01T06:27:35.306773+00:00",
   "date": "2026-12-01",
   "market": {
     "regime": "DEFENSIVE",
@@ -40,20 +40,20 @@
       "poc_live_url": ""
     },
     {
-      "id": "remotive-2091179",
-      "title": "WordPress Theme & Plugin Developer (Steward Web Development)",
-      "platform": "Remotive (Live Cloud)",
-      "match_score": 78,
+      "id": "jobicy-158203",
+      "title": "AI Data Quality Specialist - English (Philippines) (Welo Global)",
+      "platform": "Jobicy (Live Cloud)",
+      "match_score": 81,
       "has_poc": false,
       "poc_live_url": ""
     }
   ],
   "content": {
-    "id": "post-1-1796069304",
-    "topic": "חשיפת סודות וגישה עוקפת על ידי סוכני AI",
+    "id": "post-1-1796106453",
+    "topic": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math",
     "category": "cyber_soc",
-    "opening_hook": "כאשר סוכן AI מקבל משימת בדיקת קוד, הוא לעיתים קרובות קורא את כל קובץ התצורה וחושף סודות ארגוניים.",
-    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796069304/"
+    "opening_hook": "כשמודל שפה מתחיל לחפור במתמטיקה של הצפנה פוסט קוונטית, כולם נדרכים.",
+    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796106453-claude-ai-finds-quant/"
   },
   "painpoint": {
     "title_en": "Personalized Pet Memorial Gifts with AI Portrait Generator",
@@ -64,31 +64,31 @@
   },
   "labs_builds": [
     {
-      "slug": "ecom-personalized-pet-memorial-gifts-with-ai",
-      "kind": "ecom_kit",
-      "title": "Personalized Pet Memorial Gifts with AI Portrait Generator",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-personalized-pet-memorial-gifts-with-ai/",
+      "slug": "post-post-4-1796106453-netomi-agentic-digita",
+      "kind": "content_pack",
+      "title": "Netomi Agentic Digital Experience Studio",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796106453-netomi-agentic-digita/",
       "status": "live"
     },
     {
-      "slug": "post-post-3-1796069304",
+      "slug": "post-post-3-1796106453-anthropic-math-papers",
       "kind": "content_pack",
-      "title": "מיומנויות הנדסה בעידן סוכני הקוד",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796069304/",
+      "title": "Anthropic Math Papers on Lattice-Based Cryptography",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796106453-anthropic-math-papers/",
       "status": "live"
     },
     {
-      "slug": "post-post-2-1796069304",
+      "slug": "post-post-2-1796106453-backdoored-php-obfusc",
       "kind": "content_pack",
-      "title": "שוק נתוני הפיתוח והאימון למודלי שפה",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796069304/",
+      "title": "Backdoored PHP Obfuscator Websites",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796106453-backdoored-php-obfusc/",
       "status": "live"
     },
     {
-      "slug": "post-post-1-1796069304",
+      "slug": "post-post-1-1796106453-claude-ai-finds-quant",
       "kind": "content_pack",
-      "title": "חשיפת סודות וגישה עוקפת על ידי סוכני AI",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796069304/",
+      "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796106453-claude-ai-finds-quant/",
       "status": "live"
     }
   ]

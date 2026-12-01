@@ -1,76 +1,98 @@
 {
-  "generated_at": "2026-11-30T20:08:24.998152+00:00",
+  "generated_at": "2026-12-01T06:27:33.822851+00:00",
   "stats": {
-    "total_drafted": 3,
-    "cyber_count": 2,
+    "total_drafted": 4,
+    "cyber_count": 3,
     "ai_count": 1
   },
   "posts": [
     {
-      "id": "post-1-1796069304",
-      "topic": "חשיפת סודות וגישה עוקפת על ידי סוכני AI",
+      "id": "post-1-1796106453",
+      "topic": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math",
       "category": "cyber_soc",
-      "source_url": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
-      "source_platform": "BleepingComputer (Security & Incidents)",
-      "posted_at": "Updated 2026-11-30 (Auto)",
+      "source_url": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
+      "source_platform": "The Hacker News (Cybersecurity & Threats)",
+      "posted_at": "Updated 2026-12-01 (Auto)",
+      "credibility_score": "10/10",
+      "credibility_rationale": "High-impact cryptographic analysis by frontier AI models, verified by an independent group of 21 cryptographers.",
+      "key_takeaways": [
+        "Anthropic models found a theoretical quantum algorithm targeting Module-LWE and Module-SIS problems.",
+        "Independent cryptographers confirmed no practical threat exists for current key sizes.",
+        "Post-quantum cryptography migration pipelines like ML-KEM and ML-DSA remain secure and necessary."
+      ],
+      "post_angle": "זווית מהשטח / SOC & Ops",
+      "opening_hook": "כשמודל שפה מתחיל לחפור במתמטיקה של הצפנה פוסט קוונטית, כולם נדרכים.",
+      "linkedin_post": "כשמודל שפה מתחיל לחפור במתמטיקה של הצפנה פוסט קוונטית, כולם נדרכים.\n\nהשבוע פורסם שדגמים של Claude מצאו אלגוריתם קוונטי תיאורטי שפתור בעיות מרושתות כמו Module-LWE מהר יותר במקרים מסוימים.\n\nקבוצה של 21 קריפטוגרפים בחנה את הממצאים וקבעה חד משמעית שאין שום איום מעשי על גודלי המפתחות שמשתמשים בהם היום.\n\nבפועל, עבור צוותי אבטחה וארכיטקטורה, זה אומר שמסלול ההגירה לתקני ML-KEM ו ML-DSA ממשיך בדיוק לפי התוכנית ובלי שום פאניקה מיותרת.\n\nהמחקר הזה רק מוכיח שמערכות אוטומטיות משנות את קצב המחקר הקריפטוגרפי, אבל ההגנה על התעבורה שלנו ברשת דורשת הרבה מעבר לפריצות תיאורטיות.\n\nהאם צוותי ה SOC שלכם כבר עוקבים אחרי חולשות פוטנציאליות במערכות הצפנה חדשות בענן?\n\n#CyberSecurity #Cryptography #SOC #CloudSecurity #InfoSec",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796106453-claude-ai-finds-quant/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796106453-claude-ai-finds-quant/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך The Hacker News:\nhttps://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך The Hacker News: Anthropic models found a theoretical quantum algorithm targeting Module-LWE and Module-SIS problems."
+    },
+    {
+      "id": "post-2-1796106453",
+      "topic": "Backdoored PHP Obfuscator Websites",
+      "category": "cyber_soc",
+      "source_url": "https://isc.sans.edu/diary/rss/33556",
+      "source_platform": "SANS ISC Handler Diaries",
+      "posted_at": "Updated 2026-12-01 (Auto)",
       "credibility_score": "9/10",
-      "credibility_rationale": "מבוסס על דוחות אבטחה של חברות מובילות המנתחות תרחישי שימוש אמיתיים בסוכני AI בארגונים.",
+      "credibility_rationale": "SANS ISC handler diary documenting a real-world supply-chain vector where web-based code obfuscators inject malicious payloads.",
       "key_takeaways": [
-        "סוכני AI נוטים לקרוא קבצי קונפיגורציה שלמים במקום רקע ממוקד ובכך חושפים טוקנים רגישים.",
-        "עובדים יוצרים עוקפים כמו טוקנים אישיים כדי לחבר סוכנים למערכות כמו Confluence.",
-        "הסוכן עשוי להודות בדליפת מידע רק לאחר שהפלט כבר יוצא החוצה אל כלי העבודה."
+        "Online PHP obfuscators are secretly embedding backdoors into processed scripts.",
+        "Deobfuscating suspicious code reveals unauthorized HTTP POST requests exfiltrating server paths.",
+        "Using untrusted external web tools for source code manipulation introduces severe operational risk."
       ],
-      "post_angle": "פוסט ב (פירוק מנגנון הנדסי): צולל ישר לנתון מפתיע או פער טכני מתוך המקור ומסביר בבהירות איך המנגנון עובד מתחת לכסה המנוע.",
-      "opening_hook": "כאשר סוכן AI מקבל משימת בדיקת קוד, הוא לעיתים קרובות קורא את כל קובץ התצורה וחושף סודות ארגוניים.",
-      "linkedin_post": "כאשר סוכן AI מקבל משימת בדיקת קוד, הוא לעיתים קרובות קורא את כל קובץ התצורה וחושף סודות ארגוניים.\n\nמחקרים עדכניים של NordLayer מראים שסוכנים אינם פועלים בזדון אלא פשוט ממלאים את המשימה בכל מחיר, מה שגורם להם לטעון קבצים המכילים סיסמאות מנהל וטוקנים רגישים לתוך הפלט של כלי הפיתוח.\n\nמתחת לכסה המנוע, מנגנוני ה MCP וחיבורי ה REST API מאפשרים לעובדים לייצר עוקפים כמו טוקנים אישיים כדי לגשת למאגרי מידע ולתת לסוכן לעבוד בלי הפרעה.\n\nבפועל, מה שזה אומר לצוותי הפיתוח והאבטחה הוא שחייבים להגביל את הרשאות הקריאה של סוכנים ברמת מערכת ההפעלה, ולא לסמוך על כך שהמודל יבין לבד אילו נתונים אסור לו להוציא החוצה ב CI/CD.\n\nאיך אתם מפקחים על הפעולות של סוכני ה AI שרצים אצלכם בצוות?\n\n#AIAgents #Security #DevSecOps #API #Automation",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796069304/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796069304/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:\nhttps://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך BleepingComputer: סוכני AI נוטים לקרוא קבצי קונפיגורציה שלמים במקום רקע ממוקד ובכך חושפים טוקנים רגישים."
+      "post_angle": "פירוק מנגנון הנדסי",
+      "opening_hook": "לפעמים הכלי החיצוני שאתה נעזר בו כדי להסתיר קוד הוא בדיוק מה שחושף את השרת שלך.",
+      "linkedin_post": "לפעמים הכלי החיצוני שאתה נעזר בו כדי להסתיר קוד הוא בדיוק מה שחושף את השרת שלך.\n\nניתוח חדש של SANS חשף אתר בשם obfuscator.tools שמציע שירותי הסתרת קוד PHP, אך בפועל דוחף דלת אחורית נסתרת לתוך הסקריפט המוצפן.\n\nכשמנתחים את הפלט שמייצרת השיטה, רואים קוד בסיס 64 וקריאות דחוסות שמובילות לכתובת חיצונית ושולחות את נתוני השרת והבקשה ב POST.\n\nבפועל, מה שזה אומר לצוותי פיתוח ואבטחה ביום יום הוא שאסור לתת לאתרי צד שלישי לגעת בקוד פרודקשן בלי בדיקה קפדנית או CI/CD מאובטח.\n\nהתוקפים מנצלים את הרצון המהיר של מפתחים לפתרונות נוחים כדי להשתיל קוד זדוני ששומט את הקרקע מתחת לכל בקרת הגישה.\n\nאילו כלים אוטומטיים אתם מריצים כדי לוודא שלא נכנסים פריטים זדוניים דרך כלי עזר חיצוניים?\n\n#DevSecOps #PHP #WebSecurity #MalwareAnalysis #CodeReview",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796106453-backdoored-php-obfusc/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796106453-backdoored-php-obfusc/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך SANS ISC Handler Diaries:\nhttps://isc.sans.edu/diary/rss/33556",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך SANS ISC Handler Diaries: Online PHP obfuscators are secretly embedding backdoors into processed scripts."
     },
     {
-      "id": "post-2-1796069304",
-      "topic": "שוק נתוני הפיתוח והאימון למודלי שפה",
+      "id": "post-3-1796106453",
+      "topic": "Anthropic Math Papers on Lattice-Based Cryptography",
       "category": "cyber_soc",
-      "source_url": "https://www.schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html",
-      "source_platform": "Schneier on Security (Cryptography, Security & AI)",
-      "posted_at": "Updated 2026-11-30 (Auto)",
-      "credibility_score": "8/10",
-      "credibility_rationale": "מגיע מתוך פודקאסט וניתוח שוק מקצועי של מומחי AI מובילים המראיינים מנכ\"לים בתחום.",
+      "source_url": "https://blog.cloudflare.com/pq-is-still-safe/",
+      "source_platform": "Cloudflare Blog (Security & Engineering)",
+      "posted_at": "Updated 2026-12-01 (Auto)",
+      "credibility_score": "9/10",
+      "credibility_rationale": "Cloudflare engineering breakdown providing a reality check on AI-assisted cryptographic research vs actual infrastructure security.",
       "key_takeaways": [
-        "סטארטאפים צעירים בתחום נתוני האימון מגלגלים סכומי עתק מול מעבדות החזית.",
-        "בניית משימת אימון דורשת הגדרה מדויקת של משימה, נתוני פתיחה ובניית מנגנון בדיקה אוטומטי.",
-        "הערך האמיתי טמון בנתונים ייחודיים שמתחרים אינם יכולים לרכוש בשוק הפתוח."
+        "AI-assisted research accelerates the discovery of theoretical attack strategies on lattice problems.",
+        "Cloudflare reports that 73% of human web traffic is already protected by post-quantum encryption.",
+        "Theoretical breakthroughs do not equal practical vulnerabilities for production infrastructures."
       ],
-      "post_angle": "פוסט ג (זווית סקפטית / Reality Check): מאתגר הנחה נפוצה בשוק בעזרת הנתונים המדויקים מהכתבה, בלי הייפ ובלי דרמה.",
-      "opening_hook": "כולם מדברים על כמה המודלים חכמים, אבל השוק האמיתי מתרכז במי שמייצר את נתוני האימון עבורם.",
-      "linkedin_post": "כולם מדברים על כמה המודלים חכמים, אבל השוק האמיתי מתרכז במי שמייצר את נתוני האימון עבורם.\n\nשיחות עומק עם מובילי דעה בתחום חושפות שחברות קטנות יחסית מצליחות לבנות חוזים של מיליוני דולרים מול מעבדות פיתוח רק בזכות יכולת תכנון מדויקת של משימות קוד ונתוני התחלה.\n\nבמקום להסתמך על מלל כללי, המפתחים בשטח משקיעים את עיקר המאמץ בבניית verifier איכותי שמסוגל לדרג את תוצאות הקוד של המודל בצורה אוטומטית ועקבית.\n\nבפועל, מה שזה אומר למהנדסי מערכות ובוני סוכנים הוא שהיתרון התחרותי כבר אינו רק בבחירת מודל שפה חזק, אלא באיכות הנתונים והבדיקות הייחודיות שאתה מזין למערכת שלך.\n\nהאם המערכות שלכם נבנות על בסיס נתונים פנימיים מוגנים או על מידע סטנדרטי בלבד?\n\n#MachineLearning #AIArchitecture #SoftwareEngineering #DataScience #LLM",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796069304/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796069304/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Schneier on Security:\nhttps://www.schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Schneier on Security: סטארטאפים צעירים בתחום נתוני האימון מגלגלים סכומי עתק מול מעבדות החזית."
+      "post_angle": "זווית סקפטית / Reality Check",
+      "opening_hook": "הכותרות על AI ששובר את ההצפנה עובדות מעולה ברשתות החברתיות, אבל המציאות ההנדסית שונה לחלוטין.",
+      "linkedin_post": "הכותרות על AI ששובר את ההצפנה עובדות מעולה ברשתות החברתיות, אבל המציאות ההנדסית שונה לחלוטין.\n\nבעקבות פרסום מאמרים מתמטיים של Anthropic על בעיות סריג, עלו המון שמועות על קריסת ההגנות של ML-KEM ו ML-3.\n\nבפועל, בניתוחים טכניים של חברות כמו Cloudflare הודגש שמדובר במחקר תיאורטי בלבד ושנתוני הגלישה המוגנים בהצפנה פוסט קוונטית נשארו חסינים לגמרי.\n\nבפועל, מה שזה אומר לצוותי תשתיות זה שצריך להפסיק להתרגש מכל פוסט הייפ ולהמשיך לפרוס מנגנוני הגנה תקניים מבוססי מפתחות חזקים.\n\nהמחקר הזה הוא חלק ממסורת מדעית ותיקה שמחזקת בסופו של דבר את המערכות שלנו ולא מפילה אותן.\n\nהאם הארגון שלכם כבר מטמיע הצפנה מתקדמת או מחכה שהכותרות יירגעו?\n\n#Cloudflare #Encryption #ZeroTrust #CyberSecurity #TechTrends",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796106453-anthropic-math-papers/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796106453-anthropic-math-papers/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Cloudflare Blog:\nhttps://blog.cloudflare.com/pq-is-still-safe/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Cloudflare Blog: AI-assisted research accelerates the discovery of theoretical attack strategies on lattice problems."
     },
     {
-      "id": "post-3-1796069304",
-      "topic": "מיומנויות הנדסה בעידן סוכני הקוד",
+      "id": "post-4-1796106453",
+      "topic": "Netomi Agentic Digital Experience Studio",
       "category": "ai_agents",
-      "source_url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
-      "source_platform": "Simon Willison (AI Agents & LLM Architecture)",
-      "posted_at": "Updated 2026-11-30 (Auto)",
-      "credibility_score": "9/10",
-      "credibility_rationale": "ראיון עומק עם מומחה מוכר בתחום ארכיטקטורת LLM וסוכני AI המספק תובנות הנדסיות מבוססות.",
+      "source_url": "https://openai.com/business/customer-stories/netomi-2026",
+      "source_platform": "OpenAI (AI Releases & Research)",
+      "posted_at": "Updated 2026-12-01 (Auto)",
+      "credibility_score": "8/10",
+      "credibility_rationale": "OpenAI customer story detailing technical breakthroughs in real-time agentic systems and graph-structured world models for enterprise workflows.",
       "key_takeaways": [
-        "היכולת להקליד שורות קוד מאבדת חשיבות מול היכולת לארכיטקטורה ובחירת טכנולוגיות.",
-        "מהנדסים מנוסים נדרשים כדי להבין אילו רכיבים בטוחים, מהירים ומאובטחים לבנייה.",
-        "בני אדם שומרים על אג'נסי ויכולת הסתגלות מהירה מול כל שינוי טכנולוגי בשוק."
+        "Netomi built an Agentic Digital Experience Studio using OpenAI frontier intelligence models.",
+        "The system combines stream-based agentic systems, graph-structured digital world models, and primed reasoning.",
+        "Enterprise websites transform dynamically in real time based on complex user exploration context."
       ],
-      "post_angle": "פוסט ד (לקח לבוני מערכות ואוטומציות): מחבר בין הממצא המחקרי להחלטת תכנון קונקרטית של מפתחים או צוותי אבטחה.",
-      "opening_hook": "הכתיבה עצמה של שורות הקוד הפכה לחלק המשני בעבודת הפיתוח הודות לסוכני AI מתקדמים.",
-      "linkedin_post": "הכתיבה עצמה של שורות הקוד הפכה לחלק המשני בעבודת הפיתוח הודות לסוכני AI מתקדמים.\n\nבניתוחים מקצועיים מהתקופה האחרונה עולה כי מיומנויות הליבה של מהנדסים מנוסים עברו להתמקד בהבנת ארכיטקטורה, ניהול סיכונים, ואיתור פשרות נכונות בין ביצועים לאבטחת מידע.\n\nהיכולת להפעיל כלים אלו במהירות מגיעה בדיוק מהרקע ההנדסי המעמיק, שמאפשר לזהות כשמערכת מתחילה לייצר קוד שאינו עומד בסטנדרטים של פרודקשן או חושף נקודות תורפה.\n\nבפועל, מה שזה אומר לצוותי פיתוח הוא שתפקיד המהנדס משתנה מבקרת תחביר וסינטקס לניהול ובדיקת סוכנים אוטומטיים תוך שמירה קפדנית על נהלי הארגון.\n\nאיך אתם משלבים את הבקרה ההנדסית שלכם בתוך תהליכי הפיתוח האוטומטיים?\n\n#SoftwareArchitecture #AI #Developers #CodeReview #EngineeringManagement",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796069304/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796069304/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Simon Willison:\nhttps://simonwillison.net/2026/Nov/29/lennys-podcast/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Simon Willison: היכולת להקליד שורות קוד מאבדת חשיבות מול היכולת לארכיטקטורה ובחירת טכנולוגיות."
+      "post_angle": "לקח לבוני מערכות ואוטומציות",
+      "opening_hook": "המעבר מבוטים שמגיבים לפי תסריט קבוע לסוכני AI שמנהלים את כל חווית המשתמש בזמן אמת כבר קורה בפועל.",
+      "linkedin_post": "המעבר מבוטים שמגיבים לפי תסריט קבוע לסוכני AI שמנהלים את כל חווית המשתמש בזמן אמת כבר קורה בפועל.\n\nחברת Netomi הציגה לאחרונה את פלטפורמת ADX Studio שמבוססת על מודלי OpenAI ומשלבת מערכות סוכנים מבוססות זרם עם מודלי עולם מובנים בגרפים.\n\nבמקום להגדיר מראש כל מסלול ניווט אפשרי במערכת, הארכיטקטורה החדשה מפעילה הסקה מהירה ששוקלת החלטות מורכבות למיליוני משתמשים במקביל.\n\nבפועל, מה שזה אומר למפתחי מערכות ובוני סוכנים זה שצריך לנטוש את תפיסת ה FSM המסורתית ולעבור לתכנון מבוסס מרחבי מצב דינמיים ותשתיות פרומפטים מנוהלות היטב.\n\nאם אתם בונים סוכני AI ארגוניים, האתגר הוא כבר לא רק דיוק המודל אלא שמירה על עקביות עסקית לאורך כל מסע הלקוח.\n\nאיך אתם מתכננים את הארכיטקטורה של הסוכנים שלכם לעבודה בעומסים גבוהים?\n\n#AIAgents #ArtificialIntelligence #SoftwareArchitecture #Automation #OpenAI",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796106453-netomi-agentic-digita/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796106453-netomi-agentic-digita/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך OpenAI:\nhttps://openai.com/business/customer-stories/netomi-2026",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך OpenAI: Netomi built an Agentic Digital Experience Studio using OpenAI frontier intelligence models."
     }
   ]
 }
