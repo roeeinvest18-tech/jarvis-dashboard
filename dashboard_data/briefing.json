@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T20:08:25.932675+00:00",
-  "date": "2026-11-30",
+  "generated_at": "2026-12-01T05:42:58.400920+00:00",
+  "date": "2026-12-01",
   "market": {
     "regime": "DEFENSIVE",
     "top3": [
@@ -56,13 +56,20 @@
     "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796069304/"
   },
   "painpoint": {
-    "title_en": "Managing Multiple AI Agent Sessions Across Local Machines and VMs",
-    "title_he": "קושי בניהול והזדהות מרובת סוכני AI בסביבות עבודה שונות",
-    "validation_score": 85,
-    "weekend_mvp_verdict_en": "Go ahead and build this weekend due to high demand among AI developers.",
-    "mvp_live_url": ""
+    "title_en": "Personalized Pet Memorial Gifts with AI Portrait Generator",
+    "title_he": "מתנות זיכרון אישיות לחיות מחמד עם מחולל דיוקנאות AI",
+    "validation_score": 95,
+    "weekend_mvp_verdict_en": "Days 1-3: Set up Shopify store and integrate POD and AI generator. Days 4-7: Create sample templates for common pets. Days 8-14: Launch targeted Meta ad campaign for pet lovers.",
+    "mvp_live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-personalized-pet-memorial-gifts-with-ai/"
   },
   "labs_builds": [
+    {
+      "slug": "ecom-personalized-pet-memorial-gifts-with-ai",
+      "kind": "ecom_kit",
+      "title": "Personalized Pet Memorial Gifts with AI Portrait Generator",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-personalized-pet-memorial-gifts-with-ai/",
+      "status": "live"
+    },
     {
       "slug": "post-post-3-1796069304",
       "kind": "content_pack",
@@ -82,13 +89,6 @@
       "kind": "content_pack",
       "title": "חשיפת סודות וגישה עוקפת על ידי סוכני AI",
       "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796069304/",
-      "status": "live"
-    },
-    {
-      "slug": "ecom-pet-memorial-gifts-with-ai-portrait-gen",
-      "kind": "ecom_kit",
-      "title": "Pet Memorial Gifts with AI Portrait Generator",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-pet-memorial-gifts-with-ai-portrait-gen/",
       "status": "live"
     }
   ]
