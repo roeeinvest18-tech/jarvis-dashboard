@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T13:05:22.635747+00:00",
+  "generated_at": "2026-12-02T13:34:50.955915+00:00",
   "date": "2026-12-02",
   "market": {
     "regime": "DEFENSIVE",
@@ -32,28 +32,28 @@
   },
   "jobs": [
     {
+      "id": "wwr-979520718",
+      "title": "Affirm: Analytics Manager, Full Stack",
+      "platform": "WeWorkRemotely (Live Cloud)",
+      "match_score": 89,
+      "has_poc": true,
+      "poc_live_url": ""
+    },
+    {
       "id": "hn-50723353",
       "title": "HN Contract: Location: Gwalior, India Remote: Yes Willing to relocate: No Technologies: Ne",
       "platform": "HackerNews Freelance (Live)",
-      "match_score": 99,
+      "match_score": 85,
       "has_poc": true,
-      "poc_live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/poc-hn-50723353-hn-contract-location-g/"
-    },
-    {
-      "id": "wwr-474083172",
-      "title": "Bounteous: AI Application Architect/Engineer (AI Lead & Backend Architecture) - (Contract)",
-      "platform": "WeWorkRemotely (Live Cloud)",
-      "match_score": 98,
-      "has_poc": true,
-      "poc_live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/poc-wwr-474083172-bounteous-ai-applicatio/"
+      "poc_live_url": ""
     }
   ],
   "content": {
-    "id": "post-1-1796184885",
-    "topic": "Docker Sandboxes CVE-2026-136998 Credential Leak",
+    "id": "post-1-1796218485",
+    "topic": "Anthropic Lattice Cryptography Research",
     "category": "cyber_soc",
-    "opening_hook": "כשכלי בידוד שנועד להגן על מפתחי סוכני AI מתברר כצינור דליפה שקט למודיעין API, המערכת דורשת בחינה מחדש של לוגים.",
-    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796184885-docker-sandboxes-cve/"
+    "opening_hook": "השמועות על כך שמודלי AI שברו את ההצפנה העולמית השבוע התפשטו כמו אש בשדה קוצים בלינקדאין.",
+    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796218485-anthropic-lattice-cry/"
   },
   "painpoint": {
     "title_en": "Peppol E-Invoicing Automation for SMBs",
@@ -64,31 +64,31 @@
   },
   "labs_builds": [
     {
-      "slug": "post-post-4-1796184885-openai-and-aws-partne",
+      "slug": "post-post-4-1796218485-whatsapp-blocks-login",
       "kind": "content_pack",
-      "title": "OpenAI and AWS Partnership and Bedrock Integration",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796184885-openai-and-aws-partne/",
+      "title": "WhatsApp Blocks Logins on Older iOS Versions",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796218485-whatsapp-blocks-login/",
       "status": "live"
     },
     {
-      "slug": "post-post-3-1796184885-astral-ty-1-0-python",
+      "slug": "post-post-3-1796218485-dr-tulu-2-open-deep-r",
       "kind": "content_pack",
-      "title": "Astral ty 1.0 Python Type Checker at OpenAI",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796184885-astral-ty-1-0-python/",
+      "title": "DR Tulu 2 Open Deep Research Agent",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796218485-dr-tulu-2-open-deep-r/",
       "status": "live"
     },
     {
-      "slug": "post-post-2-1796184885-anthropic-lattice-cry",
+      "slug": "post-post-2-1796218485-hpe-networking-cop-ha",
       "kind": "content_pack",
-      "title": "Anthropic Lattice Cryptography Research and CIRG",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796184885-anthropic-lattice-cry/",
+      "title": "HPE Networking COP Hardcoded Credentials",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796218485-hpe-networking-cop-ha/",
       "status": "live"
     },
     {
-      "slug": "post-post-1-1796184885-docker-sandboxes-cve",
+      "slug": "post-post-1-1796218485-anthropic-lattice-cry",
       "kind": "content_pack",
-      "title": "Docker Sandboxes CVE-2026-136998 Credential Leak",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796184885-docker-sandboxes-cve/",
+      "title": "Anthropic Lattice Cryptography Research",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796218485-anthropic-lattice-cry/",
       "status": "live"
     }
   ]
