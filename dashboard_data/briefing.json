@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-01T09:15:59.520025+00:00",
-  "date": "2026-12-01",
+  "generated_at": "2026-12-02T01:47:02.389845+00:00",
+  "date": "2026-12-02",
   "market": {
     "regime": "DEFENSIVE",
     "top3": [
@@ -57,9 +57,9 @@
   },
   "painpoint": {
     "title_en": "Personalized Pet Memorial Gifts with AI Portrait Generator",
-    "title_he": "מתנות זיכרון אישיות לחיות מחמד עם מחולל דיוקנאות AI",
-    "validation_score": 95,
-    "weekend_mvp_verdict_en": "Days 1-3: Set up Shopify store and integrate POD and AI generator. Days 4-7: Create sample templates for common pets. Days 8-14: Launch targeted Meta ad campaign for pet lovers.",
+    "title_he": "מתנות זיכרון אישיות לחיות מחמד עם מחולל דיוקנאות בינה מלאכותית",
+    "validation_score": 94,
+    "weekend_mvp_verdict_en": "Days 1-3: Open Etsy shop and connect Printify. Days 4-7: Embed AI portrait creation tool. Days 8-10: Design empathetic ad templates. Days 11-14: Launch targeted ads and fulfill first orders with high-touch customer care.",
     "mvp_live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-personalized-pet-memorial-gifts-with-ai/"
   },
   "labs_builds": [
