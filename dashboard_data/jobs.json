@@ -1,120 +1,131 @@
 {
-  "generated_at": "2026-12-01T06:25:58.017329+00:00",
+  "generated_at": "2026-12-02T04:14:14.647480+00:00",
   "stats": {
-    "total_scanned": 20,
+    "total_scanned": 21,
     "matched_count": 14,
-    "ai_count": 6,
-    "cyber_count": 3,
+    "ai_count": 5,
+    "cyber_count": 1,
     "scraping_count": 0,
-    "web_count": 5
+    "web_count": 8
   },
   "jobs": [
     {
-      "id": "hn-50445335",
-      "title": "HN Contract: Full Stack Engineer + UI/UX & SaaS specialist",
+      "id": "hn-50723353",
+      "title": "HN Contract: Location: Gwalior, India Remote: Yes Willing to relocate: No Technologies: Next",
       "platform": "HackerNews Freelance (Live)",
       "track": "web_dashboards",
-      "url": "https://news.ycombinator.com/item?id=50445335",
-      "posted_at": "2026-11-10",
+      "url": "https://news.ycombinator.com/item?id=50723353",
+      "posted_at": "2026-12-02",
       "budget": "Direct Contract / Freelance",
       "budget_type": "contract",
       "budget_val": 0,
-      "match_score": 82,
+      "match_score": 99,
+      "skills": [
+        "Next.Js",
+        "React",
+        "Wordpress",
+        "Dashboard",
+        "Web App"
+      ],
+      "first_seen_at": "2026-12-02T04:14:14.647480+00:00",
+      "poc_blueprint": "Architecture: Next.js frontend communicating with a Node backend and Supabase PostgreSQL, integrating OpenAI API endpoints. 3-Step MVP: 1. Setup Next.js app router and database schema with Supabase. 2. Implement core authentication and API route handlers. 3. Integrate OpenAI function calling for the target workflow. Flow: User Input -> Next.js API Route / OpenAI Processing -> Database Persistence & UI Update",
+      "client_problem": "The client needs a full-stack engineer to build custom web applications, mobile interfaces, and integrated AI features.",
+      "proposal_draft": "I build production-ready Next.js and TypeScript applications with integrated OpenAI workflows and robust PostgreSQL backends. I can help ship your web product from initial architecture to final deployment. Are you using Supabase for the database layer on this build?\n\nI also put together a small working prototype for your setup so you can test the flow directly: https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/poc-hn-50723353-hn-contract-location-g/\nBest,\nRoee",
+      "poc_live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/poc-hn-50723353-hn-contract-location-g/",
+      "poc_verified": true
+    },
+    {
+      "id": "wwr-474083172",
+      "title": "Bounteous: AI Application Architect/Engineer (AI Lead & Backend Architecture) - (Contract)",
+      "platform": "WeWorkRemotely (Live Cloud)",
+      "track": "ai_automation",
+      "url": "https://weworkremotely.com/remote-jobs/bounteous-ai-application-architect-engineer-ai-lead-backend-architecture-contract",
+      "posted_at": "Tue, 01 Dec 2026",
+      "budget": "Remote / Contract",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 98,
+      "skills": [
+        "Ai",
+        "Ai App",
+        "Genai"
+      ],
+      "first_seen_at": "2026-12-02T04:14:14.647480+00:00",
+      "poc_blueprint": "Architecture: Python-based backend service orchestrating modular LLM agents via custom n8n and API workflows. 3-Step MVP: 1. Define agent state management and prompt routing rules. 2. Build core task execution worker scripts in Python. 3. Expose secured endpoints for client application integration. Flow: Trigger Event -> Python Agent Orchestration -> Structured API Response",
+      "client_problem": "The enterprise firm needs an AI application architect to design and scale agentic AI products and backend systems.",
+      "proposal_draft": "I design and build custom AI agents, automation pipelines, and scalable backend architectures using Python and modern cloud tooling. I focus on creating reliable AI features that integrate cleanly into existing enterprise software. What specific agent orchestration frameworks are you evaluating for this initiative?\n\nI also put together a small working prototype for your setup so you can test the flow directly: https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/poc-wwr-474083172-bounteous-ai-applicatio/\nBest,\nRoee",
+      "poc_live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/poc-wwr-474083172-bounteous-ai-applicatio/",
+      "poc_verified": true
+    },
+    {
+      "id": "remotive-2091165",
+      "title": "Full-Stack Developer (Fluence International, Inc.)",
+      "platform": "Remotive (Live Cloud)",
+      "track": "web_dashboards",
+      "url": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165",
+      "posted_at": "2026-11-29",
+      "budget": "$3.5k–$5k/month",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 93,
       "skills": [
         "Ui/Ux",
-        "Full Stack"
+        "Next.Js",
+        "React",
+        "Frontend",
+        "Web App"
       ],
-      "first_seen_at": "2026-11-25T12:41:28.331591+00:00",
-      "poc_blueprint": "",
-      "client_problem": "The client needs a full stack engineer and SaaS specialist to help build and scale web applications with solid UI/UX.",
-      "proposal_draft": "Hey, I saw your post looking for a full stack engineer and SaaS UI/UX specialist. I regularly build custom Next.js apps and responsive dashboards with clean user interfaces. How are you currently handling your component styling and state management?"
+      "first_seen_at": "2026-12-02T04:14:14.647480+00:00",
+      "poc_blueprint": "Architecture: Secured React and Node full-stack application leveraging encrypted PostgreSQL storage and strict role-based access control. 3-Step MVP: 1. Implement encrypted database connections and role-based middleware. 2. Build core dashboard views and client interaction forms. 3. Add comprehensive audit logging for sensitive user actions. Flow: Authenticated Request -> Role Validation & Security Check -> Secure Data Retrieval & UI Render",
+      "client_problem": "The healthcare technology company needs a pragmatic, security-minded full-stack developer to build and maintain secure B2B web applications.",
+      "proposal_draft": "I build secure, well-documented full-stack applications with a strong focus on data protection and clean UI implementation. Having worked across security analysis and application development, I ensure robust handling of sensitive user data. What compliance or security frameworks govern your current data pipeline?\nBest,\nRoee"
     },
     {
-      "id": "jobicy-158203",
-      "title": "AI Data Quality Specialist - English (Philippines) (Welo Global)",
+      "id": "arbeitnow-junior-influencer-manager-ai-native-e-commerce-remote-hamburg-36316",
+      "title": "Junior Influencer Manager (m/w/d) – AI-native | E-Commerce, Remote (SKINBRO GmbH)",
+      "platform": "Arbeitnow Remote (Live Cloud)",
+      "track": "ai_automation",
+      "url": "https://www.arbeitnow.com/jobs/companies/skinbro-gmbh/junior-influencer-manager-ai-native-e-commerce-remote-hamburg-36316",
+      "posted_at": "Recent",
+      "budget": "Remote",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 84,
+      "skills": [
+        "Ai",
+        "Workflow"
+      ],
+      "first_seen_at": "2026-12-02T04:14:14.647480+00:00",
+      "poc_blueprint": "",
+      "client_problem": "The e-commerce brand needs an AI-native team member to manage influencer operations and build automated workflows around YouTube campaigns.",
+      "proposal_draft": "I build custom AI workflows and automation pipelines using Python and n8n to streamline repetitive operational tasks and data tracking. I can help set up automated pipelines to track and scale your influencer outreach campaigns. How are you currently managing data ingestion from your YouTube creator pipelines?\nBest,\nRoee"
+    },
+    {
+      "id": "jobicy-165300",
+      "title": "Backend Engineer (Go), Primitives: Workflow Engine (GitLab)",
       "platform": "Jobicy (Live Cloud)",
       "track": "ai_automation",
-      "url": "https://jobicy.com/jobs/158203-ai-data-quality-specialist-english-philippines",
+      "url": "https://jobicy.com/jobs/165300-backend-engineer-go-primitives-workflow-engine",
       "posted_at": "2026-12-01",
       "budget": "Remote / Contract",
       "budget_type": "remote",
       "budget_val": 0,
-      "match_score": 81,
+      "match_score": 78,
       "skills": [
+        "Workflow",
         "Ai"
       ],
-      "first_seen_at": "2026-12-01T06:25:58.017329+00:00",
+      "first_seen_at": "2026-12-02T04:14:14.647480+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs an AI data quality and annotation specialist to review English content for sentiment accuracy and factual consistency.",
-      "proposal_draft": "Hey, I saw you need an AI data quality specialist to evaluate LLM outputs and reasoning quality. I work extensively with LLM pipelines and prompt tuning so I understand how nuance affects model evaluation. What specific evaluation rubrics are you using for edge cases?"
+      "client_problem": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital",
+      "proposal_draft": "Hi,\n\nI read the brief for Backend Engineer (Go), Primitives: Workflow Engine (GitLab). I design and build custom dashboards, clean web interfaces, and Workflow, Ai systems, and can scope a clear first milestone from your existing setup. What is the main screen, workflow, or manual bottleneck you want shipped first?\n\nBest,\nRoee"
     },
     {
-      "id": "jobicy-158202",
-      "title": "Security Operations Analyst (Huntress)",
-      "platform": "Jobicy (Live Cloud)",
-      "track": "cyber_soc",
-      "url": "https://jobicy.com/jobs/158202-security-operations-analyst-2",
-      "posted_at": "2026-12-01",
-      "budget": "Remote / Contract",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 81,
-      "skills": [
-        "Cybersecurity",
-        "Soc",
-        "Threat"
-      ],
-      "first_seen_at": "2026-12-01T06:25:58.017329+00:00",
-      "poc_blueprint": "",
-      "client_problem": "The client needs a security operations analyst to help defend businesses against growing cyber threats.",
-      "proposal_draft": "Hey, I saw your opening for a Security Operations Analyst to join the team. As a Tier 1 SOC analyst, I am comfortable investigating alerts and triaging security telemetry. What SIEM platform are you primarily using for your log aggregation?"
-    },
-    {
-      "id": "jobicy-158206",
-      "title": "AI Trainers Network - English (Welo Global)",
-      "platform": "Jobicy (Live Cloud)",
-      "track": "ai_automation",
-      "url": "https://jobicy.com/jobs/158206-ai-trainers-network-english",
-      "posted_at": "2026-12-01",
-      "budget": "Remote / Contract",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 78,
-      "skills": [
-        "Ai",
-        "Prompt"
-      ],
-      "first_seen_at": "2026-12-01T06:25:58.017329+00:00",
-      "poc_blueprint": "",
-      "client_problem": "The client needs AI trainers to contribute high-quality ethical data for training advanced AI systems.",
-      "proposal_draft": "Hey, I read your post looking for contributors to help train advanced AI models. I build AI agents and workflows daily so I know what clean training datasets require. What specific domain expertise or model architectures are you focusing on right now?"
-    },
-    {
-      "id": "jobicy-158155",
-      "title": "AI Trainers Network - Danish (Welo Global)",
-      "platform": "Jobicy (Live Cloud)",
-      "track": "ai_automation",
-      "url": "https://jobicy.com/jobs/158155-ai-trainers-network-danish",
-      "posted_at": "2026-12-01",
-      "budget": "Remote / Contract",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 78,
-      "skills": [
-        "Ai",
-        "Prompt"
-      ],
-      "first_seen_at": "2026-12-01T06:25:58.017329+00:00",
-      "poc_blueprint": "",
-      "client_problem": "The client needs Danish-speaking AI trainers to help build and evaluate advanced language models.",
-      "proposal_draft": "Hey, I saw you are looking for Danish-speaking contributors for your AI training network. I work with LLMs regularly and understand language-specific nuances in prompt evaluation. How are you managing the workflow distribution for translation tasks?"
-    },
-    {
-      "id": "wwr-396540509",
-      "title": "MetaMask: Product Designer, Money",
+      "id": "wwr-734938391",
+      "title": "Dropbox: Product Designer",
       "platform": "WeWorkRemotely (Live Cloud)",
       "track": "web_dashboards",
-      "url": "https://weworkremotely.com/remote-jobs/metamask-product-designer-money",
+      "url": "https://weworkremotely.com/remote-jobs/dropbox-product-designer-1",
       "posted_at": "Tue, 01 Dec 2026",
       "budget": "Remote / Contract",
       "budget_type": "remote",
@@ -123,76 +134,36 @@
       "skills": [
         "Product Design"
       ],
-      "first_seen_at": "2026-12-01T06:25:58.017329+00:00",
+      "first_seen_at": "2026-12-02T04:14:14.647480+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs a product designer to design intuitive interfaces for open money and agentic financial systems.",
-      "proposal_draft": "Hey, I saw you are looking for a Product Designer focused on open and agentic financial products. I design interactive dashboards and user interfaces with a strong focus on clean UX flows. What design system tools are your teams currently using?"
+      "client_problem": "Headquarters: Remote - Canada: Select locations Role Description This past year, Dropbox took a major step in its evolution from file storage to action. We launched a new experience that brings AI-powered action directly",
+      "proposal_draft": "Hi,\n\nI read the brief for Dropbox: Product Designer. I design and build custom dashboards, clean web interfaces, and Product Design systems, and can scope a clear first milestone from your existing setup. What is the main screen, workflow, or manual bottleneck you want shipped first?\n\nBest,\nRoee"
     },
     {
-      "id": "jobicy-158151",
-      "title": "AI Trainers Network - Czech (Welo Global)",
-      "platform": "Jobicy (Live Cloud)",
-      "track": "ai_automation",
-      "url": "https://jobicy.com/jobs/158151-ai-trainers-network-czech",
-      "posted_at": "2026-12-01",
+      "id": "wwr-75195751",
+      "title": "Dropbox: Product Designer",
+      "platform": "WeWorkRemotely (Live Cloud)",
+      "track": "web_dashboards",
+      "url": "https://weworkremotely.com/remote-jobs/dropbox-product-designer",
+      "posted_at": "Tue, 01 Dec 2026",
       "budget": "Remote / Contract",
       "budget_type": "remote",
       "budget_val": 0,
       "match_score": 78,
       "skills": [
-        "Ai",
-        "Prompt"
+        "Product Design"
       ],
-      "first_seen_at": "2026-12-01T06:25:58.017329+00:00",
+      "first_seen_at": "2026-12-02T04:14:14.647480+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs Czech-speaking AI trainers to help evaluate and train large language models.",
-      "proposal_draft": "Hey, I saw your opening for Czech-speaking AI trainers to help improve model performance. I have hands-on experience building AI applications and evaluating generated text. What is your current throughput target per annotator?"
+      "client_problem": "Headquarters: Remote - US: Select locations Role Description This past year, Dropbox took a major step in its evolution from file storage to action. We launched a new experience that brings AI-powered action directly to",
+      "proposal_draft": "Hi,\n\nI read the brief for Dropbox: Product Designer. I design and build custom dashboards, clean web interfaces, and Product Design systems, and can scope a clear first milestone from your existing setup. What is the main screen, workflow, or manual bottleneck you want shipped first?\n\nBest,\nRoee"
     },
     {
-      "id": "jobicy-158145",
-      "title": "AI Trainers Network - Croatian Talent Hub (Welo Global)",
-      "platform": "Jobicy (Live Cloud)",
-      "track": "ai_automation",
-      "url": "https://jobicy.com/jobs/158145-ai-trainers-network-croatian-talent-hub",
-      "posted_at": "2026-12-01",
-      "budget": "Remote / Contract",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 78,
-      "skills": [
-        "Ai",
-        "Prompt"
-      ],
-      "first_seen_at": "2026-12-01T06:25:58.017329+00:00",
-      "poc_blueprint": "",
-      "client_problem": "The client needs Croatian-speaking contributors to help annotate and train advanced AI models.",
-      "proposal_draft": "Hey, I read your post for Croatian talent to assist with AI training and data annotation. I work directly with AI systems and understand how fine-tuning data impacts output quality. Are you using custom internal tooling for the annotation process?"
-    },
-    {
-      "id": "jobicy-158220",
-      "title": "Application Security Engineer II (Thumbtack)",
-      "platform": "Jobicy (Live Cloud)",
-      "track": "cyber_soc",
-      "url": "https://jobicy.com/jobs/158220-application-security-engineer-ii",
-      "posted_at": "2026-12-01",
-      "budget": "Remote / Contract",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 75,
-      "skills": [
-        "Cybersecurity"
-      ],
-      "first_seen_at": "2026-12-01T06:25:58.017329+00:00",
-      "poc_blueprint": "",
-      "client_problem": "The client needs an application security engineer to help secure their home improvement platform.",
-      "proposal_draft": "Hey, I saw you are looking for an Application Security Engineer to join your security team. With my background as a SOC analyst and developer, I understand both defensive posture and secure coding practices. What does your current vulnerability management workflow look like?"
-    },
-    {
-      "id": "jobicy-158191",
-      "title": "Data Analytics Manager (Ashby)",
+      "id": "jobicy-165323",
+      "title": "Applied Scientist II - Advertiser Optimization (Instacart)",
       "platform": "Jobicy (Live Cloud)",
       "track": "web_dashboards",
-      "url": "https://jobicy.com/jobs/158191-data-analytics-manager",
+      "url": "https://jobicy.com/jobs/165323-applied-scientist-ii-advertiser-optimization",
       "posted_at": "2026-12-01",
       "budget": "Remote / Contract",
       "budget_type": "remote",
@@ -201,13 +172,53 @@
       "skills": [
         "Analytics"
       ],
-      "first_seen_at": "2026-12-01T06:25:58.017329+00:00",
+      "first_seen_at": "2026-12-02T04:14:14.647480+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs a data analytics manager to lead a team of data analysts and manage analytics products.",
-      "proposal_draft": "Hey, I saw you are hiring your first Data Analytics Manager to lead the analytics team. I design data pipelines and analytics dashboards that turn raw metrics into clear insights. What BI tools are currently feeding your core product metrics?"
+      "client_problem": "We're transforming the grocery industry At Instacart , we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others",
+      "proposal_draft": "Hi,\n\nI read the brief for Applied Scientist II - Advertiser Optimization (Instacart). I design and build custom dashboards, clean web interfaces, and Analytics systems, and can scope a clear first milestone from your existing setup. What is the main screen, workflow, or manual bottleneck you want shipped first?\n\nBest,\nRoee"
     },
     {
-      "id": "wwr-963268230",
+      "id": "jobicy-165270",
+      "title": "CEO Office - AI Neobank App (BJAK)",
+      "platform": "Jobicy (Live Cloud)",
+      "track": "ai_automation",
+      "url": "https://jobicy.com/jobs/165270-ceo-office-ai-neobank-app",
+      "posted_at": "2026-12-01",
+      "budget": "Remote / Contract",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 75,
+      "skills": [
+        "Ai"
+      ],
+      "first_seen_at": "2026-12-02T04:14:14.647480+00:00",
+      "poc_blueprint": "",
+      "client_problem": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform,",
+      "proposal_draft": "Hi,\n\nI read the brief for CEO Office - AI Neobank App (BJAK). I design and build custom dashboards, clean web interfaces, and Ai systems, and can scope a clear first milestone from your existing setup. What is the main screen, workflow, or manual bottleneck you want shipped first?\n\nBest,\nRoee"
+    },
+    {
+      "id": "arbeitnow-remote-senior-frontend-developer-germany-74151",
+      "title": "Senior Frontend Developer (Divio)",
+      "platform": "Arbeitnow Remote (Live Cloud)",
+      "track": "web_dashboards",
+      "url": "https://www.arbeitnow.com/jobs/companies/divio/remote-senior-frontend-developer-germany-74151",
+      "posted_at": "Recent",
+      "budget": "Remote",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 69,
+      "skills": [
+        "Frontend",
+        "React",
+        "Web App"
+      ],
+      "first_seen_at": "2026-12-02T04:14:14.647480+00:00",
+      "poc_blueprint": "",
+      "client_problem": "About Divio Divio is a remote-first company spread across Europe. Our core product is a multi-cloud Platform-as-a-Service (PaaS) for deploying and managing web applications, used by agencies, developers, and enterprises",
+      "proposal_draft": "Hi,\n\nI read the brief for Senior Frontend Developer (Divio). I design and build custom dashboards, clean web interfaces, and Frontend, React, Web App systems, and can scope a clear first milestone from your existing setup. What is the main screen, workflow, or manual bottleneck you want shipped first?\n\nBest,\nRoee"
+    },
+    {
+      "id": "wwr-156708549",
       "title": "Smartsheet: Software Engineer II, AI Experience (Remote Eligible)",
       "platform": "WeWorkRemotely (Live Cloud)",
       "track": "ai_automation",
@@ -223,8 +234,27 @@
       ],
       "first_seen_at": "2026-11-28T16:05:30.979054+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs a software engineer to build AI experiences and orchestrate AI agents.",
-      "proposal_draft": "Hey, I saw you are hiring a software engineer to work on AI agent experiences. I build custom AI apps and Python automation workflows connecting various LLM APIs. What frameworks are you using for agent orchestration?"
+      "client_problem": "Headquarters: -REMOTE, USA- For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By o",
+      "proposal_draft": "Hi,\n\nI read the brief for Smartsheet: Software Engineer II, AI Experience (Remote Eligible). I design and build custom dashboards, clean web interfaces, and Ai, Ai Agent systems, and can scope a clear first milestone from your existing setup. What is the main screen, workflow, or manual bottleneck you want shipped first?\n\nBest,\nRoee"
+    },
+    {
+      "id": "wwr-239529882",
+      "title": "MetaMask: Product Designer, Money",
+      "platform": "WeWorkRemotely (Live Cloud)",
+      "track": "web_dashboards",
+      "url": "https://weworkremotely.com/remote-jobs/metamask-product-designer-money",
+      "posted_at": "Tue, 01 Dec 2026",
+      "budget": "Remote / Contract",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 64,
+      "skills": [
+        "Product Design"
+      ],
+      "first_seen_at": "2026-12-01T06:25:58.017329+00:00",
+      "poc_blueprint": "",
+      "client_problem": "Headquarters: UNITED STATES - Remote, EMEA - Remote, CANADA - Remote, LATAM - Remote Please note that we are unable to consider applications from candidates based in France, Italy, or Germany for this role. Money is movi",
+      "proposal_draft": "Hi,\n\nI read the brief for MetaMask: Product Designer, Money. I design and build custom dashboards, clean web interfaces, and Product Design systems, and can scope a clear first milestone from your existing setup. What is the main screen, workflow, or manual bottleneck you want shipped first?\n\nBest,\nRoee"
     },
     {
       "id": "remoteok-1138233",
@@ -242,8 +272,8 @@
       ],
       "first_seen_at": "2026-11-29T16:08:25.306342+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs a threat intelligence analyst to investigate and disrupt crypto-related transnational crime.",
-      "proposal_draft": "Hey, I read your post for a Threat Intelligence Analyst focusing on blockchain crime. My background in security analysis gives me a solid foundation for tracing threat networks and indicators of compromise. What blockchain analysis tools are central to your daily investigations?"
+      "client_problem": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build c",
+      "proposal_draft": "Hi,\n\nI read the brief for Threat Intelligence Analyst, Crypto (Transnational Crime Organizations) (TRM Labs). I design and build custom dashboards, clean web interfaces, and Threat systems, and can scope a clear first milestone from your existing setup. What is the main screen, workflow, or manual bottleneck you want shipped first?\n\nBest,\nRoee"
     },
     {
       "id": "remoteok-1138232",
@@ -261,27 +291,8 @@
       ],
       "first_seen_at": "2026-11-29T16:08:25.306342+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs a data scientist to drive enterprise analytics and developer productivity insights.",
-      "proposal_draft": "Hey, I saw your opening for a Data Scientist in Enterprise Analytics. I build custom analytics dashboards and process telemetry data to track performance metrics. How do you currently store and query your developer productivity events?"
-    },
-    {
-      "id": "remotive-2091212",
-      "title": "Produktspezialist:in (German-speaking) (Creative Force)",
-      "platform": "Remotive (Live Cloud)",
-      "track": "web_dashboards",
-      "url": "https://remotive.com/remote-jobs/customer-service/produktspezialist-in-german-speaking-2091212",
-      "posted_at": "2026-11-25",
-      "budget": "Remote / Contract",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 61,
-      "skills": [
-        "Responsive"
-      ],
-      "first_seen_at": "2026-11-29T22:28:02.796437+00:00",
-      "poc_blueprint": "",
-      "client_problem": "The client needs a German-speaking product specialist to help DACH customers get the most out of their B2B SaaS platform.",
-      "proposal_draft": "Hey, I saw you are looking for a German-speaking product specialist for your SaaS platform in the DACH market. I understand SaaS workflows deeply from both a technical and user perspective. How do you typically handle technical onboarding calls with new enterprise accounts?"
+      "client_problem": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital",
+      "proposal_draft": "Hi,\n\nI read the brief for Data Scientist, Enterprise Analytics (GitLab). I design and build custom dashboards, clean web interfaces, and Analytics systems, and can scope a clear first milestone from your existing setup. What is the main screen, workflow, or manual bottleneck you want shipped first?\n\nBest,\nRoee"
     }
   ]
 }

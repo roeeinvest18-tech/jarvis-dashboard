@@ -1,0 +1,22 @@
+{
+  "items": [
+    {
+      "id": "req-101",
+      "source": "webhook",
+      "text": "Need urgent onboarding quote for 25 seats",
+      "value_usd": 4500
+    },
+    {
+      "id": "req-102",
+      "source": "email",
+      "text": "Newsletter unsubscribe request",
+      "value_usd": 0
+    },
+    {
+      "id": "req-103",
+      "source": "form",
+      "text": "API integration sync failing on invoice export",
+      "value_usd": 2800
+    }
+  ]
+}

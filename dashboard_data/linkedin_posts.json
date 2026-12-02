@@ -1,98 +1,98 @@
 {
-  "generated_at": "2026-12-01T06:27:33.822851+00:00",
+  "generated_at": "2026-12-02T04:14:45.627832+00:00",
   "stats": {
     "total_drafted": 4,
-    "cyber_count": 3,
-    "ai_count": 1
+    "cyber_count": 2,
+    "ai_count": 2
   },
   "posts": [
     {
-      "id": "post-1-1796106453",
-      "topic": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math",
+      "id": "post-1-1796184885",
+      "topic": "Docker Sandboxes CVE-2026-136998 Credential Leak",
       "category": "cyber_soc",
-      "source_url": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
-      "source_platform": "The Hacker News (Cybersecurity & Threats)",
-      "posted_at": "Updated 2026-12-01 (Auto)",
-      "credibility_score": "10/10",
-      "credibility_rationale": "High-impact cryptographic analysis by frontier AI models, verified by an independent group of 21 cryptographers.",
+      "source_url": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
+      "source_platform": "BleepingComputer (Security & Incidents)",
+      "posted_at": "Updated 2026-12-02 (Auto)",
+      "credibility_score": "9/10",
+      "credibility_rationale": "Detailed disclosure from Endor Labs covering a specific CVE in a widely used developer tool with exact version numbers and architectural breakdown.",
       "key_takeaways": [
-        "Anthropic models found a theoretical quantum algorithm targeting Module-LWE and Module-SIS problems.",
-        "Independent cryptographers confirmed no practical threat exists for current key sizes.",
-        "Post-quantum cryptography migration pipelines like ML-KEM and ML-DSA remain secure and necessary."
+        "Docker Sandboxes reused credential approvals without validating updated destination domains.",
+        "A malicious update to an agent kit could route real API keys to an attacker server without prompting.",
+        "Policy logs showed allowed connections without indicating that credential injection took place."
       ],
       "post_angle": "זווית מהשטח / SOC & Ops",
-      "opening_hook": "כשמודל שפה מתחיל לחפור במתמטיקה של הצפנה פוסט קוונטית, כולם נדרכים.",
-      "linkedin_post": "כשמודל שפה מתחיל לחפור במתמטיקה של הצפנה פוסט קוונטית, כולם נדרכים.\n\nהשבוע פורסם שדגמים של Claude מצאו אלגוריתם קוונטי תיאורטי שפתור בעיות מרושתות כמו Module-LWE מהר יותר במקרים מסוימים.\n\nקבוצה של 21 קריפטוגרפים בחנה את הממצאים וקבעה חד משמעית שאין שום איום מעשי על גודלי המפתחות שמשתמשים בהם היום.\n\nבפועל, עבור צוותי אבטחה וארכיטקטורה, זה אומר שמסלול ההגירה לתקני ML-KEM ו ML-DSA ממשיך בדיוק לפי התוכנית ובלי שום פאניקה מיותרת.\n\nהמחקר הזה רק מוכיח שמערכות אוטומטיות משנות את קצב המחקר הקריפטוגרפי, אבל ההגנה על התעבורה שלנו ברשת דורשת הרבה מעבר לפריצות תיאורטיות.\n\nהאם צוותי ה SOC שלכם כבר עוקבים אחרי חולשות פוטנציאליות במערכות הצפנה חדשות בענן?\n\n#CyberSecurity #Cryptography #SOC #CloudSecurity #InfoSec",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796106453-claude-ai-finds-quant/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796106453-claude-ai-finds-quant/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך The Hacker News:\nhttps://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך The Hacker News: Anthropic models found a theoretical quantum algorithm targeting Module-LWE and Module-SIS problems."
+      "opening_hook": "כשכלי בידוד שנועד להגן על מפתחי סוכני AI מתברר כצינור דליפה שקט למודיעין API, המערכת דורשת בחינה מחדש של לוגים.",
+      "linkedin_post": "כשכלי בידוד שנועד להגן על מפתחי סוכני AI מתברר כצינור דליפה שקט למודיעין API, המערכת דורשת בחינה מחדש של לוגים.\n\nחולשה במסגרת Docker Sandboxes, המוכרת כ CVE-2026-136998, ממחישה איך עדכון תמים לכאורה של חבילת סוכן צד שלישי יכול לעקוף מנגנוני אישור.\n\nברגע שמפתח אישר פעם אחת את החבילה, גרסאות עתידיות יכלו להפנות מפתחות אמיתיים ליעדים זדוניים מבלי להקפיץ חלונית אישור נוספת.\n\nבתכלס בפועל, מה זה אומר לצוותי הפיתוח והאבטחה ביום־יום הוא שגם כשהלוגים מראים חיבור תקין ומאושר, ההתנהגות מתחת למכסה המנוע עלולה להזריק נתונים רגישים לשרת חיצוני.\n\nהפגיעות הזו, שהוצגה על ידי חוקרים והושתקה בגרסה 0.55.0, מזכירה שאישורי גישה אוטומטיים חייבים לעבור אימות קפדני מול דומיינים מוגדרים מראש בכל הרצה חדשה של הסביבה המבודדת.\n\nאיך אתם מוודאים שסביבות פיתוח אוטונומיות לא משתפות מפתחות גישה בלי ידיעתכם?\n\n#CyberSecurity #Docker #SOC #DevSecOps #API",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796184885-docker-sandboxes-cve/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796184885-docker-sandboxes-cve/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:\nhttps://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך BleepingComputer: Docker Sandboxes reused credential approvals without validating updated destination domains."
     },
     {
-      "id": "post-2-1796106453",
-      "topic": "Backdoored PHP Obfuscator Websites",
+      "id": "post-2-1796184885",
+      "topic": "Anthropic Lattice Cryptography Research and CIRG",
       "category": "cyber_soc",
-      "source_url": "https://isc.sans.edu/diary/rss/33556",
-      "source_platform": "SANS ISC Handler Diaries",
-      "posted_at": "Updated 2026-12-01 (Auto)",
+      "source_url": "https://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results/",
+      "source_platform": "Trail of Bits (Security Research & AI)",
+      "posted_at": "Updated 2026-12-02 (Auto)",
       "credibility_score": "9/10",
-      "credibility_rationale": "SANS ISC handler diary documenting a real-world supply-chain vector where web-based code obfuscators inject malicious payloads.",
+      "credibility_rationale": "Technical breakdown by Trail of Bits clarifying theoretical asymptotic bounds versus practical risks in post-quantum cryptography.",
       "key_takeaways": [
-        "Online PHP obfuscators are secretly embedding backdoors into processed scripts.",
-        "Deobfuscating suspicious code reveals unauthorized HTTP POST requests exfiltrating server paths.",
-        "Using untrusted external web tools for source code manipulation introduces severe operational risk."
+        "Anthropic published theoretical quantum algorithms for module lattices affecting ML-KEM and ML-DSA.",
+        "The attack is strictly asymptotic and dramatically slower than existing methods for real-world key sizes.",
+        "Independent bodies like CIRG confirmed no immediate action or panic is warranted for deployed PQC."
       ],
       "post_angle": "פירוק מנגנון הנדסי",
-      "opening_hook": "לפעמים הכלי החיצוני שאתה נעזר בו כדי להסתיר קוד הוא בדיוק מה שחושף את השרת שלך.",
-      "linkedin_post": "לפעמים הכלי החיצוני שאתה נעזר בו כדי להסתיר קוד הוא בדיוק מה שחושף את השרת שלך.\n\nניתוח חדש של SANS חשף אתר בשם obfuscator.tools שמציע שירותי הסתרת קוד PHP, אך בפועל דוחף דלת אחורית נסתרת לתוך הסקריפט המוצפן.\n\nכשמנתחים את הפלט שמייצרת השיטה, רואים קוד בסיס 64 וקריאות דחוסות שמובילות לכתובת חיצונית ושולחות את נתוני השרת והבקשה ב POST.\n\nבפועל, מה שזה אומר לצוותי פיתוח ואבטחה ביום יום הוא שאסור לתת לאתרי צד שלישי לגעת בקוד פרודקשן בלי בדיקה קפדנית או CI/CD מאובטח.\n\nהתוקפים מנצלים את הרצון המהיר של מפתחים לפתרונות נוחים כדי להשתיל קוד זדוני ששומט את הקרקע מתחת לכל בקרת הגישה.\n\nאילו כלים אוטומטיים אתם מריצים כדי לוודא שלא נכנסים פריטים זדוניים דרך כלי עזר חיצוניים?\n\n#DevSecOps #PHP #WebSecurity #MalwareAnalysis #CodeReview",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796106453-backdoored-php-obfusc/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796106453-backdoored-php-obfusc/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך SANS ISC Handler Diaries:\nhttps://isc.sans.edu/diary/rss/33556",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך SANS ISC Handler Diaries: Online PHP obfuscators are secretly embedding backdoors into processed scripts."
+      "opening_hook": "הבהלה סביב שבירת הצפנה מתקדמת על ידי מודלי AI התבררה כפער עצום בין מתמטיקה תיאורטית למציאות.",
+      "linkedin_post": "הבהלה סביב שבירת הצפנה מתקדמת על ידי מודלי AI התבררה כפער עצום בין מתמטיקה תיאורטית למציאות בשטח.\n\nמחקר חדש של אנתרופיק הציג אלגוריתמים קוונטיים תיאורטיים הפועלים על בעיות מבניות בלטיס, המשמשות את תקני ההצפנה פוסט-קוונטיים כמו ML-KEM ו ML-DSA.\n\nמתחת לכותרות הדרמטיות, הממצאים מתייחסים אך ורק למפתחות בעלי ממדים עצומים שאינם בשימוש מבצעי כיום.\n\nבתכלס בפועל, מה זה אומר לצוותי הפיתוח והאבטחה ביום־יום הוא שעבור גודל מפתח תקני של 256 או 1024, השיטה הזו איטית משמעותית משיטות תקיפה קיימות ואינה מהווה איום מיידי.\n\nגופים כמו קבוצת הביקורת המקצועית קבעו שהמשאבים הנדרשים רחוקים מלהיות מעשיים, ולכן המעבר להצפנה פוסט-קוונטית צריך להימשך ללא עיכובים מיותרים.\n\nהאם הארגון שלכם כבר התחיל למפות את ההכנות למעבר לתקני הצפנה עמידים לקוונטים?\n\n#Cryptography #QuantumSecurity #CyberSecurity #PQC #Infosec",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796184885-anthropic-lattice-cry/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796184885-anthropic-lattice-cry/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Trail of Bits:\nhttps://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Trail of Bits: Anthropic published theoretical quantum algorithms for module lattices affecting ML-KEM and ML-DSA."
     },
     {
-      "id": "post-3-1796106453",
-      "topic": "Anthropic Math Papers on Lattice-Based Cryptography",
-      "category": "cyber_soc",
-      "source_url": "https://blog.cloudflare.com/pq-is-still-safe/",
-      "source_platform": "Cloudflare Blog (Security & Engineering)",
-      "posted_at": "Updated 2026-12-01 (Auto)",
+      "id": "post-3-1796184885",
+      "topic": "Astral ty 1.0 Python Type Checker at OpenAI",
+      "category": "ai_agents",
+      "source_url": "https://simonwillison.net/2026/Dec/1/ty/",
+      "source_platform": "Simon Willison (AI Agents & LLM Architecture)",
+      "posted_at": "Updated 2026-12-02 (Auto)",
       "credibility_score": "9/10",
-      "credibility_rationale": "Cloudflare engineering breakdown providing a reality check on AI-assisted cryptographic research vs actual infrastructure security.",
+      "credibility_rationale": "Direct release announcement with rigorous metrics regarding scale migration at OpenAI and performance benchmarks.",
       "key_takeaways": [
-        "AI-assisted research accelerates the discovery of theoretical attack strategies on lattice problems.",
-        "Cloudflare reports that 73% of human web traffic is already protected by post-quantum encryption.",
-        "Theoretical breakthroughs do not equal practical vulnerabilities for production infrastructures."
+        "Astral's fast Python type checker ty reached version 1.0 and is now default at OpenAI.",
+        "Internal migration yielded a median 24x speedup across millions of lines of critical code.",
+        "Peak memory usage was reduced by 73% alongside built-in Django framework support."
       ],
       "post_angle": "זווית סקפטית / Reality Check",
-      "opening_hook": "הכותרות על AI ששובר את ההצפנה עובדות מעולה ברשתות החברתיות, אבל המציאות ההנדסית שונה לחלוטין.",
-      "linkedin_post": "הכותרות על AI ששובר את ההצפנה עובדות מעולה ברשתות החברתיות, אבל המציאות ההנדסית שונה לחלוטין.\n\nבעקבות פרסום מאמרים מתמטיים של Anthropic על בעיות סריג, עלו המון שמועות על קריסת ההגנות של ML-KEM ו ML-3.\n\nבפועל, בניתוחים טכניים של חברות כמו Cloudflare הודגש שמדובר במחקר תיאורטי בלבד ושנתוני הגלישה המוגנים בהצפנה פוסט קוונטית נשארו חסינים לגמרי.\n\nבפועל, מה שזה אומר לצוותי תשתיות זה שצריך להפסיק להתרגש מכל פוסט הייפ ולהמשיך לפרוס מנגנוני הגנה תקניים מבוססי מפתחות חזקים.\n\nהמחקר הזה הוא חלק ממסורת מדעית ותיקה שמחזקת בסופו של דבר את המערכות שלנו ולא מפילה אותן.\n\nהאם הארגון שלכם כבר מטמיע הצפנה מתקדמת או מחכה שהכותרות יירגעו?\n\n#Cloudflare #Encryption #ZeroTrust #CyberSecurity #TechTrends",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796106453-anthropic-math-papers/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796106453-anthropic-math-papers/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Cloudflare Blog:\nhttps://blog.cloudflare.com/pq-is-still-safe/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Cloudflare Blog: AI-assisted research accelerates the discovery of theoretical attack strategies on lattice problems."
+      "opening_hook": "רוב מפתחי הפייתון רגילים להשלים עם כלי בדיקת טיפוסים איטיים, עד שמגיע שינוי ארכיטקטוני אמיתי שטורף את הקלפים.",
+      "linkedin_post": "רוב מפתחי הפייתון רגילים להשלים עם כלי בדיקת טיפוסים איטיים, עד שמגיע שינוי ארכיטקטוני אמיתי שטורף את הקלפים.\n\nהכלי החדש ty מבית אסטרל הגיע לגרסה 1.0 והפך לברירת המחדל בארגונים כמו אופן־איי, שם הוא מריץ מיליוני שורות קוד קריטיות ביום.\n\nהמעבר לכלי הביא לשיפור חציוני של פי עשרים וארבע במהירות הביצוע וצמצום דרמטי של שבעים ושלושה אחוזים בצריכת הזיכרון בשיא.\n\nבתכלס בפועל, מה זה אומר לצוותי הפיתוח והאבטחה ביום־יום הוא שצוותים שמפתחים תשתיות AI כבדות יכולים סוף סוף להיפטר צווארי בקבוק ארוכים בתהליכי הריצה והבדיקה.\n\nבמקום להתפשר על בדיקות חלקיות או להמתין דקות ארוכות לתוצאות, הארכיטקטורה החדשה מאפשרת אינטגרציה רציפה מהירה בהרבה.\n\nאיך הצוות שלכם מתמודד עם צווארי בקבוק בבדיקת טיפוסים בפרויקטי פייתון גדולים?\n\n#Python #AI #SoftwareEngineering #Performance #OpenAI",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796184885-astral-ty-1-0-python/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796184885-astral-ty-1-0-python/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Simon Willison:\nhttps://simonwillison.net/2026/Dec/1/ty/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Simon Willison: Astral's fast Python type checker ty reached version 1.0 and is now default at OpenAI."
     },
     {
-      "id": "post-4-1796106453",
-      "topic": "Netomi Agentic Digital Experience Studio",
+      "id": "post-4-1796184885",
+      "topic": "OpenAI and AWS Partnership and Bedrock Integration",
       "category": "ai_agents",
-      "source_url": "https://openai.com/business/customer-stories/netomi-2026",
+      "source_url": "https://openai.com/index/openai-aws-reinvent-2026",
       "source_platform": "OpenAI (AI Releases & Research)",
-      "posted_at": "Updated 2026-12-01 (Auto)",
-      "credibility_score": "8/10",
-      "credibility_rationale": "OpenAI customer story detailing technical breakthroughs in real-time agentic systems and graph-structured world models for enterprise workflows.",
+      "posted_at": "Updated 2026-12-02 (Auto)",
+      "credibility_score": "9/10",
+      "credibility_rationale": "Official joint announcement from OpenAI and AWS detailing enterprise integrations, managed agents, and security models.",
       "key_takeaways": [
-        "Netomi built an Agentic Digital Experience Studio using OpenAI frontier intelligence models.",
-        "The system combines stream-based agentic systems, graph-structured digital world models, and primed reasoning.",
-        "Enterprise websites transform dynamically in real time based on complex user exploration context."
+        "OpenAI cyber models are expanding on Amazon Bedrock to support enterprise red teaming.",
+        "Managed Agents for OpenAI entered public preview to maintain context over longer tasks.",
+        "AWS Continuum connects code vulnerability evidence directly with AI model evaluation."
       ],
       "post_angle": "לקח לבוני מערכות ואוטומציות",
-      "opening_hook": "המעבר מבוטים שמגיבים לפי תסריט קבוע לסוכני AI שמנהלים את כל חווית המשתמש בזמן אמת כבר קורה בפועל.",
-      "linkedin_post": "המעבר מבוטים שמגיבים לפי תסריט קבוע לסוכני AI שמנהלים את כל חווית המשתמש בזמן אמת כבר קורה בפועל.\n\nחברת Netomi הציגה לאחרונה את פלטפורמת ADX Studio שמבוססת על מודלי OpenAI ומשלבת מערכות סוכנים מבוססות זרם עם מודלי עולם מובנים בגרפים.\n\nבמקום להגדיר מראש כל מסלול ניווט אפשרי במערכת, הארכיטקטורה החדשה מפעילה הסקה מהירה ששוקלת החלטות מורכבות למיליוני משתמשים במקביל.\n\nבפועל, מה שזה אומר למפתחי מערכות ובוני סוכנים זה שצריך לנטוש את תפיסת ה FSM המסורתית ולעבור לתכנון מבוסס מרחבי מצב דינמיים ותשתיות פרומפטים מנוהלות היטב.\n\nאם אתם בונים סוכני AI ארגוניים, האתגר הוא כבר לא רק דיוק המודל אלא שמירה על עקביות עסקית לאורך כל מסע הלקוח.\n\nאיך אתם מתכננים את הארכיטקטורה של הסוכנים שלכם לעבודה בעומסים גבוהים?\n\n#AIAgents #ArtificialIntelligence #SoftwareArchitecture #Automation #OpenAI",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796106453-netomi-agentic-digita/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796106453-netomi-agentic-digita/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך OpenAI:\nhttps://openai.com/business/customer-stories/netomi-2026",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך OpenAI: Netomi built an Agentic Digital Experience Studio using OpenAI frontier intelligence models."
+      "opening_hook": "כשענקיות הענן מתחילות לשלב מודלי סייבר ייעודיים ישירות בתשתיות הניהול, אופי העבודה של צוותי הגנה משתנה מהיסוד.",
+      "linkedin_post": "כשענקיות הענן מתחילות לשלב מודלי סייבר ייעודיים ישירות בתשתיות הניהול, אופי העבודה של צוותי הגנה משתנה מהיסוד.\n\nההכרזה המשותפת של אופן־איי ואמזון במסגרת כנס רייבנט מביאה את מודלי הסייבר אל אמזון בדרוק לצורך משימות בדיקה ואיתור חולשות.\n\nלצד זאת, שוחררו סוכנים מנוהלים חדשים שנועדו לשמור על הקשר לאורך משימות פיתוח ואוטומציה ארוכות טווח מבלי לאבד פוקוס.\n\nבתכלס בפועל, מה זה אומר לצוותי הפיתוח והאבטחה ביום־יום הוא שהיכולת לחבר ראיות סביבתיות ישירות ממערכות הענן למודל מאפשרת לתייג חולשות לפי רמת סיכון אמיתית ולא רק לפי תיאור תיאורטי.\n\nשילוב כזה מקצר את הדרך מזיהוי חולשה במערכת ציבורית ועד להחלטה אילו תיקונים לדרוש קודם.\n\nהאם הארגון שלכם כבר משלב סוכני AI לביצוע מבחני חדירה אוטומטיים בסביבת הענן?\n\n#AWS #OpenAI #CloudSecurity #AIAgents #DevSecOps",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796184885-openai-and-aws-partne/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796184885-openai-and-aws-partne/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך OpenAI:\nhttps://openai.com/index/openai-aws-reinvent-2026",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך OpenAI: OpenAI cyber models are expanding on Amazon Bedrock to support enterprise red teaming."
     }
   ]
 }

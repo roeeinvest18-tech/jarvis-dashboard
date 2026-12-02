@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T01:47:02.389845+00:00",
+  "generated_at": "2026-12-02T04:14:50.835519+00:00",
   "date": "2026-12-02",
   "market": {
     "regime": "DEFENSIVE",
@@ -32,28 +32,28 @@
   },
   "jobs": [
     {
-      "id": "hn-50445335",
-      "title": "HN Contract: Full Stack Engineer + UI/UX & SaaS specialist",
+      "id": "hn-50723353",
+      "title": "HN Contract: Location: Gwalior, India Remote: Yes Willing to relocate: No Technologies: Ne",
       "platform": "HackerNews Freelance (Live)",
-      "match_score": 82,
-      "has_poc": false,
-      "poc_live_url": ""
+      "match_score": 99,
+      "has_poc": true,
+      "poc_live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/poc-hn-50723353-hn-contract-location-g/"
     },
     {
-      "id": "jobicy-158203",
-      "title": "AI Data Quality Specialist - English (Philippines) (Welo Global)",
-      "platform": "Jobicy (Live Cloud)",
-      "match_score": 81,
-      "has_poc": false,
-      "poc_live_url": ""
+      "id": "wwr-474083172",
+      "title": "Bounteous: AI Application Architect/Engineer (AI Lead & Backend Architecture) - (Contract)",
+      "platform": "WeWorkRemotely (Live Cloud)",
+      "match_score": 98,
+      "has_poc": true,
+      "poc_live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/poc-wwr-474083172-bounteous-ai-applicatio/"
     }
   ],
   "content": {
-    "id": "post-1-1796106453",
-    "topic": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math",
+    "id": "post-1-1796184885",
+    "topic": "Docker Sandboxes CVE-2026-136998 Credential Leak",
     "category": "cyber_soc",
-    "opening_hook": "כשמודל שפה מתחיל לחפור במתמטיקה של הצפנה פוסט קוונטית, כולם נדרכים.",
-    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796106453-claude-ai-finds-quant/"
+    "opening_hook": "כשכלי בידוד שנועד להגן על מפתחי סוכני AI מתברר כצינור דליפה שקט למודיעין API, המערכת דורשת בחינה מחדש של לוגים.",
+    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796184885-docker-sandboxes-cve/"
   },
   "painpoint": {
     "title_en": "Personalized Pet Memorial Gifts with AI Portrait Generator",
@@ -64,31 +64,31 @@
   },
   "labs_builds": [
     {
-      "slug": "post-post-4-1796106453-netomi-agentic-digita",
+      "slug": "post-post-4-1796184885-openai-and-aws-partne",
       "kind": "content_pack",
-      "title": "Netomi Agentic Digital Experience Studio",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796106453-netomi-agentic-digita/",
+      "title": "OpenAI and AWS Partnership and Bedrock Integration",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796184885-openai-and-aws-partne/",
       "status": "live"
     },
     {
-      "slug": "post-post-3-1796106453-anthropic-math-papers",
+      "slug": "post-post-3-1796184885-astral-ty-1-0-python",
       "kind": "content_pack",
-      "title": "Anthropic Math Papers on Lattice-Based Cryptography",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796106453-anthropic-math-papers/",
+      "title": "Astral ty 1.0 Python Type Checker at OpenAI",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796184885-astral-ty-1-0-python/",
       "status": "live"
     },
     {
-      "slug": "post-post-2-1796106453-backdoored-php-obfusc",
+      "slug": "post-post-2-1796184885-anthropic-lattice-cry",
       "kind": "content_pack",
-      "title": "Backdoored PHP Obfuscator Websites",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796106453-backdoored-php-obfusc/",
+      "title": "Anthropic Lattice Cryptography Research and CIRG",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796184885-anthropic-lattice-cry/",
       "status": "live"
     },
     {
-      "slug": "post-post-1-1796106453-claude-ai-finds-quant",
+      "slug": "post-post-1-1796184885-docker-sandboxes-cve",
       "kind": "content_pack",
-      "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796106453-claude-ai-finds-quant/",
+      "title": "Docker Sandboxes CVE-2026-136998 Credential Leak",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796184885-docker-sandboxes-cve/",
       "status": "live"
     }
   ]

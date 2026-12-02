@@ -1,0 +1,8 @@
+{
+  "slug": "post-post-1-1796184885-docker-sandboxes-cve",
+  "kind": "content_pack",
+  "track": "cyber_soc",
+  "title": "Docker Sandboxes CVE-2026-136998 Credential Leak",
+  "source_id": "post-1-1796184885",
+  "human_gate_required": true
+}

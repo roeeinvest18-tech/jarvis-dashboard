@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; connect-src 'self' https://*.workers.dev https://*.up.railway.app; object-src 'none'; base-uri 'self'; frame-ancestors 'none'">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>חולשת צד שלישי בשרשרת האספקה של New Balance Japan דרך שירות KARTE — Publish Pack</title>
+  <title>Docker Sandboxes CVE-2026-136998 Credential Leak — Publish Pack</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -22,30 +22,26 @@
 
       <section class="card" dir="rtl">
         <h2 style="margin:0 0 8px; font-size:1rem;">2. פוסט מוכן + תגובה ראשונה</h2>
-        <pre id="post-body">החברה שלך יכולה להיות מוגנת לגמרי, אבל מספיק שספק צד שלישי קטן באתר ייפרץ כדי שמיליוני רשומות דליפות החוצה.
+        <pre id="post-body">כשכלי בידוד שנועד להגן על מפתחי סוכני AI מתברר כצינור דליפה שקט למודיעין API, המערכת דורשת בחינה מחדש של לוגים.
 
-במקרה של New Balance Japan, תקיפה על פלטפורמת ניתוח השיווק KARTE חשפה מעל שלושה מיליון וחצי רשומות של לקוחות אונליין.
+חולשה במסגרת Docker Sandboxes, המוכרת כ CVE-2026-136998, ממחישה איך עדכון תמים לכאורה של חבילת סוכן צד שלישי יכול לעקוף מנגנוני אישור.
 
-האירוע הזה לא נשאר נקודתי והשפיע מידית על למעלה מחמש מאות חברות שונות באותו אזור מסחר.
+ברגע שמפתח אישר פעם אחת את החבילה, גרסאות עתידיות יכלו להפנות מפתחות אמיתיים ליעדים זדוניים מבלי להקפיץ חלונית אישור נוספת.
 
-בפועל, מה שזה אומר לצוותי ה SOC וניהול הסיכונים הוא שהperimeter הארגוני מזמן מזמן כבר לא נגמר בשרתים הפנימיים שלנו.
+בתכלס בפועל, מה זה אומר לצוותי הפיתוח והאבטחה ביום־יום הוא שגם כשהלוגים מראים חיבור תקין ומאושר, ההתנהגות מתחת למכסה המנוע עלולה להזריק נתונים רגישים לשרת חיצוני.
 
-ברגע שאנחנו מטמיעים סקריפטים וכלים חיצוניים בדפי הלקוח מבלי לבקר אותם הדוקות, אנחנו מייצרים נקודת כשל מרכזית שקשה מאוד לפקח עליה בזמן אמת.
+הפגיעות הזו, שהוצגה על ידי חוקרים והושתקה בגרסה 0.55.0, מזכירה שאישורי גישה אוטומטיים חייבים לעבור אימות קפדני מול דומיינים מוגדרים מראש בכל הרצה חדשה של הסביבה המבודדת.
 
-כשספק כזה חוטף פגיעה, הנתונים של הלקוחות שלנו חשופים עוד לפני שהספקפינו את הלוגים הראשונים אצלנו במערכות ה SIEM.
+איך אתם מוודאים שסביבות פיתוח אוטונומיות לא משתפות מפתחות גישה בלי ידיעתכם?
 
-חובה להמשיך להגדיל את רמת הפיקוח על כל שירות צד שלישי שנוגע במידע משתמשים ברשת.
-
-האם מערכות ה Monitoring שלכם מסוגלות לזהות חריגה בפעילות של סקריפטים חיצוניים באתר?
-
-#CyberSecurity #SOC #SupplyChain #DataProtection #InfoSec</pre>
+#CyberSecurity #Docker #SOC #DevSecOps #API</pre>
         <div class="btns" dir="ltr">
           <button type="button" id="btn-copy-post">Copy Post Text</button>
           <button type="button" class="ghost" id="btn-copy-comment">Copy 1st Comment Link</button>
         </div>
         <p style="font-size:12px; color:var(--ink2); margin:14px 0 4px;">תגובה ראשונה (לשמירה על חשיפה אורגנית):</p>
         <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:
-https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/</pre>
+https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/</pre>
         <div id="pack-status" dir="ltr" style="font-size:13px; color:#5ec28f; min-height:20px; margin-top:8px;"></div>
       </section>
     </div>
