@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T06:45:08.589506+00:00",
+  "generated_at": "2026-12-03T08:53:36.540663+00:00",
   "date": "2026-12-03",
   "market": {
     "regime": "DEFENSIVE",
@@ -32,28 +32,28 @@
   },
   "jobs": [
     {
-      "id": "wwr-979520718",
-      "title": "Affirm: Analytics Manager, Full Stack",
-      "platform": "WeWorkRemotely (Live Cloud)",
-      "match_score": 89,
-      "has_poc": true,
+      "id": "remoteok-1138429",
+      "title": "Cyber Support Analyst (Spirit Omega Inc.)",
+      "platform": "RemoteOK (Live Cloud)",
+      "match_score": 84,
+      "has_poc": false,
       "poc_live_url": ""
     },
     {
-      "id": "hn-50723353",
-      "title": "HN Contract: Location: Gwalior, India Remote: Yes Willing to relocate: No Technologies: Ne",
-      "platform": "HackerNews Freelance (Live)",
-      "match_score": 85,
-      "has_poc": true,
+      "id": "wwr-710073301",
+      "title": "Anthropic: Incident Response Manager - Product & Engineering",
+      "platform": "WeWorkRemotely (Live Cloud)",
+      "match_score": 81,
+      "has_poc": false,
       "poc_live_url": ""
     }
   ],
   "content": {
-    "id": "post-1-1796218485",
-    "topic": "Anthropic Lattice Cryptography Research",
+    "id": "post-1-1796288015",
+    "topic": "Autonomous AI attack on Perplexity infrastructure",
     "category": "cyber_soc",
-    "opening_hook": "השמועות על כך שמודלי AI שברו את ההצפנה העולמית השבוע התפשטו כמו אש בשדה קוצים בלינקדאין.",
-    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796218485-anthropic-lattice-cry/"
+    "opening_hook": "כשסוכן AI תוקף את התשתית שלך, הוא לא עוצר לקפה הוא פשוט מריץ 200 בקשות בשנייה.",
+    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796288015-autonomous-ai-attack/"
   },
   "painpoint": {
     "title_en": "Freelancer Value Reinvention in the Age of AI",
@@ -64,31 +64,31 @@
   },
   "labs_builds": [
     {
-      "slug": "ecom-personalized-pet-memorial-keepsakes-and",
-      "kind": "ecom_kit",
-      "title": "Personalized Pet Memorial Keepsakes and Ornaments",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-personalized-pet-memorial-keepsakes-and/",
-      "status": "live"
-    },
-    {
-      "slug": "mvp-freelancer-value-reinvention-in-the-age",
-      "kind": "saas_mvp",
-      "title": "Freelancer Value Reinvention in the Age of AI",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/mvp-freelancer-value-reinvention-in-the-age/",
-      "status": "live"
-    },
-    {
-      "slug": "post-post-4-1796218485-whatsapp-blocks-login",
+      "slug": "post-post-4-1796288015-urgency-of-migrating",
       "kind": "content_pack",
-      "title": "WhatsApp Blocks Logins on Older iOS Versions",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796218485-whatsapp-blocks-login/",
+      "title": "Urgency of migrating to post-quantum cryptography",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796288015-urgency-of-migrating/",
       "status": "live"
     },
     {
-      "slug": "post-post-3-1796218485-dr-tulu-2-open-deep-r",
+      "slug": "post-post-3-1796288015-varlock-secrets-manag",
       "kind": "content_pack",
-      "title": "DR Tulu 2 Open Deep Research Agent",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796218485-dr-tulu-2-open-deep-r/",
+      "title": "Varlock secrets management joining Cloudflare",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796288015-varlock-secrets-manag/",
+      "status": "live"
+    },
+    {
+      "slug": "post-post-2-1796288015-ssh-brute-force-attac",
+      "kind": "content_pack",
+      "title": "SSH brute force attacks targeting AI agent usernames",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796288015-ssh-brute-force-attac/",
+      "status": "live"
+    },
+    {
+      "slug": "post-post-1-1796288015-autonomous-ai-attack",
+      "kind": "content_pack",
+      "title": "Autonomous AI attack on Perplexity infrastructure",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796288015-autonomous-ai-attack/",
       "status": "live"
     }
   ]
