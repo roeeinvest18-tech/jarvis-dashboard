@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T08:53:35.081494+00:00",
+  "generated_at": "2026-12-03T17:50:38.902365+00:00",
   "stats": {
     "total_drafted": 4,
     "cyber_count": 3,
@@ -7,92 +7,92 @@
   },
   "posts": [
     {
-      "id": "post-1-1796288015",
-      "topic": "Autonomous AI attack on Perplexity infrastructure",
+      "id": "post-1-1796320238",
+      "topic": "Project Quantum Leap and Post-Quantum Cryptography Transition",
       "category": "cyber_soc",
-      "source_url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
-      "source_platform": "BleepingComputer (Security & Incidents)",
-      "posted_at": "Updated 2026-12-03 (Auto)",
-      "credibility_score": "9/10",
-      "credibility_rationale": "Detailed incident report from a reputable security news outlet covering specific attack vectors like SSRF and credential harvesting.",
-      "key_takeaways": [
-        "Autonomous agents are being used to probe API endpoints at scale",
-        "SSRF remains a critical vector for cloud metadata exfiltration",
-        "Attackers are using residential proxy networks to bypass rate limits"
-      ],
-      "post_angle": "SOC & Ops: Analyzing a real-world attack scenario to understand how to detect automated probing.",
-      "opening_hook": "כשסוכן AI תוקף את התשתית שלך, הוא לא עוצר לקפה הוא פשוט מריץ 200 בקשות בשנייה.",
-      "linkedin_post": "ראיתי לאחרונה את הדיווח על התקיפה האוטונומית נגד Perplexity וזה תרחיש שכל אנליסט SOC צריך להכיר לעומק.\n\nהתוקפים השתמשו בשיטות קלאסיות כמו SSRF כדי לנסות להגיע ל metadata של AWS, אבל העוצמה והמהירות היו שונות לגמרי ממה שאנחנו רגילים לראות.\n\nמדובר ב 48 אלף בקשות ב 13 דקות שנועדו למצוא נקודות תורפה ב API.\n\nבפועל, זה אומר שחוקי ה Rate Limiting הישנים שלנו כבר לא מספיקים מול סוכנים שיודעים לעבוד עם מאות פרוקסי שונים.\n\nאנחנו חייבים לעבור לניטור התנהגותי מבוסס הקשר ולא רק לפי כתובות IP או נפח תעבורה פשוט.\n\nאם המערכת שלכם לא יודעת לזהות דפוסים של סריקה אוטומטית מבוזרת, אתם כנראה מפספסים את הניסיונות הראשונים של התוקף.\n\nתבדקו את הלוגים של ה API שלכם, חפשו חריגות בגישה לנקודות קצה פנימיות ותתחילו להניח שהתוקף הבא שלכם הוא סקריפט שרץ על מודל שפה.\n\nאיך אתם מתמודדים עם תעבורת בוטים מתוחכמת בסביבת הענן שלכם?\n\n#CyberSecurity #SOC #CloudSecurity #AI #ThreatHunting",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796288015-autonomous-ai-attack/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796288015-autonomous-ai-attack/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:\nhttps://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך BleepingComputer: Autonomous agents are being used to probe API endpoints at scale"
-    },
-    {
-      "id": "post-2-1796288015",
-      "topic": "SSH brute force attacks targeting AI agent usernames",
-      "category": "cyber_soc",
-      "source_url": "https://isc.sans.edu/diary/rss/33570",
-      "source_platform": "SANS ISC Handler Diaries",
-      "posted_at": "Updated 2026-12-03 (Auto)",
-      "credibility_score": "10/10",
-      "credibility_rationale": "Data-driven analysis from SANS ISC based on DShield sensor logs regarding specific account naming conventions.",
-      "key_takeaways": [
-        "Standard setup guides for AI agents create predictable usernames",
-        "Attackers are actively scanning for these specific accounts",
-        "Default credentials remain a massive security debt"
-      ],
-      "post_angle": "Reality Check: Challenging the assumption that 'just following the guide' is safe.",
-      "opening_hook": "אם קראתם ליוזר של ה AI שלכם claude או openclaw כנראה שאתם כבר בתוך רשימת המטרות של בוטים.",
-      "linkedin_post": "הנתונים של DShield מראים משהו שחייב להדליק נורה אדומה לכל מי שמקים סוכני AI על שרתים פרטיים.\n\nברגע שיוצא מדריך התקנה פופולרי, הבוטים מתחילים לסרוק את הרשת ולחפש את שמות המשתמש הסטנדרטיים שכולם מעתיקים משם.\n\nזה לא מתוחכם, זה פשוט brute force יעיל שמנצל את העובדה שאנחנו נוטים להקל ראש בהגדרות בסיסיות של שרתים שנועדו לניסויים.\n\nבפועל, זה אומר שכל שרת שחשוף לפורט 22 עם שם משתמש צפוי הוא מטרה קלה להשתלטות.\n\nאל תסתמכו על סיסמאות חזקות בלבד, תעברו לשימוש ב SSH keys ותחסמו גישה ישירה ליוזרים כאלו מהאינטרנט.\n\nאם אתם בונים מערכת אוטומציה או סוכן, תוודאו שאתם משנים את שמות המשתמש ומוסיפים שכבות הגנה לפני שאתם מעלים את השרת לאוויר.\n\nהאם אתם מוודאים ששמות המשתמשים של השרתים שלכם הם לא ברירת מחדל?\n\n#CyberSecurity #DevOps #SSH #AI #SecurityBestPractices",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796288015-ssh-brute-force-attac/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796288015-ssh-brute-force-attac/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך SANS ISC Handler Diaries:\nhttps://isc.sans.edu/diary/rss/33570",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך SANS ISC Handler Diaries: Standard setup guides for AI agents create predictable usernames"
-    },
-    {
-      "id": "post-3-1796288015",
-      "topic": "Varlock secrets management joining Cloudflare",
-      "category": "cyber_soc",
-      "source_url": "https://blog.cloudflare.com/varlock-joins-cloudflare/",
+      "source_url": "https://blog.cloudflare.com/project-quantum-leap/",
       "source_platform": "Cloudflare Blog (Security & Engineering)",
       "posted_at": "Updated 2026-12-03 (Auto)",
-      "credibility_score": "10/10",
-      "credibility_rationale": "Official acquisition announcement detailing technical improvements to secrets management.",
+      "credibility_score": "9/10",
+      "credibility_rationale": "Directly from Cloudflare engineering blog detailing infrastructure acceleration and industry-wide transition timelines.",
       "key_takeaways": [
-        "Environment variables are a major security risk for AI agents",
-        "Declarative schemas for secrets improve security and type safety",
-        "Centralized secrets management is essential for agentic workflows"
+        "Cloudflare accelerates full post-quantum migration to 2027.",
+        "AI-accelerated research introduces new cryptanalytic risks alongside quantum threats.",
+        "NSA and industry leaders issued a joint statement pushing for immediate algorithmic updates."
       ],
-      "post_angle": "Engineering Lesson: Connecting research to a concrete design decision for developers.",
-      "opening_hook": "ניהול סודות בתוך קבצי env זה פצצה מתקתקת שסוכני AI רק הופכים למסוכנת יותר.",
-      "linkedin_post": "רוב הפרויקטים שאני רואה היום מסתמכים על לוגיקה מאולתרת לטעינת קונפיגורציה, וזה פער אבטחה קלאסי שסוכני AI פשוט מנצלים.\n\nכשסוכן רץ על השרת שלכם, הוא צריך גישה למפתחות API, ואם הם יושבים בטקסט פשוט בקובץ env, זה רק עניין של זמן עד שהם ידלפו.\n\nהמעבר למודל של סכימה מוצהרת כמו ש Varlock מציעים הוא צעד הכרחי לכל צוות פיתוח.\n\nבפועל, זה אומר להפסיק להסתמך על קבצי דוגמה ולעבור להגדרת טיפוסים וכללים שקבועים בתוך הגיט.\n\nזה נותן לכם שכבת הגנה נוספת ומאפשר לסוכנים שלכם לעבוד בצורה בטוחה בלי לחשוף סודות בטעות.\n\nאם אתם בונים מערכות מבוססות סוכנים, תתחילו לחשוב על ניהול הסודות שלכם כחלק מהארכיטקטורה ולא כתוספת מאוחרת.\n\nאיך אתם מוודאים שהסוכנים שלכם לא ניגשים למידע רגיש שהם לא אמורים לראות?\n\n#Development #Security #Cloudflare #SecretsManagement #AI",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796288015-varlock-secrets-manag/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796288015-varlock-secrets-manag/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Cloudflare Blog:\nhttps://blog.cloudflare.com/varlock-joins-cloudflare/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Cloudflare Blog: Environment variables are a major security risk for AI agents"
+      "post_angle": "זווית מהשטח / SOC & Ops",
+      "opening_hook": "אם חשבתם שיש לכם עוד שנים להתכונן למעבר להצפנה פוסט קוונטית, המציאות בשטח השתנתה השבוע.",
+      "linkedin_post": "אם חשבתם שיש לכם עוד שנים להתכונן למעבר להצפנה פוסט קוונטית, המציאות בשטח השתנתה השבוע. ההודעה הדרמטית של Cloudflare על ההאצה להשלמת המעבר המלא עד 2027 מבהירה שהקצב הוכפל משמעותית. הסיבה המרכזית היא לא רק מחשוב קוונטי עתידי, אלא מחקר מואץ של מודלים מתקדמים שמייצרים לחץ חדש על פרוטוקולים ותיקים.\n\nבתכלס, עבור צוותי האבטחה וניהול הסיכונים בארגונים, זה אומר שצריך להתחיל מיד לסרוק את כל מערכות הציוד והתקשורת, למפות אילו אלגוריתמים משמשים להחלפת מפתחות, ולזהות חריגות כמו שימוש במערכות ישנות שלא עומדות בתקנים המעודכנים. התוקפים כבר אוספים תעבורה מוצפנת היום כדי לפענח אותה בעתיד הקרוב, מה שאומר שהחשיפה היא לגmרי כאן ועכשיו.\n\nאיך הארגון שלכם נערך למיפוי ועדכון הקריפטוגרפיה במערכות הפרודקשן?\n\n#CyberSecurity #Cloudflare #PostQuantum #Encryption #SOC",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796320238-project-quantum-leap/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796320238-project-quantum-leap/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Cloudflare Blog:\nhttps://blog.cloudflare.com/project-quantum-leap/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Cloudflare Blog: Cloudflare accelerates full post-quantum migration to 2027."
     },
     {
-      "id": "post-4-1796288015",
-      "topic": "Urgency of migrating to post-quantum cryptography",
+      "id": "post-2-1796320238",
+      "topic": "Anthropic Lattice Cryptography Papers and AI Mathematical Research",
       "category": "ai_agents",
-      "source_url": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
+      "source_url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
       "source_platform": "Latent Space (AI Engineering & Agents)",
       "posted_at": "Updated 2026-12-03 (Auto)",
-      "credibility_score": "8/10",
-      "credibility_rationale": "Covers a joint industry statement and NSA guidance regarding cryptographic migration, reflecting high-level industry consensus.",
+      "credibility_score": "9/10",
+      "credibility_rationale": "Covered via Latent Space AI News analyzing research announcements from Anthropic regarding lattice-based cryptography.",
       "key_takeaways": [
-        "Frontier AI labs have made significant progress in cryptanalysis",
-        "Migration to post-quantum standards is now an urgent industry priority",
-        "The risk is not immediate but the trajectory is clear"
+        "Anthropic published four theoretical papers on lattice cryptography using unreleased models.",
+        "New algorithms attack Module-LWE faster asymptotically, but remain slow on practical sizes.",
+        "ML-KEM and ML-DSA parameters remain strong and secure against current AI tests."
       ],
-      "post_angle": "Mechanism Breakdown: Explaining why the shift to post-quantum is happening now.",
-      "opening_hook": "הקריפטוגרפיה שאנחנו מסתמכים עליה היום עוברת הערכה מחדש בגלל יכולות ה AI החדשות.",
-      "linkedin_post": "ההודעה המשותפת של ענקיות הטכנולוגיה וה NSA על המעבר לקריפטוגרפיה עמידה לקוונטים היא לא רק רעש רקע, היא סימן לשינוי עמוק.\n\nהמודלים של היום מתחילים לחבר נקודות בתחומים מתמטיים שבעבר היו מופרדים, מה שמעלה את רמת הסיכון לאלגוריתמים קלאסיים כמו RSA.\n\nזה לא אומר שהכל נפרץ מחר בבוקר, אבל זה אומר שהתשתית הדיגיטלית שלנו צריכה לעבור שדרוג משמעותי.\n\nבפועל, זה אומר שצוותי אבטחה צריכים להתחיל לתכנן את המעבר לסטנדרטים של NIST כבר עכשיו.\n\nהמטרה היא להקדים את היכולת של המודלים לפתור בעיות מתמטיות מורכבות לפני שהם יהפכו לכלים התקפיים זמינים.\n\nאם אתם אחראים על תשתיות או על אבטחת מידע, תתחילו לבדוק אילו אלגוריתמים רצים אצלכם ואיך אפשר להחליף אותם בבטחה.\n\nהאם הארגון שלכם כבר התחיל למפות את התלות שלו באלגוריתמים שעלולים להיות פגיעים?\n\n#Cryptography #CyberSecurity #AI #PostQuantum #Infrastructure",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796288015-urgency-of-migrating/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796288015-urgency-of-migrating/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Latent Space:\nhttps://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Latent Space: Frontier AI labs have made significant progress in cryptanalysis"
+      "post_angle": "פירוק מנגנון הנדסי",
+      "opening_hook": "מודלים מתקדמים החלו לחקור מתמטיקה גבוהה, והשבוע ראינו את התוצאות הראשונות על קריפטוגרפיה מבוססת סריגים.",
+      "linkedin_post": "מודלים מתקדמים החלו לחקור מתמטיקה גבוהה, והשבוע ראינו את התוצאות הראשונות על קריפטוגרפיה מבוססת סריגים. המחקר החדש שפרסמה Anthropic כולל ארבעה מאמרים תיאורטיים המציגים אלגוריתם המאתגר את בעיית Module-LWE שעליה מבוססים תקני ML-KEM ו ML-DSA. מתחת למכסה המנוע, המודלים הצליחו לחבר תחומים מתמטיקיים מרוחקים כדי להאיץ את הניתוח האסמפטוטי בצורה שלא נראתה קודם.\n\nבתכלס, למרות ההישג התיאורטי המרשים של מערכות ה AI, הבדיקות בפועל מראות שהמתקפה איטית לאין שיעור ממפתחות הייצור הסטנדרטיים. הפרמטרים שמשמשים כיום להגנה על תקשורת נותרו חזקים, ואין עדיין סיכון מעשי מיידי על אלגוריתמי ההצפנה הפוסט קוונטיים הנפוצים.\n\nהאם לדעתכם מודלי שפה יצליחו בעתיד הקרוב לפצח מערכות הצפנה מורכבות, או שמדובר במגבלה מתמטית ששמורה רק לחומרה קוונטית?\n\n#AIResearch #Cryptography #MachineLearning #Security #AI",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796320238-anthropic-lattice-cry/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796320238-anthropic-lattice-cry/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Latent Space:\nhttps://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Latent Space: Anthropic published four theoretical papers on lattice cryptography using unreleased models."
+    },
+    {
+      "id": "post-3-1796320238",
+      "topic": "DShield Honeypot Shell Probes and Fingerprinting Analysis",
+      "category": "cyber_soc",
+      "source_url": "https://isc.sans.edu/diary/rss/33546",
+      "source_platform": "SANS ISC Handler Diaries",
+      "posted_at": "Updated 2026-12-03 (Auto)",
+      "credibility_score": "9/10",
+      "credibility_rationale": "Detailed technical diary from SANS Internet Storm Center analyzing real SSH honeypot logs and command patterns.",
+      "key_takeaways": [
+        "Attackers are actively probing honeypots using multi-round shell commands and checks.",
+        "Cowrie and real Linux shells exhibit subtle response patterns that can reveal decoys.",
+        "Systematic command sequences test process IDs, arithmetic, and positional arguments before payload delivery."
+      ],
+      "post_angle": "זווית סקפטית / Reality Check",
+      "opening_hook": "לא כל בדיקת פגיעות שרצה על השרת שלכם היא סתם עוד סריקת אינטר לפטופים אקראית.",
+      "linkedin_post": "לא כל בדיקת פגיעות שרצה על השרת שלכם היא סתם עוד סריקת אינטר לפטופים אקראית. מחקר חדש שפורסם ביומן SANS ISC מציג ניתוח מעמיק של תוקפים שמפעילים סדרות פקודות מדויקות הכוללות בדיקות חשבון, משתני סביבה ותהליכים, במטרה ברורה לזהות האם הם נפלו על מלכודת או מערכת אמיתית. הניתוח מראה איך תוקפים מנסים לחשוף הבדלים קטנים בין תגובות של מערכות אמיתיות לבין אמולטורים כמו Cowrie.\n\nבתכלס, אם אתם מריצים מערכות איסוף מודיעין או דציטות ב SOC שלכם, ההנחה שהמלכודת מושלמת היא שגויה. תוקפים מתוחכמים יודעים לייצר פרופילנג מדויק שמזהה את ההבדלים בפלט של פקודות בסיסיות, ולכן חובה להשקיע בהקשחת הסימולציות כדי להישאר צעד אחד קדימה.\n\nאיך אתם מוודאים במערכות הניטור שלכם שתוקפים לא מזהים שאתם צופים בהם?\n\n#SOC #ThreatIntelligence #CyberSecurity #Honeypot #Infosec",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796320238-dshield-honeypot-shel/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796320238-dshield-honeypot-shel/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך SANS ISC Handler Diaries:\nhttps://isc.sans.edu/diary/rss/33546",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך SANS ISC Handler Diaries: Attackers are actively probing honeypots using multi-round shell commands and checks."
+    },
+    {
+      "id": "post-4-1796320238",
+      "topic": "ID Verification Data Security and Bipartisan Congressional Probes",
+      "category": "cyber_soc",
+      "source_url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+      "source_platform": "Krebs on Security (Threat Intelligence)",
+      "posted_at": "Updated 2026-12-03 (Auto)",
+      "credibility_score": "9/10",
+      "credibility_rationale": "High-credibility investigative reporting by Brian Krebs detailing data breaches and congressional letters to verification firms.",
+      "key_takeaways": [
+        "Major data exposure at IDScan.net impacted over 153 million identity records.",
+        "Lawmakers launched formal investigations into data handling and retention policies.",
+        "Vendors are urged to adopt zero-trust architectures and minimize PII collection."
+      ],
+      "post_angle": "לקח לבוני מערכות ואוטומציות",
+      "opening_hook": "כשאגריגציית מידע אישי מגיעה למאות מיליוני רשומות, השאלה היא אף פעם לא אם תתרחש דליפה, אלא מתי.",
+      "linkedin_post": "כשאגריגציית מידע אישי מגיעה למאות מיליוני רשומות, השאלה היא אף פעם לא אם תתרחש דליפה, אלא מתי. חקירות קונגרס חדשות שנפתחו בעקבות אירועי דליפה בחברות אימות זהות מראות שהמחוקקים מתחילים לדרוש דין וחשבון על מדיניות שמירת נתונים. חשיפת מסמכים רגישים וצילומי רישיונות נהיגה ממחישה עד כמה מסוכן לאסוף מידע רב ללא מנגנוני הגנה מחמירים.\n\nבתכלס, עבור מפתחי מערכות וארכיטקטים שבונים תהליכי אוטומציה ואימות משתמשים, החובה התכנונית היא יישום ארכיטקטורת אפס אמון והפחתה דרסטית של שמירת מידע אישי מיותר. אם המערכת שלכם שומרת PII שלא לצורך אמיתי, אתם מייצרים פצצת זמן מתקתקת עבור הארגון הבא שיחטוף פריצה.\n\nאיך צוותי הפיתוח אצליכם מטפלים במינימיזציה של נתוני משתמשים במערכות פרודקשן?\n\n#ZeroTrust #DataSecurity #Privacy #CloudSecurity #DevSecOps",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796320238-id-verification-data/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796320238-id-verification-data/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Krebs on Security:\nhttps://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Krebs on Security: Major data exposure at IDScan.net impacted over 153 million identity records."
     }
   ]
 }

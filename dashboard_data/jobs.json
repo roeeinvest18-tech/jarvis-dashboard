@@ -1,53 +1,52 @@
 {
-  "generated_at": "2026-12-03T08:53:00.337268+00:00",
+  "generated_at": "2026-12-03T17:49:59.494460+00:00",
   "stats": {
     "total_scanned": 20,
     "matched_count": 14,
-    "ai_count": 4,
-    "cyber_count": 3,
+    "ai_count": 3,
+    "cyber_count": 4,
     "scraping_count": 0,
     "web_count": 7
   },
   "jobs": [
     {
-      "id": "remoteok-1138429",
-      "title": "Cyber Support Analyst (Spirit Omega Inc.)",
-      "platform": "RemoteOK (Live Cloud)",
-      "track": "cyber_soc",
-      "url": "https://remoteOK.com/remote-jobs/remote-cyber-support-analyst-spirit-omega-inc-1138429",
-      "posted_at": "2026-12-02",
-      "budget": "Remote / Competitive",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 84,
-      "skills": [
-        "Infosec",
-        "Cybersecurity"
-      ],
-      "first_seen_at": "2026-12-03T08:53:00.337268+00:00",
-      "poc_blueprint": "",
-      "client_problem": "The client needs a cyber support analyst to handle operational and project security tasks remotely.",
-      "proposal_draft": "I have hands-on Tier 1 SOC analysis experience handling log monitoring, ticketing, and threat triage. I can integrate smoothly into your security operations queue and start clearing alerts on day one. Are you currently using Jira or ServiceNow for incident tracking? Best,\nRoee"
-    },
-    {
-      "id": "wwr-710073301",
-      "title": "Anthropic: Incident Response Manager - Product & Engineering",
+      "id": "wwr-3694284",
+      "title": "TRM Labs: Threat Intelligence Analyst, Money Laundering Networks",
       "platform": "WeWorkRemotely (Live Cloud)",
-      "track": "ai_automation",
-      "url": "https://weworkremotely.com/remote-jobs/anthropic-incident-response-manager-product-engineering",
+      "track": "cyber_soc",
+      "url": "https://weworkremotely.com/remote-jobs/trm-labs-threat-intelligence-analyst-money-laundering-networks",
       "posted_at": "Thu, 03 Dec 2026",
       "budget": "Remote / Contract",
       "budget_type": "remote",
       "budget_val": 0,
       "match_score": 81,
       "skills": [
-        "Anthropic",
-        "Ai"
+        "Threat",
+        "Detection"
       ],
-      "first_seen_at": "2026-12-03T08:53:00.337268+00:00",
+      "first_seen_at": "2026-12-03T17:49:59.494460+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client requires an incident response manager with a focus on product and engineering security systems.",
-      "proposal_draft": "I bring a strong background in security operations combined with hands-on software engineering capabilities. I can help build out your incident response pipelines and secure product architectures. How are you currently automating your initial alert triage and escalation? Best,\nRoee"
+      "client_problem": "The client needs to build intelligence solutions to trace illicit activity and disrupt money laundering threat networks.",
+      "proposal_draft": "I build custom Python analytics pipelines and threat monitoring interfaces for security operations. I can set up your ingestion workflow using Python and integrate it with a clean dashboard for fast threat triage. Are you currently ingesting transaction feeds via webhook or batch flat files?"
+    },
+    {
+      "id": "jobicy-166426",
+      "title": "Fullstack Engineers who want to move to SF (Silver.dev)",
+      "platform": "Jobicy (Live Cloud)",
+      "track": "web_dashboards",
+      "url": "https://jobicy.com/jobs/166426-fullstack-engineers-who-want-to-move-to-sf",
+      "posted_at": "2026-12-03",
+      "budget": "Remote / Contract",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 81,
+      "skills": [
+        "Fullstack"
+      ],
+      "first_seen_at": "2026-12-03T17:49:59.494460+00:00",
+      "poc_blueprint": "",
+      "client_problem": "The client needs full-stack engineers to build and scale web applications for their client network.",
+      "proposal_draft": "I build full-stack web applications using Next.js, Python, and modern UI frameworks with a strong focus on security. I can spin up a robust end-to-end prototype and hook up your database layer cleanly. Are you standardizing your client projects on Next.js or exploring other stacks?"
     },
     {
       "id": "remotive-2091165",
@@ -69,149 +68,89 @@
       ],
       "first_seen_at": "2026-12-02T04:14:14.647480+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs a pragmatic full-stack developer to build and scale B2B mental health applications.",
-      "proposal_draft": "I build secure full-stack applications using Next.js and Python with a strong focus on clean UI and data privacy. I can help develop and maintain your clinician-facing B2B platform components. What database and ORM are you currently relying on for user data? Best,\nRoee"
+      "client_problem": "The client needs a security-minded developer to build and scale B2B mental health applications.",
+      "proposal_draft": "I build secure full-stack applications with Next.js and Python backend services, ensuring proper data handling. I can help maintain and scale your clinical platform features while keeping strict access controls in place. Do you use an ORM like Prisma or SQLAlchemy for your current database migrations?"
     },
     {
-      "id": "remoteok-1138408",
-      "title": "Manager of Solutions Architecture (Semgrep)",
-      "platform": "RemoteOK (Live Cloud)",
-      "track": "cyber_soc",
-      "url": "https://remoteOK.com/remote-jobs/remote-manager-of-solutions-architecture-semgrep-1138408",
-      "posted_at": "2026-12-01",
-      "budget": "Remote / Competitive",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 78,
-      "skills": [
-        "Infosec",
-        "Appsec"
-      ],
-      "first_seen_at": "2026-12-03T08:53:00.337268+00:00",
-      "poc_blueprint": "",
-      "client_problem": "The client needs a manager of solutions architecture to lead developer-focused code security initiatives.",
-      "proposal_draft": "I bridge the gap between developer workflows and security tooling, ensuring guardrails don't slow down shipping. I can help scale your solutions architecture and customer technical enablement. What primary CI/CD platforms do your enterprise clients use? Best,\nRoee"
-    },
-    {
-      "id": "wwr-555128223",
-      "title": "Mercury: Senior Frontend Engineer - Design Systems",
-      "platform": "WeWorkRemotely (Live Cloud)",
-      "track": "web_dashboards",
-      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-frontend-engineer-design-systems",
-      "posted_at": "Thu, 03 Dec 2026",
-      "budget": "Remote / Contract",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 77,
-      "skills": [
-        "Design System",
-        "Frontend"
-      ],
-      "first_seen_at": "2026-12-03T08:53:00.337268+00:00",
-      "poc_blueprint": "",
-      "client_problem": "The client is looking for a senior frontend engineer to build and scale design systems and UI components.",
-      "proposal_draft": "I build modular, accessible design systems and complex interfaces using React and modern CSS architectures. I can help translate your design patterns into a robust, reusable component library. Which styling engine or component library is your current stack built on? Best,\nRoee"
-    },
-    {
-      "id": "wwr-269227572",
-      "title": "ZoomInfo Technologies LLC: Web Designer: AI-Native (Mid or Senior)",
-      "platform": "WeWorkRemotely (Live Cloud)",
+      "id": "jobicy-166438",
+      "title": "ShareCare - AI Engineer (Silver.dev)",
+      "platform": "Jobicy (Live Cloud)",
       "track": "ai_automation",
-      "url": "https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-web-designer-ai-native-mid-or-senior",
-      "posted_at": "Wed, 02 Dec 2026",
+      "url": "https://jobicy.com/jobs/166438-sharecare-ai-engineer",
+      "posted_at": "2026-12-03",
       "budget": "Remote / Contract",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 75,
-      "skills": [
-        "Ai",
-        "Ai Agent",
-        "Ai Workflow",
-        "Workflow"
-      ],
-      "first_seen_at": "2026-12-03T08:53:00.337268+00:00",
-      "poc_blueprint": "",
-      "client_problem": "The client needs an AI-native web designer to accelerate digital product and web experiences.",
-      "proposal_draft": "I design and develop high-converting landing pages and web apps using Figma, Tailwind, and Next.js. I can help build interactive, AI-driven experiences that match your rapid release cycle. What design token system are you currently using across your web properties? Best,\nRoee"
-    },
-    {
-      "id": "arbeitnow-remote-ai-platform-engineer-koln-255466",
-      "title": "AI Platform Engineer (m/w/d) (ANGEHEUERT GmbH)",
-      "platform": "Arbeitnow Remote (Live Cloud)",
-      "track": "ai_automation",
-      "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/remote-ai-platform-engineer-koln-255466",
-      "posted_at": "Recent",
-      "budget": "Remote",
       "budget_type": "remote",
       "budget_val": 0,
       "match_score": 75,
       "skills": [
         "Ai"
       ],
-      "first_seen_at": "2026-12-03T08:53:00.337268+00:00",
+      "first_seen_at": "2026-12-03T17:49:59.494460+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client requires an AI platform engineer to build reliable internal AI workflows and cloud tools.",
-      "proposal_draft": "I build custom AI applications, automation pipelines, and robust backend integrations using Python and cloud tools. I can help scale your internal AI platform to support daily employee usage safely. Which LLM providers or internal models are you deploying for your stack? Best,\nRoee"
+      "client_problem": "The client needs an AI engineer to build and manage a digital virtual health and behavior change platform.",
+      "proposal_draft": "I build custom AI apps, chatbots, and automated workflows using Python and modern LLM frameworks. I can help integrate AI-driven health insights directly into your user platform. Are you hosting your models locally or routing queries through managed APIs like OpenAI?"
     },
     {
-      "id": "remoteok-1138420",
-      "title": "Engagement Manager, Medicaid Analytics (Arcadia)",
-      "platform": "RemoteOK (Live Cloud)",
+      "id": "jobicy-166425",
+      "title": "ML Researcher (Nex)",
+      "platform": "Jobicy (Live Cloud)",
       "track": "web_dashboards",
-      "url": "https://remoteOK.com/remote-jobs/remote-engagement-manager-medicaid-analytics-arcadia-1138420",
-      "posted_at": "2026-12-01",
-      "budget": "$140,000-$160,000/yr",
+      "url": "https://jobicy.com/jobs/166425-ml-researcher",
+      "posted_at": "2026-12-03",
+      "budget": "Remote / Contract",
       "budget_type": "remote",
-      "budget_val": 160000,
+      "budget_val": 0,
       "match_score": 75,
       "skills": [
         "Analytics"
       ],
-      "first_seen_at": "2026-12-03T08:53:00.337268+00:00",
+      "first_seen_at": "2026-12-03T17:49:59.494460+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs an engagement manager to translate complex Medicaid data into actionable healthcare analytics.",
-      "proposal_draft": "I specialize in building analytics dashboards and translating complex data requirements into clear technical deliverables. I can help manage your healthcare analytics projects and stakeholder communications. What BI or custom dashboard tools do you use for client reporting? Best,\nRoee"
+      "client_problem": "The client needs an ML researcher to develop interactive natural body motion experiences for family active play.",
+      "proposal_draft": "I build interactive applications and custom Python data processing workflows for real-time user experiences. I can help prototype your motion-based tracking features and integrate them smoothly into the application frontend. What computer vision libraries are you currently using for motion detection?"
     },
     {
-      "id": "arbeitnow-remote-engagement-manager-data-ai-solutions-heidelberg-109390",
-      "title": "Engagement Manager Data & AI Solutions (m/w/d) (Rewire)",
-      "platform": "Arbeitnow Remote (Live Cloud)",
-      "track": "ai_automation",
-      "url": "https://www.arbeitnow.com/jobs/companies/rewire/remote-engagement-manager-data-ai-solutions-heidelberg-109390",
-      "posted_at": "Recent",
-      "budget": "Remote",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 75,
-      "skills": [
-        "Ai"
-      ],
-      "first_seen_at": "2026-12-03T08:53:00.337268+00:00",
-      "poc_blueprint": "",
-      "client_problem": "The client needs an engagement manager to drive data and AI solution delivery for external clients.",
-      "proposal_draft": "I bridge technical execution and client communication, designing custom AI agents and workflow dashboards. I can help scope, architect, and deliver your upcoming data and AI projects. How do you currently handle technical scoping workshops with enterprise clients? Best,\nRoee"
-    },
-    {
-      "id": "remoteok-1138428",
-      "title": "Senior Associate People Team (Coefficient Giving)",
+      "id": "remoteok-1138429",
+      "title": "Cyber Support Analyst (Spirit Omega Inc.)",
       "platform": "RemoteOK (Live Cloud)",
       "track": "cyber_soc",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-associate-people-team-coefficient-giving-1138428",
+      "url": "https://remoteOK.com/remote-jobs/remote-cyber-support-analyst-spirit-omega-inc-1138429",
       "posted_at": "2026-12-02",
       "budget": "Remote / Competitive",
       "budget_type": "remote",
       "budget_val": 0,
-      "match_score": 69,
+      "match_score": 70,
       "skills": [
-        "Infosec"
+        "Infosec",
+        "Cybersecurity"
       ],
       "first_seen_at": "2026-12-03T08:53:00.337268+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs a senior associate to build operational systems and structure for their people team.",
-      "proposal_draft": "I design internal workflows and automated operational systems using modern tooling and structured databases. I can help streamline your people operations tracking and internal documentation. What HRIS tools are currently part of your internal tech stack? Best,\nRoee"
+      "client_problem": "The client needs operational and project support for cyber security and design operations.",
+      "proposal_draft": "I work as a Tier 1 SOC analyst and handle security log analysis, incident triage, and workflow automation. I can help streamline your daily operations and automate routine support tickets using Python and n8n. What SIEM tool are you currently using for alert monitoring?"
     },
     {
-      "id": "wwr-892433119",
+      "id": "wwr-883391200",
+      "title": "Anthropic: Incident Response Manager - Product & Engineering",
+      "platform": "WeWorkRemotely (Live Cloud)",
+      "track": "ai_automation",
+      "url": "https://weworkremotely.com/remote-jobs/anthropic-incident-response-manager-product-engineering",
+      "posted_at": "Thu, 03 Dec 2026",
+      "budget": "Remote / Contract",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 67,
+      "skills": [
+        "Anthropic",
+        "Ai"
+      ],
+      "first_seen_at": "2026-12-03T08:53:00.337268+00:00",
+      "poc_blueprint": "",
+      "client_problem": "The client needs an incident response manager to handle security events for reliable AI systems.",
+      "proposal_draft": "I have hands-on Tier 1 SOC analyst experience and build automated workflows to handle security alerts and incident triage. I can help build out your incident response playbooks and automate alert enrichment pipelines. What incident tracking platform do your engineers rely on currently?"
+    },
+    {
+      "id": "wwr-164617326",
       "title": "Dropbox: Product Designer",
       "platform": "WeWorkRemotely (Live Cloud)",
       "track": "web_dashboards",
@@ -226,11 +165,11 @@
       ],
       "first_seen_at": "2026-12-02T04:14:14.647480+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs a product designer to shape AI-powered file action workflows and user experiences.",
-      "proposal_draft": "I design intuitive UI/UX for AI applications and file management workflows using Figma and rapid prototyping. I can help define interaction patterns that make AI actions feel seamless within existing document contexts. What prototyping fidelity do you typically use for user testing? Best,\nRoee"
+      "client_problem": "The client needs a lead product designer to define AI-powered actions directly inside document workflows.",
+      "proposal_draft": "I design intuitive UI/UX interfaces and interactive web apps using Figma, Tailwind, and Next.js. I can translate complex AI document features into clean, user-friendly action panels. Are you building these AI workflows with custom React components or leveraging existing design systems?"
     },
     {
-      "id": "wwr-740527810",
+      "id": "wwr-234591310",
       "title": "Dropbox: Product Designer",
       "platform": "WeWorkRemotely (Live Cloud)",
       "track": "web_dashboards",
@@ -245,11 +184,11 @@
       ],
       "first_seen_at": "2026-12-02T04:14:14.647480+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client is seeking a product designer to craft AI-driven user experiences for file action workflows.",
-      "proposal_draft": "I specialize in designing clean, functional interfaces for AI-assisted workflows and complex dashboards in Figma. I can help iterate on user flows that connect document storage directly to automated actions. Are you designing primarily for web applications or desktop clients? Best,\nRoee"
+      "client_problem": "The client needs a product designer to shape the future of AI-driven action interfaces for files.",
+      "proposal_draft": "I design custom user interfaces and interactive web applications with a strong focus on workflow efficiency in Figma and React. I can help design and wireframe your new AI productivity action panels. Do you have an established component library in Figma for these surfaces?"
     },
     {
-      "id": "wwr-496701268",
+      "id": "wwr-978437360",
       "title": "MetaMask: Product Designer, Money",
       "platform": "WeWorkRemotely (Live Cloud)",
       "track": "web_dashboards",
@@ -264,28 +203,88 @@
       ],
       "first_seen_at": "2026-12-03T08:53:00.337268+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs a product designer to build open money and agentic financial transaction experiences.",
-      "proposal_draft": "I design secure, user-friendly fintech interfaces and agentic workflow dashboards using modern design tools. I can help craft intuitive mobile and web flows for open financial applications. How are you handling transaction state visualization in your current UI? Best,\nRoee"
+      "client_problem": "The client needs a product designer to create open, portable, and agentic money experiences.",
+      "proposal_draft": "I design clean crypto and financial UI dashboards with a strong emphasis on user clarity and transaction flows in Figma. I can help design your agentic money workflows and interactive user touchpoints. How are you currently testing new transaction flows with users?"
     },
     {
-      "id": "remoteok-1138333",
-      "title": "Senior Full-Stack Engineer (React/Next.js) - Media Production (Truelogic Software)",
+      "id": "remoteok-1138408",
+      "title": "Manager of Solutions Architecture (Semgrep)",
       "platform": "RemoteOK (Live Cloud)",
-      "track": "web_dashboards",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-engineer-react-next-js-media-production-truelogic-software-1138333",
-      "posted_at": "2026-11-29",
+      "track": "cyber_soc",
+      "url": "https://remoteOK.com/remote-jobs/remote-manager-of-solutions-architecture-semgrep-1138408",
+      "posted_at": "2026-12-01",
       "budget": "Remote / Competitive",
       "budget_type": "remote",
       "budget_val": 0,
-      "match_score": 60,
+      "match_score": 64,
       "skills": [
-        "Next.Js",
-        "React"
+        "Infosec",
+        "Appsec"
       ],
       "first_seen_at": "2026-12-03T08:53:00.337268+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs a senior full-stack engineer to build media production software using React and Next.js.",
-      "proposal_draft": "I build responsive web applications using React, Next.js, and TypeScript with clean frontend architecture. I can help accelerate your media production software development pipeline. Are you using REST or GraphQL for your media asset management APIs? Best,\nRoee"
+      "client_problem": "The client needs a solutions architecture manager to help developers catch, flag, and fix code security issues.",
+      "proposal_draft": "I combine hands-on SOC security analysis experience with full-stack development to build clear technical documentation and demos. I can help communicate complex security rules and architecture setups to engineering teams. What CI/CD pipelines do your customers integrate Semgrep into most frequently?"
+    },
+    {
+      "id": "wwr-340793400",
+      "title": "ZoomInfo Technologies LLC: Web Designer: AI-Native (Mid or Senior)",
+      "platform": "WeWorkRemotely (Live Cloud)",
+      "track": "ai_automation",
+      "url": "https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-web-designer-ai-native-mid-or-senior",
+      "posted_at": "Wed, 02 Dec 2026",
+      "budget": "Remote / Contract",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 61,
+      "skills": [
+        "Ai",
+        "Ai Agent",
+        "Ai Workflow",
+        "Workflow"
+      ],
+      "first_seen_at": "2026-12-03T08:53:00.337268+00:00",
+      "poc_blueprint": "",
+      "client_problem": "The client needs an AI-native web designer to build fast and modern web applications.",
+      "proposal_draft": "I design and develop high-performance landing pages and web apps using Figma, Webflow, and Next.js. I can build out responsive, AI-native interface components that match your design standards. Are you using Tailwind CSS for your front-end styling framework?"
+    },
+    {
+      "id": "remoteok-1138420",
+      "title": "Engagement Manager, Medicaid Analytics (Arcadia)",
+      "platform": "RemoteOK (Live Cloud)",
+      "track": "web_dashboards",
+      "url": "https://remoteOK.com/remote-jobs/remote-engagement-manager-medicaid-analytics-arcadia-1138420",
+      "posted_at": "2026-12-01",
+      "budget": "$140,000-$160,000/yr",
+      "budget_type": "remote",
+      "budget_val": 160000,
+      "match_score": 61,
+      "skills": [
+        "Analytics"
+      ],
+      "first_seen_at": "2026-12-03T08:53:00.337268+00:00",
+      "poc_blueprint": "",
+      "client_problem": "The client needs an engagement manager to translate complex healthcare data into actionable analytics.",
+      "proposal_draft": "I design interactive data dashboards and analytics panels that turn complex data structures into clean visual insights. I can help build client-facing reporting interfaces using modern frontend tools. What database or data warehouse are you pulling Medicaid analytics from?"
+    },
+    {
+      "id": "remoteok-1138428",
+      "title": "Senior Associate People Team (Coefficient Giving)",
+      "platform": "RemoteOK (Live Cloud)",
+      "track": "cyber_soc",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-associate-people-team-coefficient-giving-1138428",
+      "posted_at": "2026-12-02",
+      "budget": "Remote / Competitive",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 55,
+      "skills": [
+        "Infosec"
+      ],
+      "first_seen_at": "2026-12-03T08:53:00.337268+00:00",
+      "poc_blueprint": "",
+      "client_problem": "The client needs a people team associate to build internal structures, systems, and team experiences.",
+      "proposal_draft": "I build internal tools, automation workflows, and dashboards using n8n and Python to streamline team operations. I can help automate your people ops workflows and internal data tracking systems. What HR or payroll tools are you currently using to manage team data?"
     }
   ]
 }

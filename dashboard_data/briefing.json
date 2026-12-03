@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T17:12:15.193629+00:00",
+  "generated_at": "2026-12-03T17:50:40.285098+00:00",
   "date": "2026-12-03",
   "market": {
     "regime": "DEFENSIVE",
@@ -32,28 +32,28 @@
   },
   "jobs": [
     {
-      "id": "remoteok-1138429",
-      "title": "Cyber Support Analyst (Spirit Omega Inc.)",
-      "platform": "RemoteOK (Live Cloud)",
-      "match_score": 84,
+      "id": "wwr-3694284",
+      "title": "TRM Labs: Threat Intelligence Analyst, Money Laundering Networks",
+      "platform": "WeWorkRemotely (Live Cloud)",
+      "match_score": 81,
       "has_poc": false,
       "poc_live_url": ""
     },
     {
-      "id": "wwr-710073301",
-      "title": "Anthropic: Incident Response Manager - Product & Engineering",
-      "platform": "WeWorkRemotely (Live Cloud)",
+      "id": "jobicy-166426",
+      "title": "Fullstack Engineers who want to move to SF (Silver.dev)",
+      "platform": "Jobicy (Live Cloud)",
       "match_score": 81,
       "has_poc": false,
       "poc_live_url": ""
     }
   ],
   "content": {
-    "id": "post-1-1796288015",
-    "topic": "Autonomous AI attack on Perplexity infrastructure",
+    "id": "post-1-1796320238",
+    "topic": "Project Quantum Leap and Post-Quantum Cryptography Transition",
     "category": "cyber_soc",
-    "opening_hook": "כשסוכן AI תוקף את התשתית שלך, הוא לא עוצר לקפה הוא פשוט מריץ 200 בקשות בשנייה.",
-    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796288015-autonomous-ai-attack/"
+    "opening_hook": "אם חשבתם שיש לכם עוד שנים להתכונן למעבר להצפנה פוסט קוונטית, המציאות בשטח השתנתה השבוע.",
+    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796320238-project-quantum-leap/"
   },
   "painpoint": {
     "title_en": "Freelancer Value Reinvention in the Age of AI",
@@ -64,31 +64,31 @@
   },
   "labs_builds": [
     {
-      "slug": "post-post-4-1796288015-urgency-of-migrating",
+      "slug": "post-post-4-1796320238-id-verification-data",
       "kind": "content_pack",
-      "title": "Urgency of migrating to post-quantum cryptography",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796288015-urgency-of-migrating/",
+      "title": "ID Verification Data Security and Bipartisan Congressional Probes",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796320238-id-verification-data/",
       "status": "live"
     },
     {
-      "slug": "post-post-3-1796288015-varlock-secrets-manag",
+      "slug": "post-post-3-1796320238-dshield-honeypot-shel",
       "kind": "content_pack",
-      "title": "Varlock secrets management joining Cloudflare",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796288015-varlock-secrets-manag/",
+      "title": "DShield Honeypot Shell Probes and Fingerprinting Analysis",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796320238-dshield-honeypot-shel/",
       "status": "live"
     },
     {
-      "slug": "post-post-2-1796288015-ssh-brute-force-attac",
+      "slug": "post-post-2-1796320238-anthropic-lattice-cry",
       "kind": "content_pack",
-      "title": "SSH brute force attacks targeting AI agent usernames",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796288015-ssh-brute-force-attac/",
+      "title": "Anthropic Lattice Cryptography Papers and AI Mathematical Research",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796320238-anthropic-lattice-cry/",
       "status": "live"
     },
     {
-      "slug": "post-post-1-1796288015-autonomous-ai-attack",
+      "slug": "post-post-1-1796320238-project-quantum-leap",
       "kind": "content_pack",
-      "title": "Autonomous AI attack on Perplexity infrastructure",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796288015-autonomous-ai-attack/",
+      "title": "Project Quantum Leap and Post-Quantum Cryptography Transition",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796320238-project-quantum-leap/",
       "status": "live"
     }
   ]
