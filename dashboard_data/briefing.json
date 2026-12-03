@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-02T15:57:14.748195+00:00",
-  "date": "2026-12-02",
+  "generated_at": "2026-12-03T06:45:08.589506+00:00",
+  "date": "2026-12-03",
   "market": {
     "regime": "DEFENSIVE",
     "top3": [
@@ -56,13 +56,27 @@
     "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796218485-anthropic-lattice-cry/"
   },
   "painpoint": {
-    "title_en": "Peppol E-Invoicing Automation for SMBs",
-    "title_he": "אוטומציית חשבוניות אלקטרוניות (Peppol) לעסקים קטנים",
-    "validation_score": 85,
-    "weekend_mvp_verdict_en": "Go, this is a mandatory regulatory pain point with high stickiness.",
-    "mvp_live_url": ""
+    "title_en": "Freelancer Value Reinvention in the Age of AI",
+    "title_he": "הסתגלות פרילנסרים לעידן הבינה המלאכותית ושמירה על תמחור גבוה",
+    "validation_score": 88,
+    "weekend_mvp_verdict_en": "Run with it — freelancers are desperately looking for ways to maintain profitability.",
+    "mvp_live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/mvp-freelancer-value-reinvention-in-the-age/"
   },
   "labs_builds": [
+    {
+      "slug": "ecom-personalized-pet-memorial-keepsakes-and",
+      "kind": "ecom_kit",
+      "title": "Personalized Pet Memorial Keepsakes and Ornaments",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-personalized-pet-memorial-keepsakes-and/",
+      "status": "live"
+    },
+    {
+      "slug": "mvp-freelancer-value-reinvention-in-the-age",
+      "kind": "saas_mvp",
+      "title": "Freelancer Value Reinvention in the Age of AI",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/mvp-freelancer-value-reinvention-in-the-age/",
+      "status": "live"
+    },
     {
       "slug": "post-post-4-1796218485-whatsapp-blocks-login",
       "kind": "content_pack",
@@ -75,20 +89,6 @@
       "kind": "content_pack",
       "title": "DR Tulu 2 Open Deep Research Agent",
       "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796218485-dr-tulu-2-open-deep-r/",
-      "status": "live"
-    },
-    {
-      "slug": "post-post-2-1796218485-hpe-networking-cop-ha",
-      "kind": "content_pack",
-      "title": "HPE Networking COP Hardcoded Credentials",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796218485-hpe-networking-cop-ha/",
-      "status": "live"
-    },
-    {
-      "slug": "post-post-1-1796218485-anthropic-lattice-cry",
-      "kind": "content_pack",
-      "title": "Anthropic Lattice Cryptography Research",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796218485-anthropic-lattice-cry/",
       "status": "live"
     }
   ]

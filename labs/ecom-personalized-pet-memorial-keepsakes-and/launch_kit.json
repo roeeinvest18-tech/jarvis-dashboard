@@ -1,0 +1,33 @@
+{
+  "title": "Personalized Pet Memorial Keepsakes and Ornaments",
+  "sandbox_only": true,
+  "no_external_shop_created": true,
+  "unit_economics": {
+    "retail_usd": 65,
+    "cogs_usd": 22,
+    "platform_fee_usd": 7,
+    "net_profit_usd": 36,
+    "gross_margin_pct": 66,
+    "max_cac_usd": 23,
+    "breakeven_roas": 1.81
+  },
+  "supplier_recommendation": "Printify or Prodigi for premium blanket and wood ornament printing.",
+  "target_platforms": "Shopify with paid Meta ads + Amazon Handmade",
+  "ad_hooks_en": [
+    "Watch a raw memory turn into a custom Personalized Pet Memorial Keepsakes and Ornaments in 15 seconds.",
+    "Why generic gifts get forgotten \u2014 and how custom Personalized Pet Memorial Keepsakes and Ornaments stands out.",
+    "Preview your exact personalization live before it goes to print."
+  ],
+  "seo_keywords": [
+    "custom pet memorial",
+    "custom made to order",
+    "personalized keepsake",
+    "instant preview gift"
+  ],
+  "supplier_setup_checklist": [
+    "Review prototype & unit economics manually (no store has been opened automatically).",
+    "Create draft SKU in Printify or Prodigi for premium blanket and wood ornament printing. and order 1 sample or verify print DPI.",
+    "Upload 4 lifestyle mockups + 15-sec live-preview screen recording.",
+    "Set retail price at $65 (Max profitable CAC: $23)."
+  ]
+}
