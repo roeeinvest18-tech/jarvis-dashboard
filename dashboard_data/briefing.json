@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T15:50:51.279917+00:00",
+  "generated_at": "2026-12-04T22:31:41.956220+00:00",
   "date": "2026-12-04",
   "market": {
     "regime": "DEFENSIVE",
@@ -56,13 +56,27 @@
     "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796399447-alibaba-cloud-prompt/"
   },
   "painpoint": {
-    "title_en": "Freelancer Value Reinvention in the Age of AI",
-    "title_he": "הסתגלות פרילנסרים לעידן הבינה המלאכותית ושמירה על תמחור גבוה",
-    "validation_score": 88,
-    "weekend_mvp_verdict_en": "Run with it — freelancers are desperately looking for ways to maintain profitability.",
-    "mvp_live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/mvp-freelancer-value-reinvention-in-the-age/"
+    "title_en": "Custom Art Wall Prints with Advanced Room Visualizer",
+    "title_he": "הדפסות קיר אמנותיות בעיצוב אישי עם ויזואליזטור חדרים מתקדם",
+    "validation_score": 91,
+    "weekend_mvp_verdict_en": "Days 1-3: Set up canvas and frame SKUs in Printify and integrate with Shopify. Days 4-7: Embed image styling and room visualizer widget. Days 8-14: Launch initial Meta ad campaign and list optimized products on Etsy.",
+    "mvp_live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-custom-art-wall-prints-with-advanced-ro/"
   },
   "labs_builds": [
+    {
+      "slug": "ecom-custom-art-wall-prints-with-advanced-ro",
+      "kind": "ecom_kit",
+      "title": "Custom Art Wall Prints with Advanced Room Visualizer",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-custom-art-wall-prints-with-advanced-ro/",
+      "status": "live"
+    },
+    {
+      "slug": "mvp-automated-market-intelligence-product-re",
+      "kind": "saas_mvp",
+      "title": "Automated Market Intelligence & Product Research for E-Commerce Sellers",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/mvp-automated-market-intelligence-product-re/",
+      "status": "live"
+    },
     {
       "slug": "post-post-4-1796399447-alignment-measurement",
       "kind": "content_pack",
@@ -75,20 +89,6 @@
       "kind": "content_pack",
       "title": "Post-Quantum Cryptography Urgency",
       "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796399447-post-quantum-cryptogr/",
-      "status": "live"
-    },
-    {
-      "slug": "post-post-2-1796399447-grok-bot-1-0-and-agen",
-      "kind": "content_pack",
-      "title": "Grok Bot 1.0 and Agentic Workflows",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796399447-grok-bot-1-0-and-agen/",
-      "status": "live"
-    },
-    {
-      "slug": "post-post-1-1796399447-alibaba-cloud-prompt",
-      "kind": "content_pack",
-      "title": "Alibaba Cloud Prompt Injection Incident",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796399447-alibaba-cloud-prompt/",
       "status": "live"
     }
   ]
