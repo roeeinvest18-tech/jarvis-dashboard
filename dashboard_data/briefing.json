@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-03T17:50:40.285098+00:00",
-  "date": "2026-12-03",
+  "generated_at": "2026-12-04T10:57:30.483290+00:00",
+  "date": "2026-12-04",
   "market": {
     "regime": "DEFENSIVE",
     "top3": [
       {
-        "ticker": "ASH",
-        "price": 70.58999633789062,
-        "pct_sma150": 4.460467167084487,
+        "ticker": "GO",
+        "price": 10.75,
+        "pct_sma150": 1.1453734795700896,
         "catalyst_label": "News catalyst"
       },
       {
-        "ticker": "FCF",
-        "price": 20.309999465942383,
-        "pct_sma150": 0.03381761482745599,
-        "catalyst_label": "Clean setup"
+        "ticker": "AVA",
+        "price": 39.630001068115234,
+        "pct_sma150": 0.9621534865026201,
+        "catalyst_label": "News catalyst"
       },
       {
-        "ticker": "ETSY",
-        "price": 78.9000015258789,
-        "pct_sma150": 3.0303207498636526,
+        "ticker": "RHI",
+        "price": 37.43000030517578,
+        "pct_sma150": 2.751196029032094,
         "catalyst_label": "News catalyst"
       }
     ]
   },
   "paper_audit": {
-    "best_strategy": "mean_rev",
+    "best_strategy": "overall",
     "win_rate_pct": 100.0,
-    "expectancy_r": 2.75,
+    "expectancy_r": 4.73,
     "live_trades": 15
   },
   "jobs": [
