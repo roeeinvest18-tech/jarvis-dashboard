@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-03T17:49:59.494460+00:00",
+  "generated_at": "2026-12-04T15:47:28.249639+00:00",
   "stats": {
-    "total_scanned": 20,
+    "total_scanned": 24,
     "matched_count": 14,
     "ai_count": 3,
     "cyber_count": 4,
@@ -10,43 +10,49 @@
   },
   "jobs": [
     {
-      "id": "wwr-3694284",
-      "title": "TRM Labs: Threat Intelligence Analyst, Money Laundering Networks",
-      "platform": "WeWorkRemotely (Live Cloud)",
-      "track": "cyber_soc",
-      "url": "https://weworkremotely.com/remote-jobs/trm-labs-threat-intelligence-analyst-money-laundering-networks",
-      "posted_at": "Thu, 03 Dec 2026",
-      "budget": "Remote / Contract",
+      "id": "remoteok-1138497",
+      "title": "AI Marketer (Sermo)",
+      "platform": "RemoteOK (Live Cloud)",
+      "track": "ai_automation",
+      "url": "https://remoteOK.com/remote-jobs/remote-ai-marketer-sermo-1138497",
+      "posted_at": "2026-12-03",
+      "budget": "$130,000-$160,000/yr",
       "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 81,
+      "budget_val": 160000,
+      "match_score": 93,
       "skills": [
-        "Threat",
-        "Detection"
+        "Ai",
+        "Automation",
+        "Ai Agent",
+        "Ai Workflow",
+        "Ai Tool"
       ],
-      "first_seen_at": "2026-12-03T17:49:59.494460+00:00",
-      "poc_blueprint": "",
-      "client_problem": "The client needs to build intelligence solutions to trace illicit activity and disrupt money laundering threat networks.",
-      "proposal_draft": "I build custom Python analytics pipelines and threat monitoring interfaces for security operations. I can set up your ingestion workflow using Python and integrate it with a clean dashboard for fast threat triage. Are you currently ingesting transaction feeds via webhook or batch flat files?"
+      "first_seen_at": "2026-12-04T15:47:28.249639+00:00",
+      "poc_blueprint": "Architecture: Python backend connected to an n8n orchestration layer interfacing with OpenAI APIs.\n3-Step MVP: 1. Audit current manual growth steps. 2. Build a modular n8n workflow for lead data collection. 3. Deploy an LLM routing agent for tagging and filtering.\nFlow: Webhook Input -> Python/n8n Processing Agent -> CRM Output",
+      "client_problem": "The company needs an AI builder to identify repetitive marketing tasks and replace them with custom AI agents and workflows.",
+      "proposal_draft": "I saw you are looking for an AI builder to automate repetitive growth workflows using custom agents. I regularly build production-ready Python and n8n pipelines that connect performance data directly to LLMs. How are you currently handling LLM logging and error management when automation scripts fail?\n\nI also put together a small working prototype for your setup so you can test the flow directly: https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/poc-remoteok-1138497-ai-marketer-sermo/",
+      "poc_live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/poc-remoteok-1138497-ai-marketer-sermo/",
+      "poc_verified": true
     },
     {
-      "id": "jobicy-166426",
-      "title": "Fullstack Engineers who want to move to SF (Silver.dev)",
-      "platform": "Jobicy (Live Cloud)",
+      "id": "wwr-152591489",
+      "title": "ClickHouse: Langfuse - Product Designer",
+      "platform": "WeWorkRemotely (Live Cloud)",
       "track": "web_dashboards",
-      "url": "https://jobicy.com/jobs/166426-fullstack-engineers-who-want-to-move-to-sf",
-      "posted_at": "2026-12-03",
+      "url": "https://weworkremotely.com/remote-jobs/clickhouse-langfuse-product-designer",
+      "posted_at": "Fri, 04 Dec 2026",
       "budget": "Remote / Contract",
       "budget_type": "remote",
       "budget_val": 0,
       "match_score": 81,
       "skills": [
-        "Fullstack"
+        "Product Design",
+        "Dashboard"
       ],
-      "first_seen_at": "2026-12-03T17:49:59.494460+00:00",
+      "first_seen_at": "2026-12-04T15:47:28.249639+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs full-stack engineers to build and scale web applications for their client network.",
-      "proposal_draft": "I build full-stack web applications using Next.js, Python, and modern UI frameworks with a strong focus on security. I can spin up a robust end-to-end prototype and hook up your database layer cleanly. Are you standardizing your client projects on Next.js or exploring other stacks?"
+      "client_problem": "Langfuse requires a product designer to shape interfaces that help developers debug and evaluate LLM applications.",
+      "proposal_draft": "I design clean analytics dashboards and developer tools using Next.js and Figma with a strong focus on technical user workflows. I spend a lot of time in developer tooling and understand the exact telemetry views needed for debugging LLMs. Which charting libraries are you currently using for your frontend analytics components?"
     },
     {
       "id": "remotive-2091165",
@@ -68,46 +74,166 @@
       ],
       "first_seen_at": "2026-12-02T04:14:14.647480+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs a security-minded developer to build and scale B2B mental health applications.",
-      "proposal_draft": "I build secure full-stack applications with Next.js and Python backend services, ensuring proper data handling. I can help maintain and scale your clinical platform features while keeping strict access controls in place. Do you use an ORM like Prisma or SQLAlchemy for your current database migrations?"
+      "client_problem": "Fluence International needs a secure full-stack developer to build and maintain B2B applications for mental health platforms.",
+      "proposal_draft": "I build secure full-stack applications with clean Next.js frontends and robust backend APIs for sensitive healthcare and B2B use cases. I also maintain strict security practices aligned with tier 1 analysis standards to protect user data. What authentication providers and database encryption methods are currently implemented?"
     },
     {
-      "id": "jobicy-166438",
-      "title": "ShareCare - AI Engineer (Silver.dev)",
+      "id": "jobicy-167184",
+      "title": "AI Software Engineer (m/f/d) (pplwise)",
       "platform": "Jobicy (Live Cloud)",
       "track": "ai_automation",
-      "url": "https://jobicy.com/jobs/166438-sharecare-ai-engineer",
-      "posted_at": "2026-12-03",
+      "url": "https://jobicy.com/jobs/167184-ai-software-engineer-m-f-d",
+      "posted_at": "2026-12-04",
       "budget": "Remote / Contract",
       "budget_type": "remote",
       "budget_val": 0,
-      "match_score": 75,
+      "match_score": 78,
       "skills": [
-        "Ai"
+        "Ai",
+        "Ai Agent"
       ],
-      "first_seen_at": "2026-12-03T17:49:59.494460+00:00",
+      "first_seen_at": "2026-12-04T15:47:28.249639+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs an AI engineer to build and manage a digital virtual health and behavior change platform.",
-      "proposal_draft": "I build custom AI apps, chatbots, and automated workflows using Python and modern LLM frameworks. I can help integrate AI-driven health insights directly into your user platform. Are you hosting your models locally or routing queries through managed APIs like OpenAI?"
+      "client_problem": "Remove.tech needs an AI software engineer to build infrastructure that automatically protects content on the internet.",
+      "proposal_draft": "I build custom AI detection agents and automated web scraping workflows using Python and asynchronous APIs. I focus on building resilient pipelines that can handle high-volume data ingestion securely. What specific triggers are you using to detect unauthorized content usage currently?"
     },
     {
-      "id": "jobicy-166425",
-      "title": "ML Researcher (Nex)",
-      "platform": "Jobicy (Live Cloud)",
+      "id": "arbeitnow-remote-technical-localization-tester-ai-ml-cybersecurity-website-uat-46085",
+      "title": "Technical Localization Tester (AI/ML & Cybersecurity) – Website UAT (LILT (Production))",
+      "platform": "Arbeitnow Remote (Live Cloud)",
+      "track": "cyber_soc",
+      "url": "https://www.arbeitnow.com/jobs/companies/lilt-production/remote-technical-localization-tester-ai-ml-cybersecurity-website-uat-46085",
+      "posted_at": "Recent",
+      "budget": "Remote",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 78,
+      "skills": [
+        "Cybersecurity",
+        "Threat"
+      ],
+      "first_seen_at": "2026-12-04T15:47:28.249639+00:00",
+      "poc_blueprint": "",
+      "client_problem": "LILT requires a technical localization tester to perform user acceptance testing on translated AI and cybersecurity web pages.",
+      "proposal_draft": "I have a strong technical background in AI, cybersecurity, and web development, allowing me to spot localization errors in context. I review staging environments thoroughly to ensure technical terminology reads correctly across markets. Which specific staging environment are you using for the multi-language UAT cycles?"
+    },
+    {
+      "id": "arbeitnow-remote-technical-reviewer-ai-ml-cybersecurity-website-localization-multiple-languages-325440",
+      "title": "Technical Reviewer (AI/ML & Cybersecurity) – Website Localization | Multiple Languages (LILT (Production))",
+      "platform": "Arbeitnow Remote (Live Cloud)",
+      "track": "cyber_soc",
+      "url": "https://www.arbeitnow.com/jobs/companies/lilt-production/remote-technical-reviewer-ai-ml-cybersecurity-website-localization-multiple-languages-325440",
+      "posted_at": "Recent",
+      "budget": "Remote",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 78,
+      "skills": [
+        "Cybersecurity",
+        "Threat"
+      ],
+      "first_seen_at": "2026-12-04T15:47:28.249639+00:00",
+      "poc_blueprint": "",
+      "client_problem": "LILT needs native linguists to review and post-edit machine-translated technical content in the AI and cybersecurity domains.",
+      "proposal_draft": "I combine a technical background in AI and cybersecurity with native-level fluency to review machine-translated software and marketing content. I ensure technical concepts remain accurate rather than just literally translated. What specific glossaries are you enforcing inside the LILT translation platform?"
+    },
+    {
+      "id": "wwr-12289811",
+      "title": "GitLab: Director, Analytics Engineering",
+      "platform": "WeWorkRemotely (Live Cloud)",
       "track": "web_dashboards",
-      "url": "https://jobicy.com/jobs/166425-ml-researcher",
-      "posted_at": "2026-12-03",
+      "url": "https://weworkremotely.com/remote-jobs/gitlab-director-analytics-engineering",
+      "posted_at": "Fri, 04 Dec 2026",
       "budget": "Remote / Contract",
       "budget_type": "remote",
       "budget_val": 0,
-      "match_score": 75,
+      "match_score": 78,
       "skills": [
         "Analytics"
       ],
-      "first_seen_at": "2026-12-03T17:49:59.494460+00:00",
+      "first_seen_at": "2026-12-04T15:47:28.249639+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs an ML researcher to develop interactive natural body motion experiences for family active play.",
-      "proposal_draft": "I build interactive applications and custom Python data processing workflows for real-time user experiences. I can help prototype your motion-based tracking features and integrate them smoothly into the application frontend. What computer vision libraries are you currently using for motion detection?"
+      "client_problem": "GitLab needs a director of analytics engineering to improve developer productivity, data operational efficiency, and risk reduction.",
+      "proposal_draft": "I build analytics dashboards and data pipelines that provide clear visibility into software development lifecycles and performance metrics. I focus on making complex metrics actionable for both engineering teams and executive leadership. What data warehouse and orchestration tools are currently powering your analytics stack?"
+    },
+    {
+      "id": "jobicy-166983",
+      "title": "Security Lead (Remote - Portugal) (EverAI)",
+      "platform": "Jobicy (Live Cloud)",
+      "track": "cyber_soc",
+      "url": "https://jobicy.com/jobs/166983-security-lead-remote-portugal-2",
+      "posted_at": "2026-12-04",
+      "budget": "Remote / Contract",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 75,
+      "skills": [
+        "Cybersecurity"
+      ],
+      "first_seen_at": "2026-12-04T15:47:28.249639+00:00",
+      "poc_blueprint": "",
+      "client_problem": "EverAI needs a security lead in Portugal to support the protection and security posture of a massive AI companionship platform.",
+      "proposal_draft": "I have hands-on SOC Tier 1 security analysis experience combined with full-stack development skills to monitor and secure high-scale web applications. I know how to triage alerts and harden infrastructure supporting millions of users. What SIEM or log management platform are you currently using for real-time monitoring?"
+    },
+    {
+      "id": "wwr-616821170",
+      "title": "Localize: Senior Full Stack Product Engineer",
+      "platform": "WeWorkRemotely (Live Cloud)",
+      "track": "web_dashboards",
+      "url": "https://weworkremotely.com/remote-jobs/localize-senior-full-stack-product-engineer",
+      "posted_at": "Fri, 04 Dec 2026",
+      "budget": "Remote / Contract",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 75,
+      "skills": [
+        "Full Stack",
+        "Dashboard",
+        "Website",
+        "React"
+      ],
+      "first_seen_at": "2026-12-04T15:47:28.249639+00:00",
+      "poc_blueprint": "",
+      "client_problem": "Localize needs a senior full stack product engineer to build customer-facing features and scalable web products.",
+      "proposal_draft": "I build pragmatic full-stack web products using Next.js and robust backend services focused entirely on delivering clean user experiences. I prioritize simple, maintainable architectures over complex over-engineering. What is the core tech stack powering your primary web application right now?"
+    },
+    {
+      "id": "arbeitnow-remote-website-localization-tester-tech-marketing-website-uat-268748",
+      "title": "Website Localization Tester (Tech Marketing) – Website UAT (LILT (Production))",
+      "platform": "Arbeitnow Remote (Live Cloud)",
+      "track": "web_dashboards",
+      "url": "https://www.arbeitnow.com/jobs/companies/lilt-production/remote-website-localization-tester-tech-marketing-website-uat-268748",
+      "posted_at": "Recent",
+      "budget": "Remote",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 75,
+      "skills": [
+        "Website"
+      ],
+      "first_seen_at": "2026-12-04T15:47:28.249639+00:00",
+      "poc_blueprint": "",
+      "client_problem": "LILT needs website localization testers to check translated marketing pages on a staging site prior to global launch.",
+      "proposal_draft": "I test localized web applications and marketing pages directly in staging environments to catch layout bugs and awkward phrasing. I pay close attention to UI component responsiveness during localization reviews. How are you currently tracking bug reports found during the UAT phase?"
+    },
+    {
+      "id": "arbeitnow-remote-tech-marketing-reviewer-website-localization-multiple-languages-346345",
+      "title": "Tech Marketing Reviewer – Website Localization | Multiple Languages (LILT (Production))",
+      "platform": "Arbeitnow Remote (Live Cloud)",
+      "track": "web_dashboards",
+      "url": "https://www.arbeitnow.com/jobs/companies/lilt-production/remote-tech-marketing-reviewer-website-localization-multiple-languages-346345",
+      "posted_at": "Recent",
+      "budget": "Remote",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 75,
+      "skills": [
+        "Website"
+      ],
+      "first_seen_at": "2026-12-04T15:47:28.249639+00:00",
+      "poc_blueprint": "",
+      "client_problem": "LILT requires reviewers to post-edit machine-translated tech marketing content for multiple languages inside their platform.",
+      "proposal_draft": "I review machine-translated marketing content to ensure the tone matches high-tech SaaS branding across multiple target languages. I focus on preserving punchy marketing copy while keeping technical accuracy intact. How do you handle edge cases where literal translations break technical accuracy?"
     },
     {
       "id": "remoteok-1138429",
@@ -126,31 +252,31 @@
       ],
       "first_seen_at": "2026-12-03T08:53:00.337268+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs operational and project support for cyber security and design operations.",
-      "proposal_draft": "I work as a Tier 1 SOC analyst and handle security log analysis, incident triage, and workflow automation. I can help streamline your daily operations and automate routine support tickets using Python and n8n. What SIEM tool are you currently using for alert monitoring?"
+      "client_problem": "Spirit Omega needs a remote cyber support analyst to provide general operational and project security support.",
+      "proposal_draft": "I bring hands-on SOC Tier 1 analysis experience and strong operational support skills to security teams. I am comfortable handling incident triage, log analysis, and day-to-day security tasks. What ticketing and monitoring tools make up your current security stack?"
     },
     {
-      "id": "wwr-883391200",
-      "title": "Anthropic: Incident Response Manager - Product & Engineering",
+      "id": "wwr-210755608",
+      "title": "Smartsheet: Software Engineer II, AI Experience (Remote Eligible)",
       "platform": "WeWorkRemotely (Live Cloud)",
       "track": "ai_automation",
-      "url": "https://weworkremotely.com/remote-jobs/anthropic-incident-response-manager-product-engineering",
-      "posted_at": "Thu, 03 Dec 2026",
+      "url": "https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-ii-ai-experience-remote-eligible",
+      "posted_at": "Sat, 28 Nov 2026",
       "budget": "Remote / Contract",
       "budget_type": "remote",
       "budget_val": 0,
       "match_score": 67,
       "skills": [
-        "Anthropic",
-        "Ai"
+        "Ai",
+        "Ai Agent"
       ],
-      "first_seen_at": "2026-12-03T08:53:00.337268+00:00",
+      "first_seen_at": "2026-12-04T15:47:28.249639+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs an incident response manager to handle security events for reliable AI systems.",
-      "proposal_draft": "I have hands-on Tier 1 SOC analyst experience and build automated workflows to handle security alerts and incident triage. I can help build out your incident response playbooks and automate alert enrichment pipelines. What incident tracking platform do your engineers rely on currently?"
+      "client_problem": "Smartsheet is looking for a software engineer to build AI experiences that orchestrate work and automate manual tasks.",
+      "proposal_draft": "I build custom AI agents and workflow automations that integrate smoothly with existing enterprise productivity applications. I focus on creating interfaces that make AI interactions feel intuitive and natural for users. What LLM providers and orchestration frameworks are you currently integrating into Smartsheet?"
     },
     {
-      "id": "wwr-164617326",
+      "id": "wwr-582425305",
       "title": "Dropbox: Product Designer",
       "platform": "WeWorkRemotely (Live Cloud)",
       "track": "web_dashboards",
@@ -165,126 +291,8 @@
       ],
       "first_seen_at": "2026-12-02T04:14:14.647480+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs a lead product designer to define AI-powered actions directly inside document workflows.",
-      "proposal_draft": "I design intuitive UI/UX interfaces and interactive web apps using Figma, Tailwind, and Next.js. I can translate complex AI document features into clean, user-friendly action panels. Are you building these AI workflows with custom React components or leveraging existing design systems?"
-    },
-    {
-      "id": "wwr-234591310",
-      "title": "Dropbox: Product Designer",
-      "platform": "WeWorkRemotely (Live Cloud)",
-      "track": "web_dashboards",
-      "url": "https://weworkremotely.com/remote-jobs/dropbox-product-designer",
-      "posted_at": "Tue, 01 Dec 2026",
-      "budget": "Remote / Contract",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 64,
-      "skills": [
-        "Product Design"
-      ],
-      "first_seen_at": "2026-12-02T04:14:14.647480+00:00",
-      "poc_blueprint": "",
-      "client_problem": "The client needs a product designer to shape the future of AI-driven action interfaces for files.",
-      "proposal_draft": "I design custom user interfaces and interactive web applications with a strong focus on workflow efficiency in Figma and React. I can help design and wireframe your new AI productivity action panels. Do you have an established component library in Figma for these surfaces?"
-    },
-    {
-      "id": "wwr-978437360",
-      "title": "MetaMask: Product Designer, Money",
-      "platform": "WeWorkRemotely (Live Cloud)",
-      "track": "web_dashboards",
-      "url": "https://weworkremotely.com/remote-jobs/metamask-product-designer-money",
-      "posted_at": "Tue, 01 Dec 2026",
-      "budget": "Remote / Contract",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 64,
-      "skills": [
-        "Product Design"
-      ],
-      "first_seen_at": "2026-12-03T08:53:00.337268+00:00",
-      "poc_blueprint": "",
-      "client_problem": "The client needs a product designer to create open, portable, and agentic money experiences.",
-      "proposal_draft": "I design clean crypto and financial UI dashboards with a strong emphasis on user clarity and transaction flows in Figma. I can help design your agentic money workflows and interactive user touchpoints. How are you currently testing new transaction flows with users?"
-    },
-    {
-      "id": "remoteok-1138408",
-      "title": "Manager of Solutions Architecture (Semgrep)",
-      "platform": "RemoteOK (Live Cloud)",
-      "track": "cyber_soc",
-      "url": "https://remoteOK.com/remote-jobs/remote-manager-of-solutions-architecture-semgrep-1138408",
-      "posted_at": "2026-12-01",
-      "budget": "Remote / Competitive",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 64,
-      "skills": [
-        "Infosec",
-        "Appsec"
-      ],
-      "first_seen_at": "2026-12-03T08:53:00.337268+00:00",
-      "poc_blueprint": "",
-      "client_problem": "The client needs a solutions architecture manager to help developers catch, flag, and fix code security issues.",
-      "proposal_draft": "I combine hands-on SOC security analysis experience with full-stack development to build clear technical documentation and demos. I can help communicate complex security rules and architecture setups to engineering teams. What CI/CD pipelines do your customers integrate Semgrep into most frequently?"
-    },
-    {
-      "id": "wwr-340793400",
-      "title": "ZoomInfo Technologies LLC: Web Designer: AI-Native (Mid or Senior)",
-      "platform": "WeWorkRemotely (Live Cloud)",
-      "track": "ai_automation",
-      "url": "https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-web-designer-ai-native-mid-or-senior",
-      "posted_at": "Wed, 02 Dec 2026",
-      "budget": "Remote / Contract",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 61,
-      "skills": [
-        "Ai",
-        "Ai Agent",
-        "Ai Workflow",
-        "Workflow"
-      ],
-      "first_seen_at": "2026-12-03T08:53:00.337268+00:00",
-      "poc_blueprint": "",
-      "client_problem": "The client needs an AI-native web designer to build fast and modern web applications.",
-      "proposal_draft": "I design and develop high-performance landing pages and web apps using Figma, Webflow, and Next.js. I can build out responsive, AI-native interface components that match your design standards. Are you using Tailwind CSS for your front-end styling framework?"
-    },
-    {
-      "id": "remoteok-1138420",
-      "title": "Engagement Manager, Medicaid Analytics (Arcadia)",
-      "platform": "RemoteOK (Live Cloud)",
-      "track": "web_dashboards",
-      "url": "https://remoteOK.com/remote-jobs/remote-engagement-manager-medicaid-analytics-arcadia-1138420",
-      "posted_at": "2026-12-01",
-      "budget": "$140,000-$160,000/yr",
-      "budget_type": "remote",
-      "budget_val": 160000,
-      "match_score": 61,
-      "skills": [
-        "Analytics"
-      ],
-      "first_seen_at": "2026-12-03T08:53:00.337268+00:00",
-      "poc_blueprint": "",
-      "client_problem": "The client needs an engagement manager to translate complex healthcare data into actionable analytics.",
-      "proposal_draft": "I design interactive data dashboards and analytics panels that turn complex data structures into clean visual insights. I can help build client-facing reporting interfaces using modern frontend tools. What database or data warehouse are you pulling Medicaid analytics from?"
-    },
-    {
-      "id": "remoteok-1138428",
-      "title": "Senior Associate People Team (Coefficient Giving)",
-      "platform": "RemoteOK (Live Cloud)",
-      "track": "cyber_soc",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-associate-people-team-coefficient-giving-1138428",
-      "posted_at": "2026-12-02",
-      "budget": "Remote / Competitive",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 55,
-      "skills": [
-        "Infosec"
-      ],
-      "first_seen_at": "2026-12-03T08:53:00.337268+00:00",
-      "poc_blueprint": "",
-      "client_problem": "The client needs a people team associate to build internal structures, systems, and team experiences.",
-      "proposal_draft": "I build internal tools, automation workflows, and dashboards using n8n and Python to streamline team operations. I can help automate your people ops workflows and internal data tracking systems. What HR or payroll tools are you currently using to manage team data?"
+      "client_problem": "Dropbox needs a lead product designer to shape AI-powered actions and experiences directly integrated into file workflows.",
+      "proposal_draft": "I design clean web applications and AI dashboard interfaces that help users take action directly inside their file and data contexts. I focus heavily on reducing friction between search and execution in UI design. How are you currently measuring user engagement with your AI-powered file actions?"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T14:37:05.847643+00:00",
+  "generated_at": "2026-12-04T15:50:51.279917+00:00",
   "date": "2026-12-04",
   "market": {
     "regime": "DEFENSIVE",
@@ -32,28 +32,28 @@
   },
   "jobs": [
     {
-      "id": "wwr-3694284",
-      "title": "TRM Labs: Threat Intelligence Analyst, Money Laundering Networks",
-      "platform": "WeWorkRemotely (Live Cloud)",
-      "match_score": 81,
-      "has_poc": false,
-      "poc_live_url": ""
+      "id": "remoteok-1138497",
+      "title": "AI Marketer (Sermo)",
+      "platform": "RemoteOK (Live Cloud)",
+      "match_score": 93,
+      "has_poc": true,
+      "poc_live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/poc-remoteok-1138497-ai-marketer-sermo/"
     },
     {
-      "id": "jobicy-166426",
-      "title": "Fullstack Engineers who want to move to SF (Silver.dev)",
-      "platform": "Jobicy (Live Cloud)",
+      "id": "wwr-152591489",
+      "title": "ClickHouse: Langfuse - Product Designer",
+      "platform": "WeWorkRemotely (Live Cloud)",
       "match_score": 81,
       "has_poc": false,
       "poc_live_url": ""
     }
   ],
   "content": {
-    "id": "post-1-1796320238",
-    "topic": "Project Quantum Leap and Post-Quantum Cryptography Transition",
+    "id": "post-1-1796399447",
+    "topic": "Alibaba Cloud Prompt Injection Incident",
     "category": "cyber_soc",
-    "opening_hook": "אם חשבתם שיש לכם עוד שנים להתכונן למעבר להצפנה פוסט קוונטית, המציאות בשטח השתנתה השבוע.",
-    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796320238-project-quantum-leap/"
+    "opening_hook": "לפעמים הלוגים הכי מעניינים הם אלו שלא אמורים להופיע שם בכלל.",
+    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796399447-alibaba-cloud-prompt/"
   },
   "painpoint": {
     "title_en": "Freelancer Value Reinvention in the Age of AI",
@@ -64,31 +64,31 @@
   },
   "labs_builds": [
     {
-      "slug": "post-post-4-1796320238-id-verification-data",
+      "slug": "post-post-4-1796399447-alignment-measurement",
       "kind": "content_pack",
-      "title": "ID Verification Data Security and Bipartisan Congressional Probes",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796320238-id-verification-data/",
+      "title": "Alignment Measurement Approaches",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796399447-alignment-measurement/",
       "status": "live"
     },
     {
-      "slug": "post-post-3-1796320238-dshield-honeypot-shel",
+      "slug": "post-post-3-1796399447-post-quantum-cryptogr",
       "kind": "content_pack",
-      "title": "DShield Honeypot Shell Probes and Fingerprinting Analysis",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796320238-dshield-honeypot-shel/",
+      "title": "Post-Quantum Cryptography Urgency",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796399447-post-quantum-cryptogr/",
       "status": "live"
     },
     {
-      "slug": "post-post-2-1796320238-anthropic-lattice-cry",
+      "slug": "post-post-2-1796399447-grok-bot-1-0-and-agen",
       "kind": "content_pack",
-      "title": "Anthropic Lattice Cryptography Papers and AI Mathematical Research",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796320238-anthropic-lattice-cry/",
+      "title": "Grok Bot 1.0 and Agentic Workflows",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796399447-grok-bot-1-0-and-agen/",
       "status": "live"
     },
     {
-      "slug": "post-post-1-1796320238-project-quantum-leap",
+      "slug": "post-post-1-1796399447-alibaba-cloud-prompt",
       "kind": "content_pack",
-      "title": "Project Quantum Leap and Post-Quantum Cryptography Transition",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796320238-project-quantum-leap/",
+      "title": "Alibaba Cloud Prompt Injection Incident",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796399447-alibaba-cloud-prompt/",
       "status": "live"
     }
   ]
