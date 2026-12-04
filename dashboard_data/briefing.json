@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T22:31:41.956220+00:00",
+  "generated_at": "2026-12-04T22:59:22.500289+00:00",
   "date": "2026-12-04",
   "market": {
     "regime": "DEFENSIVE",
@@ -32,28 +32,28 @@
   },
   "jobs": [
     {
+      "id": "jobicy-167472",
+      "title": "Freelance Campaign Manager, Tech, AI (UK / Europe) (Kyra)",
+      "platform": "Jobicy (Live Cloud)",
+      "match_score": 81,
+      "has_poc": false,
+      "poc_live_url": ""
+    },
+    {
       "id": "remoteok-1138497",
       "title": "AI Marketer (Sermo)",
       "platform": "RemoteOK (Live Cloud)",
-      "match_score": 93,
-      "has_poc": true,
-      "poc_live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/poc-remoteok-1138497-ai-marketer-sermo/"
-    },
-    {
-      "id": "wwr-152591489",
-      "title": "ClickHouse: Langfuse - Product Designer",
-      "platform": "WeWorkRemotely (Live Cloud)",
-      "match_score": 81,
+      "match_score": 79,
       "has_poc": false,
       "poc_live_url": ""
     }
   ],
   "content": {
-    "id": "post-1-1796399447",
-    "topic": "Alibaba Cloud Prompt Injection Incident",
+    "id": "post-1-1796425161",
+    "topic": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
     "category": "cyber_soc",
-    "opening_hook": "לפעמים הלוגים הכי מעניינים הם אלו שלא אמורים להופיע שם בכלל.",
-    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796399447-alibaba-cloud-prompt/"
+    "opening_hook": "כששרת ה CI פועל כרגיל אבל סוכן הבנייה כבר שייך למישהו אחר, זה הזמן לבדוק את ה teamcity-server.log.",
+    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796425161-critical-jetbrains-te/"
   },
   "painpoint": {
     "title_en": "Custom Art Wall Prints with Advanced Room Visualizer",
@@ -64,31 +64,31 @@
   },
   "labs_builds": [
     {
-      "slug": "ecom-custom-art-wall-prints-with-advanced-ro",
-      "kind": "ecom_kit",
-      "title": "Custom Art Wall Prints with Advanced Room Visualizer",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-custom-art-wall-prints-with-advanced-ro/",
-      "status": "live"
-    },
-    {
-      "slug": "mvp-automated-market-intelligence-product-re",
-      "kind": "saas_mvp",
-      "title": "Automated Market Intelligence & Product Research for E-Commerce Sellers",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/mvp-automated-market-intelligence-product-re/",
-      "status": "live"
-    },
-    {
-      "slug": "post-post-4-1796399447-alignment-measurement",
+      "slug": "post-post-4-1796425161-exposing-a-vulnerable",
       "kind": "content_pack",
-      "title": "Alignment Measurement Approaches",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796399447-alignment-measurement/",
+      "title": "Exposing a Vulnerable Keycloak Server to the Internet",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796425161-exposing-a-vulnerable/",
       "status": "live"
     },
     {
-      "slug": "post-post-3-1796399447-post-quantum-cryptogr",
+      "slug": "post-post-3-1796425161-intuit-and-openai-bui",
       "kind": "content_pack",
-      "title": "Post-Quantum Cryptography Urgency",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796399447-post-quantum-cryptogr/",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796425161-intuit-and-openai-bui/",
+      "status": "live"
+    },
+    {
+      "slug": "post-post-2-1796425161-google-chrome-to-bloc",
+      "kind": "content_pack",
+      "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796425161-google-chrome-to-bloc/",
+      "status": "live"
+    },
+    {
+      "slug": "post-post-1-1796425161-critical-jetbrains-te",
+      "kind": "content_pack",
+      "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796425161-critical-jetbrains-te/",
       "status": "live"
     }
   ]

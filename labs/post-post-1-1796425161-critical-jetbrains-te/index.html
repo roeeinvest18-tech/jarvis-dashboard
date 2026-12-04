@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; connect-src 'self' https://*.workers.dev https://*.up.railway.app; object-src 'none'; base-uri 'self'; frame-ancestors 'none'">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Anthropic Lattice Cryptography Research — Publish Pack</title>
+  <title>Critical JetBrains TeamCity flaw exploited to hijack build agents — Publish Pack</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -22,26 +22,20 @@
 
       <section class="card" dir="rtl">
         <h2 style="margin:0 0 8px; font-size:1rem;">2. פוסט מוכן + תגובה ראשונה</h2>
-        <pre id="post-body">השמועות על כך שמודלי AI שברו את ההצפנה העולמית השבוע התפשטו כמו אש בשדה קוצים בלינקדאין ובחדשות.
+        <pre id="post-body">כששרת ה CI פועל כרגיל אבל סוכן הבנייה כבר שייך למישהו אחר, זה הזמן לבדוק את ה teamcity-server.log. חולשת אימות קריטית חדשה במערכות TeamCity On-Premises מאפשרת לתוקפים לעקוף מנגנוני הגנה ולהתחזות לסוכנים מהימנים בקלות יחסית. היות ומזהי סוכנים מתחילים בדרך כלל ממספרים צפויים כמו 1, תוקפים מצליחים להשתלט על תהליכי הפיתוח תוך ימים מרגע חשיפת הפרטים.
 
-המציאות היא שחברת Anthropic פרסמה מחקר תיאורטי על קריפטוגרפיה מבוססת סריגים, שהודגם בעזרת מודלי Claude שלא פורסמו לציבור.
+בתכלס, עבור צוותי אבטחה ו SOC שמתמודדים עם סביבות פיתוח מורכבות, מדובר בסכנה שבה תוקף יכול ליירט סודות המועברים למשימות או להחזיר קוד מטופל. מעבר לעדכון הגרסאות לתיקון הרשמי, חובה לבצע ניטור שוטף של לוגים ולחפש פעילות חריגה מול מזהי סוכנים נמוכים או חיבורים לא מוכרים. ארכיטקטורת האוטומציה שלכם חשופה בדיוק כמו הרכיב הכי חלש בשרשרת ה CI/CD.
 
-האלגוריתם הקוונטי המוצע תוקף את בעיית Module LWE שעליה מבוססים תקנים כמו ML KEM ו ML KEM אבל הוא עושה זאת רק בגדלי מפתח עצומים.
+האם צוותי ה SOC אצלכם באמת מנטרים את פעילות סוכני הבנייה או מתמקדים רק בקצוות הרשת?
 
-בפועל, עבור פרמטרים מיושמים במערכות אמיתיות, ההתקפה הזו נותרה איטית דרמטית בהשוואה לשיטות קיימות.
-
-בתכלס, צוותי SOC וארכיטקטורה לא צריכים לרוץ להחליף מפתחות היום, אבל כן כדאי לעקוב אחרי הקצב שבו מחקר מתמטי מונע AI מאיץ תהליכים.
-
-האם צוות האבטחה שלכם ערוך ליום שבו אלגוריתמים פוסט קוונטיים יותקפו באופן שיטתי?
-
-#CyberSecurity #Cryptography #ArtificialIntelligence #InfoSec #SOC</pre>
+#CyberSecurity #SOC #TeamCity #DevSecOps #VulnerabilityManagement</pre>
         <div class="btns" dir="ltr">
           <button type="button" id="btn-copy-post">Copy Post Text</button>
           <button type="button" class="ghost" id="btn-copy-comment">Copy 1st Comment Link</button>
         </div>
         <p style="font-size:12px; color:var(--ink2); margin:14px 0 4px;">תגובה ראשונה (לשמירה על חשיפה אורגנית):</p>
-        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך SANS ISC Handler Diaries:
-https://isc.sans.edu/diary/rss/33562</pre>
+        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:
+https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/</pre>
         <div id="pack-status" dir="ltr" style="font-size:13px; color:#5ec28f; min-height:20px; margin-top:8px;"></div>
       </section>
     </div>

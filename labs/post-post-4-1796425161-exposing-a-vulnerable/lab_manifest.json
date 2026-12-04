@@ -1,0 +1,8 @@
+{
+  "slug": "post-post-4-1796425161-exposing-a-vulnerable",
+  "kind": "content_pack",
+  "track": "cyber_soc",
+  "title": "Exposing a Vulnerable Keycloak Server to the Internet",
+  "source_id": "post-4-1796425161",
+  "human_gate_required": true
+}

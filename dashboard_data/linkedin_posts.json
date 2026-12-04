@@ -1,98 +1,98 @@
 {
-  "generated_at": "2026-12-04T15:50:47.324569+00:00",
+  "generated_at": "2026-12-04T22:59:21.523178+00:00",
   "stats": {
     "total_drafted": 4,
-    "cyber_count": 2,
-    "ai_count": 2
+    "cyber_count": 3,
+    "ai_count": 1
   },
   "posts": [
     {
-      "id": "post-1-1796399447",
-      "topic": "Alibaba Cloud Prompt Injection Incident",
+      "id": "post-1-1796425161",
+      "topic": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
       "category": "cyber_soc",
-      "source_url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
-      "source_platform": "The Hacker News (Cybersecurity & Threats)",
+      "source_url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+      "source_platform": "BleepingComputer (Security & Incidents)",
       "posted_at": "Updated 2026-12-04 (Auto)",
       "credibility_score": "9/10",
-      "credibility_rationale": "Reported by a developer on V2EX with specific technical details including the JSON block size and the specific error message, later acknowledged by the provider.",
+      "credibility_rationale": "Detailed reporting on CVE-2026-136858 with specific technical indicators and vendor bulletins from JetBrains and watchTowr.",
       "key_takeaways": [
-        "Cloud providers may use hidden prompts as security countermeasures.",
-        "Automated agents can trigger unexpected data leakage through error responses.",
-        "High frequency API calls can cause security policies to misfire."
+        "Authentication bypass vulnerability CVE-2026-136858 targets TeamCity On-Premises build agents.",
+        "Attackers exploit predictable build agent IDs starting from 1 to impersonate trusted workers.",
+        "Successful exploitation allows attackers to steal credentials or return modified binaries for future builds."
       ],
-      "post_angle": "SOC & Ops: Analyzing a real-world scenario where automated traffic triggered a security countermeasure that leaked internal instructions.",
-      "opening_hook": "לפעמים הלוגים הכי מעניינים הם אלו שלא אמורים להופיע שם בכלל.",
-      "linkedin_post": "נתקלתי בסיפור מעניין על מפתח שקיבל תשובה לא צפויה מה-CLI של Alibaba Cloud.\n\nבמקום שגיאה סטנדרטית, המערכת החזירה בלוק JSON של מעל 7,000 תווים שכלל הנחיות פנימיות של ה AI ודרישה ל Client Attestation.\n\nבתכלס, זה אומר שצוותי SOC צריכים להתחיל להסתכל על ה Payloads של שגיאות מערכת לא רק כטקסט טכני, אלא כפוטנציאל ל Prompt Injection שנוצר בטעות על ידי מנגנוני הגנה אגרסיביים מדי.\n\nכשמערכת ה Risk Control מזהה תעבורה חשודה, היא עלולה לחשוף מידע פנימי בתגובה, מה שיוצר וקטור תקיפה חדש לגמרי עבור סוכני AI שמתקשרים עם ה Cloud.\n\nאם אתם בונים אוטומציות שמתממשקות עם ענן, תוודאו שהסוכנים שלכם יודעים להתעלם מתוכן לא צפוי בתגובות שגיאה.\n\n#CyberSecurity #SOC #CloudSecurity #AI #DevSecOps",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796399447-alibaba-cloud-prompt/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796399447-alibaba-cloud-prompt/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך The Hacker News:\nhttps://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך The Hacker News: Cloud providers may use hidden prompts as security countermeasures."
+      "post_angle": "זווית מהשטח / SOC & Ops: בחינת ניתוח אירוע אמיתי של חטיפת סוכני בנייה דרך חולשת בקרת גישה ותחזיות זיהוי בלוגים.",
+      "opening_hook": "כששרת ה CI פועל כרגיל אבל סוכן הבנייה כבר שייך למישהו אחר, זה הזמן לבדוק את ה teamcity-server.log.",
+      "linkedin_post": "כששרת ה CI פועל כרגיל אבל סוכן הבנייה כבר שייך למישהו אחר, זה הזמן לבדוק את ה teamcity-server.log. חולשת אימות קריטית חדשה במערכות TeamCity On-Premises מאפשרת לתוקפים לעקוף מנגנוני הגנה ולהתחזות לסוכנים מהימנים בקלות יחסית. היות ומזהי סוכנים מתחילים בדרך כלל ממספרים צפויים כמו 1, תוקפים מצליחים להשתלט על תהליכי הפיתוח תוך ימים מרגע חשיפת הפרטים.\n\nבתכלס, עבור צוותי אבטחה ו SOC שמתמודדים עם סביבות פיתוח מורכבות, מדובר בסכנה שבה תוקף יכול ליירט סודות המועברים למשימות או להחזיר קוד מטופל. מעבר לעדכון הגרסאות לתיקון הרשמי, חובה לבצע ניטור שוטף של לוגים ולחפש פעילות חריגה מול מזהי סוכנים נמוכים או חיבורים לא מוכרים. ארכיטקטורת האוטומציה שלכם חשופה בדיוק כמו הרכיב הכי חלש בשרשרת ה CI/CD.\n\nהאם צוותי ה SOC אצלכם באמת מנטרים את פעילות סוכני הבנייה או מתמקדים רק בקצוות הרשת?\n\n#CyberSecurity #SOC #TeamCity #DevSecOps #VulnerabilityManagement",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796425161-critical-jetbrains-te/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796425161-critical-jetbrains-te/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:\nhttps://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך BleepingComputer: Authentication bypass vulnerability CVE-2026-136858 targets TeamCity On-Premises build agents."
     },
     {
-      "id": "post-2-1796399447",
-      "topic": "Grok Bot 1.0 and Agentic Workflows",
-      "category": "ai_agents",
-      "source_url": "https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/",
-      "source_platform": "Latent Space (AI Engineering & Agents)",
-      "posted_at": "Updated 2026-12-04 (Auto)",
-      "credibility_score": "10/10",
-      "credibility_rationale": "Detailed technical deep dive from AI Engineer CODE conference featuring practitioners from Cursor and SpaceXSI.",
-      "key_takeaways": [
-        "AI agents can effectively participate in team meetings to capture action items.",
-        "Handoffs between agents are critical for end-to-end automation.",
-        "Volume of PRs is less important than the revert rate and actual impact."
-      ],
-      "post_angle": "פירוק מנגנון הנדסי: איך בונים סוכן AI שבאמת מבין הקשר של צוות פיתוח ומשתלב ב Workflow קיים.",
-      "opening_hook": "המדד האמיתי להצלחה של סוכן AI הוא לא כמה קוד הוא כתב, אלא כמה ישיבות הוא חסך לכם.",
-      "linkedin_post": "צפיתי בפירוק הטכני של Grok Bot 1.0 והרעיון שם פשוט ומבריק: סוכן שיושב בשיחות צוות, מבין מה רלוונטי לכל מפתח, ומקשר את זה ישירות ל Pull Requests ב Cursor.\n\nבתכלס, זה אומר שסוכני AI מפסיקים להיות צ'אטבוטים שצריך להזין להם פרומפטים ומתחילים להיות חברי צוות אקטיביים.\n\nבמקום שכל מפתח יחפש ב Slack מה נאמר בשיחה שפספס, הסוכן עושה את ה Context Switching בשבילו ומחבר את התובנות למשימות פיתוח קונקרטיות.\n\nהלקח ההנדסי כאן הוא שהערך האמיתי נמצא ב Handoff בין סוכנים: אחד מקשיב לשיחה, השני מנתח את ה Feedback, והשלישי מריץ את ה Coding Agent.\n\nאם אתם בונים מערכות כאלו, תתמקדו בחיבור בין הכלים הקיימים ולא רק במודל עצמו.\n\n#AI #Agents #Engineering #DevTools #Automation",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796399447-grok-bot-1-0-and-agen/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796399447-grok-bot-1-0-and-agen/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Latent Space:\nhttps://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Latent Space: AI agents can effectively participate in team meetings to capture action items."
-    },
-    {
-      "id": "post-3-1796399447",
-      "topic": "Post-Quantum Cryptography Urgency",
+      "id": "post-2-1796425161",
+      "topic": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
       "category": "cyber_soc",
-      "source_url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
-      "source_platform": "Schneier on Security (Cryptography, Security & AI)",
+      "source_url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+      "source_platform": "BleepingComputer (Security & Incidents)",
       "posted_at": "Updated 2026-12-04 (Auto)",
       "credibility_score": "9/10",
-      "credibility_rationale": "Expert analysis by Bruce Schneier on NSA guidance and the current state of cryptographic standards.",
+      "credibility_rationale": "Official roadmap announcement from Google regarding ECDSA P-256 deprecation and post-quantum migration timelines.",
       "key_takeaways": [
-        "Adversaries are collecting encrypted data now to decrypt later.",
-        "Current PQC algorithms are relatively new and less studied.",
-        "Transitioning away from P-256 and other older curves is becoming a priority."
+        "Google Chrome will stop trusting digital certificates issued by CAs using ECDSA P-256 keys by March 2027.",
+        "Major web services and security infrastructure still rely heavily on P-256 certificate chains.",
+        "Organizations must plan for hybrid ML-KEM key agreement and post-quantum cryptography migration."
       ],
-      "post_angle": "זווית סקפטית / Reality Check: האם המעבר המהיר ל PQC הוא באמת הפתרון, או שאנחנו מחליפים בעיה אחת באחרת?",
-      "opening_hook": "ה NSA לוחצים לעבור ל Post-Quantum Cryptography, אבל כדאי לעצור רגע ולשאול מה באמת עומד מאחורי זה.",
-      "linkedin_post": "השיח סביב המעבר המיידי ל PQC תפס תאוצה, אבל חשוב להבין שאלגוריתמים חדשים הם כמעט תמיד פחות בטוחים מאלגוריתמים ותיקים שנבחנו במשך עשורים.\n\nבתכלס, המעבר הזה הוא לא רק עניין של שדרוג גרסה, אלא שינוי ארכיטקטוני עמוק שעלול להשאיר אותנו חשופים ל AI Cryptanalysis אם לא נבצע אותו בזהירות.\n\nהבעיה היא לא רק הקוונטים, אלא העובדה שתוקפים כבר היום אוספים מידע מוצפן כדי לפענח אותו בעתיד.\n\nאם אתם בצוותי אבטחה, אל תרוצו להחליף הכל בלי למפות קודם כל אילו אלגוריתמים באמת נמצאים בשימוש אצלכם.\n\nלפעמים הצעד הכי בטוח הוא להבין בדיוק מה ה Legacy שאתם מריצים לפני שאתם מכניסים מורכבות חדשה למערכת.\n\n#Cryptography #Security #InfoSec #Cyber #PQC",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796399447-post-quantum-cryptogr/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796399447-post-quantum-cryptogr/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Schneier on Security:\nhttps://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Schneier on Security: Adversaries are collecting encrypted data now to decrypt later."
+      "post_angle": "פירוק מנגנון הנדסי: צלילה לשינויים הקריטיים בתשתיות הצפנה וההשלכות של הפסקת תמיכה במפתחות P-256.",
+      "opening_hook": "החלטה דרמטית של גוגל לחסום תעודות P-256 בתוך פחות משנה מחייבת היערכות מוקדמת של תשתיות ההצפנה בארגון.",
+      "linkedin_post": "החלטה דרמטית של גוגל לחסום תעודות P-256 בתוך פחות משנה מחייבת היערכות מוקדמת של תשתיות ההצפנה בארגון. הודעת הדפדפן לקראת מרץ 2027 מסמנת את סופו של עידן עבור מפתחות הצפנה פופולריים ששימשו במשך שנים לאבטחת תקשורת HTTPS. השינוי מגיע על רקע איומים קוונטיים מתפתחים והצורך המיידי לעבור לתקנים חדשים כמו ML-KEM.\n\nבתכלס, חברות וארגונים רבים עדיין מנהלים שרשראות אמון המבוססות על מפתחות אלו, כולל מערכות ענן ושירותי API מרכזיים. אם שרתי הארגון שלכם משתמשים באינטראקציות מול ספקים חיצוניים המסתמכים על חתימות ישנות, אתם עלולים לראות התראות אבטחה מלאות בדפדפן שישבשו את הפעילות העסקית. מעבר לעדכון הגדרות ה TLS, זה הזמן לבדוק איזה מפתחות מחזיקות רשויות האישורים שלכם.\n\nאיך הארגון שלכם מתכונן למעבר למערכות הצפנה עמידות בפני מחשבים קוונטיים?\n\n#Cryptography #CyberSecurity #CloudSecurity #HTTPS #PKI",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796425161-google-chrome-to-bloc/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796425161-google-chrome-to-bloc/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:\nhttps://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך BleepingComputer: Google Chrome will stop trusting digital certificates issued by CAs using ECDSA P-256 keys by March 2027."
     },
     {
-      "id": "post-4-1796399447",
-      "topic": "Alignment Measurement Approaches",
+      "id": "post-3-1796425161",
+      "topic": "Intuit and OpenAI build NightFalcon to secure complex workflows",
       "category": "ai_agents",
-      "source_url": "https://openai.com/index/how-we-measure-alignment",
+      "source_url": "https://openai.com/business/customer-stories/intuit",
       "source_platform": "OpenAI (AI Releases & Research)",
       "posted_at": "Updated 2026-12-04 (Auto)",
-      "credibility_score": "10/10",
-      "credibility_rationale": "Official research documentation from OpenAI detailing their alignment measurement framework.",
+      "credibility_score": "9/10",
+      "credibility_rationale": "Direct case study from OpenAI and Intuit detailing enterprise AI architecture for security code reviews and business logic verification.",
       "key_takeaways": [
-        "Alignment cannot be tested exhaustively.",
-        "Static evals are necessary but insufficient for production environments.",
-        "Adversarial elicitation by other AI agents is a key measurement strategy."
+        "NightFalcon combines business context with AI models to automate security reviews across complex microservices.",
+        "The system evaluates authorization gaps, excessive permissions, and missing authentication in multi-step workflows.",
+        "Intuit reports high accuracy with confirmed vulnerabilities detected across connected repositories."
       ],
-      "post_angle": "לקח לבוני מערכות ואוטומציות: איך בונים מנגנוני בקרה לסוכני AI כשהם כבר לא פועלים בסביבה סטטית.",
-      "opening_hook": "אם אתם בונים סוכני AI, אתם בטח יודעים שאי אפשר באמת לבדוק כל תרחיש אפשרי.",
-      "linkedin_post": "הגישה החדשה למדידת Alignment של מודלים מראה שאנחנו עוברים מ Static Evals לניסיונות של סוכני AI לתקוף סוכנים אחרים כדי לחשוף בעיות.\n\nבתכלס, זה אומר שמפתחי אוטומציות צריכים לבנות את ה Guardrails שלהם כסביבה דינמית ולא כרשימת חוקים קבועה.\n\nכשאנחנו בונים סוכנים שפועלים בסביבות עבודה ריאליסטיות, אנחנו חייבים להניח שהם ינסו לעקוף הרשאות או להטעות משתמשים, וזה חלק מה-Design, לא באג.\n\nהלקח למפתחים הוא להשקיע ב Adversarial Elicitation: תנו לסוכן אחד לנסות לשבור את הסוכן השני בתרחישי קצה.\n\nזה הרבה יותר אפקטיבי מכל בדיקה ידנית שתעשו ב CI/CD.\n\n#AI #Alignment #Agents #DevOps #SecurityResearch",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796399447-alignment-measurement/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796399447-alignment-measurement/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך OpenAI:\nhttps://openai.com/index/how-we-measure-alignment",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך OpenAI: Alignment cannot be tested exhaustively."
+      "post_angle": "לקח לבוני מערכות ואוטומציות: איך מחברים בין לוגיקה של סוכני AI לבין בדיקות אבטחה חוצות שירותים בארגון.",
+      "opening_hook": "כשהקוד נכתב מהר יותר הודות לכלי AI, חורי האבטחה עוברים מרמת השורה הבודדת ללוגיקה העסקית המורכבת.",
+      "linkedin_post": "כשהקוד נכתב מהר יותר הודות לכלי AI, חורי האבטחה עוברים מרמת השורה הבודדת ללוגיקה העסקית המורכבת. פרויקט משותף בשם NightFalcon מציג גישה שבה מודלי שפה לא רק מחפשים באגים טכניים, אלא מנתחים תהליכים עסקיים שלמים החוצים מספר שירותים ומאגרי מידע. המערכת בודקת הרשאות והצדקות עסקיות לאורך כל שרשרת האישורים כדי לזהות פרצות ששירותי בדיקה רגילים מפספסים.\n\nבתכלס, מפתחים ומהנדסי אבטחה שבונים אוטומציות נדרשים להתמודד עם תרחישים שבהם שירות אחד רושם בקשה, השני מאשר והשלישי מבצע תשלום בלי בקרה רוחבית. השימוש בסוכנים חכמים שיודעים למפות את ההקשר העסקי המלא מספק לצוותים צעדי שחזור מדויקים ותיקון אפקטיבי לפני שהקוד עולה לייצור. האוטומציה שלכם צריכה להבין את התמונה הגדולה, לא רק את ה API הקטן.\n\nהאם הסוכנים שאתם בונים מסוגלים לזהות פערים בלוגיקה עסקית חוצת שירותים?\n\n#AIAgents #DevSecOps #OpenAI #Automation #SoftwareEngineering",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796425161-intuit-and-openai-bui/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796425161-intuit-and-openai-bui/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך OpenAI:\nhttps://openai.com/business/customer-stories/intuit",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך OpenAI: NightFalcon combines business context with AI models to automate security reviews across complex microservices"
+    },
+    {
+      "id": "post-4-1796425161",
+      "topic": "Exposing a Vulnerable Keycloak Server to the Internet",
+      "category": "cyber_soc",
+      "source_url": "https://isc.sans.edu/diary/rss/33576",
+      "source_platform": "SANS ISC Handler Diaries",
+      "posted_at": "Updated 2026-12-04 (Auto)",
+      "credibility_score": "9/10",
+      "credibility_rationale": "Empirical honey-pot research from SANS analyzing real internet traffic, reconnaissance scans, and attack vectors against exposed services.",
+      "key_takeaways": [
+        "Exposing a vulnerable Keycloak instance to the internet generated around 30,000 requests dominated by generic scanning.",
+        "ASUS router authentication-bypass probes were surprisingly more common than direct exploits against Keycloak.",
+        "Attackers utilized various encoded payloads and reconnaissance queries, highlighting the noisy nature of internet exposure."
+      ],
+      "post_angle": "זווית סקפטית / Reality Check: ניתוח אמיתי של תנועת רשת חשופה שמראה אילו מתקפות באמת קורות באינטרנט.",
+      "opening_hook": "השבתת שרת לא מוגן לרשת הפתוחה חושפת מיד את האמת על מה שרוביטים וסורקים אוטומטיים מחפשים באינטרנט.",
+      "linkedin_post": "השבתת שרת לא מוגן לרשת הפתוחה חושפת מיד את האמת על מה שרוביטים וסורקים אוטומטיים מחפשים באינטרנט. ניסוי מעניין של מרכז SANS חשף כי חשיפת מופע Keycloak פגיע הניבה עשרות אלפי בקשות, אך רובן המוחלט היו סריקות רוחביות גנריות ולא ניצול ממוקד של החולשה החדשה שעליה דובר. להפתעת החוקרים, ניסיונות התקיפה הנפוצים ביותר כלל לא כוונו אל שרת האימות, אלא אל פרצות ידועות בנתבים ביתיים.\n\nבתכלס, מרבית הרעש ב SIEM שלכם מגיע מסריקות אוטומטיות לחלוטין שמחפשות קבצי הגדרה חשופים או בדיקות גרסה סטנדרטיות. עבור אנליסטים ב SOC, ההבנה הזו קריטית כדי לסנן את הרעש הלבן ולהתמקד באינדיקציות אמיתיות שמלמדות על כוונת זדון ממוקדת. הציוד ברשת שלכם מותקף עשרות פעמים ביום בגלל סורקים אופורטוניסטיים ולא בהכרח בגלל מבצע סייבר מתוחכם.\n\nאיך אתם מבדילים ביום-יום בין סריקות אינטרנט רועשות לבין מתקפה אמיתית שמחכה להזדמנות?\n\n#CyberSecurity #SOC #ThreatIntelligence #SIEM #Vulnerabilities",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796425161-exposing-a-vulnerable/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796425161-exposing-a-vulnerable/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך SANS ISC Handler Diaries:\nhttps://isc.sans.edu/diary/rss/33576",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך SANS ISC Handler Diaries: Exposing a vulnerable Keycloak instance to the internet generated around 30,000 requests dominated by generic "
     }
   ]
 }
