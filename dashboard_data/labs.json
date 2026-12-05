@@ -1,13 +1,29 @@
 {
-  "generated_at": "2026-12-04T22:59:22.378278+00:00",
+  "generated_at": "2026-12-05T15:27:18.823057+00:00",
   "stats": {
     "total_live": 21,
-    "saas_mvp": 2,
-    "ecom_kit": 2,
+    "saas_mvp": 1,
+    "ecom_kit": 3,
     "job_poc": 1,
     "content_pack": 16
   },
   "builds": [
+    {
+      "id": "ecom-smart-digital-planners-tablet-productiv",
+      "slug": "ecom-smart-digital-planners-tablet-productiv",
+      "kind": "ecom_kit",
+      "track": "ecommerce",
+      "title": "Smart Digital Planners & Tablet Productivity Workflows",
+      "summary": "Retail $24 · 96% margin · Max CAC $13",
+      "score": 92,
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-smart-digital-planners-tablet-productiv/",
+      "source_id": "pp-ecom-smart-digital-planners-tablet-produc",
+      "status": "live",
+      "human_gate_required": true,
+      "files_count": 6,
+      "created_at": "2026-12-05T15:27:18.813145+00:00",
+      "updated_at": "2026-12-05T15:27:18.813145+00:00"
+    },
     {
       "id": "post-post-4-1796425161-exposing-a-vulnerable",
       "slug": "post-post-4-1796425161-exposing-a-vulnerable",
@@ -327,22 +343,6 @@
       "files_count": 6,
       "created_at": "2026-12-03T06:45:08.357522+00:00",
       "updated_at": "2026-12-04T14:37:05.642152+00:00"
-    },
-    {
-      "id": "mvp-freelancer-value-reinvention-in-the-age",
-      "slug": "mvp-freelancer-value-reinvention-in-the-age",
-      "kind": "saas_mvp",
-      "track": "saas",
-      "title": "Freelancer Value Reinvention in the Age of AI",
-      "summary": "A tool that generates complex value bundles and advanced business automations, transforming basic web dev into high-end consulting.",
-      "score": 88,
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/mvp-freelancer-value-reinvention-in-the-age/",
-      "source_id": "pp-saas-freelancer-value-reinvention-in-the",
-      "status": "live",
-      "human_gate_required": true,
-      "files_count": 5,
-      "created_at": "2026-12-03T06:45:08.319860+00:00",
-      "updated_at": "2026-12-03T06:45:08.319860+00:00"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T02:57:04.633518+00:00",
+  "generated_at": "2026-12-05T15:27:19.007223+00:00",
   "date": "2026-12-05",
   "market": {
     "regime": "DEFENSIVE",
@@ -56,13 +56,20 @@
     "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796425161-critical-jetbrains-te/"
   },
   "painpoint": {
-    "title_en": "Custom Art Wall Prints with Advanced Room Visualizer",
-    "title_he": "הדפסות קיר אמנותיות בעיצוב אישי עם ויזואליזטור חדרים מתקדם",
-    "validation_score": 91,
-    "weekend_mvp_verdict_en": "Days 1-3: Set up canvas and frame SKUs in Printify and integrate with Shopify. Days 4-7: Embed image styling and room visualizer widget. Days 8-14: Launch initial Meta ad campaign and list optimized products on Etsy.",
-    "mvp_live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-custom-art-wall-prints-with-advanced-ro/"
+    "title_en": "Smart Digital Planners & Tablet Productivity Workflows",
+    "title_he": "מתכננים דיגיטליים חכמים לטאבלטים ומכשירי קצה",
+    "validation_score": 92,
+    "weekend_mvp_verdict_en": "Days 1-3: Build base templates and PDF generator. Days 4-7: Open Gumroad and Etsy shops. Days 8-14: Publish demo videos on TikTok and secure first 10 sales.",
+    "mvp_live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-smart-digital-planners-tablet-productiv/"
   },
   "labs_builds": [
+    {
+      "slug": "ecom-smart-digital-planners-tablet-productiv",
+      "kind": "ecom_kit",
+      "title": "Smart Digital Planners & Tablet Productivity Workflows",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-smart-digital-planners-tablet-productiv/",
+      "status": "live"
+    },
     {
       "slug": "post-post-4-1796425161-exposing-a-vulnerable",
       "kind": "content_pack",
@@ -82,13 +89,6 @@
       "kind": "content_pack",
       "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
       "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796425161-google-chrome-to-bloc/",
-      "status": "live"
-    },
-    {
-      "slug": "post-post-1-1796425161-critical-jetbrains-te",
-      "kind": "content_pack",
-      "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796425161-critical-jetbrains-te/",
       "status": "live"
     }
   ]
