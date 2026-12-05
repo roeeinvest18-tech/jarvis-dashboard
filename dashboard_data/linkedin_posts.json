@@ -1,98 +1,98 @@
 {
-  "generated_at": "2026-12-05T16:17:01.669593+00:00",
+  "generated_at": "2026-12-05T22:36:41.164392+00:00",
   "stats": {
     "total_drafted": 4,
-    "cyber_count": 1,
-    "ai_count": 3
+    "cyber_count": 2,
+    "ai_count": 2
   },
   "posts": [
     {
-      "id": "post-1-1796487421",
-      "topic": "CISA KEV Warning on Azure API Management Flaws",
+      "id": "post-1-1796510201",
+      "topic": "Anthropic and OpenAI Cryptography Vulnerabilities Discovery",
       "category": "cyber_soc",
-      "source_url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
-      "source_platform": "The Hacker News (Cybersecurity & Threats)",
+      "source_url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+      "source_platform": "BleepingComputer (Security & Incidents)",
       "posted_at": "Updated 2026-12-05 (Auto)",
-      "credibility_score": "9/10",
-      "credibility_rationale": "Direct report from CISA and Microsoft regarding active exploitation of APIM classic tier and PingIDM, supported by Norwegian National Security Authority telemetry.",
+      "credibility_score": "10/10",
+      "credibility_rationale": "High-credibility joint disclosure from major AI labs and corroborated by government warnings.",
       "key_takeaways": [
-        "CISA added three critical vulnerabilities in Ping Identity PingIDM and Microsoft Azure APIM to the KEV catalog.",
-        "Attackers can send crafted network requests to APIM classic tier instances to execute administrative operations.",
-        "Remediation requires manual credential and secret rotation in Azure Key Vault because patching the platform does not invalidate exposed secrets."
+        "AI models discovered foundational math flaws in internet cryptography.",
+        "Migration timelines to post-quantum cryptography accelerated to 2027.",
+        "Findings do not pose an immediate public threat but highlight deep protocol risks."
       ],
-      "post_angle": "זווית מהשטח / SOC & Ops",
-      "opening_hook": "ראיתם את העדכון האחרון של סיסה על חולשות בניהול ה API של ענן מאקרו?",
-      "linkedin_post": "ראיתם את העדכון האחרון של סיסה על חולשות בניהול ה API של ענן מאקרו? הרשויות הוסיפו השבוע שלוש חולשות קריטיות לקטלוג החולשות המנוצלות בפועל, כולל פגיעות חמורה במוצרי אבטחה וניהול זהויות. בתרחיש כזה, תוקף ששולח בקשות מותאמות ברשת יכול לבצע פעולות אדמיניסטרטיביות מלאות ולשלוף סודות ארגוניים רגישים בלי לעבור אימות תקין.\n\nבתכלס עבור צוותי ה SOC ואנשי האבטחה בשטח, ההבנה פשוטה אך מטרידה. חברת מיקרוסופט הבהירה שתיקון התקלה בצד הענן סגר את פרצת החדירה, אבל הוא בשום אופן אינו מאפס או מבטל את תוקפם של סודות ופרטי גישה שכבר דלפו החוצה במהלך התקיפה. צוותי ההגנה חייבים לעבור מיד על כל המפתחות והסודות המאוחסנים בכספות הענן, לאתר פעילות חריגה ולבצע סבב החלפה מקיף לכל הגישות.\n\nאיך אתם מוודאים בארגון שלכם שסודות ישנים מפונים בזמן אחרי אירוע תשתיתי?\n\n#CyberSecurity #CloudSecurity #SOC #ThreatIntel #Azure",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796487421-cisa-kev-warning-on-a/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796487421-cisa-kev-warning-on-a/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך The Hacker News:\nhttps://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך The Hacker News: CISA added three critical vulnerabilities in Ping Identity PingIDM and Microsoft Azure APIM to the KEV catalog"
+      "post_angle": "זווית מהשטח / SOC & Ops: בוחן איך אנליסטים וצוותי אבטחה צריכים להתייחס לשינויים בתשתיות ההצפנה בעקבות גילויים של מודלי שפה.",
+      "opening_hook": "כשחברות כמו Anthropic ו OpenAI מודיעות במשותף על חולשות מתמטיקות בהצפנה ששומרת על האינטרנט, כדאי להרים את הראש מהלוגים.",
+      "linkedin_post": "כשחברות כמו Anthropic ו OpenAI מודיעות במשותף על חולשות מתמטיקות בהצפנה ששומרת על האינטרנט, כדאי להרים את הראש מהלוגים.\n\nהמחקרים האחרונים שבוצעו על ידי מודלים בטרם שחרורם חשפו פערים שקיימים מאז ומעולם במתמטיקה הבסיסית של פרוטוקולים מרכזיים, מה שהביא להאצת המעבר לתקני post-quantum cryptography כבר לשנת 2027.\n\nבפועל, מה זה אומר לצוותי ה SOC וניהול התשתיות ביום־יום?\n\nזה הזמן להתחיל לסקור את נכסי הקריפטוגרפיה בארגון, לבדוק אילו אלגוריתמים ישנים עדיין רצים בתוך הרישות הפנימי, ולהיערך לשינויי תצורה רוחביים במערכות ההגנה.\n\nמי שלא יתחיל למפות את התלות הזו עכשיו, ימצא את עצמו רץ אחורה כשיגיעו העדכונים הבאים מהרשויות.\n\nאיך הארגון שלכם מתכנן את המעבר להצפנה חדשה?\n\n#CyberSecurity #SOC #Cryptography #InfoSec #AI",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796510201-anthropic-and-openai/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796510201-anthropic-and-openai/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:\nhttps://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך BleepingComputer: AI models discovered foundational math flaws in internet cryptography."
     },
     {
-      "id": "post-2-1796487421",
-      "topic": "Anthropic Pretraining Curve and Post-Training Gains",
+      "id": "post-2-1796510201",
+      "topic": "Inside Artificial Analysis v5 Intelligence Index Redesign",
       "category": "ai_agents",
-      "source_url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
+      "source_url": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
       "source_platform": "Latent Space (AI Engineering & Agents)",
       "posted_at": "Updated 2026-12-05 (Auto)",
       "credibility_score": "9/10",
-      "credibility_rationale": "Published directly by Jared Kaplan from Anthropic, detailing internal model metrics alongside recognized industry newsletters.",
+      "credibility_rationale": "Direct deep dive from an industry-leading engineering newsletter covering benchmarking methodologies.",
       "key_takeaways": [
-        "Anthropic published pretraining-loss curves spanning Claude 1 through unreleased internal models.",
-        "Sonnet versions 3.5, 3.6, and 3.7 maintained nearly identical pretraining loss while capability scores rose significantly.",
-        "Gains were driven entirely by post-training optimizations rather than raw pretraining scale."
+        "Artificial Analysis v5 weights 60% of its index on private test sets.",
+        "Evaluation tests now simulate complex multi-step agent workflows like investment decks.",
+        "Engineers must evaluate models based on custom workloads rather than public leaderboards."
       ],
-      "post_angle": "פירוק מנגנון הנדסי",
-      "opening_hook": "האם גודל המודל הוא באמת המדד היחיד שקובע כמה סוכן ה AI שלכם יהיה חכם?",
-      "linkedin_post": "האם גודל המודל הוא באמת המדד היחיד שקובע כמה סוכן ה AI שלכם יהיה חכם? נתוני עומק שפרסמה אנתרופיק השבוע חושפים את עקומות האימון של סדרת מודלי קלוד מהגרסה הראשונה ועד למודלים פנימיים חדשים. הממצא המפתיע ביותר מראה שגרסאות סונט השונות שמרו על עקומת הפסד אימון כמעט זהה לחלוטין, אך ציוני היכולת הכוללים שלהם במבחני המשימות זינקו משמעותית.\n\nבתכלס למפתחי מערכות ובוני סוכנים זה אומר שהשקעה בלעדית במשאבי פריטריינינג ענקיים מתחילה לאבד עדיפות מול עבודה חכמה על שלב הפוסט-טריינינג. הבסיס נשאר יציב, אבל שיפורים ארכיטקטוניים בשכבות ההתאמה ובכמויות הפידבק מאפשרים למודל להוציא תוצאות מרשימות בהרבה בלי להגדיל את כמות הפארמטרים הגולמית בצורה קיצונית.\n\nהאם לדעתכם צוותי הפיתוח בארץ משקיעים מספיק משאבים בצינור הפוסט-טריינינג של המודלים שלהם?\n\n#AIEngineering #LLM #MachineLearning #AIAgents #DevOps",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796487421-anthropic-pretraining/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796487421-anthropic-pretraining/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Latent Space:\nhttps://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Latent Space: Anthropic published pretraining-loss curves spanning Claude 1 through unreleased internal models."
+      "post_angle": "פירוק מנגנון הנדסי: צלילה לתוך המכניקה של מבחני ביצועים למודלים ואיך בונים בנצ'מרק אמיתי לסוכני AI.",
+      "opening_hook": "רוב מנהלי הפיתוח שבוחרים מודל שפה חדש לפרויקט מסתכלים על ציון כללי שמזמן אינו משקף את המציאות.",
+      "linkedin_post": "רוב מנהלי הפיתוח שבוחרים מודל שפה חדש לפרויקט מסתכלים על ציון כללי שמזמן אינו משקף את המציאות.\n\nהמדד המעודכן Intelligence Index v5 משנה את חוקי המשחק בכך שהוא מקצה שישים אחוזים מהמשקל למערכי מבחנים פרטיים וסגורים, כדי למנוע מצב שבו מעבדות מאמנות מודלים במיוחד על השאלונים הציבוריים.\n\nבתכלס, כשמפתחים סוכני AI שמבצעים מאות צעדים רצופים בניתוח נתונים, הציון היבש שווה מעט מאוד אם ה harness ותהליכי העבודה אינם מותאמים לבעיית הקצה.\n\nמפתחים שבוחרים היום תשתיות צריכים להריץ מבחני אינטגרציה על נתונים פנימיים ולוודא שהמודל מספק תוצאות עקביות לאורך מאות קריאות API.\n\nאיך אתם מודדים את הביצועים של הסוכנים שלכם בסביבת הייצור?\n\n#AIAgents #MachineLearning #LLM #SoftwareEngineering #TechTrends",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796510201-inside-artificial-ana/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796510201-inside-artificial-ana/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Latent Space:\nhttps://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Latent Space: Artificial Analysis v5 weights 60% of its index on private test sets."
     },
     {
-      "id": "post-3-1796487421",
-      "topic": "Post-Quantum Cryptography Joint Industry Statement",
+      "id": "post-3-1796510201",
+      "topic": "OpenAI and Anthropic Cryptography Discovery and Joint Statement",
       "category": "ai_agents",
-      "source_url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
-      "source_platform": "Simon Willison (AI Agents & LLM Architecture)",
+      "source_url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "source_platform": "OpenAI (AI Releases & Research)",
       "posted_at": "Updated 2026-12-05 (Auto)",
-      "credibility_score": "9/10",
-      "credibility_rationale": "Joint statement endorsed by major tech giants including Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle.",
+      "credibility_score": "10/10",
+      "credibility_rationale": "Official joint statement published directly by OpenAI and corroborated by security agencies.",
       "key_takeaways": [
-        "Major technology leaders issued a joint statement urging immediate migration to NIST post-quantum cryptography standards.",
-        "Cloudflare CEO Matthew Prince emphasized that organizations received urgent briefings regarding cryptanalytic risks.",
-        "The transition affects all encrypted communication protocols and core system trust stores."
+        "Unreleased AI models successfully identified foundational cryptographic math weaknesses.",
+        "Tech labs are restricting access and adding safeguards against automated attack generation.",
+        "Collaboration with the US government highlights the intersection of AI safety and national security."
       ],
-      "post_angle": "זווית סקפטית / Reality Check",
-      "opening_hook": "כולם מדברים על מעבר להצפנה עמידה לקוונטים, אבל האם הארגונים באמת מבינים את הדחיפות?",
-      "linkedin_post": "כולם מדברים על מעבר להצפנה עמידה לקוונטים, אבל האם הארגונים באמת מבינים את הדחיפות? ענקיות הטכנולוגיה ובהן אמזון, אנתרופיק, אפל, קלאודפלייר, גוגל, מיקרוסופט, אופן-איי ואורקל פרסמו השבוע הצהרה משותפת חד משמעית הקוראת לכלל הארגונים בעולם לעבור לתקני ההצפנה החדשים של המכון הלאומי לתקנים מהר ככל האפשר.\n\nבתכלס מנהלי אבטחת מידע רבים עדיין מתייחסים לנושא הזה כאל פרויקט עתידי רחוק שיטופל בשנים הבאות. אולם מנכ״ל קלאודפלייר מתיו פרינס הדגיש כי החברות המובילות תודלקו במידע רגיש ודחוף המבהיר שמדובר באיום ממשי בטווח הנראה לעין, המחייב התאמה דחופה של תשתיות ההצפנה והתקשורת בכל המערכות המקוונות.\n\nהאם תשתיות האבטחה אצליכם בארגון כבר ערוכות לתרחיש של פריצת אלגוריתמי ההצפנה הקלאסיים?\n\n#Cryptography #CyberSecurity #InfoSec #Cloudflare #EnterpriseSecurity",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796487421-post-quantum-cryptogr/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796487421-post-quantum-cryptogr/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Simon Willison:\nhttps://simonwillison.net/2026/Dec/3/matthew-prince/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Simon Willison: Major technology leaders issued a joint statement urging immediate migration to NIST post-quantum cryptography"
+      "post_angle": "זווית סקפטית / Reality Check: הפרכת ההייפ סביב יכולות AI והתמקדות בניהול סיכונים אמיתי במחקר אבטחה.",
+      "opening_hook": "הכותרות על מודלי AI שמגלים חולשות הצפנה נוטות להכניס את התעשייה ללחיצת פאניקה מיותרת.",
+      "linkedin_post": "הכותרות על מודלי AI שמגלים חולשות הצפנה נוטות להכניס את התעשייה ללחיצת פאניקה מיותרת.\n\nהמציאות הטכנית שמפורטת בהצהרה המשותפת מזכירה שמדובר בחולשות מתמטיקות ותיקות במבנה של אלגוריתמים קיימים, ולא בפרצה חדשה שהוקמה אתמול בלילה.\n\nבפועל, המשמעות היא שמעבדות המחקר משתמשות בבדיקות מאמץ מתקדמות כדי למצוא את הסדקים לפני שגורמים עוינים יעשו זאת באמצעות מערכות אוטונומיות.\n\nאנשי אבטחה ומהנדסים חייבים להבין שניהול סיכונים מודרני דורש שקיפות ועבודה צמודה עם הנחיות גופי ההנחות הלאומיים, תוך הטמעת מנגנוני הגנה פנימיים על המודלים שלנו.\n\nהאם לדעתכם חוקרי אבטחה צריכים לשתף את כל הממצאים שלהם מיד עם גילויים?\n\n#CyberSecurity #AI #OpenAI #Anthropic #RiskManagement",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796510201-openai-and-anthropic/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796510201-openai-and-anthropic/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך OpenAI:\nhttps://openai.com/index/joint-statement-recent-advances-cryptography",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך OpenAI: Unreleased AI models successfully identified foundational cryptographic math weaknesses."
     },
     {
-      "id": "post-4-1796487421",
-      "topic": "VisionPsy2 Lightweight Multimodal Edge Models",
-      "category": "ai_agents",
-      "source_url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-      "source_platform": "Hugging Face Blog (AI Models & Engineering)",
+      "id": "post-4-1796510201",
+      "topic": "Detecting Police Cars Using Wi-Fi and Bluetooth Signals",
+      "category": "cyber_soc",
+      "source_url": "https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html",
+      "source_platform": "Schneier on Security (Cryptography, Security & AI)",
       "posted_at": "Updated 2026-12-05 (Auto)",
-      "credibility_score": "9/10",
-      "credibility_rationale": "Official release post detailing lightweight multimodal edge models from Tether AI Research with standardized benchmark evaluations.",
+      "credibility_score": "8/10",
+      "credibility_rationale": "Analyzed by prominent security expert Bruce Schneier, focusing on physical infrastructure and wireless telemetry.",
       "key_takeaways": [
-        "Tether AI Research released VisionPsy2, featuring 850M and 490M parameter multimodal models designed for local edge execution.",
-        "The models utilize geometric depth and vocabulary pruning to achieve high performance without draining device battery.",
-        "Enables local processing of sensitive visual data such as documents and IDs without sending images to cloud infrastructure."
+        "Modern vehicles emit continuous Wi-Fi and Bluetooth beacons from onboard routers and body cams.",
+        "Passive wireless monitoring highlights the digital footprint of connected hardware in the field.",
+        "Context and signal correlation are essential when analyzing ambient RF data."
       ],
-      "post_angle": "לקח לבוני מערכות ואוטומציות",
-      "opening_hook": "למה להעלות תמונות רגישות לענן כשאפשר להריץ מודל ראייה מקומי על החומרה של הקצה?",
-      "linkedin_post": "למה להעלות תמונות רגישות לענן כשאפשר להריץ מודל ראייה מקומי על החומרה של הקצה? מחקר חדש שפורסם השבוע מציג את משפחת מודלי הראייה הקלים המאפשרים עיבוד מקומי של תמונות ומסמכים בגודל של פחות ממיליארד פרמטרים. עד כה, מודלי שפה משולבי ראייה קטנים סבלו מביצועים חלשים או שגרמו למכשירים ניידים להתחמם ולרוקן את הסוללה במהירות.\n\nבתכלס עבור מפתחים שבונים ארכיטקטורות מבוססות סוכנים, מודלים מהסוג הזה פותחים אפשרות לשמור על פרטיות מוחלטת בטיפול במסמכים מזהים וצילומי מסך רגישים. במקום לשלוח מידע פנימי לצד שלישי בענן, אפשר לשלב את שכבת התפיסה החזותית ישירות בתוך סביבת הלקוח המקומית תוך חיסכון משמעותי בעלויות אינפרסטרקטורה.\n\nהאם אתם שוקלים לשלב מודלי קצה קטנים בארכיטקטורת האוטומציות שלכם?\n\n#AI #EdgeComputing #OpenSource #MachineLearning #Developers",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796487421-visionpsy2-lightweigh/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796487421-visionpsy2-lightweigh/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Hugging Face Blog:\nhttps://huggingface.co/blog/qvac/visionpsy2-blog",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Hugging Face Blog: Tether AI Research released VisionPsy2, featuring 850M and 490M parameter multimodal models designed for local"
+      "post_angle": "לקח לבוני מערכות ואוטומציות: איך ניתוח חתימות אלקטרוניות מלמד על חשיפת נתונים במערכות משובצות.",
+      "opening_hook": "רכב מודרני שמלא בציוד תקשורת מתנהג בדיוק כמו ארון תקשורת נייד שמשדר החוצה בלי הפסקה.",
+      "linkedin_post": "רכב מודרני שמלא בציוד תקשורת מתנהג בדיוק כמו ארון תקשורת נייד שמשדר החוצה בלי הפסקה.\n\nכלים שמנתחים מידע אלחוטי פתוח ממחישים כמה קשה להסתיר חתימה אלקטרונית כאשר יש ברכב מצלמות גוף, ראוטרים פנימיים ומערכות ניווט שמתקשרות אחת עם השנייה ב Bluetooth ו Wi-Fi.\n\nבפועל, עבור מהנדסים שמתכננים מערכות חכמות או התקני קצה בסביבות רגישות, מדובר בתזכורת לכך שכל רכיב חומרה משדר מידע סביבתי שניתן לאסוף בקלות יחסית.\n\nבניית ארכיטקטורה מאובטחת דורשת צמצום של שידורים אלחוטיים מיותרים והקשחה של פרוטוקולים כדי למנוע זיהוי פסיבי של נכסים ארגוניים.\n\nאיזה אתגר אבטחה אתם פוגשים לאחרונה ברמת החומרה והתקשורת האלחוטית?\n\n#CyberSecurity #IoT #Wireless #NetworkSecurity #SecOps",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796510201-detecting-police-cars/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796510201-detecting-police-cars/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Schneier on Security:\nhttps://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Schneier on Security: Modern vehicles emit continuous Wi-Fi and Bluetooth beacons from onboard routers and body cams."
     }
   ]
 }

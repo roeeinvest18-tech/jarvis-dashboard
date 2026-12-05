@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T22:19:08.847837+00:00",
+  "generated_at": "2026-12-05T22:36:42.611142+00:00",
   "date": "2026-12-05",
   "market": {
     "regime": "DEFENSIVE",
@@ -32,28 +32,28 @@
   },
   "jobs": [
     {
-      "id": "jobicy-167554",
-      "title": "AI/ML Engineer - freelancer (Lingaro)",
-      "platform": "Jobicy (Live Cloud)",
-      "match_score": 87,
-      "has_poc": true,
+      "id": "remoteok-1138497",
+      "title": "AI Marketer (Sermo)",
+      "platform": "RemoteOK (Live Cloud)",
+      "match_score": 79,
+      "has_poc": false,
       "poc_live_url": ""
     },
     {
-      "id": "jobicy-167553",
-      "title": "AI DevOps Engineer (Lingaro)",
-      "platform": "Jobicy (Live Cloud)",
-      "match_score": 84,
+      "id": "remotive-2091165",
+      "title": "Full-Stack Developer (Fluence International, Inc.)",
+      "platform": "Remotive (Live Cloud)",
+      "match_score": 79,
       "has_poc": false,
       "poc_live_url": ""
     }
   ],
   "content": {
-    "id": "post-1-1796487421",
-    "topic": "CISA KEV Warning on Azure API Management Flaws",
+    "id": "post-1-1796510201",
+    "topic": "Anthropic and OpenAI Cryptography Vulnerabilities Discovery",
     "category": "cyber_soc",
-    "opening_hook": "ראיתם את העדכון האחרון של סיסה על חולשות בניהול ה API של ענן מאקרו?",
-    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796487421-cisa-kev-warning-on-a/"
+    "opening_hook": "כשחברות כמו Anthropic ו OpenAI מודיעות במשותף על חולשות מתמטיקות בהצפנה ששומרת על האינטרנט, כדאי להרים את הראש מהלוגים.",
+    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796510201-anthropic-and-openai/"
   },
   "painpoint": {
     "title_en": "Tablet Digital Planners and Productivity Template Bundles",
@@ -64,31 +64,31 @@
   },
   "labs_builds": [
     {
-      "slug": "post-post-4-1796487421-visionpsy2-lightweigh",
+      "slug": "post-post-4-1796510201-detecting-police-cars",
       "kind": "content_pack",
-      "title": "VisionPsy2 Lightweight Multimodal Edge Models",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796487421-visionpsy2-lightweigh/",
+      "title": "Detecting Police Cars Using Wi-Fi and Bluetooth Signals",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796510201-detecting-police-cars/",
       "status": "live"
     },
     {
-      "slug": "post-post-3-1796487421-post-quantum-cryptogr",
+      "slug": "post-post-3-1796510201-openai-and-anthropic",
       "kind": "content_pack",
-      "title": "Post-Quantum Cryptography Joint Industry Statement",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796487421-post-quantum-cryptogr/",
+      "title": "OpenAI and Anthropic Cryptography Discovery and Joint Statement",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796510201-openai-and-anthropic/",
       "status": "live"
     },
     {
-      "slug": "post-post-2-1796487421-anthropic-pretraining",
+      "slug": "post-post-2-1796510201-inside-artificial-ana",
       "kind": "content_pack",
-      "title": "Anthropic Pretraining Curve and Post-Training Gains",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796487421-anthropic-pretraining/",
+      "title": "Inside Artificial Analysis v5 Intelligence Index Redesign",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796510201-inside-artificial-ana/",
       "status": "live"
     },
     {
-      "slug": "post-post-1-1796487421-cisa-kev-warning-on-a",
+      "slug": "post-post-1-1796510201-anthropic-and-openai",
       "kind": "content_pack",
-      "title": "CISA KEV Warning on Azure API Management Flaws",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796487421-cisa-kev-warning-on-a/",
+      "title": "Anthropic and OpenAI Cryptography Vulnerabilities Discovery",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796510201-anthropic-and-openai/",
       "status": "live"
     }
   ]
