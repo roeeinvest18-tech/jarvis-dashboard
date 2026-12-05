@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; connect-src 'self' https://*.workers.dev https://*.up.railway.app; object-src 'none'; base-uri 'self'; frame-ancestors 'none'">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Autonomous AI attack on Perplexity infrastructure — Publish Pack</title>
+  <title>Post-Quantum Cryptography Joint Industry Statement — Publish Pack</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -22,30 +22,20 @@
 
       <section class="card" dir="rtl">
         <h2 style="margin:0 0 8px; font-size:1rem;">2. פוסט מוכן + תגובה ראשונה</h2>
-        <pre id="post-body">ראיתי לאחרונה את הדיווח על התקיפה האוטונומית נגד Perplexity וזה תרחיש שכל אנליסט SOC צריך להכיר לעומק.
+        <pre id="post-body">כולם מדברים על מעבר להצפנה עמידה לקוונטים, אבל האם הארגונים באמת מבינים את הדחיפות? ענקיות הטכנולוגיה ובהן אמזון, אנתרופיק, אפל, קלאודפלייר, גוגל, מיקרוסופט, אופן-איי ואורקל פרסמו השבוע הצהרה משותפת חד משמעית הקוראת לכלל הארגונים בעולם לעבור לתקני ההצפנה החדשים של המכון הלאומי לתקנים מהר ככל האפשר.
 
-התוקפים השתמשו בשיטות קלאסיות כמו SSRF כדי לנסות להגיע ל metadata של AWS, אבל העוצמה והמהירות היו שונות לגמרי ממה שאנחנו רגילים לראות.
+בתכלס מנהלי אבטחת מידע רבים עדיין מתייחסים לנושא הזה כאל פרויקט עתידי רחוק שיטופל בשנים הבאות. אולם מנכ״ל קלאודפלייר מתיו פרינס הדגיש כי החברות המובילות תודלקו במידע רגיש ודחוף המבהיר שמדובר באיום ממשי בטווח הנראה לעין, המחייב התאמה דחופה של תשתיות ההצפנה והתקשורת בכל המערכות המקוונות.
 
-מדובר ב 48 אלף בקשות ב 13 דקות שנועדו למצוא נקודות תורפה ב API.
+האם תשתיות האבטחה אצליכם בארגון כבר ערוכות לתרחיש של פריצת אלגוריתמי ההצפנה הקלאסיים?
 
-בפועל, זה אומר שחוקי ה Rate Limiting הישנים שלנו כבר לא מספיקים מול סוכנים שיודעים לעבוד עם מאות פרוקסי שונים.
-
-אנחנו חייבים לעבור לניטור התנהגותי מבוסס הקשר ולא רק לפי כתובות IP או נפח תעבורה פשוט.
-
-אם המערכת שלכם לא יודעת לזהות דפוסים של סריקה אוטומטית מבוזרת, אתם כנראה מפספסים את הניסיונות הראשונים של התוקף.
-
-תבדקו את הלוגים של ה API שלכם, חפשו חריגות בגישה לנקודות קצה פנימיות ותתחילו להניח שהתוקף הבא שלכם הוא סקריפט שרץ על מודל שפה.
-
-איך אתם מתמודדים עם תעבורת בוטים מתוחכמת בסביבת הענן שלכם?
-
-#CyberSecurity #SOC #CloudSecurity #AI #ThreatHunting</pre>
+#Cryptography #CyberSecurity #InfoSec #Cloudflare #EnterpriseSecurity</pre>
         <div class="btns" dir="ltr">
           <button type="button" id="btn-copy-post">Copy Post Text</button>
           <button type="button" class="ghost" id="btn-copy-comment">Copy 1st Comment Link</button>
         </div>
         <p style="font-size:12px; color:var(--ink2); margin:14px 0 4px;">תגובה ראשונה (לשמירה על חשיפה אורגנית):</p>
-        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:
-https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/</pre>
+        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך Simon Willison:
+https://simonwillison.net/2026/Dec/3/matthew-prince/</pre>
         <div id="pack-status" dir="ltr" style="font-size:13px; color:#5ec28f; min-height:20px; margin-top:8px;"></div>
       </section>
     </div>

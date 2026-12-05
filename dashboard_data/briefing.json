@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T15:27:19.007223+00:00",
+  "generated_at": "2026-12-05T16:17:02.745469+00:00",
   "date": "2026-12-05",
   "market": {
     "regime": "DEFENSIVE",
@@ -32,28 +32,28 @@
   },
   "jobs": [
     {
-      "id": "jobicy-167472",
-      "title": "Freelance Campaign Manager, Tech, AI (UK / Europe) (Kyra)",
+      "id": "jobicy-167554",
+      "title": "AI/ML Engineer - freelancer (Lingaro)",
       "platform": "Jobicy (Live Cloud)",
-      "match_score": 81,
-      "has_poc": false,
+      "match_score": 87,
+      "has_poc": true,
       "poc_live_url": ""
     },
     {
-      "id": "remoteok-1138497",
-      "title": "AI Marketer (Sermo)",
-      "platform": "RemoteOK (Live Cloud)",
-      "match_score": 79,
+      "id": "jobicy-167553",
+      "title": "AI DevOps Engineer (Lingaro)",
+      "platform": "Jobicy (Live Cloud)",
+      "match_score": 84,
       "has_poc": false,
       "poc_live_url": ""
     }
   ],
   "content": {
-    "id": "post-1-1796425161",
-    "topic": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+    "id": "post-1-1796487421",
+    "topic": "CISA KEV Warning on Azure API Management Flaws",
     "category": "cyber_soc",
-    "opening_hook": "כששרת ה CI פועל כרגיל אבל סוכן הבנייה כבר שייך למישהו אחר, זה הזמן לבדוק את ה teamcity-server.log.",
-    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796425161-critical-jetbrains-te/"
+    "opening_hook": "ראיתם את העדכון האחרון של סיסה על חולשות בניהול ה API של ענן מאקרו?",
+    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796487421-cisa-kev-warning-on-a/"
   },
   "painpoint": {
     "title_en": "Smart Digital Planners & Tablet Productivity Workflows",
@@ -64,31 +64,31 @@
   },
   "labs_builds": [
     {
-      "slug": "ecom-smart-digital-planners-tablet-productiv",
-      "kind": "ecom_kit",
-      "title": "Smart Digital Planners & Tablet Productivity Workflows",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-smart-digital-planners-tablet-productiv/",
+      "slug": "post-post-4-1796487421-visionpsy2-lightweigh",
+      "kind": "content_pack",
+      "title": "VisionPsy2 Lightweight Multimodal Edge Models",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796487421-visionpsy2-lightweigh/",
       "status": "live"
     },
     {
-      "slug": "post-post-4-1796425161-exposing-a-vulnerable",
+      "slug": "post-post-3-1796487421-post-quantum-cryptogr",
       "kind": "content_pack",
-      "title": "Exposing a Vulnerable Keycloak Server to the Internet",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796425161-exposing-a-vulnerable/",
+      "title": "Post-Quantum Cryptography Joint Industry Statement",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796487421-post-quantum-cryptogr/",
       "status": "live"
     },
     {
-      "slug": "post-post-3-1796425161-intuit-and-openai-bui",
+      "slug": "post-post-2-1796487421-anthropic-pretraining",
       "kind": "content_pack",
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796425161-intuit-and-openai-bui/",
+      "title": "Anthropic Pretraining Curve and Post-Training Gains",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796487421-anthropic-pretraining/",
       "status": "live"
     },
     {
-      "slug": "post-post-2-1796425161-google-chrome-to-bloc",
+      "slug": "post-post-1-1796487421-cisa-kev-warning-on-a",
       "kind": "content_pack",
-      "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796425161-google-chrome-to-bloc/",
+      "title": "CISA KEV Warning on Azure API Management Flaws",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796487421-cisa-kev-warning-on-a/",
       "status": "live"
     }
   ]

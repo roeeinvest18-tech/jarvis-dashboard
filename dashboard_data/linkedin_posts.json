@@ -1,98 +1,98 @@
 {
-  "generated_at": "2026-12-04T22:59:21.523178+00:00",
+  "generated_at": "2026-12-05T16:17:01.669593+00:00",
   "stats": {
     "total_drafted": 4,
-    "cyber_count": 3,
-    "ai_count": 1
+    "cyber_count": 1,
+    "ai_count": 3
   },
   "posts": [
     {
-      "id": "post-1-1796425161",
-      "topic": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+      "id": "post-1-1796487421",
+      "topic": "CISA KEV Warning on Azure API Management Flaws",
       "category": "cyber_soc",
-      "source_url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
-      "source_platform": "BleepingComputer (Security & Incidents)",
-      "posted_at": "Updated 2026-12-04 (Auto)",
+      "source_url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+      "source_platform": "The Hacker News (Cybersecurity & Threats)",
+      "posted_at": "Updated 2026-12-05 (Auto)",
       "credibility_score": "9/10",
-      "credibility_rationale": "Detailed reporting on CVE-2026-136858 with specific technical indicators and vendor bulletins from JetBrains and watchTowr.",
+      "credibility_rationale": "Direct report from CISA and Microsoft regarding active exploitation of APIM classic tier and PingIDM, supported by Norwegian National Security Authority telemetry.",
       "key_takeaways": [
-        "Authentication bypass vulnerability CVE-2026-136858 targets TeamCity On-Premises build agents.",
-        "Attackers exploit predictable build agent IDs starting from 1 to impersonate trusted workers.",
-        "Successful exploitation allows attackers to steal credentials or return modified binaries for future builds."
+        "CISA added three critical vulnerabilities in Ping Identity PingIDM and Microsoft Azure APIM to the KEV catalog.",
+        "Attackers can send crafted network requests to APIM classic tier instances to execute administrative operations.",
+        "Remediation requires manual credential and secret rotation in Azure Key Vault because patching the platform does not invalidate exposed secrets."
       ],
-      "post_angle": "זווית מהשטח / SOC & Ops: בחינת ניתוח אירוע אמיתי של חטיפת סוכני בנייה דרך חולשת בקרת גישה ותחזיות זיהוי בלוגים.",
-      "opening_hook": "כששרת ה CI פועל כרגיל אבל סוכן הבנייה כבר שייך למישהו אחר, זה הזמן לבדוק את ה teamcity-server.log.",
-      "linkedin_post": "כששרת ה CI פועל כרגיל אבל סוכן הבנייה כבר שייך למישהו אחר, זה הזמן לבדוק את ה teamcity-server.log. חולשת אימות קריטית חדשה במערכות TeamCity On-Premises מאפשרת לתוקפים לעקוף מנגנוני הגנה ולהתחזות לסוכנים מהימנים בקלות יחסית. היות ומזהי סוכנים מתחילים בדרך כלל ממספרים צפויים כמו 1, תוקפים מצליחים להשתלט על תהליכי הפיתוח תוך ימים מרגע חשיפת הפרטים.\n\nבתכלס, עבור צוותי אבטחה ו SOC שמתמודדים עם סביבות פיתוח מורכבות, מדובר בסכנה שבה תוקף יכול ליירט סודות המועברים למשימות או להחזיר קוד מטופל. מעבר לעדכון הגרסאות לתיקון הרשמי, חובה לבצע ניטור שוטף של לוגים ולחפש פעילות חריגה מול מזהי סוכנים נמוכים או חיבורים לא מוכרים. ארכיטקטורת האוטומציה שלכם חשופה בדיוק כמו הרכיב הכי חלש בשרשרת ה CI/CD.\n\nהאם צוותי ה SOC אצלכם באמת מנטרים את פעילות סוכני הבנייה או מתמקדים רק בקצוות הרשת?\n\n#CyberSecurity #SOC #TeamCity #DevSecOps #VulnerabilityManagement",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796425161-critical-jetbrains-te/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796425161-critical-jetbrains-te/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:\nhttps://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך BleepingComputer: Authentication bypass vulnerability CVE-2026-136858 targets TeamCity On-Premises build agents."
+      "post_angle": "זווית מהשטח / SOC & Ops",
+      "opening_hook": "ראיתם את העדכון האחרון של סיסה על חולשות בניהול ה API של ענן מאקרו?",
+      "linkedin_post": "ראיתם את העדכון האחרון של סיסה על חולשות בניהול ה API של ענן מאקרו? הרשויות הוסיפו השבוע שלוש חולשות קריטיות לקטלוג החולשות המנוצלות בפועל, כולל פגיעות חמורה במוצרי אבטחה וניהול זהויות. בתרחיש כזה, תוקף ששולח בקשות מותאמות ברשת יכול לבצע פעולות אדמיניסטרטיביות מלאות ולשלוף סודות ארגוניים רגישים בלי לעבור אימות תקין.\n\nבתכלס עבור צוותי ה SOC ואנשי האבטחה בשטח, ההבנה פשוטה אך מטרידה. חברת מיקרוסופט הבהירה שתיקון התקלה בצד הענן סגר את פרצת החדירה, אבל הוא בשום אופן אינו מאפס או מבטל את תוקפם של סודות ופרטי גישה שכבר דלפו החוצה במהלך התקיפה. צוותי ההגנה חייבים לעבור מיד על כל המפתחות והסודות המאוחסנים בכספות הענן, לאתר פעילות חריגה ולבצע סבב החלפה מקיף לכל הגישות.\n\nאיך אתם מוודאים בארגון שלכם שסודות ישנים מפונים בזמן אחרי אירוע תשתיתי?\n\n#CyberSecurity #CloudSecurity #SOC #ThreatIntel #Azure",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796487421-cisa-kev-warning-on-a/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796487421-cisa-kev-warning-on-a/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך The Hacker News:\nhttps://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך The Hacker News: CISA added three critical vulnerabilities in Ping Identity PingIDM and Microsoft Azure APIM to the KEV catalog"
     },
     {
-      "id": "post-2-1796425161",
-      "topic": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
-      "category": "cyber_soc",
-      "source_url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
-      "source_platform": "BleepingComputer (Security & Incidents)",
-      "posted_at": "Updated 2026-12-04 (Auto)",
-      "credibility_score": "9/10",
-      "credibility_rationale": "Official roadmap announcement from Google regarding ECDSA P-256 deprecation and post-quantum migration timelines.",
-      "key_takeaways": [
-        "Google Chrome will stop trusting digital certificates issued by CAs using ECDSA P-256 keys by March 2027.",
-        "Major web services and security infrastructure still rely heavily on P-256 certificate chains.",
-        "Organizations must plan for hybrid ML-KEM key agreement and post-quantum cryptography migration."
-      ],
-      "post_angle": "פירוק מנגנון הנדסי: צלילה לשינויים הקריטיים בתשתיות הצפנה וההשלכות של הפסקת תמיכה במפתחות P-256.",
-      "opening_hook": "החלטה דרמטית של גוגל לחסום תעודות P-256 בתוך פחות משנה מחייבת היערכות מוקדמת של תשתיות ההצפנה בארגון.",
-      "linkedin_post": "החלטה דרמטית של גוגל לחסום תעודות P-256 בתוך פחות משנה מחייבת היערכות מוקדמת של תשתיות ההצפנה בארגון. הודעת הדפדפן לקראת מרץ 2027 מסמנת את סופו של עידן עבור מפתחות הצפנה פופולריים ששימשו במשך שנים לאבטחת תקשורת HTTPS. השינוי מגיע על רקע איומים קוונטיים מתפתחים והצורך המיידי לעבור לתקנים חדשים כמו ML-KEM.\n\nבתכלס, חברות וארגונים רבים עדיין מנהלים שרשראות אמון המבוססות על מפתחות אלו, כולל מערכות ענן ושירותי API מרכזיים. אם שרתי הארגון שלכם משתמשים באינטראקציות מול ספקים חיצוניים המסתמכים על חתימות ישנות, אתם עלולים לראות התראות אבטחה מלאות בדפדפן שישבשו את הפעילות העסקית. מעבר לעדכון הגדרות ה TLS, זה הזמן לבדוק איזה מפתחות מחזיקות רשויות האישורים שלכם.\n\nאיך הארגון שלכם מתכונן למעבר למערכות הצפנה עמידות בפני מחשבים קוונטיים?\n\n#Cryptography #CyberSecurity #CloudSecurity #HTTPS #PKI",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796425161-google-chrome-to-bloc/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796425161-google-chrome-to-bloc/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:\nhttps://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך BleepingComputer: Google Chrome will stop trusting digital certificates issued by CAs using ECDSA P-256 keys by March 2027."
-    },
-    {
-      "id": "post-3-1796425161",
-      "topic": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "id": "post-2-1796487421",
+      "topic": "Anthropic Pretraining Curve and Post-Training Gains",
       "category": "ai_agents",
-      "source_url": "https://openai.com/business/customer-stories/intuit",
-      "source_platform": "OpenAI (AI Releases & Research)",
-      "posted_at": "Updated 2026-12-04 (Auto)",
+      "source_url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
+      "source_platform": "Latent Space (AI Engineering & Agents)",
+      "posted_at": "Updated 2026-12-05 (Auto)",
       "credibility_score": "9/10",
-      "credibility_rationale": "Direct case study from OpenAI and Intuit detailing enterprise AI architecture for security code reviews and business logic verification.",
+      "credibility_rationale": "Published directly by Jared Kaplan from Anthropic, detailing internal model metrics alongside recognized industry newsletters.",
       "key_takeaways": [
-        "NightFalcon combines business context with AI models to automate security reviews across complex microservices.",
-        "The system evaluates authorization gaps, excessive permissions, and missing authentication in multi-step workflows.",
-        "Intuit reports high accuracy with confirmed vulnerabilities detected across connected repositories."
+        "Anthropic published pretraining-loss curves spanning Claude 1 through unreleased internal models.",
+        "Sonnet versions 3.5, 3.6, and 3.7 maintained nearly identical pretraining loss while capability scores rose significantly.",
+        "Gains were driven entirely by post-training optimizations rather than raw pretraining scale."
       ],
-      "post_angle": "לקח לבוני מערכות ואוטומציות: איך מחברים בין לוגיקה של סוכני AI לבין בדיקות אבטחה חוצות שירותים בארגון.",
-      "opening_hook": "כשהקוד נכתב מהר יותר הודות לכלי AI, חורי האבטחה עוברים מרמת השורה הבודדת ללוגיקה העסקית המורכבת.",
-      "linkedin_post": "כשהקוד נכתב מהר יותר הודות לכלי AI, חורי האבטחה עוברים מרמת השורה הבודדת ללוגיקה העסקית המורכבת. פרויקט משותף בשם NightFalcon מציג גישה שבה מודלי שפה לא רק מחפשים באגים טכניים, אלא מנתחים תהליכים עסקיים שלמים החוצים מספר שירותים ומאגרי מידע. המערכת בודקת הרשאות והצדקות עסקיות לאורך כל שרשרת האישורים כדי לזהות פרצות ששירותי בדיקה רגילים מפספסים.\n\nבתכלס, מפתחים ומהנדסי אבטחה שבונים אוטומציות נדרשים להתמודד עם תרחישים שבהם שירות אחד רושם בקשה, השני מאשר והשלישי מבצע תשלום בלי בקרה רוחבית. השימוש בסוכנים חכמים שיודעים למפות את ההקשר העסקי המלא מספק לצוותים צעדי שחזור מדויקים ותיקון אפקטיבי לפני שהקוד עולה לייצור. האוטומציה שלכם צריכה להבין את התמונה הגדולה, לא רק את ה API הקטן.\n\nהאם הסוכנים שאתם בונים מסוגלים לזהות פערים בלוגיקה עסקית חוצת שירותים?\n\n#AIAgents #DevSecOps #OpenAI #Automation #SoftwareEngineering",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796425161-intuit-and-openai-bui/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796425161-intuit-and-openai-bui/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך OpenAI:\nhttps://openai.com/business/customer-stories/intuit",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך OpenAI: NightFalcon combines business context with AI models to automate security reviews across complex microservices"
+      "post_angle": "פירוק מנגנון הנדסי",
+      "opening_hook": "האם גודל המודל הוא באמת המדד היחיד שקובע כמה סוכן ה AI שלכם יהיה חכם?",
+      "linkedin_post": "האם גודל המודל הוא באמת המדד היחיד שקובע כמה סוכן ה AI שלכם יהיה חכם? נתוני עומק שפרסמה אנתרופיק השבוע חושפים את עקומות האימון של סדרת מודלי קלוד מהגרסה הראשונה ועד למודלים פנימיים חדשים. הממצא המפתיע ביותר מראה שגרסאות סונט השונות שמרו על עקומת הפסד אימון כמעט זהה לחלוטין, אך ציוני היכולת הכוללים שלהם במבחני המשימות זינקו משמעותית.\n\nבתכלס למפתחי מערכות ובוני סוכנים זה אומר שהשקעה בלעדית במשאבי פריטריינינג ענקיים מתחילה לאבד עדיפות מול עבודה חכמה על שלב הפוסט-טריינינג. הבסיס נשאר יציב, אבל שיפורים ארכיטקטוניים בשכבות ההתאמה ובכמויות הפידבק מאפשרים למודל להוציא תוצאות מרשימות בהרבה בלי להגדיל את כמות הפארמטרים הגולמית בצורה קיצונית.\n\nהאם לדעתכם צוותי הפיתוח בארץ משקיעים מספיק משאבים בצינור הפוסט-טריינינג של המודלים שלהם?\n\n#AIEngineering #LLM #MachineLearning #AIAgents #DevOps",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796487421-anthropic-pretraining/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796487421-anthropic-pretraining/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Latent Space:\nhttps://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Latent Space: Anthropic published pretraining-loss curves spanning Claude 1 through unreleased internal models."
     },
     {
-      "id": "post-4-1796425161",
-      "topic": "Exposing a Vulnerable Keycloak Server to the Internet",
-      "category": "cyber_soc",
-      "source_url": "https://isc.sans.edu/diary/rss/33576",
-      "source_platform": "SANS ISC Handler Diaries",
-      "posted_at": "Updated 2026-12-04 (Auto)",
+      "id": "post-3-1796487421",
+      "topic": "Post-Quantum Cryptography Joint Industry Statement",
+      "category": "ai_agents",
+      "source_url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+      "source_platform": "Simon Willison (AI Agents & LLM Architecture)",
+      "posted_at": "Updated 2026-12-05 (Auto)",
       "credibility_score": "9/10",
-      "credibility_rationale": "Empirical honey-pot research from SANS analyzing real internet traffic, reconnaissance scans, and attack vectors against exposed services.",
+      "credibility_rationale": "Joint statement endorsed by major tech giants including Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle.",
       "key_takeaways": [
-        "Exposing a vulnerable Keycloak instance to the internet generated around 30,000 requests dominated by generic scanning.",
-        "ASUS router authentication-bypass probes were surprisingly more common than direct exploits against Keycloak.",
-        "Attackers utilized various encoded payloads and reconnaissance queries, highlighting the noisy nature of internet exposure."
+        "Major technology leaders issued a joint statement urging immediate migration to NIST post-quantum cryptography standards.",
+        "Cloudflare CEO Matthew Prince emphasized that organizations received urgent briefings regarding cryptanalytic risks.",
+        "The transition affects all encrypted communication protocols and core system trust stores."
       ],
-      "post_angle": "זווית סקפטית / Reality Check: ניתוח אמיתי של תנועת רשת חשופה שמראה אילו מתקפות באמת קורות באינטרנט.",
-      "opening_hook": "השבתת שרת לא מוגן לרשת הפתוחה חושפת מיד את האמת על מה שרוביטים וסורקים אוטומטיים מחפשים באינטרנט.",
-      "linkedin_post": "השבתת שרת לא מוגן לרשת הפתוחה חושפת מיד את האמת על מה שרוביטים וסורקים אוטומטיים מחפשים באינטרנט. ניסוי מעניין של מרכז SANS חשף כי חשיפת מופע Keycloak פגיע הניבה עשרות אלפי בקשות, אך רובן המוחלט היו סריקות רוחביות גנריות ולא ניצול ממוקד של החולשה החדשה שעליה דובר. להפתעת החוקרים, ניסיונות התקיפה הנפוצים ביותר כלל לא כוונו אל שרת האימות, אלא אל פרצות ידועות בנתבים ביתיים.\n\nבתכלס, מרבית הרעש ב SIEM שלכם מגיע מסריקות אוטומטיות לחלוטין שמחפשות קבצי הגדרה חשופים או בדיקות גרסה סטנדרטיות. עבור אנליסטים ב SOC, ההבנה הזו קריטית כדי לסנן את הרעש הלבן ולהתמקד באינדיקציות אמיתיות שמלמדות על כוונת זדון ממוקדת. הציוד ברשת שלכם מותקף עשרות פעמים ביום בגלל סורקים אופורטוניסטיים ולא בהכרח בגלל מבצע סייבר מתוחכם.\n\nאיך אתם מבדילים ביום-יום בין סריקות אינטרנט רועשות לבין מתקפה אמיתית שמחכה להזדמנות?\n\n#CyberSecurity #SOC #ThreatIntelligence #SIEM #Vulnerabilities",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796425161-exposing-a-vulnerable/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796425161-exposing-a-vulnerable/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך SANS ISC Handler Diaries:\nhttps://isc.sans.edu/diary/rss/33576",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך SANS ISC Handler Diaries: Exposing a vulnerable Keycloak instance to the internet generated around 30,000 requests dominated by generic "
+      "post_angle": "זווית סקפטית / Reality Check",
+      "opening_hook": "כולם מדברים על מעבר להצפנה עמידה לקוונטים, אבל האם הארגונים באמת מבינים את הדחיפות?",
+      "linkedin_post": "כולם מדברים על מעבר להצפנה עמידה לקוונטים, אבל האם הארגונים באמת מבינים את הדחיפות? ענקיות הטכנולוגיה ובהן אמזון, אנתרופיק, אפל, קלאודפלייר, גוגל, מיקרוסופט, אופן-איי ואורקל פרסמו השבוע הצהרה משותפת חד משמעית הקוראת לכלל הארגונים בעולם לעבור לתקני ההצפנה החדשים של המכון הלאומי לתקנים מהר ככל האפשר.\n\nבתכלס מנהלי אבטחת מידע רבים עדיין מתייחסים לנושא הזה כאל פרויקט עתידי רחוק שיטופל בשנים הבאות. אולם מנכ״ל קלאודפלייר מתיו פרינס הדגיש כי החברות המובילות תודלקו במידע רגיש ודחוף המבהיר שמדובר באיום ממשי בטווח הנראה לעין, המחייב התאמה דחופה של תשתיות ההצפנה והתקשורת בכל המערכות המקוונות.\n\nהאם תשתיות האבטחה אצליכם בארגון כבר ערוכות לתרחיש של פריצת אלגוריתמי ההצפנה הקלאסיים?\n\n#Cryptography #CyberSecurity #InfoSec #Cloudflare #EnterpriseSecurity",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796487421-post-quantum-cryptogr/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796487421-post-quantum-cryptogr/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Simon Willison:\nhttps://simonwillison.net/2026/Dec/3/matthew-prince/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Simon Willison: Major technology leaders issued a joint statement urging immediate migration to NIST post-quantum cryptography"
+    },
+    {
+      "id": "post-4-1796487421",
+      "topic": "VisionPsy2 Lightweight Multimodal Edge Models",
+      "category": "ai_agents",
+      "source_url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "source_platform": "Hugging Face Blog (AI Models & Engineering)",
+      "posted_at": "Updated 2026-12-05 (Auto)",
+      "credibility_score": "9/10",
+      "credibility_rationale": "Official release post detailing lightweight multimodal edge models from Tether AI Research with standardized benchmark evaluations.",
+      "key_takeaways": [
+        "Tether AI Research released VisionPsy2, featuring 850M and 490M parameter multimodal models designed for local edge execution.",
+        "The models utilize geometric depth and vocabulary pruning to achieve high performance without draining device battery.",
+        "Enables local processing of sensitive visual data such as documents and IDs without sending images to cloud infrastructure."
+      ],
+      "post_angle": "לקח לבוני מערכות ואוטומציות",
+      "opening_hook": "למה להעלות תמונות רגישות לענן כשאפשר להריץ מודל ראייה מקומי על החומרה של הקצה?",
+      "linkedin_post": "למה להעלות תמונות רגישות לענן כשאפשר להריץ מודל ראייה מקומי על החומרה של הקצה? מחקר חדש שפורסם השבוע מציג את משפחת מודלי הראייה הקלים המאפשרים עיבוד מקומי של תמונות ומסמכים בגודל של פחות ממיליארד פרמטרים. עד כה, מודלי שפה משולבי ראייה קטנים סבלו מביצועים חלשים או שגרמו למכשירים ניידים להתחמם ולרוקן את הסוללה במהירות.\n\nבתכלס עבור מפתחים שבונים ארכיטקטורות מבוססות סוכנים, מודלים מהסוג הזה פותחים אפשרות לשמור על פרטיות מוחלטת בטיפול במסמכים מזהים וצילומי מסך רגישים. במקום לשלוח מידע פנימי לצד שלישי בענן, אפשר לשלב את שכבת התפיסה החזותית ישירות בתוך סביבת הלקוח המקומית תוך חיסכון משמעותי בעלויות אינפרסטרקטורה.\n\nהאם אתם שוקלים לשלב מודלי קצה קטנים בארכיטקטורת האוטומציות שלכם?\n\n#AI #EdgeComputing #OpenSource #MachineLearning #Developers",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796487421-visionpsy2-lightweigh/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796487421-visionpsy2-lightweigh/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Hugging Face Blog:\nhttps://huggingface.co/blog/qvac/visionpsy2-blog",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Hugging Face Blog: Tether AI Research released VisionPsy2, featuring 850M and 490M parameter multimodal models designed for local"
     }
   ]
 }
