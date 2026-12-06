@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; connect-src 'self' https://*.workers.dev https://*.up.railway.app; object-src 'none'; base-uri 'self'; frame-ancestors 'none'">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Alibaba Cloud Prompt Injection Incident — Publish Pack</title>
+  <title>OpenAI and Anthropic findings on cryptography weaknesses — Publish Pack</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -22,24 +22,28 @@
 
       <section class="card" dir="rtl">
         <h2 style="margin:0 0 8px; font-size:1rem;">2. פוסט מוכן + תגובה ראשונה</h2>
-        <pre id="post-body">נתקלתי בסיפור מעניין על מפתח שקיבל תשובה לא צפויה מה-CLI של Alibaba Cloud.
+        <pre id="post-body">המתמטיקה שעליה נשען האינטרנט לא השתנתה, אבל ההבנה שלנו לגבי החולשות שלה קיבלה תפנית חדה.
 
-במקום שגיאה סטנדרטית, המערכת החזירה בלוק JSON של מעל 7,000 תווים שכלל הנחיות פנימיות של ה AI ודרישה ל Client Attestation.
+מחקרים משותפים של OpenAI ו Anthropic חשפו פגיעויות במנגנוני הצפנה קיימים, כאלו שהיו שם מאז ומעולם, מה שהוביל את הממשל האמריקאי להאיץ את המעבר לתקני Post-Quantum Cryptography.
 
-בתכלס, זה אומר שצוותי SOC צריכים להתחיל להסתכל על ה Payloads של שגיאות מערכת לא רק כטקסט טכני, אלא כפוטנציאל ל Prompt Injection שנוצר בטעות על ידי מנגנוני הגנה אגרסיביים מדי.
+בתכלס, זה אומר שהתשתית שאנחנו בונים עליה היום צריכה להתחיל תהליך של מודרניזציה מוקדם מהצפוי.
 
-כשמערכת ה Risk Control מזהה תעבורה חשודה, היא עלולה לחשוף מידע פנימי בתגובה, מה שיוצר וקטור תקיפה חדש לגמרי עבור סוכני AI שמתקשרים עם ה Cloud.
+החדשות הטובות הן שהתקנים החדשים של NIST לא נפגעו, והם נשארים העוגן שלנו לעתיד.
 
-אם אתם בונים אוטומציות שמתממשקות עם ענן, תוודאו שהסוכנים שלכם יודעים להתעלם מתוכן לא צפוי בתגובות שגיאה.
+זה לא אומר שצריך להיכנס לפאניקה, אבל זה בהחלט אומר שצוותי אבטחה צריכים להתחיל לתכנן את ה Migration הארגוני שלהם כבר עכשיו.
 
-#CyberSecurity #SOC #CloudSecurity #AI #DevSecOps</pre>
+אל תחכו לרגע האחרון כדי להחליף אלגוריתמים קריטיים במערכות שלכם.
+
+האם הארגון שלכם כבר התחיל לבחון את המוכנות שלו לעולם של Post-Quantum?
+
+#Cryptography #CyberSecurity #AI #NIST #InfoSec</pre>
         <div class="btns" dir="ltr">
           <button type="button" id="btn-copy-post">Copy Post Text</button>
           <button type="button" class="ghost" id="btn-copy-comment">Copy 1st Comment Link</button>
         </div>
         <p style="font-size:12px; color:var(--ink2); margin:14px 0 4px;">תגובה ראשונה (לשמירה על חשיפה אורגנית):</p>
         <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך The Hacker News:
-https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html</pre>
+https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html</pre>
         <div id="pack-status" dir="ltr" style="font-size:13px; color:#5ec28f; min-height:20px; margin-top:8px;"></div>
       </section>
     </div>

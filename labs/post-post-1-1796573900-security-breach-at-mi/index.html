@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; connect-src 'self' https://*.workers.dev https://*.up.railway.app; object-src 'none'; base-uri 'self'; frame-ancestors 'none'">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Post-Quantum Cryptography Urgency — Publish Pack</title>
+  <title>Security breach at Mixpanel via third-party software — Publish Pack</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -22,24 +22,28 @@
 
       <section class="card" dir="rtl">
         <h2 style="margin:0 0 8px; font-size:1rem;">2. פוסט מוכן + תגובה ראשונה</h2>
-        <pre id="post-body">השיח סביב המעבר המיידי ל PQC תפס תאוצה, אבל חשוב להבין שאלגוריתמים חדשים הם כמעט תמיד פחות בטוחים מאלגוריתמים ותיקים שנבחנו במשך עשורים.
+        <pre id="post-body">כשאתה מקבל התראה על חדירה דרך תוכנת צד שלישי, אתה מבין מהר מאוד שההגנה שלך חזקה רק כמו החוליה הכי פחות מעודכנת בשרשרת.
 
-בתכלס, המעבר הזה הוא לא רק עניין של שדרוג גרסה, אלא שינוי ארכיטקטוני עמוק שעלול להשאיר אותנו חשופים ל AI Cryptanalysis אם לא נבצע אותו בזהירות.
+המקרה האחרון ב Mixpanel מדגיש בדיוק את זה, כשפגיעות בקוד פתוח אפשרה לתוקפים גישה למערכות.
 
-הבעיה היא לא רק הקוונטים, אלא העובדה שתוקפים כבר היום אוספים מידע מוצפן כדי לפענח אותו בעתיד.
+בתכלס, זה אומר שצוותי SOC חייבים היום לנהל לא רק את הקוד שלהם, ואת כל ה Dependencies וההרשאות של צד שלישי שרצות בתוך הסביבה.
 
-אם אתם בצוותי אבטחה, אל תרוצו להחליף הכל בלי למפות קודם כל אילו אלגוריתמים באמת נמצאים בשימוש אצלכם.
+ברגע שהאירוע זוהה, החברה נקטה בצעד הכרחי וביטלה את כל הגישות הישנות, כולל מעבר לשימוש ב Service Accounts בלבד ל API.
 
-לפעמים הצעד הכי בטוח הוא להבין בדיוק מה ה Legacy שאתם מריצים לפני שאתם מכניסים מורכבות חדשה למערכת.
+זה לקח חשוב לכל מי שמנהל אינטגרציות: אל תסמכו על OAuth ישן כשיש לכם אפשרות להדק הרשאות ברמת ה Service Account.
 
-#Cryptography #Security #InfoSec #Cyber #PQC</pre>
+תעברו על התיעוד שלכם ותראו מה עדיין חשוף שם בחוץ.
+
+מה הצעד הראשון שאתם עושים כשמגיעה התראה על פגיעות ב Library שאתם משתמשים בה?
+
+#CyberSecurity #SOC #SupplyChainSecurity #IncidentResponse #CloudSecurity</pre>
         <div class="btns" dir="ltr">
           <button type="button" id="btn-copy-post">Copy Post Text</button>
           <button type="button" class="ghost" id="btn-copy-comment">Copy 1st Comment Link</button>
         </div>
         <p style="font-size:12px; color:var(--ink2); margin:14px 0 4px;">תגובה ראשונה (לשמירה על חשיפה אורגנית):</p>
-        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך Schneier on Security:
-https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html</pre>
+        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:
+https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/</pre>
         <div id="pack-status" dir="ltr" style="font-size:13px; color:#5ec28f; min-height:20px; margin-top:8px;"></div>
       </section>
     </div>

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T22:36:41.164392+00:00",
+  "generated_at": "2026-12-06T16:18:20.750759+00:00",
   "stats": {
     "total_drafted": 4,
     "cyber_count": 2,
@@ -7,92 +7,92 @@
   },
   "posts": [
     {
-      "id": "post-1-1796510201",
-      "topic": "Anthropic and OpenAI Cryptography Vulnerabilities Discovery",
+      "id": "post-1-1796573900",
+      "topic": "Security breach at Mixpanel via third-party software",
       "category": "cyber_soc",
-      "source_url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+      "source_url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
       "source_platform": "BleepingComputer (Security & Incidents)",
-      "posted_at": "Updated 2026-12-05 (Auto)",
-      "credibility_score": "10/10",
-      "credibility_rationale": "High-credibility joint disclosure from major AI labs and corroborated by government warnings.",
-      "key_takeaways": [
-        "AI models discovered foundational math flaws in internet cryptography.",
-        "Migration timelines to post-quantum cryptography accelerated to 2027.",
-        "Findings do not pose an immediate public threat but highlight deep protocol risks."
-      ],
-      "post_angle": "זווית מהשטח / SOC & Ops: בוחן איך אנליסטים וצוותי אבטחה צריכים להתייחס לשינויים בתשתיות ההצפנה בעקבות גילויים של מודלי שפה.",
-      "opening_hook": "כשחברות כמו Anthropic ו OpenAI מודיעות במשותף על חולשות מתמטיקות בהצפנה ששומרת על האינטרנט, כדאי להרים את הראש מהלוגים.",
-      "linkedin_post": "כשחברות כמו Anthropic ו OpenAI מודיעות במשותף על חולשות מתמטיקות בהצפנה ששומרת על האינטרנט, כדאי להרים את הראש מהלוגים.\n\nהמחקרים האחרונים שבוצעו על ידי מודלים בטרם שחרורם חשפו פערים שקיימים מאז ומעולם במתמטיקה הבסיסית של פרוטוקולים מרכזיים, מה שהביא להאצת המעבר לתקני post-quantum cryptography כבר לשנת 2027.\n\nבפועל, מה זה אומר לצוותי ה SOC וניהול התשתיות ביום־יום?\n\nזה הזמן להתחיל לסקור את נכסי הקריפטוגרפיה בארגון, לבדוק אילו אלגוריתמים ישנים עדיין רצים בתוך הרישות הפנימי, ולהיערך לשינויי תצורה רוחביים במערכות ההגנה.\n\nמי שלא יתחיל למפות את התלות הזו עכשיו, ימצא את עצמו רץ אחורה כשיגיעו העדכונים הבאים מהרשויות.\n\nאיך הארגון שלכם מתכנן את המעבר להצפנה חדשה?\n\n#CyberSecurity #SOC #Cryptography #InfoSec #AI",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796510201-anthropic-and-openai/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796510201-anthropic-and-openai/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:\nhttps://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך BleepingComputer: AI models discovered foundational math flaws in internet cryptography."
-    },
-    {
-      "id": "post-2-1796510201",
-      "topic": "Inside Artificial Analysis v5 Intelligence Index Redesign",
-      "category": "ai_agents",
-      "source_url": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
-      "source_platform": "Latent Space (AI Engineering & Agents)",
-      "posted_at": "Updated 2026-12-05 (Auto)",
+      "posted_at": "Updated 2026-12-06 (Auto)",
       "credibility_score": "9/10",
-      "credibility_rationale": "Direct deep dive from an industry-leading engineering newsletter covering benchmarking methodologies.",
+      "credibility_rationale": "Direct disclosure from the company regarding an active incident investigation.",
       "key_takeaways": [
-        "Artificial Analysis v5 weights 60% of its index on private test sets.",
-        "Evaluation tests now simulate complex multi-step agent workflows like investment decks.",
-        "Engineers must evaluate models based on custom workloads rather than public leaderboards."
+        "Vulnerability in third-party open-source software led to unauthorized access",
+        "Immediate response included rotating credentials and revoking OAuth access",
+        "Shift to service accounts for API authentication is a critical security hardening step"
       ],
-      "post_angle": "פירוק מנגנון הנדסי: צלילה לתוך המכניקה של מבחני ביצועים למודלים ואיך בונים בנצ'מרק אמיתי לסוכני AI.",
-      "opening_hook": "רוב מנהלי הפיתוח שבוחרים מודל שפה חדש לפרויקט מסתכלים על ציון כללי שמזמן אינו משקף את המציאות.",
-      "linkedin_post": "רוב מנהלי הפיתוח שבוחרים מודל שפה חדש לפרויקט מסתכלים על ציון כללי שמזמן אינו משקף את המציאות.\n\nהמדד המעודכן Intelligence Index v5 משנה את חוקי המשחק בכך שהוא מקצה שישים אחוזים מהמשקל למערכי מבחנים פרטיים וסגורים, כדי למנוע מצב שבו מעבדות מאמנות מודלים במיוחד על השאלונים הציבוריים.\n\nבתכלס, כשמפתחים סוכני AI שמבצעים מאות צעדים רצופים בניתוח נתונים, הציון היבש שווה מעט מאוד אם ה harness ותהליכי העבודה אינם מותאמים לבעיית הקצה.\n\nמפתחים שבוחרים היום תשתיות צריכים להריץ מבחני אינטגרציה על נתונים פנימיים ולוודא שהמודל מספק תוצאות עקביות לאורך מאות קריאות API.\n\nאיך אתם מודדים את הביצועים של הסוכנים שלכם בסביבת הייצור?\n\n#AIAgents #MachineLearning #LLM #SoftwareEngineering #TechTrends",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796510201-inside-artificial-ana/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796510201-inside-artificial-ana/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Latent Space:\nhttps://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Latent Space: Artificial Analysis v5 weights 60% of its index on private test sets."
+      "post_angle": "SOC & Ops: Focus on the operational reality of responding to a supply chain incident and the necessity of strict API authentication controls.",
+      "opening_hook": "כשאתה מקבל התראה על חדירה דרך תוכנת צד שלישי, אתה מבין מהר מאוד שההגנה שלך חזקה רק כמו החוליה הכי פחות מעודכנת בשרשרת.",
+      "linkedin_post": "כשאתה מקבל התראה על חדירה דרך תוכנת צד שלישי, אתה מבין מהר מאוד שההגנה שלך חזקה רק כמו החוליה הכי פחות מעודכנת בשרשרת.\n\nהמקרה האחרון ב Mixpanel מדגיש בדיוק את זה, כשפגיעות בקוד פתוח אפשרה לתוקפים גישה למערכות.\n\nבתכלס, זה אומר שצוותי SOC חייבים היום לנהל לא רק את הקוד שלהם, ואת כל ה Dependencies וההרשאות של צד שלישי שרצות בתוך הסביבה.\n\nברגע שהאירוע זוהה, החברה נקטה בצעד הכרחי וביטלה את כל הגישות הישנות, כולל מעבר לשימוש ב Service Accounts בלבד ל API.\n\nזה לקח חשוב לכל מי שמנהל אינטגרציות: אל תסמכו על OAuth ישן כשיש לכם אפשרות להדק הרשאות ברמת ה Service Account.\n\nתעברו על התיעוד שלכם ותראו מה עדיין חשוף שם בחוץ.\n\nמה הצעד הראשון שאתם עושים כשמגיעה התראה על פגיעות ב Library שאתם משתמשים בה?\n\n#CyberSecurity #SOC #SupplyChainSecurity #IncidentResponse #CloudSecurity",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796573900-security-breach-at-mi/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796573900-security-breach-at-mi/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:\nhttps://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך BleepingComputer: Vulnerability in third-party open-source software led to unauthorized access"
     },
     {
-      "id": "post-3-1796510201",
-      "topic": "OpenAI and Anthropic Cryptography Discovery and Joint Statement",
-      "category": "ai_agents",
-      "source_url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "source_platform": "OpenAI (AI Releases & Research)",
-      "posted_at": "Updated 2026-12-05 (Auto)",
-      "credibility_score": "10/10",
-      "credibility_rationale": "Official joint statement published directly by OpenAI and corroborated by security agencies.",
-      "key_takeaways": [
-        "Unreleased AI models successfully identified foundational cryptographic math weaknesses.",
-        "Tech labs are restricting access and adding safeguards against automated attack generation.",
-        "Collaboration with the US government highlights the intersection of AI safety and national security."
-      ],
-      "post_angle": "זווית סקפטית / Reality Check: הפרכת ההייפ סביב יכולות AI והתמקדות בניהול סיכונים אמיתי במחקר אבטחה.",
-      "opening_hook": "הכותרות על מודלי AI שמגלים חולשות הצפנה נוטות להכניס את התעשייה ללחיצת פאניקה מיותרת.",
-      "linkedin_post": "הכותרות על מודלי AI שמגלים חולשות הצפנה נוטות להכניס את התעשייה ללחיצת פאניקה מיותרת.\n\nהמציאות הטכנית שמפורטת בהצהרה המשותפת מזכירה שמדובר בחולשות מתמטיקות ותיקות במבנה של אלגוריתמים קיימים, ולא בפרצה חדשה שהוקמה אתמול בלילה.\n\nבפועל, המשמעות היא שמעבדות המחקר משתמשות בבדיקות מאמץ מתקדמות כדי למצוא את הסדקים לפני שגורמים עוינים יעשו זאת באמצעות מערכות אוטונומיות.\n\nאנשי אבטחה ומהנדסים חייבים להבין שניהול סיכונים מודרני דורש שקיפות ועבודה צמודה עם הנחיות גופי ההנחות הלאומיים, תוך הטמעת מנגנוני הגנה פנימיים על המודלים שלנו.\n\nהאם לדעתכם חוקרי אבטחה צריכים לשתף את כל הממצאים שלהם מיד עם גילויים?\n\n#CyberSecurity #AI #OpenAI #Anthropic #RiskManagement",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796510201-openai-and-anthropic/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796510201-openai-and-anthropic/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך OpenAI:\nhttps://openai.com/index/joint-statement-recent-advances-cryptography",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך OpenAI: Unreleased AI models successfully identified foundational cryptographic math weaknesses."
-    },
-    {
-      "id": "post-4-1796510201",
-      "topic": "Detecting Police Cars Using Wi-Fi and Bluetooth Signals",
+      "id": "post-2-1796573900",
+      "topic": "OpenAI and Anthropic findings on cryptography weaknesses",
       "category": "cyber_soc",
-      "source_url": "https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html",
-      "source_platform": "Schneier on Security (Cryptography, Security & AI)",
-      "posted_at": "Updated 2026-12-05 (Auto)",
-      "credibility_score": "8/10",
-      "credibility_rationale": "Analyzed by prominent security expert Bruce Schneier, focusing on physical infrastructure and wireless telemetry.",
+      "source_url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+      "source_platform": "The Hacker News (Cybersecurity & Threats)",
+      "posted_at": "Updated 2026-12-06 (Auto)",
+      "credibility_score": "10/10",
+      "credibility_rationale": "Joint statement from major AI labs confirming research findings disclosed to the US government.",
       "key_takeaways": [
-        "Modern vehicles emit continuous Wi-Fi and Bluetooth beacons from onboard routers and body cams.",
-        "Passive wireless monitoring highlights the digital footprint of connected hardware in the field.",
-        "Context and signal correlation are essential when analyzing ambient RF data."
+        "Weaknesses identified in underlying mathematics of current internet cryptography",
+        "Findings do not impact NIST post-quantum standards",
+        "Major labs are accelerating migration to post-quantum cryptography to 2027"
       ],
-      "post_angle": "לקח לבוני מערכות ואוטומציות: איך ניתוח חתימות אלקטרוניות מלמד על חשיפת נתונים במערכות משובצות.",
-      "opening_hook": "רכב מודרני שמלא בציוד תקשורת מתנהג בדיוק כמו ארון תקשורת נייד שמשדר החוצה בלי הפסקה.",
-      "linkedin_post": "רכב מודרני שמלא בציוד תקשורת מתנהג בדיוק כמו ארון תקשורת נייד שמשדר החוצה בלי הפסקה.\n\nכלים שמנתחים מידע אלחוטי פתוח ממחישים כמה קשה להסתיר חתימה אלקטרונית כאשר יש ברכב מצלמות גוף, ראוטרים פנימיים ומערכות ניווט שמתקשרות אחת עם השנייה ב Bluetooth ו Wi-Fi.\n\nבפועל, עבור מהנדסים שמתכננים מערכות חכמות או התקני קצה בסביבות רגישות, מדובר בתזכורת לכך שכל רכיב חומרה משדר מידע סביבתי שניתן לאסוף בקלות יחסית.\n\nבניית ארכיטקטורה מאובטחת דורשת צמצום של שידורים אלחוטיים מיותרים והקשחה של פרוטוקולים כדי למנוע זיהוי פסיבי של נכסים ארגוניים.\n\nאיזה אתגר אבטחה אתם פוגשים לאחרונה ברמת החומרה והתקשורת האלחוטית?\n\n#CyberSecurity #IoT #Wireless #NetworkSecurity #SecOps",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796510201-detecting-police-cars/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796510201-detecting-police-cars/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Schneier on Security:\nhttps://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Schneier on Security: Modern vehicles emit continuous Wi-Fi and Bluetooth beacons from onboard routers and body cams."
+      "post_angle": "פירוק מנגנון הנדסי: הסבר על הפער בין מתמטיקה בסיסית לבין תקני הצפנה עמידים לקוונטים.",
+      "opening_hook": "המתמטיקה שעליה נשען האינטרנט לא השתנתה, אבל ההבנה שלנו לגבי החולשות שלה קיבלה תפנית חדה.",
+      "linkedin_post": "המתמטיקה שעליה נשען האינטרנט לא השתנתה, אבל ההבנה שלנו לגבי החולשות שלה קיבלה תפנית חדה.\n\nמחקרים משותפים של OpenAI ו Anthropic חשפו פגיעויות במנגנוני הצפנה קיימים, כאלו שהיו שם מאז ומעולם, מה שהוביל את הממשל האמריקאי להאיץ את המעבר לתקני Post-Quantum Cryptography.\n\nבתכלס, זה אומר שהתשתית שאנחנו בונים עליה היום צריכה להתחיל תהליך של מודרניזציה מוקדם מהצפוי.\n\nהחדשות הטובות הן שהתקנים החדשים של NIST לא נפגעו, והם נשארים העוגן שלנו לעתיד.\n\nזה לא אומר שצריך להיכנס לפאניקה, אבל זה בהחלט אומר שצוותי אבטחה צריכים להתחיל לתכנן את ה Migration הארגוני שלהם כבר עכשיו.\n\nאל תחכו לרגע האחרון כדי להחליף אלגוריתמים קריטיים במערכות שלכם.\n\nהאם הארגון שלכם כבר התחיל לבחון את המוכנות שלו לעולם של Post-Quantum?\n\n#Cryptography #CyberSecurity #AI #NIST #InfoSec",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796573900-openai-and-anthropic/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796573900-openai-and-anthropic/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך The Hacker News:\nhttps://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך The Hacker News: Weaknesses identified in underlying mathematics of current internet cryptography"
+    },
+    {
+      "id": "post-3-1796573900",
+      "topic": "Use of Codex for building internal AI agent infrastructure",
+      "category": "ai_agents",
+      "source_url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "source_platform": "OpenAI (AI Releases & Research)",
+      "posted_at": "Updated 2026-12-06 (Auto)",
+      "credibility_score": "9/10",
+      "credibility_rationale": "Official customer case study detailing engineering implementation.",
+      "key_takeaways": [
+        "Using existing agent harnesses significantly reduces development time",
+        "Codex app server manages MCP connections and tool execution",
+        "Modular architecture allows for rapid scaling of internal AI tools"
+      ],
+      "post_angle": "לקח לבוני מערכות ואוטומציות: איך לבנות סוכני AI בצורה מודולרית תוך שימוש בתשתיות קיימות במקום להמציא את הגלגל.",
+      "opening_hook": "בניית סוכן AI מאפס היא פרויקט הנדסי מורכב, אבל לפעמים הסוד הוא להפסיק לכתוב את הכל בעצמכם.",
+      "linkedin_post": "בניית סוכן AI מאפס היא פרויקט הנדסי מורכב, אבל לפעמים הסוד הוא להפסיק לכתוב את הכל בעצמכם.\n\nהסיפור של Sierra על בניית פלטפורמת Pinecone מראה איך שימוש ב Agent Harness קיים מאפשר להרים מערכת מקצה לקצה בשבוע אחד במקום בשלושה חודשים.\n\nבתכלס, זה אומר שכמפתחים, הערך האמיתי שלנו נמצא בחיבור של הכלים הנכונים ובבניית הלוגיקה העסקית הייחודית, לא בניהול ה Threads וה Sandbox של המודל.\n\nהם השתמשו בשרת של Codex כדי לנהל חיבורי MCP וכלים, מה שפינה להם זמן להתמקד בהפרדת נתונים וטסטים.\n\nכשאתם מתכננים את האוטומציה הבאה, תשאלו את עצמכם אם אתם בונים תשתית או מוצר.\n\nאם אתם בונים תשתית, תבדקו אם אפשר להשתמש בקיים כדי להאיץ את ה Delivery.\n\nמה הכלים שאתם הכי סומכים עליהם היום כדי להריץ סוכנים בסביבת הייצור?\n\n#AI #Agents #Engineering #Automation #DevOps",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796573900-use-of-codex-for-buil/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796573900-use-of-codex-for-buil/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך OpenAI:\nhttps://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך OpenAI: Using existing agent harnesses significantly reduces development time"
+    },
+    {
+      "id": "post-4-1796573900",
+      "topic": "Recursive Language Models and agent architecture",
+      "category": "ai_agents",
+      "source_url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
+      "source_platform": "Latent Space (AI Engineering & Agents)",
+      "posted_at": "Updated 2026-12-06 (Auto)",
+      "credibility_score": "8/10",
+      "credibility_rationale": "Analysis of top research papers from NeurIPS 2026.",
+      "key_takeaways": [
+        "Recursive Language Models allow models to inspect long inputs using code",
+        "Focus on compute allocation for complex parts of prompts",
+        "Shift towards more efficient inference and verification methods"
+      ],
+      "post_angle": "זווית סקפטית / Reality Check: אתגור הגישה של דחיסת הכל לתוך Prompt אחד ומעבר לארכיטקטורות רקורסיביות.",
+      "opening_hook": "כולם מדברים על מודלים גדולים יותר, אבל המחקרים הכי מעניינים השנה מדברים דווקא על איך לעבוד חכם יותר עם מה שיש.",
+      "linkedin_post": "כולם מדברים על מודלים גדולים יותר, אבל המחקרים הכי מעניינים השנה מדברים דווקא על איך לעבוד חכם יותר עם מה שיש.\n\nהמעבר למודלים רקורסיביים שמאפשרים למודל לבחון קלטים ארוכים בעזרת קוד, במקום לדחוף הכל ל Context Window אחד, הוא שינוי תפיסה משמעותי.\n\nבתכלס, זה אומר שאנחנו צריכים להפסיק להסתמך על ה Prompt כפתרון לכל בעיה ולהתחיל לבנות ארכיטקטורה שמקצה Compute בצורה דינמית לחלקים הקשים של המשימה.\n\nזה לא הייפ, זו הנדסה של יעילות.\n\nאם אתם עדיין מנסים לדחוס הכל לתוך Prompt אחד, אולי הגיע הזמן לבחון מחדש את הארכיטקטורה שלכם.\n\nאיך אתם מתמודדים עם משימות מורכבות שדורשות יותר מהקשר פשוט?\n\n#AI #MachineLearning #NeurIPS #Architecture #LLM",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796573900-recursive-language-mo/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796573900-recursive-language-mo/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Latent Space:\nhttps://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Latent Space: Recursive Language Models allow models to inspect long inputs using code"
     }
   ]
 }

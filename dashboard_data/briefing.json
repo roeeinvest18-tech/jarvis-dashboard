@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T15:30:48.963546+00:00",
+  "generated_at": "2026-12-06T16:18:22.516441+00:00",
   "date": "2026-12-06",
   "market": {
     "regime": "DEFENSIVE",
@@ -32,28 +32,28 @@
   },
   "jobs": [
     {
-      "id": "remoteok-1138497",
-      "title": "AI Marketer (Sermo)",
-      "platform": "RemoteOK (Live Cloud)",
-      "match_score": 79,
+      "id": "wwr-451159528",
+      "title": "Anthropic: Research Engineer, Machine Learning (RL Velocity)",
+      "platform": "WeWorkRemotely (Live Cloud)",
+      "match_score": 81,
       "has_poc": false,
       "poc_live_url": ""
     },
     {
-      "id": "remotive-2091165",
-      "title": "Full-Stack Developer (Fluence International, Inc.)",
-      "platform": "Remotive (Live Cloud)",
-      "match_score": 79,
+      "id": "arbeitnow-freelance-technical-product-owner-enterprise-ai-aw",
+      "title": "Freelance Technical Product Owner – Enterprise AI & AWS Cloud (m/w/d) | Remote (Time to hi",
+      "platform": "Arbeitnow Remote (Live Cloud)",
+      "match_score": 81,
       "has_poc": false,
       "poc_live_url": ""
     }
   ],
   "content": {
-    "id": "post-1-1796510201",
-    "topic": "Anthropic and OpenAI Cryptography Vulnerabilities Discovery",
+    "id": "post-1-1796573900",
+    "topic": "Security breach at Mixpanel via third-party software",
     "category": "cyber_soc",
-    "opening_hook": "כשחברות כמו Anthropic ו OpenAI מודיעות במשותף על חולשות מתמטיקות בהצפנה ששומרת על האינטרנט, כדאי להרים את הראש מהלוגים.",
-    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796510201-anthropic-and-openai/"
+    "opening_hook": "כשאתה מקבל התראה על חדירה דרך תוכנת צד שלישי, אתה מבין מהר מאוד שההגנה שלך חזקה רק כמו החוליה הכי פחות מעודכנת בשרשרת.",
+    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796573900-security-breach-at-mi/"
   },
   "painpoint": {
     "title_en": "AI-Generated Custom Pet Memorial and Portrait Blankets",
@@ -64,31 +64,31 @@
   },
   "labs_builds": [
     {
-      "slug": "ecom-ai-generated-custom-pet-memorial-and-po",
-      "kind": "ecom_kit",
-      "title": "AI-Generated Custom Pet Memorial and Portrait Blankets",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-ai-generated-custom-pet-memorial-and-po/",
+      "slug": "post-post-4-1796573900-recursive-language-mo",
+      "kind": "content_pack",
+      "title": "Recursive Language Models and agent architecture",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796573900-recursive-language-mo/",
       "status": "live"
     },
     {
-      "slug": "post-post-4-1796510201-detecting-police-cars",
+      "slug": "post-post-3-1796573900-use-of-codex-for-buil",
       "kind": "content_pack",
-      "title": "Detecting Police Cars Using Wi-Fi and Bluetooth Signals",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796510201-detecting-police-cars/",
+      "title": "Use of Codex for building internal AI agent infrastructure",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796573900-use-of-codex-for-buil/",
       "status": "live"
     },
     {
-      "slug": "post-post-3-1796510201-openai-and-anthropic",
+      "slug": "post-post-2-1796573900-openai-and-anthropic",
       "kind": "content_pack",
-      "title": "OpenAI and Anthropic Cryptography Discovery and Joint Statement",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796510201-openai-and-anthropic/",
+      "title": "OpenAI and Anthropic findings on cryptography weaknesses",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796573900-openai-and-anthropic/",
       "status": "live"
     },
     {
-      "slug": "post-post-2-1796510201-inside-artificial-ana",
+      "slug": "post-post-1-1796573900-security-breach-at-mi",
       "kind": "content_pack",
-      "title": "Inside Artificial Analysis v5 Intelligence Index Redesign",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796510201-inside-artificial-ana/",
+      "title": "Security breach at Mixpanel via third-party software",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796573900-security-breach-at-mi/",
       "status": "live"
     }
   ]
