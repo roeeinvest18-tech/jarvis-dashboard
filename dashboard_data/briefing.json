@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T22:24:05.217088+00:00",
+  "generated_at": "2026-12-06T22:39:21.142172+00:00",
   "date": "2026-12-06",
   "market": {
     "regime": "DEFENSIVE",
@@ -32,28 +32,28 @@
   },
   "jobs": [
     {
-      "id": "wwr-451159528",
-      "title": "Anthropic: Research Engineer, Machine Learning (RL Velocity)",
+      "id": "wwr-70253035",
+      "title": "Anthropic: Research Operations, External Artifacts",
       "platform": "WeWorkRemotely (Live Cloud)",
       "match_score": 81,
       "has_poc": false,
       "poc_live_url": ""
     },
     {
-      "id": "arbeitnow-freelance-technical-product-owner-enterprise-ai-aw",
-      "title": "Freelance Technical Product Owner – Enterprise AI & AWS Cloud (m/w/d) | Remote (Time to hi",
-      "platform": "Arbeitnow Remote (Live Cloud)",
-      "match_score": 81,
+      "id": "wwr-648254621",
+      "title": "Veriforce: Software Developer (.NETCore and React)",
+      "platform": "WeWorkRemotely (Live Cloud)",
+      "match_score": 67,
       "has_poc": false,
       "poc_live_url": ""
     }
   ],
   "content": {
-    "id": "post-1-1796573900",
-    "topic": "Security breach at Mixpanel via third-party software",
+    "id": "post-1-1796596760",
+    "topic": "ArtexPot honeypot against ARTEX AI pentesting framework",
     "category": "cyber_soc",
-    "opening_hook": "כשאתה מקבל התראה על חדירה דרך תוכנת צד שלישי, אתה מבין מהר מאוד שההגנה שלך חזקה רק כמו החוליה הכי פחות מעודכנת בשרשרת.",
-    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796573900-security-breach-at-mi/"
+    "opening_hook": "כשאנשי תקיפה משתמשים בכלי פנטסטינג מבוסס AI כדי לחדור לתשתיות ענן תוך שעות ספורות, המשחק ב SOC משתנה לחלוטין.",
+    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796596760-artexpot-honeypot-aga/"
   },
   "painpoint": {
     "title_en": "Tablet Digital Planners and Personalized Productivity Template Bundles",
@@ -64,31 +64,31 @@
   },
   "labs_builds": [
     {
-      "slug": "mvp-recurring-subscription-management-and-pa",
-      "kind": "saas_mvp",
-      "title": "Recurring Subscription Management and Payments for Agencies",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/mvp-recurring-subscription-management-and-pa/",
+      "slug": "post-post-4-1796596760-ash-a-leading-physica",
+      "kind": "content_pack",
+      "title": "Ash: a leading Physical AI model built for the edge using CompactifAI",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796596760-ash-a-leading-physica/",
       "status": "live"
     },
     {
-      "slug": "post-post-4-1796573900-recursive-language-mo",
+      "slug": "post-post-3-1796596760-google-research-1024",
       "kind": "content_pack",
-      "title": "Recursive Language Models and agent architecture",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796573900-recursive-language-mo/",
+      "title": "Google Research 1024-bit RSA cryptography results and Batch Factorization",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796596760-google-research-1024/",
       "status": "live"
     },
     {
-      "slug": "post-post-3-1796573900-use-of-codex-for-buil",
+      "slug": "post-post-2-1796596760-joint-industry-statem",
       "kind": "content_pack",
-      "title": "Use of Codex for building internal AI agent infrastructure",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796573900-use-of-codex-for-buil/",
+      "title": "Joint industry statement from OpenAI, Anthropic and cloud giants on Post-Quantum migration",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796596760-joint-industry-statem/",
       "status": "live"
     },
     {
-      "slug": "post-post-2-1796573900-openai-and-anthropic",
+      "slug": "post-post-1-1796596760-artexpot-honeypot-aga",
       "kind": "content_pack",
-      "title": "OpenAI and Anthropic findings on cryptography weaknesses",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796573900-openai-and-anthropic/",
+      "title": "ArtexPot honeypot against ARTEX AI pentesting framework",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796596760-artexpot-honeypot-aga/",
       "status": "live"
     }
   ]

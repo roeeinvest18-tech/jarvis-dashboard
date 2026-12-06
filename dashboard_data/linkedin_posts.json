@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T16:18:20.750759+00:00",
+  "generated_at": "2026-12-06T22:39:20.253372+00:00",
   "stats": {
     "total_drafted": 4,
     "cyber_count": 2,
@@ -7,92 +7,92 @@
   },
   "posts": [
     {
-      "id": "post-1-1796573900",
-      "topic": "Security breach at Mixpanel via third-party software",
+      "id": "post-1-1796596760",
+      "topic": "ArtexPot honeypot against ARTEX AI pentesting framework",
       "category": "cyber_soc",
-      "source_url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+      "source_url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
       "source_platform": "BleepingComputer (Security & Incidents)",
       "posted_at": "Updated 2026-12-06 (Auto)",
-      "credibility_score": "9/10",
-      "credibility_rationale": "Direct disclosure from the company regarding an active incident investigation.",
+      "credibility_score": "9",
+      "credibility_rationale": "Detailed reporting from BleepingComputer on active cybercriminal usage and defensive honeypots against the ARTEX AI framework.",
       "key_takeaways": [
-        "Vulnerability in third-party open-source software led to unauthorized access",
-        "Immediate response included rotating credentials and revoking OAuth access",
-        "Shift to service accounts for API authentication is a critical security hardening step"
+        "ARTEX version 0.3.15 contains design weaknesses exploitable by honeypots.",
+        "ArtexPot achieves remote code execution to compromise offensive environments in under three minutes.",
+        "Threat actors weaponized the AI pentesting tool against government and financial sectors."
       ],
-      "post_angle": "SOC & Ops: Focus on the operational reality of responding to a supply chain incident and the necessity of strict API authentication controls.",
-      "opening_hook": "כשאתה מקבל התראה על חדירה דרך תוכנת צד שלישי, אתה מבין מהר מאוד שההגנה שלך חזקה רק כמו החוליה הכי פחות מעודכנת בשרשרת.",
-      "linkedin_post": "כשאתה מקבל התראה על חדירה דרך תוכנת צד שלישי, אתה מבין מהר מאוד שההגנה שלך חזקה רק כמו החוליה הכי פחות מעודכנת בשרשרת.\n\nהמקרה האחרון ב Mixpanel מדגיש בדיוק את זה, כשפגיעות בקוד פתוח אפשרה לתוקפים גישה למערכות.\n\nבתכלס, זה אומר שצוותי SOC חייבים היום לנהל לא רק את הקוד שלהם, ואת כל ה Dependencies וההרשאות של צד שלישי שרצות בתוך הסביבה.\n\nברגע שהאירוע זוהה, החברה נקטה בצעד הכרחי וביטלה את כל הגישות הישנות, כולל מעבר לשימוש ב Service Accounts בלבד ל API.\n\nזה לקח חשוב לכל מי שמנהל אינטגרציות: אל תסמכו על OAuth ישן כשיש לכם אפשרות להדק הרשאות ברמת ה Service Account.\n\nתעברו על התיעוד שלכם ותראו מה עדיין חשוף שם בחוץ.\n\nמה הצעד הראשון שאתם עושים כשמגיעה התראה על פגיעות ב Library שאתם משתמשים בה?\n\n#CyberSecurity #SOC #SupplyChainSecurity #IncidentResponse #CloudSecurity",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796573900-security-breach-at-mi/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796573900-security-breach-at-mi/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:\nhttps://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך BleepingComputer: Vulnerability in third-party open-source software led to unauthorized access"
+      "post_angle": "זווית מהשטח / SOC & Ops: נפתח בתרחיש מוכר מהשטח או מלוגים, מראה מה השתנה בפרקטיקה ואיך בודקים זאת בפועל.",
+      "opening_hook": "כשאנשי תקיפה משתמשים בכלי פנטסטינג מבוסס AI כדי לחדור לתשתיות ענן תוך שעות ספורות, המשחק ב SOC משתנה לחלוטין.",
+      "linkedin_post": "כשאנשי תקיפה משתמשים בכלי פנטסטינג מבוסס AI כדי לחדור לתשתיות ענן תוך שעות ספורות, המשחק ב SOC משתנה לחלוטין.\n\nבמקום לחכות להתראות רגילות, חוקרים פיתחו לאחרונה את ArtexPot, מערכת מלכודת דבש שמנצלת חולשה בגרסה 0.3.15 של פלטפורמת ARTEX כדי להחזיר מתקפה נגדית.\n\nבתכלס, עבור צוותי אבטחה ביום־יום, זה אומר שהפכתם מנרדפים למי שמסוגלים להשיג שליטה מרחוק על סביבת התוקף בתוך דקות בודדות.\n\nהסיפור כאן מלמד אותנו ששילוב אוטומציה ואגרסיביות בתהליכי תגובה לאירועים הוא כבר לא בגדר המלצה, אלא הדרך היחידה לעמוד בקצב של כלי תקיפה אוטונומיים.\n\nאיך ה SOC שלכם מתכונן לאיומים שרצים במהירות מכונה?\n\nCyberSecurity SOC IncidentResponse AIAutomation ThreatHunting CloudSecurity",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796596760-artexpot-honeypot-aga/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796596760-artexpot-honeypot-aga/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:\nhttps://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך BleepingComputer: ARTEX version 0.3.15 contains design weaknesses exploitable by honeypots."
     },
     {
-      "id": "post-2-1796573900",
-      "topic": "OpenAI and Anthropic findings on cryptography weaknesses",
+      "id": "post-2-1796596760",
+      "topic": "Joint industry statement from OpenAI, Anthropic and cloud giants on Post-Quantum migration",
+      "category": "ai_agents",
+      "source_url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+      "source_platform": "Simon Willison (AI Agents & LLM Architecture)",
+      "posted_at": "Updated 2026-12-06 (Auto)",
+      "credibility_score": "10",
+      "credibility_rationale": "Direct documentation of a joint statement by major AI labs and cloud providers regarding underlying cryptographic vulnerabilities.",
+      "key_takeaways": [
+        "OpenAI and Anthropic researchers found underlying mathematical weaknesses in internet cryptography while testing unreleased models.",
+        "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle issued a joint statement.",
+        "Organizations are urged to migrate to NIST PQC algorithms as soon as possible."
+      ],
+      "post_angle": "פירוק מנגנון הנדסי: צולל ישר לנתון מפתיע או פער טכני מתוך המקור ומסביר בבהירות איך המנגנון עובד מתחת למכסה המנוע.",
+      "opening_hook": "החולשות האמיתיות שמדאיגות ענקיות כמו OpenAI ו Anthropic אינן בארכיטקטורה של מודלי שפה, אלא במתמטיקה הבסיסית שמגינה על האינטרנט.",
+      "linkedin_post": "החולשות האמיתיות שמדאיגות ענקיות כמו OpenAI ו Anthropic אינן בארכיטקטורה של מודלי שפה, אלא במתמטיקה הבסיסית שמגינה על האינטרנט.\n\nבמהלך בדיקות של מודלים לא משוחררים, חוקרים גילו סדקים במבנים הקריפטוגרפיים הוותיקים שאילצו את אמזון, אפל, גוגל ומיקרוסופט לפרסם קריאה משותפת למעבר דחוף לתקני PQC של NIST.\n\nמתחת לכסות המנוע, מדובר בחולשות מתמטיות קקנוניות שתמיד היו קיימות ושאינן קשורות לתקנים הקוונטיים החדשים.\n\nבתכלס, מפתחים ומהנדסי תשתיות חייבים להבין ששדרוג פרוטוקולים והטמעת הצפנה פוסט-קוונטית אינם פרויקט עתידי, אלא צו שעה להבטחת עמידות המערכות.\n\nהאם הארגון שלכם כבר ממפה את התלות שלו במפתחות הצפנה ישנים?\n\nCryptography PostQuantum CloudSecurity AIArchitecture SecurityEngineering DevSecOps",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796596760-joint-industry-statem/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796596760-joint-industry-statem/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Simon Willison:\nhttps://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Simon Willison: OpenAI and Anthropic researchers found underlying mathematical weaknesses in internet cryptography while testi"
+    },
+    {
+      "id": "post-3-1796596760",
+      "topic": "Google Research 1024-bit RSA cryptography results and Batch Factorization",
       "category": "cyber_soc",
-      "source_url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
-      "source_platform": "The Hacker News (Cybersecurity & Threats)",
+      "source_url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html",
+      "source_platform": "Schneier on Security (Cryptography, Security & AI)",
       "posted_at": "Updated 2026-12-06 (Auto)",
-      "credibility_score": "10/10",
-      "credibility_rationale": "Joint statement from major AI labs confirming research findings disclosed to the US government.",
+      "credibility_score": "9",
+      "credibility_rationale": "Detailed technical breakdown by security experts of recent cryptographic research regarding 1024-bit RSA keys.",
       "key_takeaways": [
-        "Weaknesses identified in underlying mathematics of current internet cryptography",
-        "Findings do not impact NIST post-quantum standards",
-        "Major labs are accelerating migration to post-quantum cryptography to 2027"
+        "Google Research released results showing reduced-cost RSA signature forgery for 1024-bit keys.",
+        "Batch factorization of RSA moduli cuts factorization cost to roughly 1.7 percent of a single modulus.",
+        "Running legacy 1024-bit RSA signing oracles in production exposes systems to severe risks."
       ],
-      "post_angle": "פירוק מנגנון הנדסי: הסבר על הפער בין מתמטיקה בסיסית לבין תקני הצפנה עמידים לקוונטים.",
-      "opening_hook": "המתמטיקה שעליה נשען האינטרנט לא השתנתה, אבל ההבנה שלנו לגבי החולשות שלה קיבלה תפנית חדה.",
-      "linkedin_post": "המתמטיקה שעליה נשען האינטרנט לא השתנתה, אבל ההבנה שלנו לגבי החולשות שלה קיבלה תפנית חדה.\n\nמחקרים משותפים של OpenAI ו Anthropic חשפו פגיעויות במנגנוני הצפנה קיימים, כאלו שהיו שם מאז ומעולם, מה שהוביל את הממשל האמריקאי להאיץ את המעבר לתקני Post-Quantum Cryptography.\n\nבתכלס, זה אומר שהתשתית שאנחנו בונים עליה היום צריכה להתחיל תהליך של מודרניזציה מוקדם מהצפוי.\n\nהחדשות הטובות הן שהתקנים החדשים של NIST לא נפגעו, והם נשארים העוגן שלנו לעתיד.\n\nזה לא אומר שצריך להיכנס לפאניקה, אבל זה בהחלט אומר שצוותי אבטחה צריכים להתחיל לתכנן את ה Migration הארגוני שלהם כבר עכשיו.\n\nאל תחכו לרגע האחרון כדי להחליף אלגוריתמים קריטיים במערכות שלכם.\n\nהאם הארגון שלכם כבר התחיל לבחון את המוכנות שלו לעולם של Post-Quantum?\n\n#Cryptography #CyberSecurity #AI #NIST #InfoSec",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796573900-openai-and-anthropic/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796573900-openai-and-anthropic/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך The Hacker News:\nhttps://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך The Hacker News: Weaknesses identified in underlying mathematics of current internet cryptography"
+      "post_angle": "זווית סקפטית / Reality Check: מאתגר הנחה נפוצה בשוק בעזרת הנתונים המדויקים מהכתבה, בלי הייפ ובלי דרמה.",
+      "opening_hook": "מי שממשיך להריץ היום מפתחות RSA באורך 1024 ביט מניח שהמערכות שלו חסינות, אבל מחקר חדש של גוגל מוכיח כמה ההנחה הזו שגויה.",
+      "linkedin_post": "מי שממשיך להריץ היום מפתחות RSA באורך 1024 ביט מניח שהמערכות שלו חסינות, אבל מחקר חדש של גוגל מוכיח כמה ההנחה הזו שגויה.\n\nהתוצאות החדשות בתחום הקריפטוגרפיה מציגות פקטוריזציה אבסולוטית בקבוצות שמורידה את העלות ל־1.7 אחוז בלבד ממודולוס בודד, לצד יכולת זיוף חתימות מופחתת על מפתחות ישנים.\n\nבתכלס, אם עדיין יש לכם ב־SIEM או במערכות הפנים־ארגוניות שירותים שמשתמשים באורכי מפתח חלשים כאלה, אתם מזמינים צרות ששום כלי ניטור מתקדם לא יוכל למנוע.\n\nהגיע הזמן להפסיק להתעלם מסטנדרטים פרימיטיביים שנותרו מאחור ולנקות את הקוד מוותיקים מסוכנים.\n\nאילו עוד טכנולוגיות ישנות זרוקות אצלכם בייצור בלי בקרה?\n\nCryptography SecurityAnalysis VulnerabilityManagement SOC ThreatIntelligence InfoSec",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796596760-google-research-1024/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796596760-google-research-1024/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Schneier on Security:\nhttps://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Schneier on Security: Google Research released results showing reduced-cost RSA signature forgery for 1024-bit keys."
     },
     {
-      "id": "post-3-1796573900",
-      "topic": "Use of Codex for building internal AI agent infrastructure",
+      "id": "post-4-1796596760",
+      "topic": "Ash: a leading Physical AI model built for the edge using CompactifAI",
       "category": "ai_agents",
-      "source_url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "source_platform": "OpenAI (AI Releases & Research)",
+      "source_url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "source_platform": "Hugging Face Blog (AI Models & Engineering)",
       "posted_at": "Updated 2026-12-06 (Auto)",
-      "credibility_score": "9/10",
-      "credibility_rationale": "Official customer case study detailing engineering implementation.",
+      "credibility_score": "9",
+      "credibility_rationale": "High technical depth from Hugging Face blog detailing model size reduction and edge deployment for VLA robotics models.",
       "key_takeaways": [
-        "Using existing agent harnesses significantly reduces development time",
-        "Codex app server manages MCP connections and tool execution",
-        "Modular architecture allows for rapid scaling of internal AI tools"
+        "Ash-Droid and Ash-Libero models are 60 percent smaller than the original pi0.5 model.",
+        "The models run in 40-50 percent less time with half the memory footprint.",
+        "Optimization allows running complex Vision-Language-Action models on standard edge hardware instead of the cloud."
       ],
-      "post_angle": "לקח לבוני מערכות ואוטומציות: איך לבנות סוכני AI בצורה מודולרית תוך שימוש בתשתיות קיימות במקום להמציא את הגלגל.",
-      "opening_hook": "בניית סוכן AI מאפס היא פרויקט הנדסי מורכב, אבל לפעמים הסוד הוא להפסיק לכתוב את הכל בעצמכם.",
-      "linkedin_post": "בניית סוכן AI מאפס היא פרויקט הנדסי מורכב, אבל לפעמים הסוד הוא להפסיק לכתוב את הכל בעצמכם.\n\nהסיפור של Sierra על בניית פלטפורמת Pinecone מראה איך שימוש ב Agent Harness קיים מאפשר להרים מערכת מקצה לקצה בשבוע אחד במקום בשלושה חודשים.\n\nבתכלס, זה אומר שכמפתחים, הערך האמיתי שלנו נמצא בחיבור של הכלים הנכונים ובבניית הלוגיקה העסקית הייחודית, לא בניהול ה Threads וה Sandbox של המודל.\n\nהם השתמשו בשרת של Codex כדי לנהל חיבורי MCP וכלים, מה שפינה להם זמן להתמקד בהפרדת נתונים וטסטים.\n\nכשאתם מתכננים את האוטומציה הבאה, תשאלו את עצמכם אם אתם בונים תשתית או מוצר.\n\nאם אתם בונים תשתית, תבדקו אם אפשר להשתמש בקיים כדי להאיץ את ה Delivery.\n\nמה הכלים שאתם הכי סומכים עליהם היום כדי להריץ סוכנים בסביבת הייצור?\n\n#AI #Agents #Engineering #Automation #DevOps",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796573900-use-of-codex-for-buil/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796573900-use-of-codex-for-buil/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך OpenAI:\nhttps://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך OpenAI: Using existing agent harnesses significantly reduces development time"
-    },
-    {
-      "id": "post-4-1796573900",
-      "topic": "Recursive Language Models and agent architecture",
-      "category": "ai_agents",
-      "source_url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
-      "source_platform": "Latent Space (AI Engineering & Agents)",
-      "posted_at": "Updated 2026-12-06 (Auto)",
-      "credibility_score": "8/10",
-      "credibility_rationale": "Analysis of top research papers from NeurIPS 2026.",
-      "key_takeaways": [
-        "Recursive Language Models allow models to inspect long inputs using code",
-        "Focus on compute allocation for complex parts of prompts",
-        "Shift towards more efficient inference and verification methods"
-      ],
-      "post_angle": "זווית סקפטית / Reality Check: אתגור הגישה של דחיסת הכל לתוך Prompt אחד ומעבר לארכיטקטורות רקורסיביות.",
-      "opening_hook": "כולם מדברים על מודלים גדולים יותר, אבל המחקרים הכי מעניינים השנה מדברים דווקא על איך לעבוד חכם יותר עם מה שיש.",
-      "linkedin_post": "כולם מדברים על מודלים גדולים יותר, אבל המחקרים הכי מעניינים השנה מדברים דווקא על איך לעבוד חכם יותר עם מה שיש.\n\nהמעבר למודלים רקורסיביים שמאפשרים למודל לבחון קלטים ארוכים בעזרת קוד, במקום לדחוף הכל ל Context Window אחד, הוא שינוי תפיסה משמעותי.\n\nבתכלס, זה אומר שאנחנו צריכים להפסיק להסתמך על ה Prompt כפתרון לכל בעיה ולהתחיל לבנות ארכיטקטורה שמקצה Compute בצורה דינמית לחלקים הקשים של המשימה.\n\nזה לא הייפ, זו הנדסה של יעילות.\n\nאם אתם עדיין מנסים לדחוס הכל לתוך Prompt אחד, אולי הגיע הזמן לבחון מחדש את הארכיטקטורה שלכם.\n\nאיך אתם מתמודדים עם משימות מורכבות שדורשות יותר מהקשר פשוט?\n\n#AI #MachineLearning #NeurIPS #Architecture #LLM",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796573900-recursive-language-mo/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796573900-recursive-language-mo/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Latent Space:\nhttps://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Latent Space: Recursive Language Models allow models to inspect long inputs using code"
+      "post_angle": "לקח לבוני מערכות ואוטומציות: מחבר בין הממצא המחקרי להחלטת תכנון קונקרטית של מפתחים או צוותי אבטחה.",
+      "opening_hook": "הנחת העבודה שלפיה מודלי שפה וחזון רובוטיים חייבים לשבת בענן נופלת כשאנחנו צריכים תגובה בזמן אמת על חומרה מקומית.",
+      "linkedin_post": "הנחת העבודה שלפיה מודלי שפה וחזון רובוטיים חייבים לשבת בענן נופלת כשאנחנו צריכים תגובה בזמן אמת על חומרה מקומית.\n\nבאמצעות טכנולוגיית CompactifAI שקוצצת כ־60 אחוז מהפרמטרים של מודל pi0.5 המקורי, פותחו דגמי Ash שרצים על מחשבי קצה סטנדרטיים בפחות מחצי מהזיכרון.\n\nבתכלס, עבור מפתחי סוכני AI ואוטומציות שנדרשים לזמני תגובה מהירים, המעבר למודלים מכווצים פותר את צוואר הבקבוק של תלות ברשת ומוריד את השרתים היקרים מהמשוואה.\n\nהארכיטקטורה הבאה שאתם בונים לוקחת בחשבון את המגבלות של חומרת הקצה?\n\nתתחילו לתכנן את הדחיסה מעכשיו.\n\nAIAgents EdgeComputing Robotics LLMOptimization SoftwareEngineering MachineLearning",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796596760-ash-a-leading-physica/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796596760-ash-a-leading-physica/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Hugging Face Blog:\nhttps://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Hugging Face Blog: Ash-Droid and Ash-Libero models are 60 percent smaller than the original pi0.5 model."
     }
   ]
 }
