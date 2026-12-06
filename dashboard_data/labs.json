@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T22:36:42.410346+00:00",
+  "generated_at": "2026-12-06T15:30:48.835263+00:00",
   "stats": {
     "total_live": 21,
     "saas_mvp": 1,
@@ -8,6 +8,22 @@
     "content_pack": 16
   },
   "builds": [
+    {
+      "id": "ecom-ai-generated-custom-pet-memorial-and-po",
+      "slug": "ecom-ai-generated-custom-pet-memorial-and-po",
+      "kind": "ecom_kit",
+      "track": "ecommerce",
+      "title": "AI-Generated Custom Pet Memorial and Portrait Blankets",
+      "summary": "Retail $65 · 66% margin · Max CAC $23",
+      "score": 90,
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-ai-generated-custom-pet-memorial-and-po/",
+      "source_id": "pp-ecom-ai-generated-custom-pet-memorial-and",
+      "status": "live",
+      "human_gate_required": true,
+      "files_count": 6,
+      "created_at": "2026-12-06T15:30:48.829109+00:00",
+      "updated_at": "2026-12-06T15:30:48.829109+00:00"
+    },
     {
       "id": "post-post-4-1796510201-detecting-police-cars",
       "slug": "post-post-4-1796510201-detecting-police-cars",
@@ -327,22 +343,6 @@
       "files_count": 8,
       "created_at": "2026-12-04T15:50:50.858896+00:00",
       "updated_at": "2026-12-04T15:50:50.858896+00:00"
-    },
-    {
-      "id": "ecom-personalized-pet-memorial-keepsakes-and",
-      "slug": "ecom-personalized-pet-memorial-keepsakes-and",
-      "kind": "ecom_kit",
-      "track": "ecommerce",
-      "title": "Personalized Pet Memorial Keepsakes and Ornaments",
-      "summary": "Retail $65 · 66% margin · Max CAC $23",
-      "score": 88,
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-personalized-pet-memorial-keepsakes-and/",
-      "source_id": "pp-ecom-personalized-pet-memorial-keepsakes",
-      "status": "live",
-      "human_gate_required": true,
-      "files_count": 6,
-      "created_at": "2026-12-03T06:45:08.357522+00:00",
-      "updated_at": "2026-12-04T14:37:05.642152+00:00"
     }
   ]
 }

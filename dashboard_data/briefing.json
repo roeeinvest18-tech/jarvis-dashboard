@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T22:36:42.611142+00:00",
-  "date": "2026-12-05",
+  "generated_at": "2026-12-06T15:30:48.963546+00:00",
+  "date": "2026-12-06",
   "market": {
     "regime": "DEFENSIVE",
     "top3": [
@@ -56,13 +56,20 @@
     "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796510201-anthropic-and-openai/"
   },
   "painpoint": {
-    "title_en": "Tablet Digital Planners and Productivity Template Bundles",
-    "title_he": "תבניות מתכננים דיגיטליים לטאבלט ופתרונות פרודוקטיביות",
-    "validation_score": 91,
-    "weekend_mvp_verdict_en": "Days 1-4: Design digital planner in Keynote/InDesign. Days 5-8: Set up Gumroad store and upload to Etsy. Days 9-11: Produce first 6 TikTok videos. Days 12-14: Launch low-cost Pinterest and TikTok ads.",
-    "mvp_live_url": ""
+    "title_en": "AI-Generated Custom Pet Memorial and Portrait Blankets",
+    "title_he": "שמיכות זיכרון לחיות מחמד בעיצוב אישי מבוסס AI",
+    "validation_score": 90,
+    "weekend_mvp_verdict_en": "Days 1-3: Setup Shopify store and connect to Printify. Days 4-7: Integrate AI custom preview app. Days 8-11: Produce first 5 UGC videos. Days 12-14: Launch initial TikTok ad campaign and process first test orders.",
+    "mvp_live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-ai-generated-custom-pet-memorial-and-po/"
   },
   "labs_builds": [
+    {
+      "slug": "ecom-ai-generated-custom-pet-memorial-and-po",
+      "kind": "ecom_kit",
+      "title": "AI-Generated Custom Pet Memorial and Portrait Blankets",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-ai-generated-custom-pet-memorial-and-po/",
+      "status": "live"
+    },
     {
       "slug": "post-post-4-1796510201-detecting-police-cars",
       "kind": "content_pack",
@@ -82,13 +89,6 @@
       "kind": "content_pack",
       "title": "Inside Artificial Analysis v5 Intelligence Index Redesign",
       "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796510201-inside-artificial-ana/",
-      "status": "live"
-    },
-    {
-      "slug": "post-post-1-1796510201-anthropic-and-openai",
-      "kind": "content_pack",
-      "title": "Anthropic and OpenAI Cryptography Vulnerabilities Discovery",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796510201-anthropic-and-openai/",
       "status": "live"
     }
   ]

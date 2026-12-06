@@ -1,5 +1,5 @@
 (function () {
-  const SLUG = "ecom-personalized-pet-memorial-keepsakes-and";
+  const SLUG = "ecom-ai-generated-custom-pet-memorial-and-po";
   const textIn = document.getElementById('custom-text');
   const styleIn = document.getElementById('custom-style');
   const outText = document.getElementById('preview-text');

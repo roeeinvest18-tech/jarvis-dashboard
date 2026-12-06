@@ -1,5 +1,5 @@
 {
-  "title": "Personalized Pet Memorial Keepsakes and Ornaments",
+  "title": "AI-Generated Custom Pet Memorial and Portrait Blankets",
   "sandbox_only": true,
   "no_external_shop_created": true,
   "unit_economics": {
@@ -11,22 +11,22 @@
     "max_cac_usd": 23,
     "breakeven_roas": 1.81
   },
-  "supplier_recommendation": "Printify or Prodigi for premium blanket and wood ornament printing.",
-  "target_platforms": "Shopify with paid Meta ads + Amazon Handmade",
+  "supplier_recommendation": "Printful / Printify",
+  "target_platforms": "Shopify + TikTok Ads + Etsy",
   "ad_hooks_en": [
-    "Watch a raw memory turn into a custom Personalized Pet Memorial Keepsakes and Ornaments in 15 seconds.",
-    "Why generic gifts get forgotten \u2014 and how custom Personalized Pet Memorial Keepsakes and Ornaments stands out.",
+    "Watch a raw memory turn into a custom AI-Generated Custom Pet Memorial and Portrait Blankets in 15 seconds.",
+    "Why generic gifts get forgotten \u2014 and how custom AI-Generated Custom Pet Memorial and Portrait Blankets stands out.",
     "Preview your exact personalization live before it goes to print."
   ],
   "seo_keywords": [
-    "custom pet memorial",
+    "custom pet blanket ai",
     "custom made to order",
     "personalized keepsake",
     "instant preview gift"
   ],
   "supplier_setup_checklist": [
     "Review prototype & unit economics manually (no store has been opened automatically).",
-    "Create draft SKU in Printify or Prodigi for premium blanket and wood ornament printing. and order 1 sample or verify print DPI.",
+    "Create draft SKU in Printful / Printify and order 1 sample or verify print DPI.",
     "Upload 4 lifestyle mockups + 15-sec live-preview screen recording.",
     "Set retail price at $65 (Max profitable CAC: $23)."
   ]
