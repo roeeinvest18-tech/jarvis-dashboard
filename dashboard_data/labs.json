@@ -1,13 +1,29 @@
 {
-  "generated_at": "2026-12-06T16:18:22.321335+00:00",
+  "generated_at": "2026-12-06T22:24:04.956401+00:00",
   "stats": {
     "total_live": 21,
-    "saas_mvp": 1,
+    "saas_mvp": 2,
     "ecom_kit": 3,
     "job_poc": 0,
-    "content_pack": 17
+    "content_pack": 16
   },
   "builds": [
+    {
+      "id": "mvp-recurring-subscription-management-and-pa",
+      "slug": "mvp-recurring-subscription-management-and-pa",
+      "kind": "saas_mvp",
+      "track": "saas",
+      "title": "Recurring Subscription Management and Payments for Agencies",
+      "summary": "An embeddable widget platform allowing agencies to generate recurring subscription payment links in minutes and embed them in any client dashboard.",
+      "score": 92,
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/mvp-recurring-subscription-management-and-pa/",
+      "source_id": "pp-saas-recurring-subscription-management-an",
+      "status": "live",
+      "human_gate_required": true,
+      "files_count": 5,
+      "created_at": "2026-12-06T22:24:04.944821+00:00",
+      "updated_at": "2026-12-06T22:24:04.944821+00:00"
+    },
     {
       "id": "post-post-4-1796573900-recursive-language-mo",
       "slug": "post-post-4-1796573900-recursive-language-mo",
@@ -327,22 +343,6 @@
       "files_count": 5,
       "created_at": "2026-12-04T22:31:41.745516+00:00",
       "updated_at": "2026-12-04T22:31:41.745516+00:00"
-    },
-    {
-      "id": "post-post-4-1796399447-alignment-measurement",
-      "slug": "post-post-4-1796399447-alignment-measurement",
-      "kind": "content_pack",
-      "track": "ai_agents",
-      "title": "Alignment Measurement Approaches",
-      "summary": "אם אתם בונים סוכני AI, אתם בטח יודעים שאי אפשר באמת לבדוק כל תרחיש אפשרי.",
-      "score": 90,
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796399447-alignment-measurement/",
-      "source_id": "post-4-1796399447",
-      "status": "live",
-      "human_gate_required": true,
-      "files_count": 5,
-      "created_at": "2026-12-04T15:50:51.110585+00:00",
-      "updated_at": "2026-12-04T15:50:51.110585+00:00"
     }
   ]
 }
