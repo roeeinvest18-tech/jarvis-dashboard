@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T22:39:21.142172+00:00",
-  "date": "2026-12-06",
+  "generated_at": "2026-12-07T18:54:10.590699+00:00",
+  "date": "2026-12-07",
   "market": {
     "regime": "DEFENSIVE",
     "top3": [
@@ -56,13 +56,20 @@
     "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796596760-artexpot-honeypot-aga/"
   },
   "painpoint": {
-    "title_en": "Tablet Digital Planners and Personalized Productivity Template Bundles",
-    "title_he": "יומנים דיגיטליים לטאבלט ותבניות פרודוקטיביות בהתאמה אישית",
-    "validation_score": 92,
-    "weekend_mvp_verdict_en": "Days 1-3: Design master planner templates. Days 4-7: Set up Gumroad store and download automation. Days 8-14: Publish 10 organic TikTok aesthetic videos.",
-    "mvp_live_url": ""
+    "title_en": "Passive Income Digital Template Suites for Creators",
+    "title_he": "חנות תבניות דיגיטליות מניבות הכנסה פסיבית לעסקים ויוצרים",
+    "validation_score": 93,
+    "weekend_mvp_verdict_en": "Create 5 template bundles in Canva/Notion, open Gumroad and Etsy shops, and launch organic educational TikTok videos.",
+    "mvp_live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-passive-income-digital-template-suites/"
   },
   "labs_builds": [
+    {
+      "slug": "ecom-passive-income-digital-template-suites",
+      "kind": "ecom_kit",
+      "title": "Passive Income Digital Template Suites for Creators",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-passive-income-digital-template-suites/",
+      "status": "live"
+    },
     {
       "slug": "post-post-4-1796596760-ash-a-leading-physica",
       "kind": "content_pack",
@@ -82,13 +89,6 @@
       "kind": "content_pack",
       "title": "Joint industry statement from OpenAI, Anthropic and cloud giants on Post-Quantum migration",
       "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796596760-joint-industry-statem/",
-      "status": "live"
-    },
-    {
-      "slug": "post-post-1-1796596760-artexpot-honeypot-aga",
-      "kind": "content_pack",
-      "title": "ArtexPot honeypot against ARTEX AI pentesting framework",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796596760-artexpot-honeypot-aga/",
       "status": "live"
     }
   ]

@@ -1,0 +1,33 @@
+{
+  "title": "Passive Income Digital Template Suites for Creators",
+  "sandbox_only": true,
+  "no_external_shop_created": true,
+  "unit_economics": {
+    "retail_usd": 39,
+    "cogs_usd": 1,
+    "platform_fee_usd": 4,
+    "net_profit_usd": 34,
+    "gross_margin_pct": 97,
+    "max_cac_usd": 22,
+    "breakeven_roas": 1.15
+  },
+  "supplier_recommendation": "Gumroad or Etsy Digital for instant automated file delivery",
+  "target_platforms": "Etsy + Gumroad + Shopify + Organic TikTok",
+  "ad_hooks_en": [
+    "Watch a raw memory turn into a custom Passive Income Digital Template Suites for Creators in 15 seconds.",
+    "Why generic gifts get forgotten \u2014 and how custom Passive Income Digital Template Suites for Creators stands out.",
+    "Preview your exact personalization live before it goes to print."
+  ],
+  "seo_keywords": [
+    "digital template etsy",
+    "custom made to order",
+    "personalized keepsake",
+    "instant preview gift"
+  ],
+  "supplier_setup_checklist": [
+    "Review prototype & unit economics manually (no store has been opened automatically).",
+    "Create draft SKU in Gumroad or Etsy Digital for instant automated file delivery and order 1 sample or verify print DPI.",
+    "Upload 4 lifestyle mockups + 15-sec live-preview screen recording.",
+    "Set retail price at $39 (Max profitable CAC: $22)."
+  ]
+}

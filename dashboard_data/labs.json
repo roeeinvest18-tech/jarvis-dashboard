@@ -1,13 +1,29 @@
 {
-  "generated_at": "2026-12-06T22:39:21.018335+00:00",
+  "generated_at": "2026-12-07T18:54:10.478750+00:00",
   "stats": {
     "total_live": 21,
     "saas_mvp": 1,
-    "ecom_kit": 2,
+    "ecom_kit": 3,
     "job_poc": 0,
-    "content_pack": 18
+    "content_pack": 17
   },
   "builds": [
+    {
+      "id": "ecom-passive-income-digital-template-suites",
+      "slug": "ecom-passive-income-digital-template-suites",
+      "kind": "ecom_kit",
+      "track": "ecommerce",
+      "title": "Passive Income Digital Template Suites for Creators",
+      "summary": "Retail $39 · 97% margin · Max CAC $22",
+      "score": 93,
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-passive-income-digital-template-suites/",
+      "source_id": "pp-ecom-passive-income-digital-template-suit",
+      "status": "live",
+      "human_gate_required": true,
+      "files_count": 6,
+      "created_at": "2026-12-07T18:54:10.458163+00:00",
+      "updated_at": "2026-12-07T18:54:10.458163+00:00"
+    },
     {
       "id": "post-post-4-1796596760-ash-a-leading-physica",
       "slug": "post-post-4-1796596760-ash-a-leading-physica",
@@ -327,22 +343,6 @@
       "files_count": 5,
       "created_at": "2026-12-04T22:59:22.370124+00:00",
       "updated_at": "2026-12-04T22:59:22.370124+00:00"
-    },
-    {
-      "id": "post-post-3-1796425161-intuit-and-openai-bui",
-      "slug": "post-post-3-1796425161-intuit-and-openai-bui",
-      "kind": "content_pack",
-      "track": "ai_agents",
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "summary": "כשהקוד נכתב מהר יותר הודות לכלי AI, חורי האבטחה עוברים מרמת השורה הבודדת ללוגיקה העסקית המורכבת.",
-      "score": 90,
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796425161-intuit-and-openai-bui/",
-      "source_id": "post-3-1796425161",
-      "status": "live",
-      "human_gate_required": true,
-      "files_count": 5,
-      "created_at": "2026-12-04T22:59:22.347166+00:00",
-      "updated_at": "2026-12-04T22:59:22.347166+00:00"
     }
   ]
 }
