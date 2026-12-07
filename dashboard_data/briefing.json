@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T18:54:10.590699+00:00",
+  "generated_at": "2026-12-07T20:40:45.378694+00:00",
   "date": "2026-12-07",
   "market": {
     "regime": "DEFENSIVE",
@@ -32,28 +32,28 @@
   },
   "jobs": [
     {
-      "id": "wwr-70253035",
-      "title": "Anthropic: Research Operations, External Artifacts",
-      "platform": "WeWorkRemotely (Live Cloud)",
-      "match_score": 81,
-      "has_poc": false,
+      "id": "jobicy-167909",
+      "title": "Senior Security Engineer - Blue Team (Loadsmart)",
+      "platform": "Jobicy (Live Cloud)",
+      "match_score": 89,
+      "has_poc": true,
       "poc_live_url": ""
     },
     {
-      "id": "wwr-648254621",
-      "title": "Veriforce: Software Developer (.NETCore and React)",
-      "platform": "WeWorkRemotely (Live Cloud)",
-      "match_score": 67,
-      "has_poc": false,
+      "id": "jobicy-167900",
+      "title": "Threat Intelligence Analyst, Money Laundering Networks (TRM Labs)",
+      "platform": "Jobicy (Live Cloud)",
+      "match_score": 89,
+      "has_poc": true,
       "poc_live_url": ""
     }
   ],
   "content": {
-    "id": "post-1-1796596760",
-    "topic": "ArtexPot honeypot against ARTEX AI pentesting framework",
+    "id": "post-1-1796676042",
+    "topic": "AI-assisted breach of Apereo CAS servers",
     "category": "cyber_soc",
-    "opening_hook": "כשאנשי תקיפה משתמשים בכלי פנטסטינג מבוסס AI כדי לחדור לתשתיות ענן תוך שעות ספורות, המשחק ב SOC משתנה לחלוטין.",
-    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796596760-artexpot-honeypot-aga/"
+    "opening_hook": "כשראיתי את הדיווח על התקיפה ב Apereo CAS הבנתי שאנחנו כבר לא נלחמים רק נגד סקריפטים, אלא נגד סוכני AI שרצים במהירות מכונה.",
+    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796676042-ai-assisted-breach-of/"
   },
   "painpoint": {
     "title_en": "Passive Income Digital Template Suites for Creators",
@@ -64,31 +64,31 @@
   },
   "labs_builds": [
     {
-      "slug": "ecom-passive-income-digital-template-suites",
-      "kind": "ecom_kit",
-      "title": "Passive Income Digital Template Suites for Creators",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-passive-income-digital-template-suites/",
+      "slug": "post-post-4-1796676042-llm-ui-smells-how-to",
+      "kind": "content_pack",
+      "title": "LLM UI Smells & How to Avoid Them",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796676042-llm-ui-smells-how-to/",
       "status": "live"
     },
     {
-      "slug": "post-post-4-1796596760-ash-a-leading-physica",
+      "slug": "post-post-3-1796676042-the-case-for-ai-syste",
       "kind": "content_pack",
-      "title": "Ash: a leading Physical AI model built for the edge using CompactifAI",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796596760-ash-a-leading-physica/",
+      "title": "The Case for AI Systems Engineering",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796676042-the-case-for-ai-syste/",
       "status": "live"
     },
     {
-      "slug": "post-post-3-1796596760-google-research-1024",
+      "slug": "post-post-2-1796676042-privacy-violations-in",
       "kind": "content_pack",
-      "title": "Google Research 1024-bit RSA cryptography results and Batch Factorization",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796596760-google-research-1024/",
+      "title": "Privacy violations in LLMs",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796676042-privacy-violations-in/",
       "status": "live"
     },
     {
-      "slug": "post-post-2-1796596760-joint-industry-statem",
+      "slug": "post-post-1-1796676042-ai-assisted-breach-of",
       "kind": "content_pack",
-      "title": "Joint industry statement from OpenAI, Anthropic and cloud giants on Post-Quantum migration",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796596760-joint-industry-statem/",
+      "title": "AI-assisted breach of Apereo CAS servers",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796676042-ai-assisted-breach-of/",
       "status": "live"
     }
   ]

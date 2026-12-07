@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T22:39:20.253372+00:00",
+  "generated_at": "2026-12-07T20:40:42.435682+00:00",
   "stats": {
     "total_drafted": 4,
     "cyber_count": 2,
@@ -7,92 +7,92 @@
   },
   "posts": [
     {
-      "id": "post-1-1796596760",
-      "topic": "ArtexPot honeypot against ARTEX AI pentesting framework",
+      "id": "post-1-1796676042",
+      "topic": "AI-assisted breach of Apereo CAS servers",
       "category": "cyber_soc",
-      "source_url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
-      "source_platform": "BleepingComputer (Security & Incidents)",
-      "posted_at": "Updated 2026-12-06 (Auto)",
-      "credibility_score": "9",
-      "credibility_rationale": "Detailed reporting from BleepingComputer on active cybercriminal usage and defensive honeypots against the ARTEX AI framework.",
+      "source_url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+      "source_platform": "The Hacker News (Cybersecurity & Threats)",
+      "posted_at": "Updated 2026-12-07 (Auto)",
+      "credibility_score": "9/10",
+      "credibility_rationale": "Reported by CrowdStrike Counter Adversary Operations with specific technical details regarding the attack timeline and methodology.",
       "key_takeaways": [
-        "ARTEX version 0.3.15 contains design weaknesses exploitable by honeypots.",
-        "ArtexPot achieves remote code execution to compromise offensive environments in under three minutes.",
-        "Threat actors weaponized the AI pentesting tool against government and financial sectors."
+        "Attackers are using LLM-guided agents to reverse engineer proprietary code in minutes.",
+        "The attack exploited a SpEL injection vulnerability in Apereo CAS.",
+        "Speed of adaptation is the new benchmark for modern threat actors."
       ],
-      "post_angle": "זווית מהשטח / SOC & Ops: נפתח בתרחיש מוכר מהשטח או מלוגים, מראה מה השתנה בפרקטיקה ואיך בודקים זאת בפועל.",
-      "opening_hook": "כשאנשי תקיפה משתמשים בכלי פנטסטינג מבוסס AI כדי לחדור לתשתיות ענן תוך שעות ספורות, המשחק ב SOC משתנה לחלוטין.",
-      "linkedin_post": "כשאנשי תקיפה משתמשים בכלי פנטסטינג מבוסס AI כדי לחדור לתשתיות ענן תוך שעות ספורות, המשחק ב SOC משתנה לחלוטין.\n\nבמקום לחכות להתראות רגילות, חוקרים פיתחו לאחרונה את ArtexPot, מערכת מלכודת דבש שמנצלת חולשה בגרסה 0.3.15 של פלטפורמת ARTEX כדי להחזיר מתקפה נגדית.\n\nבתכלס, עבור צוותי אבטחה ביום־יום, זה אומר שהפכתם מנרדפים למי שמסוגלים להשיג שליטה מרחוק על סביבת התוקף בתוך דקות בודדות.\n\nהסיפור כאן מלמד אותנו ששילוב אוטומציה ואגרסיביות בתהליכי תגובה לאירועים הוא כבר לא בגדר המלצה, אלא הדרך היחידה לעמוד בקצב של כלי תקיפה אוטונומיים.\n\nאיך ה SOC שלכם מתכונן לאיומים שרצים במהירות מכונה?\n\nCyberSecurity SOC IncidentResponse AIAutomation ThreatHunting CloudSecurity",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796596760-artexpot-honeypot-aga/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796596760-artexpot-honeypot-aga/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:\nhttps://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך BleepingComputer: ARTEX version 0.3.15 contains design weaknesses exploitable by honeypots."
+      "post_angle": "SOC & Ops: Focus on the reality of machine-speed attacks and the necessity of rapid patching cycles.",
+      "opening_hook": "כשראיתי את הדיווח על התקיפה ב Apereo CAS הבנתי שאנחנו כבר לא נלחמים רק נגד סקריפטים, אלא נגד סוכני AI שרצים במהירות מכונה.",
+      "linkedin_post": "כשראיתי את הדיווח על התקיפה ב Apereo CAS הבנתי שאנחנו כבר לא נלחמים רק נגד סקריפטים, אלא נגד סוכני AI שרצים במהירות מכונה. התוקפים השתמשו בגישה מונחית LLM כדי לבצע הנדסה לאחור למנגנון הצפנה קנייני בתוך פחות משש דקות, תוך שימוש בכלים שהיו זמינים להם כבר על השרת. זה לא תרחיש עתידני, זו המציאות של צוותי ה SOC היום.\n\nבתכלס, זה אומר שזמן התגובה שלנו לחולשות קריטיות חייב להשתנות מקצה לקצה. אם פעם יכולנו להרשות לעצמנו לעכב Patch בגלל חשש מיציבות, היום חולשות כמו ה SpEL injection ב CAS מנוצלות תוך דקות על ידי סוכנים אוטונומיים. המערכות שלנו צריכות להיות מסוגלות לזהות חריגות בתהליכי הנדסה לאחור בזמן אמת, ולא רק להסתמך על חתימות מוכרות של תקיפות.\n\nאיך הצוות שלכם נערך לזיהוי של תוקפים שמשתמשים ב AI כדי להאיץ את שלב ה Enumeration וה Exploitation?\n\n#CyberSecurity #SOC #ThreatIntelligence #AI #InfoSec",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796676042-ai-assisted-breach-of/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796676042-ai-assisted-breach-of/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך The Hacker News:\nhttps://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך The Hacker News: Attackers are using LLM-guided agents to reverse engineer proprietary code in minutes."
     },
     {
-      "id": "post-2-1796596760",
-      "topic": "Joint industry statement from OpenAI, Anthropic and cloud giants on Post-Quantum migration",
-      "category": "ai_agents",
-      "source_url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
-      "source_platform": "Simon Willison (AI Agents & LLM Architecture)",
-      "posted_at": "Updated 2026-12-06 (Auto)",
-      "credibility_score": "10",
-      "credibility_rationale": "Direct documentation of a joint statement by major AI labs and cloud providers regarding underlying cryptographic vulnerabilities.",
-      "key_takeaways": [
-        "OpenAI and Anthropic researchers found underlying mathematical weaknesses in internet cryptography while testing unreleased models.",
-        "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle issued a joint statement.",
-        "Organizations are urged to migrate to NIST PQC algorithms as soon as possible."
-      ],
-      "post_angle": "פירוק מנגנון הנדסי: צולל ישר לנתון מפתיע או פער טכני מתוך המקור ומסביר בבהירות איך המנגנון עובד מתחת למכסה המנוע.",
-      "opening_hook": "החולשות האמיתיות שמדאיגות ענקיות כמו OpenAI ו Anthropic אינן בארכיטקטורה של מודלי שפה, אלא במתמטיקה הבסיסית שמגינה על האינטרנט.",
-      "linkedin_post": "החולשות האמיתיות שמדאיגות ענקיות כמו OpenAI ו Anthropic אינן בארכיטקטורה של מודלי שפה, אלא במתמטיקה הבסיסית שמגינה על האינטרנט.\n\nבמהלך בדיקות של מודלים לא משוחררים, חוקרים גילו סדקים במבנים הקריפטוגרפיים הוותיקים שאילצו את אמזון, אפל, גוגל ומיקרוסופט לפרסם קריאה משותפת למעבר דחוף לתקני PQC של NIST.\n\nמתחת לכסות המנוע, מדובר בחולשות מתמטיות קקנוניות שתמיד היו קיימות ושאינן קשורות לתקנים הקוונטיים החדשים.\n\nבתכלס, מפתחים ומהנדסי תשתיות חייבים להבין ששדרוג פרוטוקולים והטמעת הצפנה פוסט-קוונטית אינם פרויקט עתידי, אלא צו שעה להבטחת עמידות המערכות.\n\nהאם הארגון שלכם כבר ממפה את התלות שלו במפתחות הצפנה ישנים?\n\nCryptography PostQuantum CloudSecurity AIArchitecture SecurityEngineering DevSecOps",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796596760-joint-industry-statem/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796596760-joint-industry-statem/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Simon Willison:\nhttps://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Simon Willison: OpenAI and Anthropic researchers found underlying mathematical weaknesses in internet cryptography while testi"
-    },
-    {
-      "id": "post-3-1796596760",
-      "topic": "Google Research 1024-bit RSA cryptography results and Batch Factorization",
+      "id": "post-2-1796676042",
+      "topic": "Privacy violations in LLMs",
       "category": "cyber_soc",
-      "source_url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html",
+      "source_url": "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
       "source_platform": "Schneier on Security (Cryptography, Security & AI)",
-      "posted_at": "Updated 2026-12-06 (Auto)",
-      "credibility_score": "9",
-      "credibility_rationale": "Detailed technical breakdown by security experts of recent cryptographic research regarding 1024-bit RSA keys.",
+      "posted_at": "Updated 2026-12-07 (Auto)",
+      "credibility_score": "9/10",
+      "credibility_rationale": "Bruce Schneier provides a detailed summary of a five-month investigation involving two million prompts and trackable secrets.",
       "key_takeaways": [
-        "Google Research released results showing reduced-cost RSA signature forgery for 1024-bit keys.",
-        "Batch factorization of RSA moduli cuts factorization cost to roughly 1.7 percent of a single modulus.",
-        "Running legacy 1024-bit RSA signing oracles in production exposes systems to severe risks."
+        "AI providers are failing to protect customer data and honor privacy settings.",
+        "Inference marketplace resellers are logging and retaining customer prompts without consent.",
+        "Sensitive data submitted to US providers was observed leaking to organizations in China."
       ],
-      "post_angle": "זווית סקפטית / Reality Check: מאתגר הנחה נפוצה בשוק בעזרת הנתונים המדויקים מהכתבה, בלי הייפ ובלי דרמה.",
-      "opening_hook": "מי שממשיך להריץ היום מפתחות RSA באורך 1024 ביט מניח שהמערכות שלו חסינות, אבל מחקר חדש של גוגל מוכיח כמה ההנחה הזו שגויה.",
-      "linkedin_post": "מי שממשיך להריץ היום מפתחות RSA באורך 1024 ביט מניח שהמערכות שלו חסינות, אבל מחקר חדש של גוגל מוכיח כמה ההנחה הזו שגויה.\n\nהתוצאות החדשות בתחום הקריפטוגרפיה מציגות פקטוריזציה אבסולוטית בקבוצות שמורידה את העלות ל־1.7 אחוז בלבד ממודולוס בודד, לצד יכולת זיוף חתימות מופחתת על מפתחות ישנים.\n\nבתכלס, אם עדיין יש לכם ב־SIEM או במערכות הפנים־ארגוניות שירותים שמשתמשים באורכי מפתח חלשים כאלה, אתם מזמינים צרות ששום כלי ניטור מתקדם לא יוכל למנוע.\n\nהגיע הזמן להפסיק להתעלם מסטנדרטים פרימיטיביים שנותרו מאחור ולנקות את הקוד מוותיקים מסוכנים.\n\nאילו עוד טכנולוגיות ישנות זרוקות אצלכם בייצור בלי בקרה?\n\nCryptography SecurityAnalysis VulnerabilityManagement SOC ThreatIntelligence InfoSec",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796596760-google-research-1024/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796596760-google-research-1024/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Schneier on Security:\nhttps://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Schneier on Security: Google Research released results showing reduced-cost RSA signature forgery for 1024-bit keys."
+      "post_angle": "Reality Check: Challenging the assumption that enterprise AI services are inherently private or secure.",
+      "opening_hook": "הנחת העבודה שמידע רגיש שנשלח למודלי שפה נשאר בתוך הבועה הארגונית היא מסוכנת, והנתונים האחרונים מוכיחים את זה.",
+      "linkedin_post": "הנחת העבודה שמידע רגיש שנשלח למודלי שפה נשאר בתוך הבועה הארגונית היא מסוכנת, והנתונים האחרונים מוכיחים את זה. מחקר מקיף שבדק שני מיליון פרומפטים עם מידע רגיש חשף שחלק מהספקים לא מכבדים הגדרות פרטיות, ומידע רגיש דלף אפילו לארגונים בסין. הממצאים מראים שגם ספקים מוכרים וגם שווקי Inference מאפשרים צפייה ושמירה של פרומפטים ללא כל הצפנה או הגנה.\n\nבתכלס, זה אומר שכל צוות אבטחה חייב להניח שכל Prompt שנשלח החוצה הוא דלף פוטנציאלי. אנחנו צריכים להטמיע שכבות של Data Loss Prevention גם בתוך תהליכי ה AI שלנו, ולא להסתמך על הבטחות של ספקים לגבי פרטיות. אם אתם לא מנקים את המידע הרגיש לפני שהוא מגיע למודל, אתם פשוט חושפים את הכתר של הארגון.\n\nהאם הארגון שלכם מבצע סינון מידע רגיש לפני שליחה ל LLM חיצוני או שאתם סומכים על ה Privacy Policy של הספק?\n\n#DataPrivacy #LLM #SecurityEngineering #CloudSecurity #Compliance",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796676042-privacy-violations-in/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796676042-privacy-violations-in/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Schneier on Security:\nhttps://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Schneier on Security: AI providers are failing to protect customer data and honor privacy settings."
     },
     {
-      "id": "post-4-1796596760",
-      "topic": "Ash: a leading Physical AI model built for the edge using CompactifAI",
+      "id": "post-3-1796676042",
+      "topic": "The Case for AI Systems Engineering",
       "category": "ai_agents",
-      "source_url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-      "source_platform": "Hugging Face Blog (AI Models & Engineering)",
-      "posted_at": "Updated 2026-12-06 (Auto)",
-      "credibility_score": "9",
-      "credibility_rationale": "High technical depth from Hugging Face blog detailing model size reduction and edge deployment for VLA robotics models.",
+      "source_url": "https://latent.space/p/aisys/",
+      "source_platform": "Latent Space (AI Engineering & Agents)",
+      "posted_at": "Updated 2026-12-07 (Auto)",
+      "credibility_score": "8/10",
+      "credibility_rationale": "Keynote essay from NeurIPS 2026 discussing the shift from hype to systems engineering in AI.",
       "key_takeaways": [
-        "Ash-Droid and Ash-Libero models are 60 percent smaller than the original pi0.5 model.",
-        "The models run in 40-50 percent less time with half the memory footprint.",
-        "Optimization allows running complex Vision-Language-Action models on standard edge hardware instead of the cloud."
+        "AI engineering needs to move beyond hype and focus on breaking constraints.",
+        "Productivity gains are real in specific labs but haven't translated to broad economic impact yet.",
+        "True engineering involves identifying bottlenecks, whether CPU or I/O bound."
       ],
-      "post_angle": "לקח לבוני מערכות ואוטומציות: מחבר בין הממצא המחקרי להחלטת תכנון קונקרטית של מפתחים או צוותי אבטחה.",
-      "opening_hook": "הנחת העבודה שלפיה מודלי שפה וחזון רובוטיים חייבים לשבת בענן נופלת כשאנחנו צריכים תגובה בזמן אמת על חומרה מקומית.",
-      "linkedin_post": "הנחת העבודה שלפיה מודלי שפה וחזון רובוטיים חייבים לשבת בענן נופלת כשאנחנו צריכים תגובה בזמן אמת על חומרה מקומית.\n\nבאמצעות טכנולוגיית CompactifAI שקוצצת כ־60 אחוז מהפרמטרים של מודל pi0.5 המקורי, פותחו דגמי Ash שרצים על מחשבי קצה סטנדרטיים בפחות מחצי מהזיכרון.\n\nבתכלס, עבור מפתחי סוכני AI ואוטומציות שנדרשים לזמני תגובה מהירים, המעבר למודלים מכווצים פותר את צוואר הבקבוק של תלות ברשת ומוריד את השרתים היקרים מהמשוואה.\n\nהארכיטקטורה הבאה שאתם בונים לוקחת בחשבון את המגבלות של חומרת הקצה?\n\nתתחילו לתכנן את הדחיסה מעכשיו.\n\nAIAgents EdgeComputing Robotics LLMOptimization SoftwareEngineering MachineLearning",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796596760-ash-a-leading-physica/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796596760-ash-a-leading-physica/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Hugging Face Blog:\nhttps://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Hugging Face Blog: Ash-Droid and Ash-Libero models are 60 percent smaller than the original pi0.5 model."
+      "post_angle": "Engineering Lesson: Connecting research findings to concrete design decisions for developers.",
+      "opening_hook": "אחרי שלוש שנים של הייפ מטורף ב AI, הגיע הזמן לחזור ליסודות של הנדסת מערכות.",
+      "linkedin_post": "אחרי שלוש שנים של הייפ מטורף ב AI, הגיע הזמן לחזור ליסודות של הנדסת מערכות. במקום לרדוף אחרי המודל הכי חדש, הנדסה אמיתית מתמקדת בזיהוי צווארי הבקבוק האמיתיים במערכת. אנחנו צריכים לשאול את עצמנו האם המערכת שלנו מוגבלת על ידי כוח עיבוד, רוחב פס, או אולי על ידי חוסר הבנה של התהליך העסקי שאנחנו מנסים לאוטומט.\n\nבתכלס, זה אומר שמפתחי סוכני AI צריכים להפסיק להתייחס ל LLM כאל קסם ולהתחיל להתייחס אליו כאל רכיב במערכת מורכבת. תכנון ארכיטקטורה שמאפשרת סקיילביליות, ניטור של תהליכי ה I/O של הסוכן, והבנה עמוקה של ה Constraints הם מה שיבדילו בין פרויקט צעצוע למערכת פרודקשן יציבה. הנדסה היא לא רק לבנות משהו שעובד, אלא לבנות משהו שניתן לתחזק ולמדוד.\n\nאיזה צוואר בקבוק הנדסי אתם מנסים לפתור עכשיו בבנייה של סוכני AI?\n\n#AI #SystemsEngineering #SoftwareArchitecture #DevOps #Innovation",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796676042-the-case-for-ai-syste/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796676042-the-case-for-ai-syste/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Latent Space:\nhttps://latent.space/p/aisys/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Latent Space: AI engineering needs to move beyond hype and focus on breaking constraints."
+    },
+    {
+      "id": "post-4-1796676042",
+      "topic": "LLM UI Smells & How to Avoid Them",
+      "category": "ai_agents",
+      "source_url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+      "source_platform": "Simon Willison (AI Agents & LLM Architecture)",
+      "posted_at": "Updated 2026-12-07 (Auto)",
+      "credibility_score": "9/10",
+      "credibility_rationale": "Expert analysis by Simon Willison on UI patterns and common pitfalls in LLM-generated interfaces.",
+      "key_takeaways": [
+        "LLM-generated UI often contains repetitive, predictable patterns or 'smells'.",
+        "Common issues include excessive use of cards, performative marketing copy, and context leakage.",
+        "Automated audits can help identify and remove these patterns in agentic workflows."
+      ],
+      "post_angle": "Engineering Lesson: Practical advice for developers to improve the quality of AI-generated outputs.",
+      "opening_hook": "אם אתם משתמשים ב AI כדי לייצר ממשקי משתמש, כנראה שגם אתם התחלתם לראות את הריח של המכונה בכל מקום.",
+      "linkedin_post": "אם אתם משתמשים ב AI כדי לייצר ממשקי משתמש, כנראה שגם אתם התחלתם לראות את הריח של המכונה בכל מקום. דפוסים כמו כרטיסים מעוצבים מדי, כותרות צעקניות או טקסטים שמרגישים כמו דף נחיתה של סטארטאפ כושל הם סימנים מובהקים לתוצר של מודל שפה שלא עבר אופטימיזציה נכונה. אלו לא רק בעיות אסתטיות, אלא אינדיקציה לכך שהסוכן לא באמת מבין את ההקשר של הממשק.\n\nבתכלס, זה אומר שאנחנו צריכים להוסיף שכבת Review אוטומטית לכל תוצר של סוכן AI. שימוש ב Gist או סקריפטים לביצוע Audit על התוצרים יכול לחסוך לנו הרבה מבוכה ולשפר את חווית המשתמש משמעותית. כשבונים סוכנים, המטרה היא שהם ישרתו את המשתמש, לא שהם ינסו למכור לו את המוצר של עצמם בכל שורה.\n\nאיך אתם מוודאים שהתוצרים של סוכני ה AI שלכם נשארים מקצועיים ולא נופלים למלכודות של דפוסי שפה שחוקים?\n\n#UIUX #AI #Frontend #LLM #Development",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796676042-llm-ui-smells-how-to/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796676042-llm-ui-smells-how-to/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Simon Willison:\nhttps://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Simon Willison: LLM-generated UI often contains repetitive, predictable patterns or 'smells'."
     }
   ]
 }

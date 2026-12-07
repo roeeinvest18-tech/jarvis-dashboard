@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; connect-src 'self' https://*.workers.dev https://*.up.railway.app; object-src 'none'; base-uri 'self'; frame-ancestors 'none'">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Exposing a Vulnerable Keycloak Server to the Internet — Publish Pack</title>
+  <title>LLM UI Smells &amp; How to Avoid Them — Publish Pack</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -22,20 +22,20 @@
 
       <section class="card" dir="rtl">
         <h2 style="margin:0 0 8px; font-size:1rem;">2. פוסט מוכן + תגובה ראשונה</h2>
-        <pre id="post-body">השבתת שרת לא מוגן לרשת הפתוחה חושפת מיד את האמת על מה שרוביטים וסורקים אוטומטיים מחפשים באינטרנט. ניסוי מעניין של מרכז SANS חשף כי חשיפת מופע Keycloak פגיע הניבה עשרות אלפי בקשות, אך רובן המוחלט היו סריקות רוחביות גנריות ולא ניצול ממוקד של החולשה החדשה שעליה דובר. להפתעת החוקרים, ניסיונות התקיפה הנפוצים ביותר כלל לא כוונו אל שרת האימות, אלא אל פרצות ידועות בנתבים ביתיים.
+        <pre id="post-body">אם אתם משתמשים ב AI כדי לייצר ממשקי משתמש, כנראה שגם אתם התחלתם לראות את הריח של המכונה בכל מקום. דפוסים כמו כרטיסים מעוצבים מדי, כותרות צעקניות או טקסטים שמרגישים כמו דף נחיתה של סטארטאפ כושל הם סימנים מובהקים לתוצר של מודל שפה שלא עבר אופטימיזציה נכונה. אלו לא רק בעיות אסתטיות, אלא אינדיקציה לכך שהסוכן לא באמת מבין את ההקשר של הממשק.
 
-בתכלס, מרבית הרעש ב SIEM שלכם מגיע מסריקות אוטומטיות לחלוטין שמחפשות קבצי הגדרה חשופים או בדיקות גרסה סטנדרטיות. עבור אנליסטים ב SOC, ההבנה הזו קריטית כדי לסנן את הרעש הלבן ולהתמקד באינדיקציות אמיתיות שמלמדות על כוונת זדון ממוקדת. הציוד ברשת שלכם מותקף עשרות פעמים ביום בגלל סורקים אופורטוניסטיים ולא בהכרח בגלל מבצע סייבר מתוחכם.
+בתכלס, זה אומר שאנחנו צריכים להוסיף שכבת Review אוטומטית לכל תוצר של סוכן AI. שימוש ב Gist או סקריפטים לביצוע Audit על התוצרים יכול לחסוך לנו הרבה מבוכה ולשפר את חווית המשתמש משמעותית. כשבונים סוכנים, המטרה היא שהם ישרתו את המשתמש, לא שהם ינסו למכור לו את המוצר של עצמם בכל שורה.
 
-איך אתם מבדילים ביום-יום בין סריקות אינטרנט רועשות לבין מתקפה אמיתית שמחכה להזדמנות?
+איך אתם מוודאים שהתוצרים של סוכני ה AI שלכם נשארים מקצועיים ולא נופלים למלכודות של דפוסי שפה שחוקים?
 
-#CyberSecurity #SOC #ThreatIntelligence #SIEM #Vulnerabilities</pre>
+#UIUX #AI #Frontend #LLM #Development</pre>
         <div class="btns" dir="ltr">
           <button type="button" id="btn-copy-post">Copy Post Text</button>
           <button type="button" class="ghost" id="btn-copy-comment">Copy 1st Comment Link</button>
         </div>
         <p style="font-size:12px; color:var(--ink2); margin:14px 0 4px;">תגובה ראשונה (לשמירה על חשיפה אורגנית):</p>
-        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך SANS ISC Handler Diaries:
-https://isc.sans.edu/diary/rss/33576</pre>
+        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך Simon Willison:
+https://simonwillison.net/2026/Dec/7/llm-ui-smells/</pre>
         <div id="pack-status" dir="ltr" style="font-size:13px; color:#5ec28f; min-height:20px; margin-top:8px;"></div>
       </section>
     </div>
