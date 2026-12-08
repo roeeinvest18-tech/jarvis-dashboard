@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-08T04:50:28.012700+00:00",
+  "generated_at": "2026-12-08T07:24:59.214963+00:00",
   "date": "2026-12-08",
   "market": {
     "regime": "DEFENSIVE",
     "top3": [
       {
-        "ticker": "GO",
-        "price": 10.75,
-        "pct_sma150": 1.1453734795700896,
+        "ticker": "KMPR",
+        "price": 30.34000015258789,
+        "pct_sma150": 6.165830052936987,
         "catalyst_label": "News catalyst"
       },
       {
-        "ticker": "AVA",
-        "price": 39.630001068115234,
-        "pct_sma150": 0.9621534865026201,
+        "ticker": "KIM",
+        "price": 25.209999084472656,
+        "pct_sma150": 3.7141222541632533,
         "catalyst_label": "News catalyst"
       },
       {
-        "ticker": "RHI",
-        "price": 37.43000030517578,
-        "pct_sma150": 2.751196029032094,
+        "ticker": "MAT",
+        "price": 14.779999732971191,
+        "pct_sma150": 0.6999469343847752,
         "catalyst_label": "News catalyst"
       }
     ]
