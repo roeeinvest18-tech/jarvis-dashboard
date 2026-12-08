@@ -4,21 +4,21 @@
   <rect x="88" y="92" width="210" height="38" rx="19" fill="#1c222e" stroke="#d4a359" stroke-width="1.5"/>
   <text x="193" y="117" fill="#d4a359" font-family="monospace" font-size="17" font-weight="700" text-anchor="middle">AI &amp; AGENTS</text>
   <text x="992" y="117" fill="#9aa4b5" font-family="monospace" font-size="17" text-anchor="end">Hugging Face Blog</text>
-  <text x="88" y="205" fill="#f1f4f9" font-family="system-ui, -apple-system, sans-serif" font-size="42" font-weight="700">VisionPsy2 Lightweight Multimodal</text>
-  <text x="88" y="261" fill="#f1f4f9" font-family="system-ui, -apple-system, sans-serif" font-size="42" font-weight="700">Edge Models</text>
+  <text x="88" y="205" fill="#f1f4f9" font-family="system-ui, -apple-system, sans-serif" font-size="42" font-weight="700">אימון מתאם מודלים ותוספות LoRA</text>
+  <text x="88" y="261" fill="#f1f4f9" font-family="system-ui, -apple-system, sans-serif" font-size="42" font-weight="700">עבור סביבות עבודה וכלים קיימים</text>
   <line x1="88" y1="339" x2="992" y2="339" stroke="#283040" stroke-width="2"/>
   <rect x="88" y="397" width="904" height="114" rx="12" fill="#0d1016" stroke="#232a38" stroke-width="1.5"/>
   <text x="118" y="441" fill="#d4a359" font-family="monospace" font-size="22" font-weight="700">01</text>
-  <text x="168" y="441" fill="#dce2ec" font-family="system-ui, -apple-system, sans-serif" font-size="24">Tether AI Research released VisionPsy2, featuring</text>
-  <text x="168" y="475" fill="#dce2ec" font-family="system-ui, -apple-system, sans-serif" font-size="24">850M and 490M parameter multimodal models designe...</text>
+  <text x="168" y="441" fill="#dce2ec" font-family="system-ui, -apple-system, sans-serif" font-size="24">מתאמי LoRA קטנים מאפשרים למודלי קוד פתוח לעבוד</text>
+  <text x="168" y="475" fill="#dce2ec" font-family="system-ui, -apple-system, sans-serif" font-size="24">ביעילות רבה יותר עם כלים וסביבות עבודה קיימות.</text>
   <rect x="88" y="533" width="904" height="114" rx="12" fill="#0d1016" stroke="#232a38" stroke-width="1.5"/>
   <text x="118" y="577" fill="#d4a359" font-family="monospace" font-size="22" font-weight="700">02</text>
-  <text x="168" y="577" fill="#dce2ec" font-family="system-ui, -apple-system, sans-serif" font-size="24">The models utilize geometric depth and vocabulary</text>
-  <text x="168" y="611" fill="#dce2ec" font-family="system-ui, -apple-system, sans-serif" font-size="24">pruning to achieve high performance without drain...</text>
+  <text x="168" y="577" fill="#dce2ec" font-family="system-ui, -apple-system, sans-serif" font-size="24">שמירת משקולות הבסיס קפואות ואימון סט משקולות נוסף</text>
+  <text x="168" y="611" fill="#dce2ec" font-family="system-ui, -apple-system, sans-serif" font-size="24">מקצר את זמן ההתאמה.</text>
   <rect x="88" y="669" width="904" height="114" rx="12" fill="#0d1016" stroke="#232a38" stroke-width="1.5"/>
   <text x="118" y="713" fill="#d4a359" font-family="monospace" font-size="22" font-weight="700">03</text>
-  <text x="168" y="713" fill="#dce2ec" font-family="system-ui, -apple-system, sans-serif" font-size="24">Enables local processing of sensitive visual data</text>
-  <text x="168" y="747" fill="#dce2ec" font-family="system-ui, -apple-system, sans-serif" font-size="24">such as documents and IDs without sending images...</text>
+  <text x="168" y="713" fill="#dce2ec" font-family="system-ui, -apple-system, sans-serif" font-size="24">שימוש בפרקטיקות אימון אסינכרוניות משפר תוצאות</text>
+  <text x="168" y="747" fill="#dce2ec" font-family="system-ui, -apple-system, sans-serif" font-size="24">במשימות מורכבות כמו Terminal-Bench.</text>
   <text x="88" y="985" fill="#9aa4b5" font-family="monospace" font-size="18">Roee Nir · SOC &amp; AI Automation Notes</text>
   <text x="992" y="985" fill="#d4a359" font-family="monospace" font-size="18" text-anchor="end">Architecture Brief</text>
 </svg>

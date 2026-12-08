@@ -1,98 +1,54 @@
 {
-  "generated_at": "2026-12-07T20:40:42.435682+00:00",
+  "generated_at": "2026-12-08T04:50:23.522693+00:00",
   "stats": {
-    "total_drafted": 4,
-    "cyber_count": 2,
+    "total_drafted": 2,
+    "cyber_count": 0,
     "ai_count": 2
   },
   "posts": [
     {
-      "id": "post-1-1796676042",
-      "topic": "AI-assisted breach of Apereo CAS servers",
-      "category": "cyber_soc",
-      "source_url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
-      "source_platform": "The Hacker News (Cybersecurity & Threats)",
-      "posted_at": "Updated 2026-12-07 (Auto)",
-      "credibility_score": "9/10",
-      "credibility_rationale": "Reported by CrowdStrike Counter Adversary Operations with specific technical details regarding the attack timeline and methodology.",
-      "key_takeaways": [
-        "Attackers are using LLM-guided agents to reverse engineer proprietary code in minutes.",
-        "The attack exploited a SpEL injection vulnerability in Apereo CAS.",
-        "Speed of adaptation is the new benchmark for modern threat actors."
-      ],
-      "post_angle": "SOC & Ops: Focus on the reality of machine-speed attacks and the necessity of rapid patching cycles.",
-      "opening_hook": "כשראיתי את הדיווח על התקיפה ב Apereo CAS הבנתי שאנחנו כבר לא נלחמים רק נגד סקריפטים, אלא נגד סוכני AI שרצים במהירות מכונה.",
-      "linkedin_post": "כשראיתי את הדיווח על התקיפה ב Apereo CAS הבנתי שאנחנו כבר לא נלחמים רק נגד סקריפטים, אלא נגד סוכני AI שרצים במהירות מכונה. התוקפים השתמשו בגישה מונחית LLM כדי לבצע הנדסה לאחור למנגנון הצפנה קנייני בתוך פחות משש דקות, תוך שימוש בכלים שהיו זמינים להם כבר על השרת. זה לא תרחיש עתידני, זו המציאות של צוותי ה SOC היום.\n\nבתכלס, זה אומר שזמן התגובה שלנו לחולשות קריטיות חייב להשתנות מקצה לקצה. אם פעם יכולנו להרשות לעצמנו לעכב Patch בגלל חשש מיציבות, היום חולשות כמו ה SpEL injection ב CAS מנוצלות תוך דקות על ידי סוכנים אוטונומיים. המערכות שלנו צריכות להיות מסוגלות לזהות חריגות בתהליכי הנדסה לאחור בזמן אמת, ולא רק להסתמך על חתימות מוכרות של תקיפות.\n\nאיך הצוות שלכם נערך לזיהוי של תוקפים שמשתמשים ב AI כדי להאיץ את שלב ה Enumeration וה Exploitation?\n\n#CyberSecurity #SOC #ThreatIntelligence #AI #InfoSec",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796676042-ai-assisted-breach-of/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796676042-ai-assisted-breach-of/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך The Hacker News:\nhttps://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך The Hacker News: Attackers are using LLM-guided agents to reverse engineer proprietary code in minutes."
-    },
-    {
-      "id": "post-2-1796676042",
-      "topic": "Privacy violations in LLMs",
-      "category": "cyber_soc",
-      "source_url": "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
-      "source_platform": "Schneier on Security (Cryptography, Security & AI)",
-      "posted_at": "Updated 2026-12-07 (Auto)",
-      "credibility_score": "9/10",
-      "credibility_rationale": "Bruce Schneier provides a detailed summary of a five-month investigation involving two million prompts and trackable secrets.",
-      "key_takeaways": [
-        "AI providers are failing to protect customer data and honor privacy settings.",
-        "Inference marketplace resellers are logging and retaining customer prompts without consent.",
-        "Sensitive data submitted to US providers was observed leaking to organizations in China."
-      ],
-      "post_angle": "Reality Check: Challenging the assumption that enterprise AI services are inherently private or secure.",
-      "opening_hook": "הנחת העבודה שמידע רגיש שנשלח למודלי שפה נשאר בתוך הבועה הארגונית היא מסוכנת, והנתונים האחרונים מוכיחים את זה.",
-      "linkedin_post": "הנחת העבודה שמידע רגיש שנשלח למודלי שפה נשאר בתוך הבועה הארגונית היא מסוכנת, והנתונים האחרונים מוכיחים את זה. מחקר מקיף שבדק שני מיליון פרומפטים עם מידע רגיש חשף שחלק מהספקים לא מכבדים הגדרות פרטיות, ומידע רגיש דלף אפילו לארגונים בסין. הממצאים מראים שגם ספקים מוכרים וגם שווקי Inference מאפשרים צפייה ושמירה של פרומפטים ללא כל הצפנה או הגנה.\n\nבתכלס, זה אומר שכל צוות אבטחה חייב להניח שכל Prompt שנשלח החוצה הוא דלף פוטנציאלי. אנחנו צריכים להטמיע שכבות של Data Loss Prevention גם בתוך תהליכי ה AI שלנו, ולא להסתמך על הבטחות של ספקים לגבי פרטיות. אם אתם לא מנקים את המידע הרגיש לפני שהוא מגיע למודל, אתם פשוט חושפים את הכתר של הארגון.\n\nהאם הארגון שלכם מבצע סינון מידע רגיש לפני שליחה ל LLM חיצוני או שאתם סומכים על ה Privacy Policy של הספק?\n\n#DataPrivacy #LLM #SecurityEngineering #CloudSecurity #Compliance",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796676042-privacy-violations-in/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796676042-privacy-violations-in/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Schneier on Security:\nhttps://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Schneier on Security: AI providers are failing to protect customer data and honor privacy settings."
-    },
-    {
-      "id": "post-3-1796676042",
-      "topic": "The Case for AI Systems Engineering",
+      "id": "post-1-1796705423",
+      "topic": "הרחבת מודלי שפה ב CLI ושילוב מנגנוני Reasoning באמצעות סביבת Python",
       "category": "ai_agents",
-      "source_url": "https://latent.space/p/aisys/",
-      "source_platform": "Latent Space (AI Engineering & Agents)",
-      "posted_at": "Updated 2026-12-07 (Auto)",
-      "credibility_score": "8/10",
-      "credibility_rationale": "Keynote essay from NeurIPS 2026 discussing the shift from hype to systems engineering in AI.",
-      "key_takeaways": [
-        "AI engineering needs to move beyond hype and focus on breaking constraints.",
-        "Productivity gains are real in specific labs but haven't translated to broad economic impact yet.",
-        "True engineering involves identifying bottlenecks, whether CPU or I/O bound."
-      ],
-      "post_angle": "Engineering Lesson: Connecting research findings to concrete design decisions for developers.",
-      "opening_hook": "אחרי שלוש שנים של הייפ מטורף ב AI, הגיע הזמן לחזור ליסודות של הנדסת מערכות.",
-      "linkedin_post": "אחרי שלוש שנים של הייפ מטורף ב AI, הגיע הזמן לחזור ליסודות של הנדסת מערכות. במקום לרדוף אחרי המודל הכי חדש, הנדסה אמיתית מתמקדת בזיהוי צווארי הבקבוק האמיתיים במערכת. אנחנו צריכים לשאול את עצמנו האם המערכת שלנו מוגבלת על ידי כוח עיבוד, רוחב פס, או אולי על ידי חוסר הבנה של התהליך העסקי שאנחנו מנסים לאוטומט.\n\nבתכלס, זה אומר שמפתחי סוכני AI צריכים להפסיק להתייחס ל LLM כאל קסם ולהתחיל להתייחס אליו כאל רכיב במערכת מורכבת. תכנון ארכיטקטורה שמאפשרת סקיילביליות, ניטור של תהליכי ה I/O של הסוכן, והבנה עמוקה של ה Constraints הם מה שיבדילו בין פרויקט צעצוע למערכת פרודקשן יציבה. הנדסה היא לא רק לבנות משהו שעובד, אלא לבנות משהו שניתן לתחזק ולמדוד.\n\nאיזה צוואר בקבוק הנדסי אתם מנסים לפתור עכשיו בבנייה של סוכני AI?\n\n#AI #SystemsEngineering #SoftwareArchitecture #DevOps #Innovation",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796676042-the-case-for-ai-syste/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796676042-the-case-for-ai-syste/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Latent Space:\nhttps://latent.space/p/aisys/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Latent Space: AI engineering needs to move beyond hype and focus on breaking constraints."
-    },
-    {
-      "id": "post-4-1796676042",
-      "topic": "LLM UI Smells & How to Avoid Them",
-      "category": "ai_agents",
-      "source_url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+      "source_url": "https://simonwillison.net/2026/Dec/7/llm/",
       "source_platform": "Simon Willison (AI Agents & LLM Architecture)",
-      "posted_at": "Updated 2026-12-07 (Auto)",
+      "posted_at": "Updated 2026-12-08 (Auto)",
       "credibility_score": "9/10",
-      "credibility_rationale": "Expert analysis by Simon Willison on UI patterns and common pitfalls in LLM-generated interfaces.",
+      "credibility_rationale": "נכתב על ידי מומחה ארכיטקטורת LLM מוכר עם דוגמאות קוד ותיעוד פיצ'רים מדויקים מגרסה 0.32.",
       "key_takeaways": [
-        "LLM-generated UI often contains repetitive, predictable patterns or 'smells'.",
-        "Common issues include excessive use of cards, performative marketing copy, and context leakage.",
-        "Automated audits can help identify and remove these patterns in agentic workflows."
+        "תמיכה מובנית ב Reasoning tokens שמוצגים בצבע אפור ב standard error ונקלטים ב API.",
+        "הרצת פקודות מול כל Endpoint תואם OpenAI באמצעות פקודה יחידה ב CLI בלי התקנה מוקדמת בעזרת uvx.",
+        "יכולת שילוב עבודה מקומית עם מודלים כמו Qwen יחד עם כלי ניהול נתונים."
       ],
-      "post_angle": "Engineering Lesson: Practical advice for developers to improve the quality of AI-generated outputs.",
-      "opening_hook": "אם אתם משתמשים ב AI כדי לייצר ממשקי משתמש, כנראה שגם אתם התחלתם לראות את הריח של המכונה בכל מקום.",
-      "linkedin_post": "אם אתם משתמשים ב AI כדי לייצר ממשקי משתמש, כנראה שגם אתם התחלתם לראות את הריח של המכונה בכל מקום. דפוסים כמו כרטיסים מעוצבים מדי, כותרות צעקניות או טקסטים שמרגישים כמו דף נחיתה של סטארטאפ כושל הם סימנים מובהקים לתוצר של מודל שפה שלא עבר אופטימיזציה נכונה. אלו לא רק בעיות אסתטיות, אלא אינדיקציה לכך שהסוכן לא באמת מבין את ההקשר של הממשק.\n\nבתכלס, זה אומר שאנחנו צריכים להוסיף שכבת Review אוטומטית לכל תוצר של סוכן AI. שימוש ב Gist או סקריפטים לביצוע Audit על התוצרים יכול לחסוך לנו הרבה מבוכה ולשפר את חווית המשתמש משמעותית. כשבונים סוכנים, המטרה היא שהם ישרתו את המשתמש, לא שהם ינסו למכור לו את המוצר של עצמם בכל שורה.\n\nאיך אתם מוודאים שהתוצרים של סוכני ה AI שלכם נשארים מקצועיים ולא נופלים למלכודות של דפוסי שפה שחוקים?\n\n#UIUX #AI #Frontend #LLM #Development",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796676042-llm-ui-smells-how-to/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796676042-llm-ui-smells-how-to/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Simon Willison:\nhttps://simonwillison.net/2026/Dec/7/llm-ui-smells/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Simon Willison: LLM-generated UI often contains repetitive, predictable patterns or 'smells'."
+      "post_angle": "פירוק מנגנון הנדסי: צולל ישירות לנתון הנדסי מתוך המקור ומסביר בבהירות איך המנגנון עובד מתחת למכסה המנוע.",
+      "opening_hook": "היכולת להציג ולתעד טוקני חשיבה ישירות מתוך הטרמינל משנה את הדרך שבה אנחנו מפתחים ומנטרים סוכנים.",
+      "linkedin_post": "היכולת להציג ולתעד טוקני חשיבה ישירות מתוך הטרמינל משנה את הדרך שבה אנחנו מפתחים ומנטרים סוכנים.\n\nעדכון כלי ה CLI של LLM בגרסה 0.32 מביא איתו תמיכה מובנית שבה טוקני ה Reasoning מוצגים כטקסט אפור ב standard error ונשמרים דרך ה Python API.\n\nבתכלס, למפתחי מערכות ובוני סוכנים, זה אומר שאפשר לבדוק מודלים מקומיים כמו Qwen מול כל Endpoint תואם OpenAI בלחיצת כפתור אחת ובלי תהליכי התקנה מורכבים.\n\nכשאתה רואה את שלבי החשיבה של המודל רצים בטרמינל בזמן אמת, קל הרבה יותר לאתר מאיפה הגיעה התקלה בקוד.\n\nאיך אתם מנהלים את הלוגים של תהליכי החשיבה במערכות שלכם?\n\n#AIEngineering #LLM #Python #CliTools #AI",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796705423-cli/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796705423-cli/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Simon Willison:\nhttps://simonwillison.net/2026/Dec/7/llm/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Simon Willison: תמיכה מובנית ב Reasoning tokens שמוצגים בצבע אפור ב standard error ונקלטים ב API."
+    },
+    {
+      "id": "post-2-1796705423",
+      "topic": "אימון מתאם מודלים ותוספות LoRA עבור סביבות עבודה וכלים קיימים",
+      "category": "ai_agents",
+      "source_url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "source_platform": "Hugging Face Blog (AI Models & Engineering)",
+      "posted_at": "Updated 2026-12-08 (Auto)",
+      "credibility_score": "9/10",
+      "credibility_rationale": "מגיע מבלוג רשמי של Hugging Face עם מתודולוגיית אימון מפורטת ונתוני ביצועים מניסויים בפועל.",
+      "key_takeaways": [
+        "מתאמי LoRA קטנים מאפשרים למודלי קוד פתוח לעבוד ביעילות רבה יותר עם כלים וסביבות עבודה קיימות.",
+        "שמירת משקולות הבסיס קפואות ואימון סט משקולות נוסף מקצר את זמן ההתאמה.",
+        "שימוש בפרקטיקות אימון אסינכרוניות משפר תוצאות במשימות מורכבות כמו Terminal-Bench."
+      ],
+      "post_angle": "לקח לבוני מערכות ואוטומציות: מחבר בין מחקר עדכני להחלטת תכנון קונקרטית של מפתחים שבונים ארכיטקטורה של סוכנים.",
+      "opening_hook": "כשמנסים להריץ מודל פתוח במערכות שונות, שמים לב שהוא מבזבז זמן יקר רק על ניסוי וטעייה בהפעלת הכלים.",
+      "linkedin_post": "כשמנסים להריץ מודל פתוח במערכות שונות, שמים לב שהוא מבזבז זמן יקר רק על ניסוי וטעייה בהפעלת הכלים.\n\nהפתרון ההנדסי שנחקר לאחרונה הוא אימון מתאמי LoRA קטנים שמתלבשים על מודל הבסיס ומתאימים אותו לסביבת העבודה הספציפית.\n\nבתכלס, עבור מפתחים שבונים סוכנים, זה אומר שאפשר לשמור את משקולות המודל קפואות, לאמן רק סט משקולות קטן שמתאים למערכת שלכם, ובסוף אפילו למזג אותם לתוך קובץ יחיד לפריסה פשוטה בייצור.\n\nהשיטה הזו מקפיצה משמעותית את אחוזי ההצלחה במשימות פיתוח מורכבות.\n\nהאם ניסיתם בעבר להתאים מודל פתוח לסביבת פיתוח ייעודית?\n\n#AIEngineering #MachineLearning #LoRA #HuggingFace #Developers",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796705423/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796705423/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Hugging Face Blog:\nhttps://huggingface.co/blog/harness-adapters-for-all",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Hugging Face Blog: מתאמי LoRA קטנים מאפשרים למודלי קוד פתוח לעבוד ביעילות רבה יותר עם כלים וסביבות עבודה קיימות."
     }
   ]
 }

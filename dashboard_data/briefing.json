@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T04:17:51.381474+00:00",
+  "generated_at": "2026-12-08T04:50:28.012700+00:00",
   "date": "2026-12-08",
   "market": {
     "regime": "DEFENSIVE",
@@ -35,25 +35,25 @@
       "id": "jobicy-167909",
       "title": "Senior Security Engineer - Blue Team (Loadsmart)",
       "platform": "Jobicy (Live Cloud)",
-      "match_score": 89,
-      "has_poc": true,
+      "match_score": 75,
+      "has_poc": false,
       "poc_live_url": ""
     },
     {
       "id": "jobicy-167900",
       "title": "Threat Intelligence Analyst, Money Laundering Networks (TRM Labs)",
       "platform": "Jobicy (Live Cloud)",
-      "match_score": 89,
-      "has_poc": true,
+      "match_score": 75,
+      "has_poc": false,
       "poc_live_url": ""
     }
   ],
   "content": {
-    "id": "post-1-1796676042",
-    "topic": "AI-assisted breach of Apereo CAS servers",
-    "category": "cyber_soc",
-    "opening_hook": "כשראיתי את הדיווח על התקיפה ב Apereo CAS הבנתי שאנחנו כבר לא נלחמים רק נגד סקריפטים, אלא נגד סוכני AI שרצים במהירות מכונה.",
-    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796676042-ai-assisted-breach-of/"
+    "id": "post-1-1796705423",
+    "topic": "הרחבת מודלי שפה ב CLI ושילוב מנגנוני Reasoning באמצעות סביבת Python",
+    "category": "ai_agents",
+    "opening_hook": "היכולת להציג ולתעד טוקני חשיבה ישירות מתוך הטרמינל משנה את הדרך שבה אנחנו מפתחים ומנטרים סוכנים.",
+    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796705423-cli/"
   },
   "painpoint": {
     "title_en": "Passive Income Digital Template Suites for Creators",
@@ -63,6 +63,20 @@
     "mvp_live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-passive-income-digital-template-suites/"
   },
   "labs_builds": [
+    {
+      "slug": "post-post-2-1796705423",
+      "kind": "content_pack",
+      "title": "אימון מתאם מודלים ותוספות LoRA עבור סביבות עבודה וכלים קיימים",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796705423/",
+      "status": "live"
+    },
+    {
+      "slug": "post-post-1-1796705423-cli",
+      "kind": "content_pack",
+      "title": "הרחבת מודלי שפה ב CLI ושילוב מנגנוני Reasoning באמצעות סביבת Python",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796705423-cli/",
+      "status": "live"
+    },
     {
       "slug": "post-post-4-1796676042-llm-ui-smells-how-to",
       "kind": "content_pack",
@@ -75,20 +89,6 @@
       "kind": "content_pack",
       "title": "The Case for AI Systems Engineering",
       "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796676042-the-case-for-ai-syste/",
-      "status": "live"
-    },
-    {
-      "slug": "post-post-2-1796676042-privacy-violations-in",
-      "kind": "content_pack",
-      "title": "Privacy violations in LLMs",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796676042-privacy-violations-in/",
-      "status": "live"
-    },
-    {
-      "slug": "post-post-1-1796676042-ai-assisted-breach-of",
-      "kind": "content_pack",
-      "title": "AI-assisted breach of Apereo CAS servers",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796676042-ai-assisted-breach-of/",
       "status": "live"
     }
   ]

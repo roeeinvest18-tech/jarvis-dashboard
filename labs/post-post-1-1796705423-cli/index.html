@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; connect-src 'self' https://*.workers.dev https://*.up.railway.app; object-src 'none'; base-uri 'self'; frame-ancestors 'none'">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>VisionPsy2 Lightweight Multimodal Edge Models — Publish Pack</title>
+  <title>הרחבת מודלי שפה ב CLI ושילוב מנגנוני Reasoning באמצעות סביבת Python — Publish Pack</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -22,20 +22,24 @@
 
       <section class="card" dir="rtl">
         <h2 style="margin:0 0 8px; font-size:1rem;">2. פוסט מוכן + תגובה ראשונה</h2>
-        <pre id="post-body">למה להעלות תמונות רגישות לענן כשאפשר להריץ מודל ראייה מקומי על החומרה של הקצה? מחקר חדש שפורסם השבוע מציג את משפחת מודלי הראייה הקלים המאפשרים עיבוד מקומי של תמונות ומסמכים בגודל של פחות ממיליארד פרמטרים. עד כה, מודלי שפה משולבי ראייה קטנים סבלו מביצועים חלשים או שגרמו למכשירים ניידים להתחמם ולרוקן את הסוללה במהירות.
+        <pre id="post-body">היכולת להציג ולתעד טוקני חשיבה ישירות מתוך הטרמינל משנה את הדרך שבה אנחנו מפתחים ומנטרים סוכנים.
 
-בתכלס עבור מפתחים שבונים ארכיטקטורות מבוססות סוכנים, מודלים מהסוג הזה פותחים אפשרות לשמור על פרטיות מוחלטת בטיפול במסמכים מזהים וצילומי מסך רגישים. במקום לשלוח מידע פנימי לצד שלישי בענן, אפשר לשלב את שכבת התפיסה החזותית ישירות בתוך סביבת הלקוח המקומית תוך חיסכון משמעותי בעלויות אינפרסטרקטורה.
+עדכון כלי ה CLI של LLM בגרסה 0.32 מביא איתו תמיכה מובנית שבה טוקני ה Reasoning מוצגים כטקסט אפור ב standard error ונשמרים דרך ה Python API.
 
-האם אתם שוקלים לשלב מודלי קצה קטנים בארכיטקטורת האוטומציות שלכם?
+בתכלס, למפתחי מערכות ובוני סוכנים, זה אומר שאפשר לבדוק מודלים מקומיים כמו Qwen מול כל Endpoint תואם OpenAI בלחיצת כפתור אחת ובלי תהליכי התקנה מורכבים.
 
-#AI #EdgeComputing #OpenSource #MachineLearning #Developers</pre>
+כשאתה רואה את שלבי החשיבה של המודל רצים בטרמינל בזמן אמת, קל הרבה יותר לאתר מאיפה הגיעה התקלה בקוד.
+
+איך אתם מנהלים את הלוגים של תהליכי החשיבה במערכות שלכם?
+
+#AIEngineering #LLM #Python #CliTools #AI</pre>
         <div class="btns" dir="ltr">
           <button type="button" id="btn-copy-post">Copy Post Text</button>
           <button type="button" class="ghost" id="btn-copy-comment">Copy 1st Comment Link</button>
         </div>
         <p style="font-size:12px; color:var(--ink2); margin:14px 0 4px;">תגובה ראשונה (לשמירה על חשיפה אורגנית):</p>
-        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך Hugging Face Blog:
-https://huggingface.co/blog/qvac/visionpsy2-blog</pre>
+        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך Simon Willison:
+https://simonwillison.net/2026/Dec/7/llm/</pre>
         <div id="pack-status" dir="ltr" style="font-size:13px; color:#5ec28f; min-height:20px; margin-top:8px;"></div>
       </section>
     </div>

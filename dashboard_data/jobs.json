@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-07T20:40:00.081546+00:00",
+  "generated_at": "2026-12-08T04:48:25.403384+00:00",
   "stats": {
-    "total_scanned": 30,
+    "total_scanned": 29,
     "matched_count": 14,
-    "ai_count": 3,
+    "ai_count": 1,
     "cyber_count": 6,
     "scraping_count": 0,
-    "web_count": 5
+    "web_count": 7
   },
   "jobs": [
     {
@@ -19,16 +19,16 @@
       "budget": "Remote / Contract",
       "budget_type": "remote",
       "budget_val": 0,
-      "match_score": 89,
+      "match_score": 75,
       "skills": [
         "Cybersecurity",
         "Blue Team",
         "Threat"
       ],
       "first_seen_at": "2026-12-07T20:40:00.081546+00:00",
-      "poc_blueprint": "Architecture: SIEM log aggregator feeding custom Python detection scripts and a web dashboard for incident triage. 3-Step MVP: 1. Ingest sample logs into Elasticsearch, 2. Build Sigma rules for anomaly detection, 3. Deploy a lightweight alerting script. Flow: Raw Logs -> SIEM Ingestion -> Automated Alert",
-      "client_problem": "The client needs a senior security engineer to handle blue team operations and secure freight logistics infrastructure.",
-      "proposal_draft": "I saw your opening for a blue team security engineer to protect your global logistics infrastructure. I have hands-on Tier 1 SOC experience analyzing alerts, triaging incidents, and hardening detection rules. Are you currently using SIEM platforms like Splunk or Datadog for log ingestion and alerting?\nBest,\nRoee"
+      "poc_blueprint": "",
+      "client_problem": "The client needs a senior security engineer to handle blue team operations and safeguard freight logistics technology.",
+      "proposal_draft": "I saw your opening for a blue team security engineer and have hands-on SOC Tier 1 experience investigating alerts and hardening infrastructure. I can jump right into log analysis using SIEM tools to tighten your defenses. Are you currently using Splunk or Elastic for your security event monitoring?\n\nBest,\nRoee"
     },
     {
       "id": "jobicy-167900",
@@ -40,16 +40,16 @@
       "budget": "Remote / Contract",
       "budget_type": "remote",
       "budget_val": 0,
-      "match_score": 89,
+      "match_score": 75,
       "skills": [
         "Threat",
         "Cybersecurity",
         "Detection"
       ],
       "first_seen_at": "2026-12-07T20:40:00.081546+00:00",
-      "poc_blueprint": "Architecture: Python pipeline aggregating blockchain data feeds into a graph visualization database. 3-Step MVP: 1. Connect API endpoints for transaction ingestion, 2. Run pattern-matching scripts to flag layered transfers, 3. Render node graphs using NetworkX. Flow: API Feed -> Python Ingestion Script -> Graph UI",
-      "client_problem": "The client needs a threat intelligence analyst to trace and disrupt professional money laundering networks.",
-      "proposal_draft": "Your team needs a threat analyst to track illicit financial flows and map out money laundering networks. I bring strong OSINT and analytical investigative experience to trace digital asset movement and build clear operating pictures. How are you currently parsing transaction graphs during active investigations?\nBest,\nRoee"
+      "poc_blueprint": "",
+      "client_problem": "The client requires a threat intelligence analyst to investigate and disrupt illicit money laundering networks.",
+      "proposal_draft": "I read your brief on tracking money laundering networks and have a solid background in threat analysis and pattern recognition. I can assist in mapping threat actor behaviors and tracing malicious financial flows. What specific blockchain analytics or OSINT feeds do you rely on for investigations?\n\nBest,\nRoee"
     },
     {
       "id": "jobicy-167943",
@@ -61,35 +61,15 @@
       "budget": "Remote / Contract",
       "budget_type": "remote",
       "budget_val": 0,
-      "match_score": 86,
+      "match_score": 72,
       "skills": [
         "Threat",
         "Cybersecurity"
       ],
       "first_seen_at": "2026-12-07T20:40:00.081546+00:00",
-      "poc_blueprint": "Architecture: Automated RSS and OSINT aggregation pipeline feeding a centralized threat monitoring dashboard. 3-Step MVP: 1. Set up n8n scrapers for regional threat feeds, 2. Parse and normalize alerts using Python, 3. Display prioritized incidents in a web UI. Flow: Threat Feeds -> n8n Parser -> Dashboard",
-      "client_problem": "The client requires an intelligence and threat assessment manager to handle risk analysis and security operations in EMEA.",
-      "proposal_draft": "You are looking for an intelligence manager to oversee risk assessments and security operations across EMEA. I have a strong background in threat monitoring, incident analysis, and building reliable security workflows. What specific threat intelligence feeds do you rely on for regional risk assessment?\nBest,\nRoee"
-    },
-    {
-      "id": "remoteok-1138680",
-      "title": "Software Engineer (BHG Financial)",
-      "platform": "RemoteOK (Live Cloud)",
-      "track": "web_dashboards",
-      "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-bhg-financial-1138680",
-      "posted_at": "2026-12-06",
-      "budget": "Remote / Competitive",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 86,
-      "skills": [
-        "React",
-        "Full Stack"
-      ],
-      "first_seen_at": "2026-12-07T20:40:00.081546+00:00",
-      "poc_blueprint": "Architecture: Next.js frontend communicating with a Python FastAPI backend for high-performance financial data processing. 3-Step MVP: 1. Scaffold API routes in FastAPI, 2. Build responsive user interfaces with Tailwind and Next.js, 3. Connect state management for real-time updates. Flow: User Action -> API Request -> Processed Response",
-      "client_problem": "The client needs a software engineer to build and scale financial technology systems.",
-      "proposal_draft": "I saw you are looking for a software engineer to build scalable financial products and workflows. I build modern web applications and backend systems using Python, TypeScript, and clean API architectures. Are you building these new features on a Next.js and Node stack?\nBest,\nRoee"
+      "poc_blueprint": "",
+      "client_problem": "The client seeks an intelligence and threat assessment manager to handle risk analysis and business resiliency in EMEA.",
+      "proposal_draft": "Your EMEA threat assessment role caught my eye given my background in security operations and analytical response. I can help evaluate regional vulnerabilities and streamline your incident tracking workflows. What primary frameworks are you using for risk scoring right now?\n\nBest,\nRoee"
     },
     {
       "id": "jobicy-167937",
@@ -101,15 +81,15 @@
       "budget": "Remote / Contract",
       "budget_type": "remote",
       "budget_val": 0,
-      "match_score": 86,
+      "match_score": 72,
       "skills": [
         "Threat",
         "Cybersecurity"
       ],
       "first_seen_at": "2026-12-07T20:40:00.081546+00:00",
-      "poc_blueprint": "Architecture: Secure internal logging portal connected to automated incident scoring scripts. 3-Step MVP: 1. Create a structured intake form for threat logs, 2. Implement risk scoring logic in Python, 3. Configure automated priority notifications. Flow: Threat Report -> Scoring Script -> Priority Alert",
-      "client_problem": "The client needs a behavioral threat assessment manager to handle executive protection and risk analysis in remote EMEA locations.",
-      "proposal_draft": "Your team needs a behavioral threat assessment manager to handle threat identification and risk mitigation strategies. My background in security analysis helps me evaluate behavioral indicators and prioritize incident response effectively. How do you currently log and categorize behavioral threat reports?\nBest,\nRoee"
+      "poc_blueprint": "",
+      "client_problem": "The client needs a behavioral threat assessment manager based in Dublin to handle regional security operations.",
+      "proposal_draft": "I saw your opening for a behavioral threat assessment manager and have solid experience handling security operations and risk analysis. I can help build out structured review pipelines for threat indicators. How are you currently managing threat intelligence sharing across teams?\n\nBest,\nRoee"
     },
     {
       "id": "jobicy-167906",
@@ -121,80 +101,38 @@
       "budget": "Remote / Contract",
       "budget_type": "remote",
       "budget_val": 0,
-      "match_score": 86,
+      "match_score": 72,
       "skills": [
         "Threat",
         "Cybersecurity"
       ],
       "first_seen_at": "2026-12-07T20:40:00.081546+00:00",
-      "poc_blueprint": "Architecture: Python-based data enrichment script feeding an interactive analytics workspace. 3-Step MVP: 1. Ingest target entity lists via CSV or API, 2. Enrich data points using public intelligence registers, 3. Output structured investigation profiles. Flow: Target Input -> Python Enrichment -> Structured Profile",
-      "client_problem": "The client needs a threat intelligence analyst to trace criminal assets and investigate complex financial networks.",
-      "proposal_draft": "You are seeking a threat analyst to trace hidden assets and investigate sophisticated criminal networks. I have solid analytical experience tracking digital trails and structuring intelligence data into actionable insights. What data sources do you primarily use for asset tracing right now?\nBest,\nRoee"
-    },
-    {
-      "id": "jobicy-167946",
-      "title": "Mid-Level Open-Source Intelligence (OSINT) Analyst, Dublin EMEA (Concentric)",
-      "platform": "Jobicy (Live Cloud)",
-      "track": "cyber_soc",
-      "url": "https://jobicy.com/jobs/167946-mid-level-open-source-intelligence-osint-analyst-dublin-emea",
-      "posted_at": "2026-12-07",
-      "budget": "Remote / Contract",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 78,
-      "skills": [
-        "Cybersecurity",
-        "Threat"
-      ],
-      "first_seen_at": "2026-12-07T20:40:00.081546+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs an open-source intelligence analyst to support risk analysis and threat monitoring in Dublin.",
-      "proposal_draft": "I noticed you are looking for an OSINT analyst to support your regional threat intelligence operations. I have strong experience gathering, verifying, and analyzing open-source data for security insights. What tools do you currently use for automated social media and web scraping?\nBest,\nRoee"
+      "client_problem": "The client is looking for a threat intelligence analyst to trace illicit assets and dismantle criminal networks.",
+      "proposal_draft": "Your asset tracing role aligns well with my analytical background and investigative mindset. I can help build out case files and analyze threat actor transaction trails. What database tools are you using to aggregate intelligence data?\n\nBest,\nRoee"
     },
     {
-      "id": "jobicy-167938",
-      "title": "Senior AI/ML Engineer (Orion Innovation)",
-      "platform": "Jobicy (Live Cloud)",
-      "track": "ai_automation",
-      "url": "https://jobicy.com/jobs/167938-senior-ai-ml-engineer-2",
-      "posted_at": "2026-12-07",
-      "budget": "Remote / Contract",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 69,
-      "skills": [
-        "Ai",
-        "Artificial Intelligence",
-        "Automation"
-      ],
-      "first_seen_at": "2026-12-07T20:40:00.081546+00:00",
-      "poc_blueprint": "",
-      "client_problem": "The client needs a senior AI and machine learning engineer to build digital transformation products.",
-      "proposal_draft": "Your team is looking for a senior AI engineer to build production-ready machine learning solutions. I build custom AI agents, LLM pipelines, and automated Python workflows that integrate directly into business systems. Which vector database are you currently using for your LLM retrieval setups?\nBest,\nRoee"
-    },
-    {
-      "id": "remoteok-1138678",
-      "title": "Sr. Product Designer (Tithely)",
+      "id": "remoteok-1138680",
+      "title": "Software Engineer (BHG Financial)",
       "platform": "RemoteOK (Live Cloud)",
       "track": "web_dashboards",
-      "url": "https://remoteOK.com/remote-jobs/remote-sr-product-designer-tithely-1138678",
+      "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-bhg-financial-1138680",
       "posted_at": "2026-12-06",
-      "budget": "$130,000-$160,000/yr",
+      "budget": "Remote / Competitive",
       "budget_type": "remote",
-      "budget_val": 160000,
-      "match_score": 69,
+      "budget_val": 0,
+      "match_score": 72,
       "skills": [
-        "Product Design",
-        "Prototype",
-        "Wireframe"
+        "React",
+        "Full Stack"
       ],
       "first_seen_at": "2026-12-07T20:40:00.081546+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs a senior product designer to lead church workflow research, user flows, and design systems.",
-      "proposal_draft": "I saw you are looking for a senior product designer to simplify complex church administrative workflows. I design intuitive web applications, user dashboards, and design systems in Figma from discovery to launch. What is your current process for user testing new dashboard layouts?\nBest,\nRoee"
+      "client_problem": "The client needs a software engineer to build and scale backend and frontend financial platform features.",
+      "proposal_draft": "I noticed your opening for a software engineer and build custom web applications using Python and modern frontend stacks. I can help ship clean API endpoints and maintain reliable service performance. What is your primary stack for the core financial services?\n\nBest,\nRoee"
     },
     {
-      "id": "wwr-695188668",
+      "id": "wwr-380002564",
       "title": "Anthropic: Research Operations, External Artifacts",
       "platform": "WeWorkRemotely (Live Cloud)",
       "track": "ai_automation",
@@ -210,31 +148,11 @@
       ],
       "first_seen_at": "2026-12-06T22:38:00.459450+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs research operations support to manage external model artifacts and publications.",
-      "proposal_draft": "You need a research operations specialist to handle external AI model artifacts and release pipelines. I build structured automation workflows and documentation dashboards that keep technical projects organized. How do you currently track external artifact reviews before publishing?\nBest,\nRoee"
+      "client_problem": "The client requires research operations support to manage external AI artifacts and model releases.",
+      "proposal_draft": "I saw your research operations role and have extensive experience handling data workflows and organizing technical artifacts. I can help streamline your release pipelines and documentation tracking. What automation tools do you currently use for artifact distribution?\n\nBest,\nRoee"
     },
     {
-      "id": "wwr-909181691",
-      "title": "Anthropic: Research Engineer, Machine Learning (RL Velocity)",
-      "platform": "WeWorkRemotely (Live Cloud)",
-      "track": "ai_automation",
-      "url": "https://weworkremotely.com/remote-jobs/anthropic-research-engineer-machine-learning-rl-velocity?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "posted_at": "Sun, 06 Dec 2026",
-      "budget": "Remote / Contract",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 67,
-      "skills": [
-        "Anthropic",
-        "Ai"
-      ],
-      "first_seen_at": "2026-12-06T16:16:48.939855+00:00",
-      "poc_blueprint": "",
-      "client_problem": "The client needs a machine learning research engineer to work on reinforcement learning velocity.",
-      "proposal_draft": "Your team is hiring an ML research engineer to accelerate reinforcement learning workflows. I write robust Python training pipelines and automate experimental tracking setups. What framework are you primarily using for your RL experiments right now?\nBest,\nRoee"
-    },
-    {
-      "id": "wwr-351399587",
+      "id": "wwr-671013241",
       "title": "Tailscale: Product Designer, Docs & Learning",
       "platform": "WeWorkRemotely (Live Cloud)",
       "track": "web_dashboards",
@@ -250,11 +168,11 @@
       ],
       "first_seen_at": "2026-12-06T16:16:48.939855+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs a product designer to design documentation and learning interfaces for networking tools.",
-      "proposal_draft": "I noticed you are looking for a product designer to make complex networking documentation clear and accessible. I design clean developer interfaces, docs sites, and user flows that simplify technical products. How are you currently structuring your technical documentation information architecture?\nBest,\nRoee"
+      "client_problem": "The client is seeking a product designer to improve documentation and learning experiences for technical users.",
+      "proposal_draft": "Your documentation design role caught my eye as I frequently design clean user interfaces and technical dashboards in Figma. I can help make your learning resources much more intuitive for engineers. What guidelines or design systems are you currently following?\n\nBest,\nRoee"
     },
     {
-      "id": "wwr-238612539",
+      "id": "wwr-333909800",
       "title": "Tailscale: Product Designer, Docs & Learning",
       "platform": "WeWorkRemotely (Live Cloud)",
       "track": "web_dashboards",
@@ -270,11 +188,11 @@
       ],
       "first_seen_at": "2026-12-06T16:16:48.939855+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs a product designer to improve documentation and learning experiences for Canadian users.",
-      "proposal_draft": "You are looking for a product designer to refine technical documentation and user learning paths. I specialize in turning complex technical concepts into clean, usable web interfaces and developer guides. What tools do you use for prototyping your documentation layouts?\nBest,\nRoee"
+      "client_problem": "The client needs a product designer to shape documentation and educational interfaces for Canadian users.",
+      "proposal_draft": "I read your product designer brief and specialize in clean UI/UX design and structured user flows. I can help simplify complex technical concepts into clear interface layouts. Are you designing primarily for web apps or desktop clients?\n\nBest,\nRoee"
     },
     {
-      "id": "wwr-52516366",
+      "id": "wwr-535966638",
       "title": "Samsara: Director, Product Design",
       "platform": "WeWorkRemotely (Live Cloud)",
       "track": "web_dashboards",
@@ -289,8 +207,85 @@
       ],
       "first_seen_at": "2026-12-06T16:16:48.939855+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs a director of product design to lead operations cloud software experiences.",
-      "proposal_draft": "I saw your opening for a design leader to shape connected operations cloud platforms. I have extensive experience designing complex analytics dashboards, admin panels, and data-heavy interfaces. How do you currently handle design system consistency across distributed product teams?\nBest,\nRoee"
+      "client_problem": "The client requires a director of product design to lead IoT and physical operations cloud software experiences.",
+      "proposal_draft": "I noticed your design leadership opening and have strong experience designing complex analytics dashboards and admin tools. I can help unify your physical operations interface patterns. What design tool do your teams use for day-to-day prototyping?\n\nBest,\nRoee"
+    },
+    {
+      "id": "wwr-547288209",
+      "title": "Dropbox: Product Designer",
+      "platform": "WeWorkRemotely (Live Cloud)",
+      "track": "web_dashboards",
+      "url": "https://weworkremotely.com/remote-jobs/dropbox-product-designer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+      "posted_at": "Tue, 01 Dec 2026",
+      "budget": "Remote / Contract",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 64,
+      "skills": [
+        "Product Design"
+      ],
+      "first_seen_at": "2026-12-08T04:48:25.403384+00:00",
+      "poc_blueprint": "",
+      "client_problem": "The client needs a product designer to integrate AI-powered actions into file storage and context workflows.",
+      "proposal_draft": "Your AI workflow design role aligns with my background in building custom AI-driven interfaces and apps. I can help design frictionless user touchpoints for smart actions. How are you currently handling context window management in the UI?\n\nBest,\nRoee"
+    },
+    {
+      "id": "wwr-825486769",
+      "title": "Dropbox: Product Designer",
+      "platform": "WeWorkRemotely (Live Cloud)",
+      "track": "web_dashboards",
+      "url": "https://weworkremotely.com/remote-jobs/dropbox-product-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+      "posted_at": "Tue, 01 Dec 2026",
+      "budget": "Remote / Contract",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 64,
+      "skills": [
+        "Product Design"
+      ],
+      "first_seen_at": "2026-12-08T04:48:25.403384+00:00",
+      "poc_blueprint": "",
+      "client_problem": "The client is looking for a product designer to shape AI-powered interactions across their core platform.",
+      "proposal_draft": "I saw your product designer opening and design interactive applications that blend AI features directly into user workflows. I can help prototype clean interfaces for these new capabilities. Are you building primarily within a Next.js environment?\n\nBest,\nRoee"
+    },
+    {
+      "id": "wwr-637852413",
+      "title": "MetaMask: Product Designer, Money",
+      "platform": "WeWorkRemotely (Live Cloud)",
+      "track": "web_dashboards",
+      "url": "https://weworkremotely.com/remote-jobs/metamask-product-designer-money?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+      "posted_at": "Tue, 01 Dec 2026",
+      "budget": "Remote / Contract",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 64,
+      "skills": [
+        "Product Design"
+      ],
+      "first_seen_at": "2026-12-08T04:48:25.403384+00:00",
+      "poc_blueprint": "",
+      "client_problem": "The client needs a product designer to craft open money and agentic financial interfaces.",
+      "proposal_draft": "Your open money design role caught my attention as I build custom web apps and intuitive crypto/financial dashboards. I can help streamline your transaction and agentic workflows. What component libraries are you currently using for your interfaces?\n\nBest,\nRoee"
+    },
+    {
+      "id": "jobicy-167946",
+      "title": "Mid-Level Open-Source Intelligence (OSINT) Analyst, Dublin EMEA (Concentric)",
+      "platform": "Jobicy (Live Cloud)",
+      "track": "cyber_soc",
+      "url": "https://jobicy.com/jobs/167946-mid-level-open-source-intelligence-osint-analyst-dublin-emea",
+      "posted_at": "2026-12-07",
+      "budget": "Remote / Contract",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 64,
+      "skills": [
+        "Cybersecurity",
+        "Threat"
+      ],
+      "first_seen_at": "2026-12-07T20:40:00.081546+00:00",
+      "poc_blueprint": "",
+      "client_problem": "The client seeks an open-source intelligence analyst in Dublin to handle threat assessments and risk operations.",
+      "proposal_draft": "I saw your OSINT analyst opening and have a solid foundation in intelligence gathering and security operations. I can assist in monitoring open sources and generating structured threat reports. What intelligence platforms do you currently use for tracking?\n\nBest,\nRoee"
     }
   ]
 }

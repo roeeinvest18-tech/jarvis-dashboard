@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T04:17:51.196774+00:00",
+  "generated_at": "2026-12-08T04:50:27.843258+00:00",
   "stats": {
     "total_live": 21,
     "saas_mvp": 1,
@@ -8,6 +8,38 @@
     "content_pack": 18
   },
   "builds": [
+    {
+      "id": "post-post-2-1796705423",
+      "slug": "post-post-2-1796705423",
+      "kind": "content_pack",
+      "track": "ai_agents",
+      "title": "אימון מתאם מודלים ותוספות LoRA עבור סביבות עבודה וכלים קיימים",
+      "summary": "כשמנסים להריץ מודל פתוח במערכות שונות, שמים לב שהוא מבזבז זמן יקר רק על ניסוי וטעייה בהפעלת הכלים.",
+      "score": 90,
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796705423/",
+      "source_id": "post-2-1796705423",
+      "status": "live",
+      "human_gate_required": true,
+      "files_count": 5,
+      "created_at": "2026-12-08T04:50:27.835283+00:00",
+      "updated_at": "2026-12-08T04:50:27.835283+00:00"
+    },
+    {
+      "id": "post-post-1-1796705423-cli",
+      "slug": "post-post-1-1796705423-cli",
+      "kind": "content_pack",
+      "track": "ai_agents",
+      "title": "הרחבת מודלי שפה ב CLI ושילוב מנגנוני Reasoning באמצעות סביבת Python",
+      "summary": "היכולת להציג ולתעד טוקני חשיבה ישירות מתוך הטרמינל משנה את הדרך שבה אנחנו מפתחים ומנטרים סוכנים.",
+      "score": 90,
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796705423-cli/",
+      "source_id": "post-1-1796705423",
+      "status": "live",
+      "human_gate_required": true,
+      "files_count": 5,
+      "created_at": "2026-12-08T04:50:27.800333+00:00",
+      "updated_at": "2026-12-08T04:50:27.800333+00:00"
+    },
     {
       "id": "post-post-4-1796676042-llm-ui-smells-how-to",
       "slug": "post-post-4-1796676042-llm-ui-smells-how-to",
@@ -311,38 +343,6 @@
       "files_count": 5,
       "created_at": "2026-12-05T22:36:42.289950+00:00",
       "updated_at": "2026-12-05T22:36:42.289950+00:00"
-    },
-    {
-      "id": "post-post-4-1796487421-visionpsy2-lightweigh",
-      "slug": "post-post-4-1796487421-visionpsy2-lightweigh",
-      "kind": "content_pack",
-      "track": "ai_agents",
-      "title": "VisionPsy2 Lightweight Multimodal Edge Models",
-      "summary": "למה להעלות תמונות רגישות לענן כשאפשר להריץ מודל ראייה מקומי על החומרה של הקצה?",
-      "score": 90,
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796487421-visionpsy2-lightweigh/",
-      "source_id": "post-4-1796487421",
-      "status": "live",
-      "human_gate_required": true,
-      "files_count": 5,
-      "created_at": "2026-12-05T16:17:02.605084+00:00",
-      "updated_at": "2026-12-05T16:17:02.605084+00:00"
-    },
-    {
-      "id": "post-post-3-1796487421-post-quantum-cryptogr",
-      "slug": "post-post-3-1796487421-post-quantum-cryptogr",
-      "kind": "content_pack",
-      "track": "ai_agents",
-      "title": "Post-Quantum Cryptography Joint Industry Statement",
-      "summary": "כולם מדברים על מעבר להצפנה עמידה לקוונטים, אבל האם הארגונים באמת מבינים את הדחיפות?",
-      "score": 90,
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796487421-post-quantum-cryptogr/",
-      "source_id": "post-3-1796487421",
-      "status": "live",
-      "human_gate_required": true,
-      "files_count": 5,
-      "created_at": "2026-12-05T16:17:02.579109+00:00",
-      "updated_at": "2026-12-05T16:17:02.579109+00:00"
     }
   ]
 }
