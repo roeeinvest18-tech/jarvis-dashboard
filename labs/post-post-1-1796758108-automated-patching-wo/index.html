@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; connect-src 'self' https://*.workers.dev https://*.up.railway.app; object-src 'none'; base-uri 'self'; frame-ancestors 'none'">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>OpenAI and Anthropic Cryptography Discovery and Joint Statement — Publish Pack</title>
+  <title>Automated patching workflows using AI agents — Publish Pack</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -22,24 +22,20 @@
 
       <section class="card" dir="rtl">
         <h2 style="margin:0 0 8px; font-size:1rem;">2. פוסט מוכן + תגובה ראשונה</h2>
-        <pre id="post-body">הכותרות על מודלי AI שמגלים חולשות הצפנה נוטות להכניס את התעשייה ללחיצת פאניקה מיותרת.
+        <pre id="post-body">הזמן שעובר מרגע זיהוי חולשה ועד למיזוג התיקון הוא החלון הכי מסוכן שלכם. במקום להסתמך על תהליכים ידניים איטיים, הגיע הזמן להסתכל על איך בונים אוטומציה לתיקון באגים בצורה הנדסית. מחקר של Trail of Bits על מעל 500 תיקונים מראה שסוכני AI יכולים להאיץ משמעותית את תהליך ה Patching אם נותנים להם את התשתית הנכונה. לתת למודל לכתוב קוד, אלא לבנות לו סביבה עם PATCHING_GUIDELINES.md ברור, דרישות בדיקה מוגדרות ו Threat Model שמכוון אותו מה באמת קריטי.
 
-המציאות הטכנית שמפורטת בהצהרה המשותפת מזכירה שמדובר בחולשות מתמטיקות ותיקות במבנה של אלגוריתמים קיימים, ולא בפרצה חדשה שהוקמה אתמול בלילה.
+בתכלס, עבור צוותי הפיתוח והאבטחה, זה אומר שצריך להפסיק להתייחס לתיקונים כאל משימה אד-הוק. אם תגדירו מראש את ה CI/CD שלכם עם יכולות כמו regression-hunt ו review-walkthrough, אתם הופכים את תהליך ה Review למשהו שהסוכן מכין עבורכם, במקום שהאדם יצטרך לחפור בכל שורת קוד מחדש. זה הופך את ה Pull Request שלכם למבוסס ראיות ולא רק לניחוש מושכל.
 
-בפועל, המשמעות היא שמעבדות המחקר משתמשות בבדיקות מאמץ מתקדמות כדי למצוא את הסדקים לפני שגורמים עוינים יעשו זאת באמצעות מערכות אוטונומיות.
+איך נראית האוטומציה שלכם כשצריך להוציא Patch דחוף בסוף יום עבודה?
 
-אנשי אבטחה ומהנדסים חייבים להבין שניהול סיכונים מודרני דורש שקיפות ועבודה צמודה עם הנחיות גופי ההנחות הלאומיים, תוך הטמעת מנגנוני הגנה פנימיים על המודלים שלנו.
-
-האם לדעתכם חוקרי אבטחה צריכים לשתף את כל הממצאים שלהם מיד עם גילויים?
-
-#CyberSecurity #AI #OpenAI #Anthropic #RiskManagement</pre>
+#CyberSecurity #DevSecOps #Automation #SoftwareEngineering #PatchManagement</pre>
         <div class="btns" dir="ltr">
           <button type="button" id="btn-copy-post">Copy Post Text</button>
           <button type="button" class="ghost" id="btn-copy-comment">Copy 1st Comment Link</button>
         </div>
         <p style="font-size:12px; color:var(--ink2); margin:14px 0 4px;">תגובה ראשונה (לשמירה על חשיפה אורגנית):</p>
-        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך OpenAI:
-https://openai.com/index/joint-statement-recent-advances-cryptography</pre>
+        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך Trail of Bits:
+https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/</pre>
         <div id="pack-status" dir="ltr" style="font-size:13px; color:#5ec28f; min-height:20px; margin-top:8px;"></div>
       </section>
     </div>

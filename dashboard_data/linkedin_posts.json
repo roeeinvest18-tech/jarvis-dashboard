@@ -1,54 +1,98 @@
 {
-  "generated_at": "2026-12-08T04:50:23.522693+00:00",
+  "generated_at": "2026-12-08T19:28:28.917159+00:00",
   "stats": {
-    "total_drafted": 2,
-    "cyber_count": 0,
-    "ai_count": 2
+    "total_drafted": 4,
+    "cyber_count": 3,
+    "ai_count": 1
   },
   "posts": [
     {
-      "id": "post-1-1796705423",
-      "topic": "הרחבת מודלי שפה ב CLI ושילוב מנגנוני Reasoning באמצעות סביבת Python",
-      "category": "ai_agents",
-      "source_url": "https://simonwillison.net/2026/Dec/7/llm/",
-      "source_platform": "Simon Willison (AI Agents & LLM Architecture)",
+      "id": "post-1-1796758108",
+      "topic": "Automated patching workflows using AI agents",
+      "category": "cyber_soc",
+      "source_url": "https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/",
+      "source_platform": "Trail of Bits (Security Research & AI)",
       "posted_at": "Updated 2026-12-08 (Auto)",
       "credibility_score": "9/10",
-      "credibility_rationale": "נכתב על ידי מומחה ארכיטקטורת LLM מוכר עם דוגמאות קוד ותיעוד פיצ'רים מדויקים מגרסה 0.32.",
+      "credibility_rationale": "The source is a reputable security research firm providing a technical playbook based on empirical data from 500+ real-world patches.",
       "key_takeaways": [
-        "תמיכה מובנית ב Reasoning tokens שמוצגים בצבע אפור ב standard error ונקלטים ב API.",
-        "הרצת פקודות מול כל Endpoint תואם OpenAI באמצעות פקודה יחידה ב CLI בלי התקנה מוקדמת בעזרת uvx.",
-        "יכולת שילוב עבודה מקומית עם מודלים כמו Qwen יחד עם כלי ניהול נתונים."
+        "Standardizing patching workflows with AI agents reduces the window of exploitation.",
+        "Effective patching requires clear documentation like PATCHING_GUIDELINES.md.",
+        "Threat models allow agents to prioritize vulnerabilities based on actual risk."
       ],
-      "post_angle": "פירוק מנגנון הנדסי: צולל ישירות לנתון הנדסי מתוך המקור ומסביר בבהירות איך המנגנון עובד מתחת למכסה המנוע.",
-      "opening_hook": "היכולת להציג ולתעד טוקני חשיבה ישירות מתוך הטרמינל משנה את הדרך שבה אנחנו מפתחים ומנטרים סוכנים.",
-      "linkedin_post": "היכולת להציג ולתעד טוקני חשיבה ישירות מתוך הטרמינל משנה את הדרך שבה אנחנו מפתחים ומנטרים סוכנים.\n\nעדכון כלי ה CLI של LLM בגרסה 0.32 מביא איתו תמיכה מובנית שבה טוקני ה Reasoning מוצגים כטקסט אפור ב standard error ונשמרים דרך ה Python API.\n\nבתכלס, למפתחי מערכות ובוני סוכנים, זה אומר שאפשר לבדוק מודלים מקומיים כמו Qwen מול כל Endpoint תואם OpenAI בלחיצת כפתור אחת ובלי תהליכי התקנה מורכבים.\n\nכשאתה רואה את שלבי החשיבה של המודל רצים בטרמינל בזמן אמת, קל הרבה יותר לאתר מאיפה הגיעה התקלה בקוד.\n\nאיך אתם מנהלים את הלוגים של תהליכי החשיבה במערכות שלכם?\n\n#AIEngineering #LLM #Python #CliTools #AI",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796705423-cli/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796705423-cli/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Simon Willison:\nhttps://simonwillison.net/2026/Dec/7/llm/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Simon Willison: תמיכה מובנית ב Reasoning tokens שמוצגים בצבע אפור ב standard error ונקלטים ב API."
+      "post_angle": "לקח לבוני מערכות ואוטומציות: חיבור בין מחקר לפרקטיקה של תיקון באגים.",
+      "opening_hook": "הזמן שעובר מרגע זיהוי חולשה ועד למיזוג התיקון הוא החלון הכי מסוכן שלכם.",
+      "linkedin_post": "הזמן שעובר מרגע זיהוי חולשה ועד למיזוג התיקון הוא החלון הכי מסוכן שלכם. במקום להסתמך על תהליכים ידניים איטיים, הגיע הזמן להסתכל על איך בונים אוטומציה לתיקון באגים בצורה הנדסית. מחקר של Trail of Bits על מעל 500 תיקונים מראה שסוכני AI יכולים להאיץ משמעותית את תהליך ה Patching אם נותנים להם את התשתית הנכונה. לתת למודל לכתוב קוד, אלא לבנות לו סביבה עם PATCHING_GUIDELINES.md ברור, דרישות בדיקה מוגדרות ו Threat Model שמכוון אותו מה באמת קריטי.\n\nבתכלס, עבור צוותי הפיתוח והאבטחה, זה אומר שצריך להפסיק להתייחס לתיקונים כאל משימה אד-הוק. אם תגדירו מראש את ה CI/CD שלכם עם יכולות כמו regression-hunt ו review-walkthrough, אתם הופכים את תהליך ה Review למשהו שהסוכן מכין עבורכם, במקום שהאדם יצטרך לחפור בכל שורת קוד מחדש. זה הופך את ה Pull Request שלכם למבוסס ראיות ולא רק לניחוש מושכל.\n\nאיך נראית האוטומציה שלכם כשצריך להוציא Patch דחוף בסוף יום עבודה?\n\n#CyberSecurity #DevSecOps #Automation #SoftwareEngineering #PatchManagement",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796758108-automated-patching-wo/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796758108-automated-patching-wo/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Trail of Bits:\nhttps://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Trail of Bits: Standardizing patching workflows with AI agents reduces the window of exploitation."
     },
     {
-      "id": "post-2-1796705423",
-      "topic": "אימון מתאם מודלים ותוספות LoRA עבור סביבות עבודה וכלים קיימים",
+      "id": "post-2-1796758108",
+      "topic": "The reality of Agentic Offensive Frameworks",
+      "category": "cyber_soc",
+      "source_url": "https://isc.sans.edu/diary/rss/33582",
+      "source_platform": "SANS ISC Handler Diaries",
+      "posted_at": "Updated 2026-12-08 (Auto)",
+      "credibility_score": "10/10",
+      "credibility_rationale": "SANS ISC is a gold standard for practical, field-tested security analysis, avoiding marketing hype.",
+      "key_takeaways": [
+        "AI agents in attacks are often noisy and redundant rather than subtle.",
+        "Agents primarily automate existing reconnaissance and enumeration tasks.",
+        "The main threat is the increased speed of discovery for exposed assets."
+      ],
+      "post_angle": "זווית סקפטית / Reality Check: ניפוץ מיתוסים על סוכני תקיפה אוטונומיים.",
+      "opening_hook": "אם תקשיבו לכל אנשי המכירות, תחשבו שסוכני AI הם האיום הכי מתוחכם שפגשנו אי פעם.",
+      "linkedin_post": "אם תקשיבו לכל אנשי המכירות, תחשבו שסוכני AI הם האיום הכי מתוחכם שפגשנו אי פעם. בפועל, כשאנחנו מסתכלים על הלוגים מהשטח, התמונה שונה לגמרי. סוכני תקיפה הם לרוב רועשים, מבצעים פעולות מיותרות, וחוזרים על עצמם בדרכים שלא תמיד הגיוניות. הם לא ממציאים קטגוריות חדשות של התקפות, אלא פשוט עושים את מה שתוקפים עשו תמיד, רק הרבה יותר מהר ובפחות עלות.\n\nבתכלס, זה אומר שהאיום האמיתי הוא לא ה AI עצמו, אלא העובדה שחשיפה שהייתה נשארת מתחת לרדאר חודשים, עכשיו מתגלה תוך שעות. אם אתם עדיין חושבים שרשימת IP היא ניהול נכסים, אתם בבעיה. אתם צריכים להבין מה באמת רץ שם, איזה דאטה עובר, ומי הבעלים של כל שירות שחשוף החוצה. האוטומציה של התוקפים לא צריכה להפחיד אתכם, היא צריכה להכריח אתכם לעשות את הבסיס מהר יותר.\n\nהאם הלוגים שלכם מראים עלייה בפעילות רועשת לאחרונה או שזה עדיין נראה כמו התקפות מסורתיות?\n\n#CyberSecurity #SOC #ThreatIntelligence #InfoSec #AI",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796758108-the-reality-of-agenti/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796758108-the-reality-of-agenti/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך SANS ISC Handler Diaries:\nhttps://isc.sans.edu/diary/rss/33582",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך SANS ISC Handler Diaries: AI agents in attacks are often noisy and redundant rather than subtle."
+    },
+    {
+      "id": "post-3-1796758108",
+      "topic": "AI attack campaigns using agent frameworks",
+      "category": "cyber_soc",
+      "source_url": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
+      "source_platform": "The Hacker News (Cybersecurity & Threats)",
+      "posted_at": "Updated 2026-12-08 (Auto)",
+      "credibility_score": "8/10",
+      "credibility_rationale": "Reports documented research on real-world campaigns involving specific agent frameworks like Strix and Cairn.",
+      "key_takeaways": [
+        "Attackers are chaining multiple open-source agent frameworks to automate campaigns.",
+        "Skimmers are being hidden in common libraries like jQuery and tag managers.",
+        "AI costs for large-scale scanning campaigns are surprisingly low."
+      ],
+      "post_angle": "זווית מהשטח / SOC & Ops: איך נראית תקיפה מבוססת סוכנים בפועל.",
+      "opening_hook": "כשראיתי את הנתונים על קמפיינים שמשתמשים בשרשרת של סוכני קוד פתוח, הבנתי שהמשחק השתנה.",
+      "linkedin_post": "כשראיתי את הנתונים על קמפיינים שמשתמשים בשרשרת של סוכני קוד פתוח, הבנתי שהמשחק השתנה. תוקפים היום משתמשים בכלים כמו Strix למציאת חולשות, Cairn לניצול, ו Hermes לניהול הקמפיין. זה לא מדע בדיוני, זה קורה עכשיו, וזה עולה להם גרושים. הם מצליחים להחדיר סקריפטים זדוניים לתוך ספריות מוכרות כמו jQuery או לתוך תגיות גוגל, מה שהופך את הזיהוי שלהם לקשה הרבה יותר עבור צוותי ה SOC.\n\nבתכלס, עבור אנליסטים ב SOC, זה אומר שאי אפשר להסתמך רק על התראות קלאסיות. אתם חייבים להתחיל להריץ סוכנים משלכם נגד ה checkout flows שלכם, גם כמשתמשים מחוברים וגם כאורחים. תבדקו כל סקריפט שרץ בדף התשלום שלכם, כי אם זה לא מגיע מהשרת שלכם, זה כנראה לא צריך להיות שם. אם לא תבדקו את שרשרת האספקה של הסקריפטים שלכם, אתם משאירים דלת פתוחה למישהו שיודע להשתמש ב AI כדי למצוא אותה.\n\nכמה פעמים יצא לכם לבצע Audit לסקריפטים צד-שלישי שרצים אצלכם באתר בחודש האחרון?\n\n#CyberSecurity #SOC #WebSecurity #ThreatHunting #AI",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796758108-ai-attack-campaigns-u/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796758108-ai-attack-campaigns-u/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך The Hacker News:\nhttps://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך The Hacker News: Attackers are chaining multiple open-source agent frameworks to automate campaigns."
+    },
+    {
+      "id": "post-4-1796758108",
+      "topic": "The economics of agentic tools and machine payments",
       "category": "ai_agents",
-      "source_url": "https://huggingface.co/blog/harness-adapters-for-all",
-      "source_platform": "Hugging Face Blog (AI Models & Engineering)",
+      "source_url": "https://latent.space/p/apify/",
+      "source_platform": "Latent Space (AI Engineering & Agents)",
       "posted_at": "Updated 2026-12-08 (Auto)",
       "credibility_score": "9/10",
-      "credibility_rationale": "מגיע מבלוג רשמי של Hugging Face עם מתודולוגיית אימון מפורטת ונתוני ביצועים מניסויים בפועל.",
+      "credibility_rationale": "Direct interview with industry leader Jan Čurn, CEO of Apify, providing concrete insights into agentic commerce.",
       "key_takeaways": [
-        "מתאמי LoRA קטנים מאפשרים למודלי קוד פתוח לעבוד ביעילות רבה יותר עם כלים וסביבות עבודה קיימות.",
-        "שמירת משקולות הבסיס קפואות ואימון סט משקולות נוסף מקצר את זמן ההתאמה.",
-        "שימוש בפרקטיקות אימון אסינכרוניות משפר תוצאות במשימות מורכבות כמו Terminal-Bench."
+        "Agents are starting to pay for tools and API calls autonomously.",
+        "Machine Payments Protocol x402 is enabling agents to handle their own billing.",
+        "Scraping and lead generation tools are becoming a marketplace for agents."
       ],
-      "post_angle": "לקח לבוני מערכות ואוטומציות: מחבר בין מחקר עדכני להחלטת תכנון קונקרטית של מפתחים שבונים ארכיטקטורה של סוכנים.",
-      "opening_hook": "כשמנסים להריץ מודל פתוח במערכות שונות, שמים לב שהוא מבזבז זמן יקר רק על ניסוי וטעייה בהפעלת הכלים.",
-      "linkedin_post": "כשמנסים להריץ מודל פתוח במערכות שונות, שמים לב שהוא מבזבז זמן יקר רק על ניסוי וטעייה בהפעלת הכלים.\n\nהפתרון ההנדסי שנחקר לאחרונה הוא אימון מתאמי LoRA קטנים שמתלבשים על מודל הבסיס ומתאימים אותו לסביבת העבודה הספציפית.\n\nבתכלס, עבור מפתחים שבונים סוכנים, זה אומר שאפשר לשמור את משקולות המודל קפואות, לאמן רק סט משקולות קטן שמתאים למערכת שלכם, ובסוף אפילו למזג אותם לתוך קובץ יחיד לפריסה פשוטה בייצור.\n\nהשיטה הזו מקפיצה משמעותית את אחוזי ההצלחה במשימות פיתוח מורכבות.\n\nהאם ניסיתם בעבר להתאים מודל פתוח לסביבת פיתוח ייעודית?\n\n#AIEngineering #MachineLearning #LoRA #HuggingFace #Developers",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796705423/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796705423/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Hugging Face Blog:\nhttps://huggingface.co/blog/harness-adapters-for-all",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Hugging Face Blog: מתאמי LoRA קטנים מאפשרים למודלי קוד פתוח לעבוד ביעילות רבה יותר עם כלים וסביבות עבודה קיימות."
+      "post_angle": "פירוק מנגנון הנדסי: איך סוכני AI מתחילים לשלם על שירותים.",
+      "opening_hook": "מה קורה כשהסוכן שלכם צריך להחליט אם לשלם על כלי בשביל להשלים משימה?",
+      "linkedin_post": "מה קורה כשהסוכן שלכם צריך להחליט אם לשלם על כלי בשביל להשלים משימה? זה נשמע כמו משהו מהעתיד, אבל זה כבר כאן. אנחנו רואים סוכנים שמשתמשים ב Machine Payments Protocol כדי לשלם על API calls או על Scrapers בצורה אוטונומית. זה משנה את כל המודל העסקי של כלים למפתחים. במקום שרק אדם יקנה מנוי, הסוכן מקבל תקציב, בוחר את הכלי הכי משתלם, ומשלם לפי תוצאה.\n\nבתכלס, למפתחי מערכות ובוני סוכנים, זה אומר שצריך להתחיל לחשוב על ה API שלכם לא רק כעל ממשק למשתמש אנושי, אלא כעל מוצר שסוכן צריך להבין איך לתמחר. אם אתם בונים כלים, אתם צריכים לוודא שהם נגישים ל MCP או לפורמטים אחרים שסוכנים יודעים לצרוך. אנחנו עוברים לעולם שבו הכלים שלכם צריכים לדבר עם ארנק של סוכן, לא רק עם כרטיס אשראי של מנהל מוצר.\n\nהאם הארכיטקטורה שלכם מוכנה למצב שבו סוכן הוא הלקוח הכי גדול של ה API שלכם?\n\n#AI #Agents #Engineering #APIs #TechTrends",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796758108-the-economics-of-agen/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796758108-the-economics-of-agen/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Latent Space:\nhttps://latent.space/p/apify/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Latent Space: Agents are starting to pay for tools and API calls autonomously."
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T18:00:21.803775+00:00",
+  "generated_at": "2026-12-08T19:28:30.050159+00:00",
   "date": "2026-12-08",
   "market": {
     "regime": "DEFENSIVE",
@@ -32,28 +32,28 @@
   },
   "jobs": [
     {
-      "id": "jobicy-167909",
-      "title": "Senior Security Engineer - Blue Team (Loadsmart)",
+      "id": "jobicy-168069",
+      "title": "AI Native Website Developer & Designer (Foundry for Good)",
       "platform": "Jobicy (Live Cloud)",
-      "match_score": 75,
-      "has_poc": false,
+      "match_score": 86,
+      "has_poc": true,
       "poc_live_url": ""
     },
     {
-      "id": "jobicy-167900",
-      "title": "Threat Intelligence Analyst, Money Laundering Networks (TRM Labs)",
+      "id": "jobicy-168065",
+      "title": "Product Designer (Foundry for Good)",
       "platform": "Jobicy (Live Cloud)",
-      "match_score": 75,
-      "has_poc": false,
+      "match_score": 86,
+      "has_poc": true,
       "poc_live_url": ""
     }
   ],
   "content": {
-    "id": "post-1-1796705423",
-    "topic": "הרחבת מודלי שפה ב CLI ושילוב מנגנוני Reasoning באמצעות סביבת Python",
-    "category": "ai_agents",
-    "opening_hook": "היכולת להציג ולתעד טוקני חשיבה ישירות מתוך הטרמינל משנה את הדרך שבה אנחנו מפתחים ומנטרים סוכנים.",
-    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796705423-cli/"
+    "id": "post-1-1796758108",
+    "topic": "Automated patching workflows using AI agents",
+    "category": "cyber_soc",
+    "opening_hook": "הזמן שעובר מרגע זיהוי חולשה ועד למיזוג התיקון הוא החלון הכי מסוכן שלכם.",
+    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796758108-automated-patching-wo/"
   },
   "painpoint": {
     "title_en": "Smart Digital Planners for Tablets and Wall Displays",
@@ -64,31 +64,31 @@
   },
   "labs_builds": [
     {
-      "slug": "ecom-smart-digital-planners-for-tablets-and",
-      "kind": "ecom_kit",
-      "title": "Smart Digital Planners for Tablets and Wall Displays",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-smart-digital-planners-for-tablets-and/",
+      "slug": "post-post-4-1796758108-the-economics-of-agen",
+      "kind": "content_pack",
+      "title": "The economics of agentic tools and machine payments",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796758108-the-economics-of-agen/",
       "status": "live"
     },
     {
-      "slug": "post-post-2-1796705423",
+      "slug": "post-post-3-1796758108-ai-attack-campaigns-u",
       "kind": "content_pack",
-      "title": "אימון מתאם מודלים ותוספות LoRA עבור סביבות עבודה וכלים קיימים",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796705423/",
+      "title": "AI attack campaigns using agent frameworks",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796758108-ai-attack-campaigns-u/",
       "status": "live"
     },
     {
-      "slug": "post-post-1-1796705423-cli",
+      "slug": "post-post-2-1796758108-the-reality-of-agenti",
       "kind": "content_pack",
-      "title": "הרחבת מודלי שפה ב CLI ושילוב מנגנוני Reasoning באמצעות סביבת Python",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796705423-cli/",
+      "title": "The reality of Agentic Offensive Frameworks",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796758108-the-reality-of-agenti/",
       "status": "live"
     },
     {
-      "slug": "post-post-4-1796676042-llm-ui-smells-how-to",
+      "slug": "post-post-1-1796758108-automated-patching-wo",
       "kind": "content_pack",
-      "title": "LLM UI Smells & How to Avoid Them",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796676042-llm-ui-smells-how-to/",
+      "title": "Automated patching workflows using AI agents",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796758108-automated-patching-wo/",
       "status": "live"
     }
   ]

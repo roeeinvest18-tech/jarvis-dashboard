@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="he">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; connect-src 'self' https://*.workers.dev https://*.up.railway.app; object-src 'none'; base-uri 'self'; frame-ancestors 'none'">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The economics of agentic tools and machine payments — Publish Pack</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="wrap">
+    <div class="note" dir="ltr">MANUAL PUBLISH PACK · Never auto-posted to LinkedIn without your click.</div>
+    <div class="grid">
+      <section class="card" dir="ltr">
+        <h2 style="margin:0 0 10px; font-size:1rem;">1. Visual Card (1080x1080)</h2>
+        <img id="card-preview" src="card.svg" alt="Technical Insight Card">
+        <div class="btns">
+          <button type="button" id="btn-dl-png">Download PNG</button>
+          <a class="btn ghost" href="https://www.linkedin.com/feed/" target="_blank" rel="noopener noreferrer">Open LinkedIn Composer</a>
+        </div>
+      </section>
+
+      <section class="card" dir="rtl">
+        <h2 style="margin:0 0 8px; font-size:1rem;">2. פוסט מוכן + תגובה ראשונה</h2>
+        <pre id="post-body">מה קורה כשהסוכן שלכם צריך להחליט אם לשלם על כלי בשביל להשלים משימה? זה נשמע כמו משהו מהעתיד, אבל זה כבר כאן. אנחנו רואים סוכנים שמשתמשים ב Machine Payments Protocol כדי לשלם על API calls או על Scrapers בצורה אוטונומית. זה משנה את כל המודל העסקי של כלים למפתחים. במקום שרק אדם יקנה מנוי, הסוכן מקבל תקציב, בוחר את הכלי הכי משתלם, ומשלם לפי תוצאה.
+
+בתכלס, למפתחי מערכות ובוני סוכנים, זה אומר שצריך להתחיל לחשוב על ה API שלכם לא רק כעל ממשק למשתמש אנושי, אלא כעל מוצר שסוכן צריך להבין איך לתמחר. אם אתם בונים כלים, אתם צריכים לוודא שהם נגישים ל MCP או לפורמטים אחרים שסוכנים יודעים לצרוך. אנחנו עוברים לעולם שבו הכלים שלכם צריכים לדבר עם ארנק של סוכן, לא רק עם כרטיס אשראי של מנהל מוצר.
+
+האם הארכיטקטורה שלכם מוכנה למצב שבו סוכן הוא הלקוח הכי גדול של ה API שלכם?
+
+#AI #Agents #Engineering #APIs #TechTrends</pre>
+        <div class="btns" dir="ltr">
+          <button type="button" id="btn-copy-post">Copy Post Text</button>
+          <button type="button" class="ghost" id="btn-copy-comment">Copy 1st Comment Link</button>
+        </div>
+        <p style="font-size:12px; color:var(--ink2); margin:14px 0 4px;">תגובה ראשונה (לשמירה על חשיפה אורגנית):</p>
+        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך Latent Space:
+https://latent.space/p/apify/</pre>
+        <div id="pack-status" dir="ltr" style="font-size:13px; color:#5ec28f; min-height:20px; margin-top:8px;"></div>
+      </section>
+    </div>
+  </main>
+  <script src="app.js" defer></script>
+</body>
+</html>

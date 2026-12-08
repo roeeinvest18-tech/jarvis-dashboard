@@ -1,115 +1,244 @@
 {
-  "generated_at": "2026-12-08T04:48:25.403384+00:00",
+  "generated_at": "2026-12-08T19:26:00.732504+00:00",
   "stats": {
-    "total_scanned": 29,
+    "total_scanned": 27,
     "matched_count": 14,
-    "ai_count": 1,
-    "cyber_count": 6,
+    "ai_count": 4,
+    "cyber_count": 0,
     "scraping_count": 0,
-    "web_count": 7
+    "web_count": 10
   },
   "jobs": [
     {
-      "id": "jobicy-167909",
-      "title": "Senior Security Engineer - Blue Team (Loadsmart)",
+      "id": "jobicy-168069",
+      "title": "AI Native Website Developer & Designer (Foundry for Good)",
       "platform": "Jobicy (Live Cloud)",
-      "track": "cyber_soc",
-      "url": "https://jobicy.com/jobs/167909-senior-security-engineer-blue-team",
+      "track": "web_dashboards",
+      "url": "https://jobicy.com/jobs/168069-ai-native-website-developer-designer",
+      "posted_at": "2026-12-08",
+      "budget": "Remote / Contract",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 86,
+      "skills": [
+        "Ux Design",
+        "Website"
+      ],
+      "first_seen_at": "2026-12-08T19:26:00.732504+00:00",
+      "poc_blueprint": "Architecture: Next.js frontend with Vercel AI SDK and Tailwind CSS. 3-Step MVP: Setup design system, integrate AI chatbot component, and deploy landing page. Flow: User Query -> Vercel AI SDK/LLM -> UI Component Update.",
+      "client_problem": "Foundry for Good needs an AI-native developer to build and design mission-driven software interfaces.",
+      "proposal_draft": "I build custom AI-integrated interfaces using Next.js and Figma to support mission-driven workflows. I focus on creating clean, functional dashboards that bridge complex backend logic with intuitive user experiences. Do you have a specific design system or component library currently in use for your brands? Best,\nRoee"
+    },
+    {
+      "id": "jobicy-168065",
+      "title": "Product Designer (Foundry for Good)",
+      "platform": "Jobicy (Live Cloud)",
+      "track": "web_dashboards",
+      "url": "https://jobicy.com/jobs/168065-product-designer-9",
+      "posted_at": "2026-12-08",
+      "budget": "Remote / Contract",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 86,
+      "skills": [
+        "Ux Design",
+        "Product Design"
+      ],
+      "first_seen_at": "2026-12-08T19:26:00.732504+00:00",
+      "poc_blueprint": "Architecture: Figma-based prototyping linked to a Next.js component library. 3-Step MVP: Define user journey, create high-fidelity wireframes, and build interactive prototype. Flow: User Input -> UI Interaction -> Data Visualization.",
+      "client_problem": "Foundry for Good requires a product designer to craft intuitive interfaces for their portfolio of mission-driven brands.",
+      "proposal_draft": "I specialize in designing interactive dashboards and web interfaces that prioritize user clarity and functional flow. My background includes building custom AI apps and admin panels that help mission-driven teams manage their data effectively. Are you looking to modernize an existing platform or build a new product from the ground up? Best,\nRoee"
+    },
+    {
+      "id": "remoteok-1138711",
+      "title": "Junior Analytics Specialist (Spiralyze)",
+      "platform": "RemoteOK (Live Cloud)",
+      "track": "web_dashboards",
+      "url": "https://remoteOK.com/remote-jobs/remote-junior-analytics-specialist-spiralyze-1138711",
       "posted_at": "2026-12-07",
+      "budget": "$9,600-$14,400/yr",
+      "budget_type": "remote",
+      "budget_val": 14400,
+      "match_score": 84,
+      "skills": [
+        "Analytics",
+        "Website"
+      ],
+      "first_seen_at": "2026-12-08T19:26:00.732504+00:00",
+      "poc_blueprint": "",
+      "client_problem": "You are a detective investigating client web analytics data to shape our understanding of what is happening on their website.Â Â Â This is a great opportunity for someone early in their analytics career whoâs eager to",
+      "proposal_draft": "Hi,\n\nI read the brief for Junior Analytics Specialist (Spiralyze). I design and build custom dashboards, clean web interfaces, and Analytics, Website systems, and can scope a clear first milestone from your existing setup. What is the main screen, workflow, or manual bottleneck you want shipped first?\n\nBest,\nRoee"
+    },
+    {
+      "id": "arbeitnow-freelance-german-speaking-usability-test-moderator-berlin-235273",
+      "title": "Freelance German-Speaking Usability Test Moderator (Global App Testing)",
+      "platform": "Arbeitnow Remote (Live Cloud)",
+      "track": "web_dashboards",
+      "url": "https://www.arbeitnow.com/jobs/companies/global-app-testing/freelance-german-speaking-usability-test-moderator-berlin-235273",
+      "posted_at": "Recent",
+      "budget": "Remote",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 81,
+      "skills": [
+        "Web Design"
+      ],
+      "first_seen_at": "2026-12-08T19:26:00.732504+00:00",
+      "poc_blueprint": "",
+      "client_problem": "About Global App Testing Global App Testing provides on-demand crowdtesting by combining automation and intelligent crowdsourcing with over 60,000 professional testers across 150+ countries. Leading brands rely on this a",
+      "proposal_draft": "Hi,\n\nI read the brief for Freelance German-Speaking Usability Test Moderator (Global App Testing). I design and build custom dashboards, clean web interfaces, and Web Design systems, and can scope a clear first milestone from your existing setup. What is the main screen, workflow, or manual bottleneck you want shipped first?\n\nBest,\nRoee"
+    },
+    {
+      "id": "jobicy-168071",
+      "title": "AI Engineer — FFG AI Fellowship (Part-Time, Founding Cohort) (Foundry for Good)",
+      "platform": "Jobicy (Live Cloud)",
+      "track": "ai_automation",
+      "url": "https://jobicy.com/jobs/168071-ai-engineer-ffg-ai-fellowship-part-time-founding-cohort",
+      "posted_at": "2026-12-08",
       "budget": "Remote / Contract",
       "budget_type": "remote",
       "budget_val": 0,
       "match_score": 75,
       "skills": [
-        "Cybersecurity",
-        "Blue Team",
-        "Threat"
+        "Ai"
       ],
-      "first_seen_at": "2026-12-07T20:40:00.081546+00:00",
+      "first_seen_at": "2026-12-08T19:26:00.732504+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs a senior security engineer to handle blue team operations and safeguard freight logistics technology.",
-      "proposal_draft": "I saw your opening for a blue team security engineer and have hands-on SOC Tier 1 experience investigating alerts and hardening infrastructure. I can jump right into log analysis using SIEM tools to tighten your defenses. Are you currently using Splunk or Elastic for your security event monitoring?\n\nBest,\nRoee"
+      "client_problem": "Be Part of a Mission-Driven Team At Foundry for Good , we don’t just build businesses, we build businesses that do good. Across our family of brands, we support nonprofits, trade associations, and mission-driven organizat",
+      "proposal_draft": "Hi,\n\nI read the brief for AI Engineer , FFG AI Fellowship (Part-Time, Founding Cohort) (Foundry for Good). I design and build custom dashboards, clean web interfaces, and Ai systems, and can scope a clear first milestone from your existing setup. What is the main screen, workflow, or manual bottleneck you want shipped first?\n\nBest,\nRoee"
     },
     {
-      "id": "jobicy-167900",
-      "title": "Threat Intelligence Analyst, Money Laundering Networks (TRM Labs)",
+      "id": "jobicy-168057",
+      "title": "QA Automation & DevOps Specialist (Foundry for Good)",
       "platform": "Jobicy (Live Cloud)",
-      "track": "cyber_soc",
-      "url": "https://jobicy.com/jobs/167900-threat-intelligence-analyst-money-laundering-networks",
-      "posted_at": "2026-12-07",
+      "track": "ai_automation",
+      "url": "https://jobicy.com/jobs/168057-qa-automation-devops-specialist",
+      "posted_at": "2026-12-08",
       "budget": "Remote / Contract",
       "budget_type": "remote",
       "budget_val": 0,
       "match_score": 75,
       "skills": [
-        "Threat",
-        "Cybersecurity",
-        "Detection"
+        "Automation"
       ],
-      "first_seen_at": "2026-12-07T20:40:00.081546+00:00",
+      "first_seen_at": "2026-12-08T19:26:00.732504+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client requires a threat intelligence analyst to investigate and disrupt illicit money laundering networks.",
-      "proposal_draft": "I read your brief on tracking money laundering networks and have a solid background in threat analysis and pattern recognition. I can assist in mapping threat actor behaviors and tracing malicious financial flows. What specific blockchain analytics or OSINT feeds do you rely on for investigations?\n\nBest,\nRoee"
+      "client_problem": "Be Part of a Mission-Driven Team At Foundry for Good , we don’t just build businesses, we build businesses that do good. Across our family of brands, we support nonprofits, trade associations, and mission-driven organizat",
+      "proposal_draft": "Hi,\n\nI read the brief for QA Automation & DevOps Specialist (Foundry for Good). I design and build custom dashboards, clean web interfaces, and Automation systems, and can scope a clear first milestone from your existing setup. What is the main screen, workflow, or manual bottleneck you want shipped first?\n\nBest,\nRoee"
     },
     {
-      "id": "jobicy-167943",
-      "title": "Intelligence and Threat Assessment Manager, EMEA (Concentric)",
-      "platform": "Jobicy (Live Cloud)",
-      "track": "cyber_soc",
-      "url": "https://jobicy.com/jobs/167943-intelligence-and-threat-assessment-manager-emea",
+      "id": "remoteok-1138719",
+      "title": "AI Incubation & Platform Specialist (Snowflake)",
+      "platform": "RemoteOK (Live Cloud)",
+      "track": "ai_automation",
+      "url": "https://remoteOK.com/remote-jobs/remote-ai-incubation-platform-specialist-snowflake-1138719",
       "posted_at": "2026-12-07",
+      "budget": "$180,000-$236,250/yr",
+      "budget_type": "remote",
+      "budget_val": 236250,
+      "match_score": 75,
+      "skills": [
+        "Ai"
+      ],
+      "first_seen_at": "2026-12-08T19:26:00.732504+00:00",
+      "poc_blueprint": "",
+      "client_problem": "At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work. You donât just",
+      "proposal_draft": "Hi,\n\nI read the brief for AI Incubation & Platform Specialist (Snowflake). I design and build custom dashboards, clean web interfaces, and Ai systems, and can scope a clear first milestone from your existing setup. What is the main screen, workflow, or manual bottleneck you want shipped first?\n\nBest,\nRoee"
+    },
+    {
+      "id": "jobicy-168059",
+      "title": "Director, Data Engineering (Everway)",
+      "platform": "Jobicy (Live Cloud)",
+      "track": "web_dashboards",
+      "url": "https://jobicy.com/jobs/168059-director-data-engineering",
+      "posted_at": "2026-12-08",
       "budget": "Remote / Contract",
       "budget_type": "remote",
       "budget_val": 0,
-      "match_score": 72,
+      "match_score": 75,
       "skills": [
-        "Threat",
-        "Cybersecurity"
+        "Analytics"
       ],
-      "first_seen_at": "2026-12-07T20:40:00.081546+00:00",
+      "first_seen_at": "2026-12-08T19:26:00.732504+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client seeks an intelligence and threat assessment manager to handle risk analysis and business resiliency in EMEA.",
-      "proposal_draft": "Your EMEA threat assessment role caught my eye given my background in security operations and analytical response. I can help evaluate regional vulnerabilities and streamline your incident tracking workflows. What primary frameworks are you using for risk scoring right now?\n\nBest,\nRoee"
+      "client_problem": "Every mind is unique. Yet much of the world is still built for what’s considered \"normal,\" leaving too many people behind. At Everway , we change that by creating technology that helps everyone understand and be understo",
+      "proposal_draft": "Hi,\n\nI read the brief for Director, Data Engineering (Everway). I design and build custom dashboards, clean web interfaces, and Analytics systems, and can scope a clear first milestone from your existing setup. What is the main screen, workflow, or manual bottleneck you want shipped first?\n\nBest,\nRoee"
     },
     {
-      "id": "jobicy-167937",
-      "title": "Behavioral Threat Assessment Manager, EMEA (Dublin) Remote (Concentric)",
+      "id": "jobicy-168056",
+      "title": "Data Analyst (Everway)",
       "platform": "Jobicy (Live Cloud)",
-      "track": "cyber_soc",
-      "url": "https://jobicy.com/jobs/167937-behavioral-threat-assessment-manager-emea-dublin-remote",
-      "posted_at": "2026-12-07",
+      "track": "web_dashboards",
+      "url": "https://jobicy.com/jobs/168056-data-analyst-5",
+      "posted_at": "2026-12-08",
       "budget": "Remote / Contract",
       "budget_type": "remote",
       "budget_val": 0,
-      "match_score": 72,
+      "match_score": 75,
       "skills": [
-        "Threat",
-        "Cybersecurity"
+        "Analytics"
       ],
-      "first_seen_at": "2026-12-07T20:40:00.081546+00:00",
+      "first_seen_at": "2026-12-08T19:26:00.732504+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs a behavioral threat assessment manager based in Dublin to handle regional security operations.",
-      "proposal_draft": "I saw your opening for a behavioral threat assessment manager and have solid experience handling security operations and risk analysis. I can help build out structured review pipelines for threat indicators. How are you currently managing threat intelligence sharing across teams?\n\nBest,\nRoee"
+      "client_problem": "Every mind is unique. Yet much of the world is still built for what’s considered \"normal,\" leaving too many people behind. At Everway , we change that by creating technology that helps everyone understand and be understo",
+      "proposal_draft": "Hi,\n\nI read the brief for Data Analyst (Everway). I design and build custom dashboards, clean web interfaces, and Analytics systems, and can scope a clear first milestone from your existing setup. What is the main screen, workflow, or manual bottleneck you want shipped first?\n\nBest,\nRoee"
     },
     {
-      "id": "jobicy-167906",
-      "title": "Threat Intelligence Analyst, Asset Tracer (TRM Labs)",
-      "platform": "Jobicy (Live Cloud)",
-      "track": "cyber_soc",
-      "url": "https://jobicy.com/jobs/167906-threat-intelligence-analyst-asset-tracer",
+      "id": "remoteok-1138728",
+      "title": "Full Stack Java Engineer (Miratech)",
+      "platform": "RemoteOK (Live Cloud)",
+      "track": "web_dashboards",
+      "url": "https://remoteOK.com/remote-jobs/remote-full-stack-java-engineer-miratech-1138728",
       "posted_at": "2026-12-07",
-      "budget": "Remote / Contract",
+      "budget": "Remote / Competitive",
       "budget_type": "remote",
       "budget_val": 0,
-      "match_score": 72,
+      "match_score": 75,
       "skills": [
-        "Threat",
-        "Cybersecurity"
+        "Full Stack"
       ],
-      "first_seen_at": "2026-12-07T20:40:00.081546+00:00",
+      "first_seen_at": "2026-12-08T19:26:00.732504+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client is looking for a threat intelligence analyst to trace illicit assets and dismantle criminal networks.",
-      "proposal_draft": "Your asset tracing role aligns well with my analytical background and investigative mindset. I can help build out case files and analyze threat actor transaction trails. What database tools are you using to aggregate intelligence data?\n\nBest,\nRoee"
+      "client_problem": "Company Description Miratech helps visionaries change the world. We are a global IT services and consulting company that brings together enterprise and start-up innovation. Today, we support digital transformation for so",
+      "proposal_draft": "Hi,\n\nI read the brief for Full Stack Java Engineer (Miratech). I design and build custom dashboards, clean web interfaces, and Full Stack systems, and can scope a clear first milestone from your existing setup. What is the main screen, workflow, or manual bottleneck you want shipped first?\n\nBest,\nRoee"
+    },
+    {
+      "id": "remoteok-1138727",
+      "title": "Software and Analytics Solution Specialist (Experian)",
+      "platform": "RemoteOK (Live Cloud)",
+      "track": "web_dashboards",
+      "url": "https://remoteOK.com/remote-jobs/remote-software-and-analytics-solution-specialist-experian-1138727",
+      "posted_at": "2026-12-07",
+      "budget": "$90,000-$150,000/yr",
+      "budget_type": "remote",
+      "budget_val": 150000,
+      "match_score": 75,
+      "skills": [
+        "Analytics"
+      ],
+      "first_seen_at": "2026-12-08T19:26:00.732504+00:00",
+      "poc_blueprint": "",
+      "client_problem": "Company Description Experian is a global data and technology company, powering opportunities for people and businesses around the world. We help to redefine lending practices, uncover and prevent fraud, simplify healthca",
+      "proposal_draft": "Hi,\n\nI read the brief for Software and Analytics Solution Specialist (Experian). I design and build custom dashboards, clean web interfaces, and Analytics systems, and can scope a clear first milestone from your existing setup. What is the main screen, workflow, or manual bottleneck you want shipped first?\n\nBest,\nRoee"
+    },
+    {
+      "id": "remoteok-1138705",
+      "title": "Product Designer - Integrations & Flow Studios (Intermedia)",
+      "platform": "RemoteOK (Live Cloud)",
+      "track": "web_dashboards",
+      "url": "https://remoteOK.com/remote-jobs/remote-product-designer-integrations-flow-studios-intermedia-1138705",
+      "posted_at": "2026-12-07",
+      "budget": "Remote / Competitive",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 75,
+      "skills": [
+        "Product Design"
+      ],
+      "first_seen_at": "2026-12-08T19:26:00.732504+00:00",
+      "poc_blueprint": "",
+      "client_problem": "About the Role We are looking for a Proudct Designerâ IntegrationsÂ Flow Studio to help define the next generation of intelligent experiences across Intermedia's products. In this role, you will design experiences that",
+      "proposal_draft": "Hi,\n\nI read the brief for Product Designer - Integrations & Flow Studios (Intermedia). I design and build custom dashboards, clean web interfaces, and Product Design systems, and can scope a clear first milestone from your existing setup. What is the main screen, workflow, or manual bottleneck you want shipped first?\n\nBest,\nRoee"
     },
     {
       "id": "remoteok-1138680",
@@ -128,164 +257,30 @@
       ],
       "first_seen_at": "2026-12-07T20:40:00.081546+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs a software engineer to build and scale backend and frontend financial platform features.",
-      "proposal_draft": "I noticed your opening for a software engineer and build custom web applications using Python and modern frontend stacks. I can help ship clean API endpoints and maintain reliable service performance. What is your primary stack for the core financial services?\n\nBest,\nRoee"
+      "client_problem": "Are you ready to join a growing team that puts a premium on productivity and has an award-winning culture centered around transforming talented employees into effective business leaders? Then BHG Financial is the place f",
+      "proposal_draft": "Hi,\n\nI read the brief for Software Engineer (BHG Financial). I design and build custom dashboards, clean web interfaces, and React, Full Stack systems, and can scope a clear first milestone from your existing setup. What is the main screen, workflow, or manual bottleneck you want shipped first?\n\nBest,\nRoee"
     },
     {
-      "id": "wwr-380002564",
-      "title": "Anthropic: Research Operations, External Artifacts",
-      "platform": "WeWorkRemotely (Live Cloud)",
+      "id": "arbeitnow-lead-ai-engineer-remote-berlin-47925",
+      "title": "Lead AI Engineer (m/w/d) – Remote (MAIA)",
+      "platform": "Arbeitnow Remote (Live Cloud)",
       "track": "ai_automation",
-      "url": "https://weworkremotely.com/remote-jobs/anthropic-research-operations-external-artifacts?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "posted_at": "Sun, 06 Dec 2026",
-      "budget": "Remote / Contract",
+      "url": "https://www.arbeitnow.com/jobs/companies/maia/lead-ai-engineer-remote-berlin-47925",
+      "posted_at": "Recent",
+      "budget": "Remote",
       "budget_type": "remote",
       "budget_val": 0,
-      "match_score": 67,
+      "match_score": 72,
       "skills": [
-        "Anthropic",
-        "Ai"
+        "Ai",
+        "Genai",
+        "Workflow",
+        "Rag"
       ],
-      "first_seen_at": "2026-12-06T22:38:00.459450+00:00",
+      "first_seen_at": "2026-12-08T19:26:00.732504+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client requires research operations support to manage external AI artifacts and model releases.",
-      "proposal_draft": "I saw your research operations role and have extensive experience handling data workflows and organizing technical artifacts. I can help streamline your release pipelines and documentation tracking. What automation tools do you currently use for artifact distribution?\n\nBest,\nRoee"
-    },
-    {
-      "id": "wwr-671013241",
-      "title": "Tailscale: Product Designer, Docs & Learning",
-      "platform": "WeWorkRemotely (Live Cloud)",
-      "track": "web_dashboards",
-      "url": "https://weworkremotely.com/remote-jobs/tailscale-product-designer-docs-learning-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-      "posted_at": "Sun, 06 Dec 2026",
-      "budget": "Remote / Contract",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 67,
-      "skills": [
-        "Product Design",
-        "Internal Tool"
-      ],
-      "first_seen_at": "2026-12-06T16:16:48.939855+00:00",
-      "poc_blueprint": "",
-      "client_problem": "The client is seeking a product designer to improve documentation and learning experiences for technical users.",
-      "proposal_draft": "Your documentation design role caught my eye as I frequently design clean user interfaces and technical dashboards in Figma. I can help make your learning resources much more intuitive for engineers. What guidelines or design systems are you currently following?\n\nBest,\nRoee"
-    },
-    {
-      "id": "wwr-333909800",
-      "title": "Tailscale: Product Designer, Docs & Learning",
-      "platform": "WeWorkRemotely (Live Cloud)",
-      "track": "web_dashboards",
-      "url": "https://weworkremotely.com/remote-jobs/tailscale-product-designer-docs-learning?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-      "posted_at": "Sun, 06 Dec 2026",
-      "budget": "Remote / Contract",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 67,
-      "skills": [
-        "Product Design",
-        "Internal Tool"
-      ],
-      "first_seen_at": "2026-12-06T16:16:48.939855+00:00",
-      "poc_blueprint": "",
-      "client_problem": "The client needs a product designer to shape documentation and educational interfaces for Canadian users.",
-      "proposal_draft": "I read your product designer brief and specialize in clean UI/UX design and structured user flows. I can help simplify complex technical concepts into clear interface layouts. Are you designing primarily for web apps or desktop clients?\n\nBest,\nRoee"
-    },
-    {
-      "id": "wwr-535966638",
-      "title": "Samsara: Director, Product Design",
-      "platform": "WeWorkRemotely (Live Cloud)",
-      "track": "web_dashboards",
-      "url": "https://weworkremotely.com/remote-jobs/samsara-director-product-design?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-      "posted_at": "Sun, 06 Dec 2026",
-      "budget": "Remote / Contract",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 64,
-      "skills": [
-        "Product Design"
-      ],
-      "first_seen_at": "2026-12-06T16:16:48.939855+00:00",
-      "poc_blueprint": "",
-      "client_problem": "The client requires a director of product design to lead IoT and physical operations cloud software experiences.",
-      "proposal_draft": "I noticed your design leadership opening and have strong experience designing complex analytics dashboards and admin tools. I can help unify your physical operations interface patterns. What design tool do your teams use for day-to-day prototyping?\n\nBest,\nRoee"
-    },
-    {
-      "id": "wwr-547288209",
-      "title": "Dropbox: Product Designer",
-      "platform": "WeWorkRemotely (Live Cloud)",
-      "track": "web_dashboards",
-      "url": "https://weworkremotely.com/remote-jobs/dropbox-product-designer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-      "posted_at": "Tue, 01 Dec 2026",
-      "budget": "Remote / Contract",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 64,
-      "skills": [
-        "Product Design"
-      ],
-      "first_seen_at": "2026-12-08T04:48:25.403384+00:00",
-      "poc_blueprint": "",
-      "client_problem": "The client needs a product designer to integrate AI-powered actions into file storage and context workflows.",
-      "proposal_draft": "Your AI workflow design role aligns with my background in building custom AI-driven interfaces and apps. I can help design frictionless user touchpoints for smart actions. How are you currently handling context window management in the UI?\n\nBest,\nRoee"
-    },
-    {
-      "id": "wwr-825486769",
-      "title": "Dropbox: Product Designer",
-      "platform": "WeWorkRemotely (Live Cloud)",
-      "track": "web_dashboards",
-      "url": "https://weworkremotely.com/remote-jobs/dropbox-product-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-      "posted_at": "Tue, 01 Dec 2026",
-      "budget": "Remote / Contract",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 64,
-      "skills": [
-        "Product Design"
-      ],
-      "first_seen_at": "2026-12-08T04:48:25.403384+00:00",
-      "poc_blueprint": "",
-      "client_problem": "The client is looking for a product designer to shape AI-powered interactions across their core platform.",
-      "proposal_draft": "I saw your product designer opening and design interactive applications that blend AI features directly into user workflows. I can help prototype clean interfaces for these new capabilities. Are you building primarily within a Next.js environment?\n\nBest,\nRoee"
-    },
-    {
-      "id": "wwr-637852413",
-      "title": "MetaMask: Product Designer, Money",
-      "platform": "WeWorkRemotely (Live Cloud)",
-      "track": "web_dashboards",
-      "url": "https://weworkremotely.com/remote-jobs/metamask-product-designer-money?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-      "posted_at": "Tue, 01 Dec 2026",
-      "budget": "Remote / Contract",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 64,
-      "skills": [
-        "Product Design"
-      ],
-      "first_seen_at": "2026-12-08T04:48:25.403384+00:00",
-      "poc_blueprint": "",
-      "client_problem": "The client needs a product designer to craft open money and agentic financial interfaces.",
-      "proposal_draft": "Your open money design role caught my attention as I build custom web apps and intuitive crypto/financial dashboards. I can help streamline your transaction and agentic workflows. What component libraries are you currently using for your interfaces?\n\nBest,\nRoee"
-    },
-    {
-      "id": "jobicy-167946",
-      "title": "Mid-Level Open-Source Intelligence (OSINT) Analyst, Dublin EMEA (Concentric)",
-      "platform": "Jobicy (Live Cloud)",
-      "track": "cyber_soc",
-      "url": "https://jobicy.com/jobs/167946-mid-level-open-source-intelligence-osint-analyst-dublin-emea",
-      "posted_at": "2026-12-07",
-      "budget": "Remote / Contract",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 64,
-      "skills": [
-        "Cybersecurity",
-        "Threat"
-      ],
-      "first_seen_at": "2026-12-07T20:40:00.081546+00:00",
-      "poc_blueprint": "",
-      "client_problem": "The client seeks an open-source intelligence analyst in Dublin to handle threat assessments and risk operations.",
-      "proposal_draft": "I saw your OSINT analyst opening and have a solid foundation in intelligence gathering and security operations. I can assist in monitoring open sources and generating structured threat reports. What intelligence platforms do you currently use for tracking?\n\nBest,\nRoee"
+      "client_problem": "Worum es geht MAIA ist eine KI-Plattform für Unternehmen. Mit MAIA durchsuchen Teams ihre internen Daten und verankern Agenten tief in ihren Prozessen. Wir begleiten Unternehmen dabei, KI nicht nur in einzelnen Abteilung",
+      "proposal_draft": "Hi,\n\nI read the brief for Lead AI Engineer (m/w/d) - Remote (MAIA). I design and build custom dashboards, clean web interfaces, and Ai, Genai, Workflow systems, and can scope a clear first milestone from your existing setup. What is the main screen, workflow, or manual bottleneck you want shipped first?\n\nBest,\nRoee"
     }
   ]
 }
