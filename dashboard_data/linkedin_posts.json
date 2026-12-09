@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T19:28:28.917159+00:00",
+  "generated_at": "2026-12-09T01:41:10.732270+00:00",
   "stats": {
     "total_drafted": 4,
     "cyber_count": 3,
@@ -7,92 +7,92 @@
   },
   "posts": [
     {
-      "id": "post-1-1796758108",
-      "topic": "Automated patching workflows using AI agents",
+      "id": "post-1-1796780470",
+      "topic": "Microsoft Patch Tuesday and Exchange Zero-Day",
       "category": "cyber_soc",
-      "source_url": "https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/",
-      "source_platform": "Trail of Bits (Security Research & AI)",
-      "posted_at": "Updated 2026-12-08 (Auto)",
+      "source_url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+      "source_platform": "Krebs on Security (Threat Intelligence)",
+      "posted_at": "Updated 2026-12-09 (Auto)",
       "credibility_score": "9/10",
-      "credibility_rationale": "The source is a reputable security research firm providing a technical playbook based on empirical data from 500+ real-world patches.",
+      "credibility_rationale": "Direct reporting on Microsoft security updates and active exploitation of CVE-2026-145693.",
       "key_takeaways": [
-        "Standardizing patching workflows with AI agents reduces the window of exploitation.",
-        "Effective patching requires clear documentation like PATCHING_GUIDELINES.md.",
-        "Threat models allow agents to prioritize vulnerabilities based on actual risk."
+        "Over 1,300 vulnerabilities patched in latest update",
+        "Active exploitation of OWA cross-site scripting flaw",
+        "Legacy Exchange servers remain permanently vulnerable"
       ],
-      "post_angle": "לקח לבוני מערכות ואוטומציות: חיבור בין מחקר לפרקטיקה של תיקון באגים.",
-      "opening_hook": "הזמן שעובר מרגע זיהוי חולשה ועד למיזוג התיקון הוא החלון הכי מסוכן שלכם.",
-      "linkedin_post": "הזמן שעובר מרגע זיהוי חולשה ועד למיזוג התיקון הוא החלון הכי מסוכן שלכם. במקום להסתמך על תהליכים ידניים איטיים, הגיע הזמן להסתכל על איך בונים אוטומציה לתיקון באגים בצורה הנדסית. מחקר של Trail of Bits על מעל 500 תיקונים מראה שסוכני AI יכולים להאיץ משמעותית את תהליך ה Patching אם נותנים להם את התשתית הנכונה. לתת למודל לכתוב קוד, אלא לבנות לו סביבה עם PATCHING_GUIDELINES.md ברור, דרישות בדיקה מוגדרות ו Threat Model שמכוון אותו מה באמת קריטי.\n\nבתכלס, עבור צוותי הפיתוח והאבטחה, זה אומר שצריך להפסיק להתייחס לתיקונים כאל משימה אד-הוק. אם תגדירו מראש את ה CI/CD שלכם עם יכולות כמו regression-hunt ו review-walkthrough, אתם הופכים את תהליך ה Review למשהו שהסוכן מכין עבורכם, במקום שהאדם יצטרך לחפור בכל שורת קוד מחדש. זה הופך את ה Pull Request שלכם למבוסס ראיות ולא רק לניחוש מושכל.\n\nאיך נראית האוטומציה שלכם כשצריך להוציא Patch דחוף בסוף יום עבודה?\n\n#CyberSecurity #DevSecOps #Automation #SoftwareEngineering #PatchManagement",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796758108-automated-patching-wo/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796758108-automated-patching-wo/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Trail of Bits:\nhttps://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Trail of Bits: Standardizing patching workflows with AI agents reduces the window of exploitation."
+      "post_angle": "SOC & Ops: Focus on the operational reality of managing massive patch cycles and the specific risks of OWA vulnerabilities.",
+      "opening_hook": "עוד חודש, עוד סבב של 1,300 פאצ'ים שצריך להטמיע בארגון.",
+      "linkedin_post": "עוד חודש, עוד סבב של 1,300 פאצ'ים שצריך להטמיע בארגון.\n\nהפעם זה מרגיש כבד במיוחד עם האזהרה על ה Zero-Day ב Outlook Web Access שמאפשר לתוקפים לקרוא או לשלוח מיילים בשם המשתמש.\n\nבתכלס, עבור צוותי ה SOC והסיסטם, זה אומר שצריך לבדוק מיד את סטטוס המיטיגציה בשרתים, במיוחד כשההמלצות של מיקרוסופט כוללות לעיתים השבתת פיצ'רים כמו הדפסת יומנים או הצגת תמונות inline.\n\nאם אתם מריצים Exchange 2016 או 2019, כדאי להפנים שהם נשארים חשופים ודורשים התייחסות מיוחדת ברמת הניטור והבידוד.\n\nאל תסמכו על זה שהעדכונים יפתרו הכל לבד, במיוחד כשמדובר בשרתים קריטיים שדורשים תחזוקה ידנית צמודה.\n\n#CyberSecurity #SOC #PatchTuesday #ExchangeServer #InfoSec",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796780470-microsoft-patch-tuesd/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796780470-microsoft-patch-tuesd/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Krebs on Security:\nhttps://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Krebs on Security: Over 1,300 vulnerabilities patched in latest update"
     },
     {
-      "id": "post-2-1796758108",
-      "topic": "The reality of Agentic Offensive Frameworks",
+      "id": "post-2-1796780470",
+      "topic": "Anthropic restrictions on AI-assisted cryptanalysis",
       "category": "cyber_soc",
-      "source_url": "https://isc.sans.edu/diary/rss/33582",
-      "source_platform": "SANS ISC Handler Diaries",
-      "posted_at": "Updated 2026-12-08 (Auto)",
-      "credibility_score": "10/10",
-      "credibility_rationale": "SANS ISC is a gold standard for practical, field-tested security analysis, avoiding marketing hype.",
+      "source_url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
+      "source_platform": "BleepingComputer (Security & Incidents)",
+      "posted_at": "Updated 2026-12-09 (Auto)",
+      "credibility_score": "9/10",
+      "credibility_rationale": "Covers official policy updates from Anthropic regarding cryptographic research and AI safety.",
       "key_takeaways": [
-        "AI agents in attacks are often noisy and redundant rather than subtle.",
-        "Agents primarily automate existing reconnaissance and enumeration tasks.",
-        "The main threat is the increased speed of discovery for exposed assets."
+        "Anthropic updated usage policy to block AI-assisted cryptanalysis",
+        "Independent discovery of mathematical weaknesses in ECC",
+        "New safeguards active in Claude Opus 5.5 and other models"
       ],
-      "post_angle": "זווית סקפטית / Reality Check: ניפוץ מיתוסים על סוכני תקיפה אוטונומיים.",
-      "opening_hook": "אם תקשיבו לכל אנשי המכירות, תחשבו שסוכני AI הם האיום הכי מתוחכם שפגשנו אי פעם.",
-      "linkedin_post": "אם תקשיבו לכל אנשי המכירות, תחשבו שסוכני AI הם האיום הכי מתוחכם שפגשנו אי פעם. בפועל, כשאנחנו מסתכלים על הלוגים מהשטח, התמונה שונה לגמרי. סוכני תקיפה הם לרוב רועשים, מבצעים פעולות מיותרות, וחוזרים על עצמם בדרכים שלא תמיד הגיוניות. הם לא ממציאים קטגוריות חדשות של התקפות, אלא פשוט עושים את מה שתוקפים עשו תמיד, רק הרבה יותר מהר ובפחות עלות.\n\nבתכלס, זה אומר שהאיום האמיתי הוא לא ה AI עצמו, אלא העובדה שחשיפה שהייתה נשארת מתחת לרדאר חודשים, עכשיו מתגלה תוך שעות. אם אתם עדיין חושבים שרשימת IP היא ניהול נכסים, אתם בבעיה. אתם צריכים להבין מה באמת רץ שם, איזה דאטה עובר, ומי הבעלים של כל שירות שחשוף החוצה. האוטומציה של התוקפים לא צריכה להפחיד אתכם, היא צריכה להכריח אתכם לעשות את הבסיס מהר יותר.\n\nהאם הלוגים שלכם מראים עלייה בפעילות רועשת לאחרונה או שזה עדיין נראה כמו התקפות מסורתיות?\n\n#CyberSecurity #SOC #ThreatIntelligence #InfoSec #AI",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796758108-the-reality-of-agenti/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796758108-the-reality-of-agenti/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך SANS ISC Handler Diaries:\nhttps://isc.sans.edu/diary/rss/33582",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך SANS ISC Handler Diaries: AI agents in attacks are often noisy and redundant rather than subtle."
+      "post_angle": "פירוק מנגנון הנדסי: הסבר על המעבר של מודלי שפה למניעת מחקר קריפטוגרפי ומה המשמעות של חולשות מתמטיות ב ECC.",
+      "opening_hook": "הקו שבין מחקר אבטחה לגיטימי לבין סכנה קריפטוגרפית הופך לדק מתמיד.",
+      "linkedin_post": "הקו שבין מחקר אבטחה לגיטימי לבין סכנה קריפטוגרפית הופך לדק מתמיד.\n\nAnthropic עדכנה את מדיניות השימוש שלה וחסמה מודלים כמו Claude Opus 5.5 מביצוע מחקר על שבירת אלגוריתמים קריפטוגרפיים, בעקבות גילויים על חולשות מתמטיות ב ECC.\n\nבתכלס, זה אומר שהמודלים היום מבינים מתמטיקה ברמה שמאפשרת להם לזהות כשלים בתשתית ההצפנה של האינטרנט, מה שמחייב את חברות ה AI להטמיע מנגנוני הגנה אקטיביים בתוך ה Prompt והלוגיקה של המודל.\n\nעניין של אתיקה, אלא שינוי ארכיטקטוני באופן שבו אנחנו בונים סוכני AI שצריכים לעבוד בתוך גבולות גזרה בטוחים.\n\nהאם אנחנו בדרך לעולם שבו מודלים ינטרו את עצמם מפני יצירת קוד זדוני ברמת האלגוריתם?\n\n#AI #Cryptography #Anthropic #LLM #CyberSecurity",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796780470-anthropic-restriction/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796780470-anthropic-restriction/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:\nhttps://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך BleepingComputer: Anthropic updated usage policy to block AI-assisted cryptanalysis"
     },
     {
-      "id": "post-3-1796758108",
-      "topic": "AI attack campaigns using agent frameworks",
-      "category": "cyber_soc",
-      "source_url": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
-      "source_platform": "The Hacker News (Cybersecurity & Threats)",
-      "posted_at": "Updated 2026-12-08 (Auto)",
-      "credibility_score": "8/10",
-      "credibility_rationale": "Reports documented research on real-world campaigns involving specific agent frameworks like Strix and Cairn.",
-      "key_takeaways": [
-        "Attackers are chaining multiple open-source agent frameworks to automate campaigns.",
-        "Skimmers are being hidden in common libraries like jQuery and tag managers.",
-        "AI costs for large-scale scanning campaigns are surprisingly low."
-      ],
-      "post_angle": "זווית מהשטח / SOC & Ops: איך נראית תקיפה מבוססת סוכנים בפועל.",
-      "opening_hook": "כשראיתי את הנתונים על קמפיינים שמשתמשים בשרשרת של סוכני קוד פתוח, הבנתי שהמשחק השתנה.",
-      "linkedin_post": "כשראיתי את הנתונים על קמפיינים שמשתמשים בשרשרת של סוכני קוד פתוח, הבנתי שהמשחק השתנה. תוקפים היום משתמשים בכלים כמו Strix למציאת חולשות, Cairn לניצול, ו Hermes לניהול הקמפיין. זה לא מדע בדיוני, זה קורה עכשיו, וזה עולה להם גרושים. הם מצליחים להחדיר סקריפטים זדוניים לתוך ספריות מוכרות כמו jQuery או לתוך תגיות גוגל, מה שהופך את הזיהוי שלהם לקשה הרבה יותר עבור צוותי ה SOC.\n\nבתכלס, עבור אנליסטים ב SOC, זה אומר שאי אפשר להסתמך רק על התראות קלאסיות. אתם חייבים להתחיל להריץ סוכנים משלכם נגד ה checkout flows שלכם, גם כמשתמשים מחוברים וגם כאורחים. תבדקו כל סקריפט שרץ בדף התשלום שלכם, כי אם זה לא מגיע מהשרת שלכם, זה כנראה לא צריך להיות שם. אם לא תבדקו את שרשרת האספקה של הסקריפטים שלכם, אתם משאירים דלת פתוחה למישהו שיודע להשתמש ב AI כדי למצוא אותה.\n\nכמה פעמים יצא לכם לבצע Audit לסקריפטים צד-שלישי שרצים אצלכם באתר בחודש האחרון?\n\n#CyberSecurity #SOC #WebSecurity #ThreatHunting #AI",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796758108-ai-attack-campaigns-u/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796758108-ai-attack-campaigns-u/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך The Hacker News:\nhttps://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך The Hacker News: Attackers are chaining multiple open-source agent frameworks to automate campaigns."
-    },
-    {
-      "id": "post-4-1796758108",
-      "topic": "The economics of agentic tools and machine payments",
+      "id": "post-3-1796780470",
+      "topic": "Hugging Face post-quantum SSH migration",
       "category": "ai_agents",
-      "source_url": "https://latent.space/p/apify/",
-      "source_platform": "Latent Space (AI Engineering & Agents)",
-      "posted_at": "Updated 2026-12-08 (Auto)",
-      "credibility_score": "9/10",
-      "credibility_rationale": "Direct interview with industry leader Jan Čurn, CEO of Apify, providing concrete insights into agentic commerce.",
+      "source_url": "https://huggingface.co/blog/ssh-post-quantum",
+      "source_platform": "Hugging Face Blog (AI Models & Engineering)",
+      "posted_at": "Updated 2026-12-09 (Auto)",
+      "credibility_score": "10/10",
+      "credibility_rationale": "Official technical announcement from Hugging Face regarding infrastructure security updates.",
       "key_takeaways": [
-        "Agents are starting to pay for tools and API calls autonomously.",
-        "Machine Payments Protocol x402 is enabling agents to handle their own billing.",
-        "Scraping and lead generation tools are becoming a marketplace for agents."
+        "Rotation of SSH host keys to include post-quantum support",
+        "Impacts CI/CD pipelines and automated Git processes",
+        "Requirement to update known_hosts for strict checking"
       ],
-      "post_angle": "פירוק מנגנון הנדסי: איך סוכני AI מתחילים לשלם על שירותים.",
-      "opening_hook": "מה קורה כשהסוכן שלכם צריך להחליט אם לשלם על כלי בשביל להשלים משימה?",
-      "linkedin_post": "מה קורה כשהסוכן שלכם צריך להחליט אם לשלם על כלי בשביל להשלים משימה? זה נשמע כמו משהו מהעתיד, אבל זה כבר כאן. אנחנו רואים סוכנים שמשתמשים ב Machine Payments Protocol כדי לשלם על API calls או על Scrapers בצורה אוטונומית. זה משנה את כל המודל העסקי של כלים למפתחים. במקום שרק אדם יקנה מנוי, הסוכן מקבל תקציב, בוחר את הכלי הכי משתלם, ומשלם לפי תוצאה.\n\nבתכלס, למפתחי מערכות ובוני סוכנים, זה אומר שצריך להתחיל לחשוב על ה API שלכם לא רק כעל ממשק למשתמש אנושי, אלא כעל מוצר שסוכן צריך להבין איך לתמחר. אם אתם בונים כלים, אתם צריכים לוודא שהם נגישים ל MCP או לפורמטים אחרים שסוכנים יודעים לצרוך. אנחנו עוברים לעולם שבו הכלים שלכם צריכים לדבר עם ארנק של סוכן, לא רק עם כרטיס אשראי של מנהל מוצר.\n\nהאם הארכיטקטורה שלכם מוכנה למצב שבו סוכן הוא הלקוח הכי גדול של ה API שלכם?\n\n#AI #Agents #Engineering #APIs #TechTrends",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796758108-the-economics-of-agen/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796758108-the-economics-of-agen/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Latent Space:\nhttps://latent.space/p/apify/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Latent Space: Agents are starting to pay for tools and API calls autonomously."
+      "post_angle": "לקח לבוני מערכות ואוטומציות: איך לתכנן תהליכי CI/CD עמידים מול שינויי תשתית קריפטוגרפיים.",
+      "opening_hook": "אם ה CI/CD שלכם נשבר הבוקר מול Hugging Face, כנראה שפספסתם את המעבר ל Post-Quantum SSH.",
+      "linkedin_post": "אם ה CI/CD שלכם נשבר הבוקר מול Hugging Face, כנראה שפספסתם את המעבר ל Post-Quantum SSH.\n\nהמעבר הזה הוא תזכורת מצוינת לכך שקריפטוגרפיה היא לא משהו שמגדירים פעם אחת ושוכחים ממנו.\n\nבתכלס, עבור מפתחים ואנשי DevOps, זה אומר שצריך להפסיק להסתמך על ssh-keyscan אוטומטי ולהתחיל לנהל את ה known_hosts בצורה מנוהלת ומאובטחת בתוך ה Pipeline.\n\nאם אתם עובדים עם מודלים וסוכני AI, תוודאו שהסביבות שלכם תומכות בסטנדרטים החדשים כדי למנוע כשלים בחיבורים אוטומטיים.\n\nזה הזמן לבדוק את הקינפוגים שלכם לפני שהשינויים האלו יהפכו לסטנדרט בכל פלטפורמה שאנחנו עובדים איתה.\n\n#DevOps #SSH #PostQuantum #HuggingFace #Automation",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796780470-hugging-face-post-qua/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796780470-hugging-face-post-qua/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Hugging Face Blog:\nhttps://huggingface.co/blog/ssh-post-quantum",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Hugging Face Blog: Rotation of SSH host keys to include post-quantum support"
+    },
+    {
+      "id": "post-4-1796780470",
+      "topic": "Cloudflare site discovery for AI agents",
+      "category": "cyber_soc",
+      "source_url": "https://blog.cloudflare.com/ai-discovery/",
+      "source_platform": "Cloudflare Blog (Security & Engineering)",
+      "posted_at": "Updated 2026-12-09 (Auto)",
+      "credibility_score": "9/10",
+      "credibility_rationale": "Official engineering blog post from Cloudflare regarding network traffic and AI indexing.",
+      "key_takeaways": [
+        "Cloudflare enabling site discovery for AI services",
+        "Sharing metadata without exposing site content",
+        "Control remains with site owners via dashboard switch"
+      ],
+      "post_angle": "זווית סקפטית: בחינת ההשלכות של שיתוף נתוני תעבורה עם מנועי חיפוש וסוכני AI.",
+      "opening_hook": "האם אנחנו באמת רוצים שכל אתר ברשת יהיה נגיש לכל סוכן AI שמסתובב בחוץ?",
+      "linkedin_post": "האם אנחנו באמת רוצים שכל אתר ברשת יהיה נגיש לכל סוכן AI שמסתובב בחוץ?\n\nCloudflare משיקה פיצ'ר שמאפשר לאתרים להירשם לאינדקס של מנועי חיפוש וסוכני AI על בסיס נתוני תעבורה, בלי לחשוף את התוכן עצמו.\n\nבתכלס, זה אומר שסוכני AI יקבלו מפה טובה יותר של הרשת, אבל זה מעלה שאלות מעניינות על פרטיות ועל איך אנחנו שולטים במידע שיוצא מהארגון שלנו.\n\nלמרות שהם מבטיחים שזה ניתן לביטול בלחיצת כפתור, כדאי לכל מנהל אבטחה לבדוק מה מוגדר אצלו ב Dashboard.\n\nהאם היתרון של להיות נגיש ל AI שווה את החשיפה המוגברת של המבנה הארגוני שלכם?\n\n#Cloudflare #AI #Privacy #WebSecurity #DataGovernance",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796780470-cloudflare-site-disco/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796780470-cloudflare-site-disco/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Cloudflare Blog:\nhttps://blog.cloudflare.com/ai-discovery/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Cloudflare Blog: Cloudflare enabling site discovery for AI services"
     }
   ]
 }

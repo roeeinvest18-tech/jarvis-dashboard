@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T01:19:44.627685+00:00",
+  "generated_at": "2026-12-09T01:41:13.329581+00:00",
   "date": "2026-12-09",
   "market": {
     "regime": "DEFENSIVE",
@@ -32,28 +32,28 @@
   },
   "jobs": [
     {
-      "id": "jobicy-168069",
-      "title": "AI Native Website Developer & Designer (Foundry for Good)",
-      "platform": "Jobicy (Live Cloud)",
-      "match_score": 86,
-      "has_poc": true,
+      "id": "wwr-215372514",
+      "title": "Productive Playhouse: KI-Produkttester / AI Product Evaluator (Deutsch)",
+      "platform": "WeWorkRemotely (Live Cloud)",
+      "match_score": 84,
+      "has_poc": false,
       "poc_live_url": ""
     },
     {
-      "id": "jobicy-168065",
-      "title": "Product Designer (Foundry for Good)",
+      "id": "jobicy-168123",
+      "title": "Azure Data Engineer - freelance (Lingaro)",
       "platform": "Jobicy (Live Cloud)",
-      "match_score": 86,
-      "has_poc": true,
+      "match_score": 81,
+      "has_poc": false,
       "poc_live_url": ""
     }
   ],
   "content": {
-    "id": "post-1-1796758108",
-    "topic": "Automated patching workflows using AI agents",
+    "id": "post-1-1796780470",
+    "topic": "Microsoft Patch Tuesday and Exchange Zero-Day",
     "category": "cyber_soc",
-    "opening_hook": "הזמן שעובר מרגע זיהוי חולשה ועד למיזוג התיקון הוא החלון הכי מסוכן שלכם.",
-    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796758108-automated-patching-wo/"
+    "opening_hook": "עוד חודש, עוד סבב של 1,300 פאצ'ים שצריך להטמיע בארגון.",
+    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796780470-microsoft-patch-tuesd/"
   },
   "painpoint": {
     "title_en": "AI-Generated Pet Portraits and Memorial Keepsakes",
@@ -64,31 +64,31 @@
   },
   "labs_builds": [
     {
-      "slug": "ecom-ai-generated-pet-portraits-and-memorial",
-      "kind": "ecom_kit",
-      "title": "AI-Generated Pet Portraits and Memorial Keepsakes",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-ai-generated-pet-portraits-and-memorial/",
+      "slug": "post-post-4-1796780470-cloudflare-site-disco",
+      "kind": "content_pack",
+      "title": "Cloudflare site discovery for AI agents",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796780470-cloudflare-site-disco/",
       "status": "live"
     },
     {
-      "slug": "post-post-4-1796758108-the-economics-of-agen",
+      "slug": "post-post-3-1796780470-hugging-face-post-qua",
       "kind": "content_pack",
-      "title": "The economics of agentic tools and machine payments",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796758108-the-economics-of-agen/",
+      "title": "Hugging Face post-quantum SSH migration",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796780470-hugging-face-post-qua/",
       "status": "live"
     },
     {
-      "slug": "post-post-3-1796758108-ai-attack-campaigns-u",
+      "slug": "post-post-2-1796780470-anthropic-restriction",
       "kind": "content_pack",
-      "title": "AI attack campaigns using agent frameworks",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796758108-ai-attack-campaigns-u/",
+      "title": "Anthropic restrictions on AI-assisted cryptanalysis",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796780470-anthropic-restriction/",
       "status": "live"
     },
     {
-      "slug": "post-post-2-1796758108-the-reality-of-agenti",
+      "slug": "post-post-1-1796780470-microsoft-patch-tuesd",
       "kind": "content_pack",
-      "title": "The reality of Agentic Offensive Frameworks",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796758108-the-reality-of-agenti/",
+      "title": "Microsoft Patch Tuesday and Exchange Zero-Day",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796780470-microsoft-patch-tuesd/",
       "status": "live"
     }
   ]

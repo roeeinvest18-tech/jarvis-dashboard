@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; connect-src 'self' https://*.workers.dev https://*.up.railway.app; object-src 'none'; base-uri 'self'; frame-ancestors 'none'">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>OpenAI and Anthropic findings on cryptography weaknesses — Publish Pack</title>
+  <title>Anthropic restrictions on AI-assisted cryptanalysis — Publish Pack</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -22,28 +22,24 @@
 
       <section class="card" dir="rtl">
         <h2 style="margin:0 0 8px; font-size:1rem;">2. פוסט מוכן + תגובה ראשונה</h2>
-        <pre id="post-body">המתמטיקה שעליה נשען האינטרנט לא השתנתה, אבל ההבנה שלנו לגבי החולשות שלה קיבלה תפנית חדה.
+        <pre id="post-body">הקו שבין מחקר אבטחה לגיטימי לבין סכנה קריפטוגרפית הופך לדק מתמיד.
 
-מחקרים משותפים של OpenAI ו Anthropic חשפו פגיעויות במנגנוני הצפנה קיימים, כאלו שהיו שם מאז ומעולם, מה שהוביל את הממשל האמריקאי להאיץ את המעבר לתקני Post-Quantum Cryptography.
+Anthropic עדכנה את מדיניות השימוש שלה וחסמה מודלים כמו Claude Opus 5.5 מביצוע מחקר על שבירת אלגוריתמים קריפטוגרפיים, בעקבות גילויים על חולשות מתמטיות ב ECC.
 
-בתכלס, זה אומר שהתשתית שאנחנו בונים עליה היום צריכה להתחיל תהליך של מודרניזציה מוקדם מהצפוי.
+בתכלס, זה אומר שהמודלים היום מבינים מתמטיקה ברמה שמאפשרת להם לזהות כשלים בתשתית ההצפנה של האינטרנט, מה שמחייב את חברות ה AI להטמיע מנגנוני הגנה אקטיביים בתוך ה Prompt והלוגיקה של המודל.
 
-החדשות הטובות הן שהתקנים החדשים של NIST לא נפגעו, והם נשארים העוגן שלנו לעתיד.
+עניין של אתיקה, אלא שינוי ארכיטקטוני באופן שבו אנחנו בונים סוכני AI שצריכים לעבוד בתוך גבולות גזרה בטוחים.
 
-זה לא אומר שצריך להיכנס לפאניקה, אבל זה בהחלט אומר שצוותי אבטחה צריכים להתחיל לתכנן את ה Migration הארגוני שלהם כבר עכשיו.
+האם אנחנו בדרך לעולם שבו מודלים ינטרו את עצמם מפני יצירת קוד זדוני ברמת האלגוריתם?
 
-אל תחכו לרגע האחרון כדי להחליף אלגוריתמים קריטיים במערכות שלכם.
-
-האם הארגון שלכם כבר התחיל לבחון את המוכנות שלו לעולם של Post-Quantum?
-
-#Cryptography #CyberSecurity #AI #NIST #InfoSec</pre>
+#AI #Cryptography #Anthropic #LLM #CyberSecurity</pre>
         <div class="btns" dir="ltr">
           <button type="button" id="btn-copy-post">Copy Post Text</button>
           <button type="button" class="ghost" id="btn-copy-comment">Copy 1st Comment Link</button>
         </div>
         <p style="font-size:12px; color:var(--ink2); margin:14px 0 4px;">תגובה ראשונה (לשמירה על חשיפה אורגנית):</p>
-        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך The Hacker News:
-https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html</pre>
+        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:
+https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/</pre>
         <div id="pack-status" dir="ltr" style="font-size:13px; color:#5ec28f; min-height:20px; margin-top:8px;"></div>
       </section>
     </div>
