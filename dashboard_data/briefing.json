@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T19:28:30.050159+00:00",
-  "date": "2026-12-08",
+  "generated_at": "2026-12-09T01:19:44.627685+00:00",
+  "date": "2026-12-09",
   "market": {
     "regime": "DEFENSIVE",
     "top3": [
@@ -56,13 +56,20 @@
     "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796758108-automated-patching-wo/"
   },
   "painpoint": {
-    "title_en": "Smart Digital Planners for Tablets and Wall Displays",
-    "title_he": "מתכננים דיגיטליים חכמים לטאבלטים ומסכים ביתיים",
-    "validation_score": 94,
-    "weekend_mvp_verdict_en": "Days 1-3: Design digital planner and upload to Etsy and Gumroad. Days 4-7: Set up a minimal Shopify landing page. Days 8-11: Shoot and upload TikTok ASMR videos. Days 12-14: Secure the first 10 sales.",
-    "mvp_live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-smart-digital-planners-for-tablets-and/"
+    "title_en": "AI-Generated Pet Portraits and Memorial Keepsakes",
+    "title_he": "פורטרטים והנצחה מותאמים אישית לחיות מחמד",
+    "validation_score": 90,
+    "weekend_mvp_verdict_en": "Day 1-3: Setup Shopify + Printful. Day 4-7: Train AI model on art styles. Day 8-14: Launch Meta ads.",
+    "mvp_live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-ai-generated-pet-portraits-and-memorial/"
   },
   "labs_builds": [
+    {
+      "slug": "ecom-ai-generated-pet-portraits-and-memorial",
+      "kind": "ecom_kit",
+      "title": "AI-Generated Pet Portraits and Memorial Keepsakes",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-ai-generated-pet-portraits-and-memorial/",
+      "status": "live"
+    },
     {
       "slug": "post-post-4-1796758108-the-economics-of-agen",
       "kind": "content_pack",
@@ -82,13 +89,6 @@
       "kind": "content_pack",
       "title": "The reality of Agentic Offensive Frameworks",
       "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796758108-the-reality-of-agenti/",
-      "status": "live"
-    },
-    {
-      "slug": "post-post-1-1796758108-automated-patching-wo",
-      "kind": "content_pack",
-      "title": "Automated patching workflows using AI agents",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796758108-automated-patching-wo/",
       "status": "live"
     }
   ]
