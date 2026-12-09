@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T06:12:48.223276+00:00",
+  "generated_at": "2026-12-09T20:21:46.919749+00:00",
   "date": "2026-12-09",
   "market": {
     "regime": "DEFENSIVE",
@@ -56,11 +56,11 @@
     "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796780470-microsoft-patch-tuesd/"
   },
   "painpoint": {
-    "title_en": "AI-Generated Pet Portraits and Memorial Keepsakes",
-    "title_he": "פורטרטים והנצחה מותאמים אישית לחיות מחמד",
-    "validation_score": 90,
-    "weekend_mvp_verdict_en": "Day 1-3: Setup Shopify + Printful. Day 4-7: Train AI model on art styles. Day 8-14: Launch Meta ads.",
-    "mvp_live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-ai-generated-pet-portraits-and-memorial/"
+    "title_en": "Personalized Wall Art with Room Visualizer",
+    "title_he": "אמנות קיר מותאמת אישית עם ויזואליזטור חדרים",
+    "validation_score": 84,
+    "weekend_mvp_verdict_en": "Days 1-5: Connect Prodigi API and build Shopify store. Days 6-10: Integrate AI visualizer tool. Days 11-14: Launch targeted Meta campaign.",
+    "mvp_live_url": ""
   },
   "labs_builds": [
     {
