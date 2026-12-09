@@ -1,98 +1,98 @@
 {
-  "generated_at": "2026-12-09T01:41:10.732270+00:00",
+  "generated_at": "2026-12-09T22:17:23.358006+00:00",
   "stats": {
     "total_drafted": 4,
-    "cyber_count": 3,
-    "ai_count": 1
+    "cyber_count": 2,
+    "ai_count": 2
   },
   "posts": [
     {
-      "id": "post-1-1796780470",
-      "topic": "Microsoft Patch Tuesday and Exchange Zero-Day",
+      "id": "post-1-1796854643",
+      "topic": "NemesIIS pre-auth RCE vulnerability in ASP.NET runtime compilation pipeline",
       "category": "cyber_soc",
-      "source_url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
-      "source_platform": "Krebs on Security (Threat Intelligence)",
-      "posted_at": "Updated 2026-12-09 (Auto)",
-      "credibility_score": "9/10",
-      "credibility_rationale": "Direct reporting on Microsoft security updates and active exploitation of CVE-2026-145693.",
-      "key_takeaways": [
-        "Over 1,300 vulnerabilities patched in latest update",
-        "Active exploitation of OWA cross-site scripting flaw",
-        "Legacy Exchange servers remain permanently vulnerable"
-      ],
-      "post_angle": "SOC & Ops: Focus on the operational reality of managing massive patch cycles and the specific risks of OWA vulnerabilities.",
-      "opening_hook": "עוד חודש, עוד סבב של 1,300 פאצ'ים שצריך להטמיע בארגון.",
-      "linkedin_post": "עוד חודש, עוד סבב של 1,300 פאצ'ים שצריך להטמיע בארגון.\n\nהפעם זה מרגיש כבד במיוחד עם האזהרה על ה Zero-Day ב Outlook Web Access שמאפשר לתוקפים לקרוא או לשלוח מיילים בשם המשתמש.\n\nבתכלס, עבור צוותי ה SOC והסיסטם, זה אומר שצריך לבדוק מיד את סטטוס המיטיגציה בשרתים, במיוחד כשההמלצות של מיקרוסופט כוללות לעיתים השבתת פיצ'רים כמו הדפסת יומנים או הצגת תמונות inline.\n\nאם אתם מריצים Exchange 2016 או 2019, כדאי להפנים שהם נשארים חשופים ודורשים התייחסות מיוחדת ברמת הניטור והבידוד.\n\nאל תסמכו על זה שהעדכונים יפתרו הכל לבד, במיוחד כשמדובר בשרתים קריטיים שדורשים תחזוקה ידנית צמודה.\n\n#CyberSecurity #SOC #PatchTuesday #ExchangeServer #InfoSec",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796780470-microsoft-patch-tuesd/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796780470-microsoft-patch-tuesd/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Krebs on Security:\nhttps://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Krebs on Security: Over 1,300 vulnerabilities patched in latest update"
-    },
-    {
-      "id": "post-2-1796780470",
-      "topic": "Anthropic restrictions on AI-assisted cryptanalysis",
-      "category": "cyber_soc",
-      "source_url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
-      "source_platform": "BleepingComputer (Security & Incidents)",
-      "posted_at": "Updated 2026-12-09 (Auto)",
-      "credibility_score": "9/10",
-      "credibility_rationale": "Covers official policy updates from Anthropic regarding cryptographic research and AI safety.",
-      "key_takeaways": [
-        "Anthropic updated usage policy to block AI-assisted cryptanalysis",
-        "Independent discovery of mathematical weaknesses in ECC",
-        "New safeguards active in Claude Opus 5.5 and other models"
-      ],
-      "post_angle": "פירוק מנגנון הנדסי: הסבר על המעבר של מודלי שפה למניעת מחקר קריפטוגרפי ומה המשמעות של חולשות מתמטיות ב ECC.",
-      "opening_hook": "הקו שבין מחקר אבטחה לגיטימי לבין סכנה קריפטוגרפית הופך לדק מתמיד.",
-      "linkedin_post": "הקו שבין מחקר אבטחה לגיטימי לבין סכנה קריפטוגרפית הופך לדק מתמיד.\n\nAnthropic עדכנה את מדיניות השימוש שלה וחסמה מודלים כמו Claude Opus 5.5 מביצוע מחקר על שבירת אלגוריתמים קריפטוגרפיים, בעקבות גילויים על חולשות מתמטיות ב ECC.\n\nבתכלס, זה אומר שהמודלים היום מבינים מתמטיקה ברמה שמאפשרת להם לזהות כשלים בתשתית ההצפנה של האינטרנט, מה שמחייב את חברות ה AI להטמיע מנגנוני הגנה אקטיביים בתוך ה Prompt והלוגיקה של המודל.\n\nעניין של אתיקה, אלא שינוי ארכיטקטוני באופן שבו אנחנו בונים סוכני AI שצריכים לעבוד בתוך גבולות גזרה בטוחים.\n\nהאם אנחנו בדרך לעולם שבו מודלים ינטרו את עצמם מפני יצירת קוד זדוני ברמת האלגוריתם?\n\n#AI #Cryptography #Anthropic #LLM #CyberSecurity",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796780470-anthropic-restriction/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796780470-anthropic-restriction/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:\nhttps://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך BleepingComputer: Anthropic updated usage policy to block AI-assisted cryptanalysis"
-    },
-    {
-      "id": "post-3-1796780470",
-      "topic": "Hugging Face post-quantum SSH migration",
-      "category": "ai_agents",
-      "source_url": "https://huggingface.co/blog/ssh-post-quantum",
-      "source_platform": "Hugging Face Blog (AI Models & Engineering)",
+      "source_url": "https://isc.sans.edu/diary/rss/33594",
+      "source_platform": "SANS ISC Handler Diaries",
       "posted_at": "Updated 2026-12-09 (Auto)",
       "credibility_score": "10/10",
-      "credibility_rationale": "Official technical announcement from Hugging Face regarding infrastructure security updates.",
+      "credibility_rationale": "High-severity SANS ISC Handler advisory with active POC exploits and explicit risk breakdown for IIS environments.",
       "key_takeaways": [
-        "Rotation of SSH host keys to include post-quantum support",
-        "Impacts CI/CD pipelines and automated Git processes",
-        "Requirement to update known_hosts for strict checking"
+        "Pre-auth RCE exists in ASP.NET runtime compilation pipeline on Microsoft IIS.",
+        "Default app pool privileges allow trivial privilege escalation to SYSTEM.",
+        "Exposed servers require MachineKey rotation alongside patching to block deserialization vectors."
       ],
-      "post_angle": "לקח לבוני מערכות ואוטומציות: איך לתכנן תהליכי CI/CD עמידים מול שינויי תשתית קריפטוגרפיים.",
-      "opening_hook": "אם ה CI/CD שלכם נשבר הבוקר מול Hugging Face, כנראה שפספסתם את המעבר ל Post-Quantum SSH.",
-      "linkedin_post": "אם ה CI/CD שלכם נשבר הבוקר מול Hugging Face, כנראה שפספסתם את המעבר ל Post-Quantum SSH.\n\nהמעבר הזה הוא תזכורת מצוינת לכך שקריפטוגרפיה היא לא משהו שמגדירים פעם אחת ושוכחים ממנו.\n\nבתכלס, עבור מפתחים ואנשי DevOps, זה אומר שצריך להפסיק להסתמך על ssh-keyscan אוטומטי ולהתחיל לנהל את ה known_hosts בצורה מנוהלת ומאובטחת בתוך ה Pipeline.\n\nאם אתם עובדים עם מודלים וסוכני AI, תוודאו שהסביבות שלכם תומכות בסטנדרטים החדשים כדי למנוע כשלים בחיבורים אוטומטיים.\n\nזה הזמן לבדוק את הקינפוגים שלכם לפני שהשינויים האלו יהפכו לסטנדרט בכל פלטפורמה שאנחנו עובדים איתה.\n\n#DevOps #SSH #PostQuantum #HuggingFace #Automation",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796780470-hugging-face-post-qua/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796780470-hugging-face-post-qua/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Hugging Face Blog:\nhttps://huggingface.co/blog/ssh-post-quantum",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Hugging Face Blog: Rotation of SSH host keys to include post-quantum support"
+      "post_angle": "פוסט א (זווית מהשטח / SOC & Ops)",
+      "opening_hook": "כל מי שמנהל שרתי IIS בסביבת הייצור צריך לעצור רגע ולבדוק את לוגי האבטחה.",
+      "linkedin_post": "כל מי שמנהל שרתי IIS בסביבת הייצור צריך לעצור רגע ולבדוק את לוגי האבטחה.\n\nפגיעות חדשה בשם NemesIIS מסוג Pre-Authentication Remote Code Execution רצה בטבע עם קוד ניצול פעיל ברשת.\n\nהפגיעות הזו יושבת ישירות בצינור הידור זמן הריצה של ASP.NET ומאפשרת תקיפה ישירה בלי שום אימות מוקדם.\n\nבפועל, אם השרת חשוף החוצה ולא קיבל את עדכוני האבטחה האחרונים של מיקרוסופט, תקיפה בודדת מספיקה כדי להגיע להרצת קוד מרחוק.\n\nהדבר המסוכן הוא שחשבון ברירת המחדל מגיע עם הרשאות SeImpersonatePrivilege, מה שאומר שהמעבר להרשאות SYSTEM הוא עניין של פקודה פשוטה עבור תוקף.\n\nבתכלס, צוותי SOC ואי",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796854643-nemesiis-pre-auth-rce/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796854643-nemesiis-pre-auth-rce/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך SANS ISC Handler Diaries:\nhttps://isc.sans.edu/diary/rss/33594",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך SANS ISC Handler Diaries: Pre-auth RCE exists in ASP.NET runtime compilation pipeline on Microsoft IIS."
     },
     {
-      "id": "post-4-1796780470",
-      "topic": "Cloudflare site discovery for AI agents",
+      "id": "post-2-1796854643",
+      "topic": "Cloudflare open-sourcing the security-audit-skill harness",
       "category": "cyber_soc",
-      "source_url": "https://blog.cloudflare.com/ai-discovery/",
+      "source_url": "https://blog.cloudflare.com/new-security-audit-skill/",
       "source_platform": "Cloudflare Blog (Security & Engineering)",
       "posted_at": "Updated 2026-12-09 (Auto)",
-      "credibility_score": "9/10",
-      "credibility_rationale": "Official engineering blog post from Cloudflare regarding network traffic and AI indexing.",
+      "credibility_score": "10/10",
+      "credibility_rationale": "Direct engineering release from Cloudflare detailing internal vulnerability discovery tooling running on frontier models.",
       "key_takeaways": [
-        "Cloudflare enabling site discovery for AI services",
-        "Sharing metadata without exposing site content",
-        "Control remains with site owners via dashboard switch"
+        "Cloudflare open-sourced an upgraded security audit harness built from real bug findings.",
+        "Runs on standard frontier models without requiring special cyber fine-tuning.",
+        "Detects code vulnerabilities missed by traditional open source scanners across large codebases."
       ],
-      "post_angle": "זווית סקפטית: בחינת ההשלכות של שיתוף נתוני תעבורה עם מנועי חיפוש וסוכני AI.",
-      "opening_hook": "האם אנחנו באמת רוצים שכל אתר ברשת יהיה נגיש לכל סוכן AI שמסתובב בחוץ?",
-      "linkedin_post": "האם אנחנו באמת רוצים שכל אתר ברשת יהיה נגיש לכל סוכן AI שמסתובב בחוץ?\n\nCloudflare משיקה פיצ'ר שמאפשר לאתרים להירשם לאינדקס של מנועי חיפוש וסוכני AI על בסיס נתוני תעבורה, בלי לחשוף את התוכן עצמו.\n\nבתכלס, זה אומר שסוכני AI יקבלו מפה טובה יותר של הרשת, אבל זה מעלה שאלות מעניינות על פרטיות ועל איך אנחנו שולטים במידע שיוצא מהארגון שלנו.\n\nלמרות שהם מבטיחים שזה ניתן לביטול בלחיצת כפתור, כדאי לכל מנהל אבטחה לבדוק מה מוגדר אצלו ב Dashboard.\n\nהאם היתרון של להיות נגיש ל AI שווה את החשיפה המוגברת של המבנה הארגוני שלכם?\n\n#Cloudflare #AI #Privacy #WebSecurity #DataGovernance",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796780470-cloudflare-site-disco/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796780470-cloudflare-site-disco/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Cloudflare Blog:\nhttps://blog.cloudflare.com/ai-discovery/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Cloudflare Blog: Cloudflare enabling site discovery for AI services"
+      "post_angle": "פוסט ב (פירוק מנגנון הנדסי)",
+      "opening_hook": "ההנחה הישנה שקוד מאובטח רק כי הוא מאחורי חומת אש או כי קרא אותו רק מפתח פנימי כבר פסה מן העולם.",
+      "linkedin_post": "ההנחה הישנה שקוד מאובטח רק כי הוא מאחורי חומת אש או כי קרא אותו רק מפתח פנימי כבר פסה מן העולם.\n\nבגלל שסוכנים כותבים קוד במהירות מסחררת, אף אחד לא חוזר לקרוא את התיעוד הישן כשהקונטקסט משתנה סביב הפונקציה.\n\nפרויקט האבטחה החדש שקלאודפלייר שחררו בקוד פתוח מציג גישה מעניינת שבה מה שהתחיל כסקיל פשוט הפך להארנס שרץ על מודלי שפה סטנדרטיים.\n\nהמערכת מריצה סריקות עומק על בסיסי קוד גדולים ומזהה חולשות תכנותיות שכלים מסורתיים מפספסים לחלוטין.\n\nבתכלס, במקום לחכות לתקיפה הבאה, מפתחים ואנליסטים יכולים להריץ את הכלי הזה בעלות נמוכה יחסית ולתפוס באגים ארכיטקטוניים לפני שהם מגיעים לפרודקשן.\n\nאיך צוות הפיתוח אצליכם מוודא ששינוי קטן בקונפיגורציה לא שובר את הנחות האבטחה של המערכת?\n\n#AppSec #CodeSecurity #Cloudflare #VulnerabilityResearch #DevSecOps",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796854643-cloudflare-open-sourc/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796854643-cloudflare-open-sourc/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Cloudflare Blog:\nhttps://blog.cloudflare.com/new-security-audit-skill/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Cloudflare Blog: Cloudflare open-sourced an upgraded security audit harness built from real bug findings."
+    },
+    {
+      "id": "post-3-1796854643",
+      "topic": "Anthropic policy updates prohibiting using Claude for cryptanalysis research",
+      "category": "ai_agents",
+      "source_url": "https://simonwillison.net/2026/Dec/8/anthropic/",
+      "source_platform": "Simon Willison (AI Agents & LLM Architecture)",
+      "posted_at": "Updated 2026-12-09 (Auto)",
+      "credibility_score": "9/10",
+      "credibility_rationale": "Primary source reference to updated safety policies regarding cryptanalysis and algorithmic security.",
+      "key_takeaways": [
+        "Anthropic updated usage policies to explicitly ban developing methods to break standard cryptography.",
+        "Reflects growing capability of frontier AI models in mathematical reasoning and cryptanalysis.",
+        "Highlights intersection between advanced AI safety safeguards and core cryptographic foundations."
+      ],
+      "post_angle": "פוסט ג (זווית סקפטית / Reality Check)",
+      "opening_hook": "ההחלטה של אנתרופיק לאסור שימוש במודלים לפיתוח שיטות פיצוח לקריפטוגרפיה מעלה שאלות מעניינות על גבולות המחקר.",
+      "linkedin_post": "ההחלטה של אנתרופיק לאסור שימוש במודלים לפיתוח שיטות פיצוח לקריפטוגרפיה מעלה שאלות מעניינות על גבולות המחקר.\n\nהמדיניות המעודכנת חוסמת במפורש ניסיונות לבנות אלגוריתמים חדשים שנועדו לשבור הצפנות נפוצות או לפתור בעיות מתמטיות שעליהן נשנית אבטחת המידע שלנו.\n\nמצד אחד, מודלי שפה מציגים יכולות מתקדמות בניתוח מתמטי שגורמות לחוקרים לבחון מחדש את החוזק של אלגוריתמים ישנים.\n\nמצד שני, ההגבלה הזו מזכירה לנו שהסיכונים סביב יכולות אוטונומיות מתקדמות מחייבים קווים אדומים ברורים ברמת הספק.\n\nבתכלס, עבור מי שבונה סוכנים ומערכות מבוססות LLM, זה אומר שתכנון מערכות צריך לקחת בחשבון לא רק את האינטראקציה הרגילה, ואת האופן שבו המודל מנוצל למחקרים רגישים.\n\nהאם הגבלות שימוש של ספקיות ענן באמת יעצרו חוקרים שרוצים לבדוק את הגבולות של אלגוריתמים מוצפנים?\n\n#AISafety #Cryptograhpy #LLM #CyberSecurity #ArtificialIntelligence",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796854643-anthropic-policy-upda/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796854643-anthropic-policy-upda/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Simon Willison:\nhttps://simonwillison.net/2026/Dec/8/anthropic/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Simon Willison: Anthropic updated usage policies to explicitly ban developing methods to break standard cryptography."
+    },
+    {
+      "id": "post-4-1796854643",
+      "topic": "OpenAI collaboration with Mazda using Astra for physical engineering and automated design",
+      "category": "ai_agents",
+      "source_url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "source_platform": "OpenAI (AI Releases & Research)",
+      "posted_at": "Updated 2026-12-09 (Auto)",
+      "credibility_score": "9/10",
+      "credibility_rationale": "Official engineering case study detailing autonomous design loops using CAD software and simulation tools.",
+      "key_takeaways": [
+        "Astra agents automated the iterative design and simulation of automotive crash components.",
+        "Integrated Codex skills to interact directly with Siemens NX and HyperMesh tools.",
+        "Achieved double the energy absorption in simulation compared to standard manual design blanks."
+      ],
+      "post_angle": "פוסט ד (לקח לבוני מערכות ואוטומציות)",
+      "opening_hook": "המעבר של סוכני AI מעולם הטקסט אל תוך תהליכי הנדסה פיזיים מציג שינוי אמיתי באופן שבו בונים לולאות אוטומציה.",
+      "linkedin_post": "המעבר של סוכני AI מעולם הטקסט אל תוך תהליכי הנדסה פיזיים מציג שינוי אמיתי באופן שבו בונים לולאות אוטומציה.\n\nבמסגרת שיתוף פעולה בין מאזדה לבין OpenAI, סוכן אוטונומי בשם Astra שולב ישירות בכלי הנדסה כמו סימנס אן-איקס כדי לתכנן רכיבי בטיחות לרכב.\n\nהסוכן יצר צורות חדשות, הריץ עליהן סימולציות מורכבות, ניתח את תוצאות הקריסה ותיקן את המודל עשרות פעמים ברציפות בלי התערבות ידנית.\n\nהתוצאה הייתה חלק שהדגים בסימולציה יכולת ספיגת אנרגיה גבוהה משמעותית בהשוואה לתכנון הידני המקורי.\n\nבתכלס, עבור מפתחי מערכות ואוטומציות, המפתח כאן הוא שילוב של יכולות קוגניטיביות יחד עם סביבת עבודה הנדסית שמספקת פידבק מדויק.\n\nהאם האוטומציות שלכם יודעות לקרוא תוצאות של סימולציה ולתקן את עצמן לבד בלופ סגור?\n\n#AIAgents #Automation #Engineering #Innovation #OpenAI",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796854643-openai-collaboration/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796854643-openai-collaboration/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך OpenAI:\nhttps://openai.com/index/mazda-openai-automotive-design-astra",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך OpenAI: Astra agents automated the iterative design and simulation of automotive crash components."
     }
   ]
 }

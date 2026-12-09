@@ -1,0 +1,8 @@
+{
+  "slug": "post-post-3-1796854643-anthropic-policy-upda",
+  "kind": "content_pack",
+  "track": "ai_agents",
+  "title": "Anthropic policy updates prohibiting using Claude for cryptanalysis research",
+  "source_id": "post-3-1796854643",
+  "human_gate_required": true
+}

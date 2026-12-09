@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T20:21:46.919749+00:00",
+  "generated_at": "2026-12-09T22:17:39.313862+00:00",
   "date": "2026-12-09",
   "market": {
     "regime": "DEFENSIVE",
@@ -32,28 +32,28 @@
   },
   "jobs": [
     {
-      "id": "wwr-215372514",
-      "title": "Productive Playhouse: KI-Produkttester / AI Product Evaluator (Deutsch)",
-      "platform": "WeWorkRemotely (Live Cloud)",
-      "match_score": 84,
-      "has_poc": false,
-      "poc_live_url": ""
+      "id": "jobicy-168203",
+      "title": "Data Scientist (Generative AI) (Lingaro)",
+      "platform": "Jobicy (Live Cloud)",
+      "match_score": 93,
+      "has_poc": true,
+      "poc_live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/poc-jobicy-168203-data-scientist-generati/"
     },
     {
-      "id": "jobicy-168123",
-      "title": "Azure Data Engineer - freelance (Lingaro)",
+      "id": "jobicy-168199",
+      "title": "BI Frontend Developer (Lingaro)",
       "platform": "Jobicy (Live Cloud)",
-      "match_score": 81,
-      "has_poc": false,
-      "poc_live_url": ""
+      "match_score": 92,
+      "has_poc": true,
+      "poc_live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/poc-jobicy-168199-bi-frontend-developer-l/"
     }
   ],
   "content": {
-    "id": "post-1-1796780470",
-    "topic": "Microsoft Patch Tuesday and Exchange Zero-Day",
+    "id": "post-1-1796854643",
+    "topic": "NemesIIS pre-auth RCE vulnerability in ASP.NET runtime compilation pipeline",
     "category": "cyber_soc",
-    "opening_hook": "עוד חודש, עוד סבב של 1,300 פאצ'ים שצריך להטמיע בארגון.",
-    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796780470-microsoft-patch-tuesd/"
+    "opening_hook": "כל מי שמנהל שרתי IIS בסביבת הייצור צריך לעצור רגע ולבדוק את לוגי האבטחה.",
+    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796854643-nemesiis-pre-auth-rce/"
   },
   "painpoint": {
     "title_en": "Personalized Wall Art with Room Visualizer",
@@ -64,31 +64,31 @@
   },
   "labs_builds": [
     {
-      "slug": "post-post-4-1796780470-cloudflare-site-disco",
+      "slug": "post-post-4-1796854643-openai-collaboration",
       "kind": "content_pack",
-      "title": "Cloudflare site discovery for AI agents",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796780470-cloudflare-site-disco/",
+      "title": "OpenAI collaboration with Mazda using Astra for physical engineering and automated design",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796854643-openai-collaboration/",
       "status": "live"
     },
     {
-      "slug": "post-post-3-1796780470-hugging-face-post-qua",
+      "slug": "post-post-3-1796854643-anthropic-policy-upda",
       "kind": "content_pack",
-      "title": "Hugging Face post-quantum SSH migration",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796780470-hugging-face-post-qua/",
+      "title": "Anthropic policy updates prohibiting using Claude for cryptanalysis research",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796854643-anthropic-policy-upda/",
       "status": "live"
     },
     {
-      "slug": "post-post-2-1796780470-anthropic-restriction",
+      "slug": "post-post-2-1796854643-cloudflare-open-sourc",
       "kind": "content_pack",
-      "title": "Anthropic restrictions on AI-assisted cryptanalysis",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796780470-anthropic-restriction/",
+      "title": "Cloudflare open-sourcing the security-audit-skill harness",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796854643-cloudflare-open-sourc/",
       "status": "live"
     },
     {
-      "slug": "post-post-1-1796780470-microsoft-patch-tuesd",
+      "slug": "post-post-1-1796854643-nemesiis-pre-auth-rce",
       "kind": "content_pack",
-      "title": "Microsoft Patch Tuesday and Exchange Zero-Day",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796780470-microsoft-patch-tuesd/",
+      "title": "NemesIIS pre-auth RCE vulnerability in ASP.NET runtime compilation pipeline",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796854643-nemesiis-pre-auth-rce/",
       "status": "live"
     }
   ]

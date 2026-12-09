@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; connect-src 'self' https://*.workers.dev https://*.up.railway.app; object-src 'none'; base-uri 'self'; frame-ancestors 'none'">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>AI-assisted breach of Apereo CAS servers — Publish Pack</title>
+  <title>NemesIIS pre-auth RCE vulnerability in ASP.NET runtime compilation pipeline — Publish Pack</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -22,20 +22,24 @@
 
       <section class="card" dir="rtl">
         <h2 style="margin:0 0 8px; font-size:1rem;">2. פוסט מוכן + תגובה ראשונה</h2>
-        <pre id="post-body">כשראיתי את הדיווח על התקיפה ב Apereo CAS הבנתי שאנחנו כבר לא נלחמים רק נגד סקריפטים, אלא נגד סוכני AI שרצים במהירות מכונה. התוקפים השתמשו בגישה מונחית LLM כדי לבצע הנדסה לאחור למנגנון הצפנה קנייני בתוך פחות משש דקות, תוך שימוש בכלים שהיו זמינים להם כבר על השרת. זה לא תרחיש עתידני, זו המציאות של צוותי ה SOC היום.
+        <pre id="post-body">כל מי שמנהל שרתי IIS בסביבת הייצור צריך לעצור רגע ולבדוק את לוגי האבטחה.
 
-בתכלס, זה אומר שזמן התגובה שלנו לחולשות קריטיות חייב להשתנות מקצה לקצה. אם פעם יכולנו להרשות לעצמנו לעכב Patch בגלל חשש מיציבות, היום חולשות כמו ה SpEL injection ב CAS מנוצלות תוך דקות על ידי סוכנים אוטונומיים. המערכות שלנו צריכות להיות מסוגלות לזהות חריגות בתהליכי הנדסה לאחור בזמן אמת, ולא רק להסתמך על חתימות מוכרות של תקיפות.
+פגיעות חדשה בשם NemesIIS מסוג Pre-Authentication Remote Code Execution רצה בטבע עם קוד ניצול פעיל ברשת.
 
-איך הצוות שלכם נערך לזיהוי של תוקפים שמשתמשים ב AI כדי להאיץ את שלב ה Enumeration וה Exploitation?
+הפגיעות הזו יושבת ישירות בצינור הידור זמן הריצה של ASP.NET ומאפשרת תקיפה ישירה בלי שום אימות מוקדם.
 
-#CyberSecurity #SOC #ThreatIntelligence #AI #InfoSec</pre>
+בפועל, אם השרת חשוף החוצה ולא קיבל את עדכוני האבטחה האחרונים של מיקרוסופט, תקיפה בודדת מספיקה כדי להגיע להרצת קוד מרחוק.
+
+הדבר המסוכן הוא שחשבון ברירת המחדל מגיע עם הרשאות SeImpersonatePrivilege, מה שאומר שהמעבר להרשאות SYSTEM הוא עניין של פקודה פשוטה עבור תוקף.
+
+בתכלס, צוותי SOC ואי</pre>
         <div class="btns" dir="ltr">
           <button type="button" id="btn-copy-post">Copy Post Text</button>
           <button type="button" class="ghost" id="btn-copy-comment">Copy 1st Comment Link</button>
         </div>
         <p style="font-size:12px; color:var(--ink2); margin:14px 0 4px;">תגובה ראשונה (לשמירה על חשיפה אורגנית):</p>
-        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך The Hacker News:
-https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html</pre>
+        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך SANS ISC Handler Diaries:
+https://isc.sans.edu/diary/rss/33594</pre>
         <div id="pack-status" dir="ltr" style="font-size:13px; color:#5ec28f; min-height:20px; margin-top:8px;"></div>
       </section>
     </div>

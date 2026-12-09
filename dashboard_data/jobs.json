@@ -1,123 +1,174 @@
 {
-  "generated_at": "2026-12-09T01:39:41.224620+00:00",
+  "generated_at": "2026-12-09T22:15:49.063462+00:00",
   "stats": {
     "total_scanned": 28,
     "matched_count": 14,
-    "ai_count": 3,
+    "ai_count": 6,
     "cyber_count": 0,
     "scraping_count": 0,
-    "web_count": 11
+    "web_count": 8
   },
   "jobs": [
     {
-      "id": "wwr-215372514",
-      "title": "Productive Playhouse: KI-Produkttester / AI Product Evaluator (Deutsch)",
+      "id": "jobicy-168203",
+      "title": "Data Scientist (Generative AI) (Lingaro)",
+      "platform": "Jobicy (Live Cloud)",
+      "track": "ai_automation",
+      "url": "https://jobicy.com/jobs/168203-data-scientist-generative-ai",
+      "posted_at": "2026-12-09",
+      "budget": "Remote / Contract",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 93,
+      "skills": [
+        "Ai",
+        "Generative Ai",
+        "Ai App",
+        "Genai",
+        "Chatbot"
+      ],
+      "first_seen_at": "2026-12-09T22:15:49.063462+00:00",
+      "poc_blueprint": "Architecture: FastAPI backend with LlamaIndex for retrieval over BigQuery or structured storage. Step 1: Ingest and chunk domain data into a vector database with text-embedding-ada-002. Step 2: Implement query router and hybrid search with reranking. Step 3: Expose conversational endpoint via a Python API with streaming responses. Flow: User Query -> Hybrid Retrieval -> LLM Context Assembly -> Streaming Response.",
+      "client_problem": "The client needs a data scientist to build an end-to-end Talk-To-Data solution powered by LLMs, RAG, and multi-agent workflows.",
+      "proposal_draft": "I saw you are building an end-to-end Talk-To-Data platform using LLMs and RAG workflows. I build custom AI apps and multi-agent systems using Python and vector databases. Are you planning to deploy this retrieval pipeline on LangChain or custom orchestration?\n\nI also put together a small working prototype for your setup so you can test the flow directly: https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/poc-jobicy-168203-data-scientist-generati/",
+      "poc_live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/poc-jobicy-168203-data-scientist-generati/",
+      "poc_verified": true
+    },
+    {
+      "id": "jobicy-168199",
+      "title": "BI Frontend Developer (Lingaro)",
+      "platform": "Jobicy (Live Cloud)",
+      "track": "web_dashboards",
+      "url": "https://jobicy.com/jobs/168199-bi-frontend-developer",
+      "posted_at": "2026-12-09",
+      "budget": "Remote / Contract",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 92,
+      "skills": [
+        "Frontend",
+        "Analytics",
+        "Dashboard",
+        "Data Visualization"
+      ],
+      "first_seen_at": "2026-12-09T22:15:49.063462+00:00",
+      "poc_blueprint": "Architecture: Next.js frontend with Tailwind CSS and React-Query for real-time data fetching. Step 1: Scaffold responsive layout with sidebar navigation and card grids. Step 2: Integrate charting libraries like Chart.js or Recharts for KPI tracking. Step 3: Connect mock REST endpoints for filter state management. Flow: API Data Feed -> State Management -> Component Rendering -> Interactive Dashboard.",
+      "client_problem": "The client needs a frontend developer to design and develop business intelligence user interfaces.",
+      "proposal_draft": "I read your scope for building data-heavy frontend interfaces and analytics dashboards. I specialize in React, Next.js, and interactive dashboard design using Tailwind CSS and Recharts. Are you using Tailwind for your existing design system components?\n\nI also put together a small working prototype for your setup so you can test the flow directly: https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/poc-jobicy-168199-bi-frontend-developer-l/",
+      "poc_live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/poc-jobicy-168199-bi-frontend-developer-l/",
+      "poc_verified": true
+    },
+    {
+      "id": "remoteok-1138743",
+      "title": "Senior Project Manager, Automation & AI Transformation (Ensono)",
+      "platform": "RemoteOK (Live Cloud)",
+      "track": "ai_automation",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-project-manager-automation-ai-transformation-ensono-1138743",
+      "posted_at": "2026-12-08",
+      "budget": "Remote / Competitive",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 89,
+      "skills": [
+        "Ai",
+        "Automation",
+        "Workflow"
+      ],
+      "first_seen_at": "2026-12-09T22:15:49.063462+00:00",
+      "poc_blueprint": "Architecture: n8n orchestration hub connected to internal APIs and webhooks with PostgreSQL state tracking. Step 1: Map manual multi-step operational bottlenecks into automated webhook triggers. Step 2: Build validation scripts in Python to handle exception logging. Step 3: Deploy monitoring dashboards for real-time visibility into workflow execution rates. Flow: Webhook Event -> n8n Orchestration -> Python Validation -> Status Dashboard.",
+      "client_problem": "The client needs a project manager to lead automation and AI transformation initiatives across internal workflows.",
+      "proposal_draft": "I saw you are scaling automation and AI workflows to drive internal digital transformation. I build custom n8n workflows, Python automation pipelines, and operational dashboards. How are you currently tracking task handoffs across your automation portfolio?"
+    },
+    {
+      "id": "wwr-612523068",
+      "title": "Anthropic: Manufacturing Engineer",
       "platform": "WeWorkRemotely (Live Cloud)",
       "track": "ai_automation",
-      "url": "https://weworkremotely.com/remote-jobs/productive-playhouse-ki-produkttester-ai-product-evaluator-deutsch?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "url": "https://weworkremotely.com/remote-jobs/anthropic-manufacturing-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "posted_at": "Wed, 09 Dec 2026",
       "budget": "Remote / Contract",
       "budget_type": "remote",
       "budget_val": 0,
-      "match_score": 84,
+      "match_score": 87,
       "skills": [
+        "Anthropic",
         "Ai",
-        "Generative Ai",
-        "Chatbot"
+        "Ai Tool",
+        "Claude"
       ],
-      "first_seen_at": "2026-12-09T01:39:41.224620+00:00",
-      "poc_blueprint": "",
-      "client_problem": "Productive Playhouse is building a talent pool of German-speaking professionals to test and evaluate AI chatbots.",
-      "proposal_draft": "I test and evaluate conversational models regularly using structured prompt variations and linguistic evaluation frameworks. Evaluating German outputs requires precise semantic checks on context and grammar. Are you using a specific rubrics system for grading responses?\n\nBest,\nRoee"
+      "first_seen_at": "2026-12-09T22:15:49.063462+00:00",
+      "poc_blueprint": "Architecture: Python backend connected to IoT hardware streams via MQTT and time-series databases. Step 1: Ingest sensor telemetry data into InfluxDB for real-time logging. Step 2: Build automated anomaly detection scripts using lightweight ML models. Step 3: Expose operational alerts through a local web dashboard. Flow: Sensor Stream -> MQTT Broker -> Python Ingestion Script -> Alert Dashboard.",
+      "client_problem": "The client needs a manufacturing engineer to help build physical infrastructure for reliable AI systems.",
+      "proposal_draft": "I saw you are expanding physical infrastructure to support reliable and interpretable AI systems. I build custom tooling, Python automation scripts, and hardware integration interfaces. What specific hardware telemetry metrics are you capturing on the factory floor?"
     },
     {
-      "id": "jobicy-168123",
-      "title": "Azure Data Engineer - freelance (Lingaro)",
-      "platform": "Jobicy (Live Cloud)",
-      "track": "web_dashboards",
-      "url": "https://jobicy.com/jobs/168123-azure-data-engineer-freelance",
-      "posted_at": "2026-12-08",
+      "id": "wwr-612972798",
+      "title": "Brillio: AI Full stack Developer - R01574587",
+      "platform": "WeWorkRemotely (Live Cloud)",
+      "track": "ai_automation",
+      "url": "https://weworkremotely.com/remote-jobs/brillio-ai-full-stack-developer-r01574587?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "posted_at": "Wed, 09 Dec 2026",
       "budget": "Remote / Contract",
       "budget_type": "remote",
       "budget_val": 0,
       "match_score": 81,
       "skills": [
-        "Analytics"
+        "Ai",
+        "Ai App"
       ],
-      "first_seen_at": "2026-12-09T01:39:41.224620+00:00",
+      "first_seen_at": "2026-12-09T22:15:49.063462+00:00",
       "poc_blueprint": "",
-      "client_problem": "Lingaro is seeking Azure Data Engineers to design and build scalable cloud data solutions.",
-      "proposal_draft": "I build data pipelines and analytics storage layers using Azure data factories and Python scripts. Managing cloud resources efficiently depends heavily on proper partitioning and monitoring setup. What specific storage volume and ingestion frequency are you dealing with?\n\nBest,\nRoee"
+      "client_problem": "Headquarters: New York, New York, United States About Brillio: Brillio is one of the fastest growing digital technology service providers and a partner of choice for many Fortune 1000 companies seeking to turn disruption",
+      "proposal_draft": "Hi,\n\nI read the brief for Brillio: AI Full stack Developer - R01574587. I design and build custom dashboards, clean web interfaces, and Ai, Ai App systems, and can scope a clear first milestone from your existing setup. What is the main screen, workflow, or manual bottleneck you want shipped first?\n\nBest,\nRoee"
     },
     {
-      "id": "jobicy-168124",
-      "title": "Senior GenAI Engineer - AI Backbone Community (Pigment)",
-      "platform": "Jobicy (Live Cloud)",
+      "id": "wwr-206018706",
+      "title": "Mercury: Software Engineer - AI Experiences",
+      "platform": "WeWorkRemotely (Live Cloud)",
       "track": "ai_automation",
-      "url": "https://jobicy.com/jobs/168124-senior-genai-engineer-ai-backbone-community",
-      "posted_at": "2026-12-08",
+      "url": "https://weworkremotely.com/remote-jobs/mercury-software-engineer-ai-experiences?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "posted_at": "Wed, 09 Dec 2026",
       "budget": "Remote / Contract",
       "budget_type": "remote",
       "budget_val": 0,
-      "match_score": 80,
+      "match_score": 81,
       "skills": [
         "Ai",
-        "Genai",
-        "Ai Agent",
-        "Anthropic"
+        "Llm"
       ],
-      "first_seen_at": "2026-12-09T01:39:41.224620+00:00",
+      "first_seen_at": "2026-12-09T22:15:49.063462+00:00",
       "poc_blueprint": "",
-      "client_problem": "Pigment is looking for a Senior GenAI Engineer to integrate AI agents and models into their business planning platform.",
-      "proposal_draft": "I build custom AI applications, agents, and automation workflows using Python and modern LLM APIs. Integrating AI into planning tools requires handling state management and context windows reliably. What LLM providers or orchestration libraries are you currently standardizing on?\n\nBest,\nRoee"
+      "client_problem": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States In 1965, an engineer in Scotland was given a mundane task with a tricky problem to it - banks wanted to close on Satur",
+      "proposal_draft": "Hi,\n\nI read the brief for Mercury: Software Engineer - AI Experiences. I design and build custom dashboards, clean web interfaces, and Ai, Llm systems, and can scope a clear first milestone from your existing setup. What is the main screen, workflow, or manual bottleneck you want shipped first?\n\nBest,\nRoee"
     },
     {
-      "id": "jobicy-168109",
-      "title": "Carefull - Analytics Engineer (Silver.dev)",
+      "id": "jobicy-168226",
+      "title": "Lead UI Designer (Scopely)",
       "platform": "Jobicy (Live Cloud)",
       "track": "web_dashboards",
-      "url": "https://jobicy.com/jobs/168109-carefull-analytics-engineer",
-      "posted_at": "2026-12-08",
+      "url": "https://jobicy.com/jobs/168226-lead-ui-designer",
+      "posted_at": "2026-12-09",
       "budget": "Remote / Contract",
       "budget_type": "remote",
       "budget_val": 0,
-      "match_score": 78,
+      "match_score": 77,
       "skills": [
-        "Analytics",
-        "Dashboard"
+        "Ui Design",
+        "Ux Design",
+        "Wireframe"
       ],
-      "first_seen_at": "2026-12-09T01:39:41.224620+00:00",
+      "first_seen_at": "2026-12-09T22:15:49.063462+00:00",
       "poc_blueprint": "",
-      "client_problem": "Carefull needs an Analytics Engineer to process financial safety data and build monitoring reports.",
-      "proposal_draft": "I design data transformations and interactive analytics dashboards to track key metrics cleanly. Setting up reliable fraud detection data views requires strict aggregation logic and clean data modeling. Which data warehouse platform is your current stack built around?\n\nBest,\nRoee"
+      "client_problem": "Scopely is looking for a Lead UI Designer to join an exciting, unannounced game in development. This role can be remote within the US or Canada, or hybrid at our Culver City hub. Join a team that is building a new F2P Op",
+      "proposal_draft": "Hi,\n\nI read the brief for Lead UI Designer (Scopely). I design and build custom dashboards, clean web interfaces, and Ui Design, Ux Design, Wireframe systems, and can scope a clear first milestone from your existing setup. What is the main screen, workflow, or manual bottleneck you want shipped first?\n\nBest,\nRoee"
     },
     {
-      "id": "jobicy-168104",
-      "title": "Siena - Fullstack Engineer (Silver.dev)",
+      "id": "jobicy-168202",
+      "title": "Data Scientist (Lingaro)",
       "platform": "Jobicy (Live Cloud)",
       "track": "web_dashboards",
-      "url": "https://jobicy.com/jobs/168104-siena-fullstack-engineer",
-      "posted_at": "2026-12-08",
-      "budget": "Remote / Contract",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 78,
-      "skills": [
-        "Fullstack",
-        "Full Stack"
-      ],
-      "first_seen_at": "2026-12-09T01:39:41.224620+00:00",
-      "poc_blueprint": "",
-      "client_problem": "Siena is seeking a Fullstack Engineer to develop unified customer service agent interfaces and shared intelligence layers.",
-      "proposal_draft": "I build fullstack applications and dashboards using Next.js, Python, and modern API integrations. Unifying multiple customer interaction channels requires robust state management and low-latency API handling. Are you using WebSockets or polling for the real-time agent updates?\n\nBest,\nRoee"
-    },
-    {
-      "id": "jobicy-168126",
-      "title": "Azure Data Engineer with Databricks (Lingaro)",
-      "platform": "Jobicy (Live Cloud)",
-      "track": "web_dashboards",
-      "url": "https://jobicy.com/jobs/168126-azure-data-engineer-with-databricks",
-      "posted_at": "2026-12-08",
+      "url": "https://jobicy.com/jobs/168202-data-scientist-9",
+      "posted_at": "2026-12-09",
       "budget": "Remote / Contract",
       "budget_type": "remote",
       "budget_val": 0,
@@ -125,72 +176,88 @@
       "skills": [
         "Analytics"
       ],
-      "first_seen_at": "2026-12-09T01:39:41.224620+00:00",
+      "first_seen_at": "2026-12-09T22:15:49.063462+00:00",
       "poc_blueprint": "",
-      "client_problem": "Lingaro requires an Azure Data Engineer with Databricks experience to process large-scale data workloads.",
-      "proposal_draft": "I build data processing pipelines using Python, SQL, and cloud storage utilities. Setting up Databricks notebooks and delta lakes ensures fast querying across large datasets. What data formats are your primary ingestion sources using right now?\n\nBest,\nRoee"
+      "client_problem": "Our team is delivering business solutions with Machine Learning and Data Science often turning them into scalable platforms including non-trivial and innovative solutions in the space of Forecasting and Customer Analytic",
+      "proposal_draft": "Hi,\n\nI read the brief for Data Scientist (Lingaro). I design and build custom dashboards, clean web interfaces, and Analytics systems, and can scope a clear first milestone from your existing setup. What is the main screen, workflow, or manual bottleneck you want shipped first?\n\nBest,\nRoee"
     },
     {
-      "id": "jobicy-168120",
-      "title": "Senior GenAI Engineer (Pigment)",
-      "platform": "Jobicy (Live Cloud)",
-      "track": "ai_automation",
-      "url": "https://jobicy.com/jobs/168120-senior-genai-engineer",
-      "posted_at": "2026-12-08",
-      "budget": "Remote / Contract",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 72,
-      "skills": [
-        "Genai",
-        "Ai",
-        "Ai Agent",
-        "Anthropic"
-      ],
-      "first_seen_at": "2026-12-09T01:39:41.224620+00:00",
-      "poc_blueprint": "",
-      "client_problem": "Pigment is hiring a Senior GenAI Engineer to scale AI features within their performance management software.",
-      "proposal_draft": "I develop AI workflows, custom agents, and backend automations using Python and n8n. Integrating generative models into SaaS products requires careful handling of rate limits and response streaming. How are you currently managing prompt templates and versioning?\n\nBest,\nRoee"
-    },
-    {
-      "id": "jobicy-168069",
-      "title": "AI Native Website Developer & Designer (Foundry for Good)",
+      "id": "jobicy-168201",
+      "title": "Data Engineer GCP Mexico (Lingaro)",
       "platform": "Jobicy (Live Cloud)",
       "track": "web_dashboards",
-      "url": "https://jobicy.com/jobs/168069-ai-native-website-developer-designer",
-      "posted_at": "2026-12-08",
+      "url": "https://jobicy.com/jobs/168201-data-engineer-gcp-mexico",
+      "posted_at": "2026-12-09",
       "budget": "Remote / Contract",
       "budget_type": "remote",
       "budget_val": 0,
-      "match_score": 72,
+      "match_score": 75,
       "skills": [
-        "Ux Design",
+        "Analytics"
+      ],
+      "first_seen_at": "2026-12-09T22:15:49.063462+00:00",
+      "poc_blueprint": "",
+      "client_problem": "Must have: • At least 4 years of experience as a Data Engineer working with GCP cloud-based infrastructure & systems. • Deep knowledge of Google Cloud Platform and cloud computing services. • Extensive experience in desi",
+      "proposal_draft": "Hi,\n\nI read the brief for Data Engineer GCP Mexico (Lingaro). I design and build custom dashboards, clean web interfaces, and Analytics systems, and can scope a clear first milestone from your existing setup. What is the main screen, workflow, or manual bottleneck you want shipped first?\n\nBest,\nRoee"
+    },
+    {
+      "id": "jobicy-168198",
+      "title": "Backend Developer (Lead/Senior) - Fullstack (Lingaro)",
+      "platform": "Jobicy (Live Cloud)",
+      "track": "web_dashboards",
+      "url": "https://jobicy.com/jobs/168198-backend-developer-lead-senior-fullstack",
+      "posted_at": "2026-12-09",
+      "budget": "Remote / Contract",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 75,
+      "skills": [
+        "Fullstack"
+      ],
+      "first_seen_at": "2026-12-09T22:15:49.063462+00:00",
+      "poc_blueprint": "",
+      "client_problem": "Growth through diversity, equity, and inclusion. As an ethical business, we do what is right , including ensuring equal opportunities and fostering a safe, respectful workplace for each of us. We believe diversity fuels",
+      "proposal_draft": "Hi,\n\nI read the brief for Backend Developer (Lead/Senior) - Fullstack (Lingaro). I design and build custom dashboards, clean web interfaces, and Fullstack systems, and can scope a clear first milestone from your existing setup. What is the main screen, workflow, or manual bottleneck you want shipped first?\n\nBest,\nRoee"
+    },
+    {
+      "id": "arbeitnow-content-seo-manager-website-technisches-seo-geo-berlin-204191",
+      "title": "Content & SEO Manager Website, technisches SEO/GEO (mika)",
+      "platform": "Arbeitnow Remote (Live Cloud)",
+      "track": "web_dashboards",
+      "url": "https://www.arbeitnow.com/jobs/companies/mika/content-seo-manager-website-technisches-seo-geo-berlin-204191",
+      "posted_at": "Recent",
+      "budget": "Remote",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 75,
+      "skills": [
         "Website"
       ],
-      "first_seen_at": "2026-12-08T19:26:00.732504+00:00",
+      "first_seen_at": "2026-12-09T22:15:49.063462+00:00",
       "poc_blueprint": "",
-      "client_problem": "Foundry for Good needs an AI Native Website Developer and Designer to build digital experiences for mission-driven organizations.",
-      "proposal_draft": "I design and develop modern web interfaces using Next.js, Figma, and Webflow. Building mission-driven sites requires clean accessibility standards alongside fast load times. Are you managing content through a headless CMS or a static setup?\n\nBest,\nRoee"
+      "client_problem": "Ziel der Rolle Kleine und mittlere Unternehmen in Deutschland stecken zu viel Zeit und Geld in die Buchhaltung, die Umsatzsteuer und den Jahresabschluss. Mit mika erledigen sie das mit einem KI-Agenten, und ausgebildete",
+      "proposal_draft": "Hi,\n\nI read the brief for Content & SEO Manager Website, technisches SEO/GEO (mika). I design and build custom dashboards, clean web interfaces, and Website systems, and can scope a clear first milestone from your existing setup. What is the main screen, workflow, or manual bottleneck you want shipped first?\n\nBest,\nRoee"
     },
     {
-      "id": "jobicy-168065",
-      "title": "Product Designer (Foundry for Good)",
-      "platform": "Jobicy (Live Cloud)",
-      "track": "web_dashboards",
-      "url": "https://jobicy.com/jobs/168065-product-designer-9",
-      "posted_at": "2026-12-08",
+      "id": "wwr-179472729",
+      "title": "Tebra: AI Senior Forward Deployed Engineer",
+      "platform": "WeWorkRemotely (Live Cloud)",
+      "track": "ai_automation",
+      "url": "https://weworkremotely.com/remote-jobs/tebra-ai-senior-forward-deployed-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "posted_at": "Wed, 09 Dec 2026",
       "budget": "Remote / Contract",
       "budget_type": "remote",
       "budget_val": 0,
       "match_score": 72,
       "skills": [
-        "Ux Design",
-        "Product Design"
+        "Ai",
+        "Ai Agent",
+        "Automation"
       ],
-      "first_seen_at": "2026-12-08T19:26:00.732504+00:00",
+      "first_seen_at": "2026-12-09T22:15:49.063462+00:00",
       "poc_blueprint": "",
-      "client_problem": "Foundry for Good is seeking a Product Designer to design user-friendly software and tools for nonprofits and associations.",
-      "proposal_draft": "I design user interfaces, dashboards, and design systems in Figma with a strong focus on usability. Translating complex organizational workflows into simple screens requires careful user journey mapping. What design system or component library are you currently using?\n\nBest,\nRoee"
+      "client_problem": "Headquarters: United States - Remote Tebra only initiates contact with candidates via email from an official Tebra email address (@ tebra.com , @ patientpop.com , or @ kareo.com ) or through our applicant tracking system",
+      "proposal_draft": "Hi,\n\nI read the brief for Tebra: AI Senior Forward Deployed Engineer. I design and build custom dashboards, clean web interfaces, and Ai, Ai Agent, Automation systems, and can scope a clear first milestone from your existing setup. What is the main screen, workflow, or manual bottleneck you want shipped first?\n\nBest,\nRoee"
     },
     {
       "id": "remoteok-1138680",
@@ -209,8 +276,8 @@
       ],
       "first_seen_at": "2026-12-07T20:40:00.081546+00:00",
       "poc_blueprint": "",
-      "client_problem": "BHG Financial is looking for a Software Engineer to develop scalable internal financial software solutions.",
-      "proposal_draft": "I build backend workflows, web applications, and internal tools using Python and modern frontend frameworks. Developing reliable financial software requires strict input validation and secure API endpoints. What database and ORM are you using for backend persistence?\n\nBest,\nRoee"
+      "client_problem": "Are you ready to join a growing team that puts a premium on productivity and has an award-winning culture centered around transforming talented employees into effective business leaders? Then BHG Financial is the place f",
+      "proposal_draft": "Hi,\n\nI read the brief for Software Engineer (BHG Financial). I design and build custom dashboards, clean web interfaces, and React, Full Stack systems, and can scope a clear first milestone from your existing setup. What is the main screen, workflow, or manual bottleneck you want shipped first?\n\nBest,\nRoee"
     },
     {
       "id": "remoteok-1138711",
@@ -229,67 +296,8 @@
       ],
       "first_seen_at": "2026-12-08T19:26:00.732504+00:00",
       "poc_blueprint": "",
-      "client_problem": "Spiralyze needs a Junior Analytics Specialist to analyze client web data and build Google Analytics reports.",
-      "proposal_draft": "I examine data patterns and build custom tracking setups using Google Analytics 4 and spreadsheet models. Pinpointing funnel drop-offs requires clean event taxonomy and structured reporting views. What analytics tracking tools are installed on your client sites right now?\n\nBest,\nRoee"
-    },
-    {
-      "id": "wwr-734054102",
-      "title": "Tailscale: Product Designer, Docs & Learning",
-      "platform": "WeWorkRemotely (Live Cloud)",
-      "track": "web_dashboards",
-      "url": "https://weworkremotely.com/remote-jobs/tailscale-product-designer-docs-learning-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-      "posted_at": "Sun, 06 Dec 2026",
-      "budget": "Remote / Contract",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 67,
-      "skills": [
-        "Product Design",
-        "Internal Tool"
-      ],
-      "first_seen_at": "2026-12-09T01:39:41.224620+00:00",
-      "poc_blueprint": "",
-      "client_problem": "Tailscale is looking for a Product Designer to create documentation and learning experiences for their networking software.",
-      "proposal_draft": "I design technical interfaces, layout systems, and documentation platforms with a focus on developer experience. Communicating complex networking concepts requires clear visual hierarchies and structured diagrams. What toolchain do you currently use for publishing documentation content?\n\nBest,\nRoee"
-    },
-    {
-      "id": "wwr-258629584",
-      "title": "Tailscale: Product Designer, Docs & Learning",
-      "platform": "WeWorkRemotely (Live Cloud)",
-      "track": "web_dashboards",
-      "url": "https://weworkremotely.com/remote-jobs/tailscale-product-designer-docs-learning?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-      "posted_at": "Sun, 06 Dec 2026",
-      "budget": "Remote / Contract",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 67,
-      "skills": [
-        "Product Design",
-        "Internal Tool"
-      ],
-      "first_seen_at": "2026-12-09T01:39:41.224620+00:00",
-      "poc_blueprint": "",
-      "client_problem": "Tailscale needs a Product Designer for documentation and learning content focused on secure connection tools.",
-      "proposal_draft": "I design clean technical layouts and interactive web apps with a heavy focus on typography and usability. Presenting developer tools requires clear IA and easily scannable guides. Are you building your docs platform on Markdown-based static site generators?\n\nBest,\nRoee"
-    },
-    {
-      "id": "wwr-478141770",
-      "title": "Samsara: Director, Product Design",
-      "platform": "WeWorkRemotely (Live Cloud)",
-      "track": "web_dashboards",
-      "url": "https://weworkremotely.com/remote-jobs/samsara-director-product-design?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-      "posted_at": "Sun, 06 Dec 2026",
-      "budget": "Remote / Contract",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 64,
-      "skills": [
-        "Product Design"
-      ],
-      "first_seen_at": "2026-12-09T01:39:41.224620+00:00",
-      "poc_blueprint": "",
-      "client_problem": "Samsara is seeking a Director of Product Design to lead design teams for their connected operations cloud platform.",
-      "proposal_draft": "I design complex analytics dashboards, admin panels, and enterprise workflows in Figma. Leading design for IoT and telemetry platforms requires balancing dense data with simple user interactions. How large is the design team you are currently structuring?\n\nBest,\nRoee"
+      "client_problem": "You are a detective investigating client web analytics data to shape our understanding of what is happening on their website.Â Â Â This is a great opportunity for someone early in their analytics career whoâs eager to",
+      "proposal_draft": "Hi,\n\nI read the brief for Junior Analytics Specialist (Spiralyze). I design and build custom dashboards, clean web interfaces, and Analytics, Website systems, and can scope a clear first milestone from your existing setup. What is the main screen, workflow, or manual bottleneck you want shipped first?\n\nBest,\nRoee"
     }
   ]
 }
