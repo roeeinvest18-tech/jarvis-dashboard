@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-09T22:17:39.313862+00:00",
-  "date": "2026-12-09",
+  "generated_at": "2026-12-10T05:40:12.839538+00:00",
+  "date": "2026-12-10",
   "market": {
     "regime": "DEFENSIVE",
     "top3": [
@@ -56,13 +56,27 @@
     "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796854643-nemesiis-pre-auth-rce/"
   },
   "painpoint": {
-    "title_en": "Personalized Wall Art with Room Visualizer",
-    "title_he": "אמנות קיר מותאמת אישית עם ויזואליזטור חדרים",
-    "validation_score": 84,
-    "weekend_mvp_verdict_en": "Days 1-5: Connect Prodigi API and build Shopify store. Days 6-10: Integrate AI visualizer tool. Days 11-14: Launch targeted Meta campaign.",
-    "mvp_live_url": ""
+    "title_en": "AI-Generated Pet Portrait Keepsakes",
+    "title_he": "פורטרטים מותאמים אישית לחיות מחמד",
+    "validation_score": 89,
+    "weekend_mvp_verdict_en": "Days 1-5: Connect Shopify to Printful. Days 6-10: Integrate AI tool. Days 11-14: Launch TikTok campaign.",
+    "mvp_live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-ai-generated-pet-portrait-keepsakes/"
   },
   "labs_builds": [
+    {
+      "slug": "ecom-ai-generated-pet-portrait-keepsakes",
+      "kind": "ecom_kit",
+      "title": "AI-Generated Pet Portrait Keepsakes",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-ai-generated-pet-portrait-keepsakes/",
+      "status": "live"
+    },
+    {
+      "slug": "mvp-subscription-cancellation-and-unauthoriz",
+      "kind": "saas_mvp",
+      "title": "Subscription Cancellation and Unauthorized Charge Prevention",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/mvp-subscription-cancellation-and-unauthoriz/",
+      "status": "live"
+    },
     {
       "slug": "post-post-4-1796854643-openai-collaboration",
       "kind": "content_pack",
@@ -75,20 +89,6 @@
       "kind": "content_pack",
       "title": "Anthropic policy updates prohibiting using Claude for cryptanalysis research",
       "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796854643-anthropic-policy-upda/",
-      "status": "live"
-    },
-    {
-      "slug": "post-post-2-1796854643-cloudflare-open-sourc",
-      "kind": "content_pack",
-      "title": "Cloudflare open-sourcing the security-audit-skill harness",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796854643-cloudflare-open-sourc/",
-      "status": "live"
-    },
-    {
-      "slug": "post-post-1-1796854643-nemesiis-pre-auth-rce",
-      "kind": "content_pack",
-      "title": "NemesIIS pre-auth RCE vulnerability in ASP.NET runtime compilation pipeline",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796854643-nemesiis-pre-auth-rce/",
       "status": "live"
     }
   ]

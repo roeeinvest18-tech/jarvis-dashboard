@@ -1,13 +1,45 @@
 {
-  "generated_at": "2026-12-09T22:17:39.103828+00:00",
+  "generated_at": "2026-12-10T05:40:12.609641+00:00",
   "stats": {
     "total_live": 21,
-    "saas_mvp": 0,
-    "ecom_kit": 2,
+    "saas_mvp": 1,
+    "ecom_kit": 3,
     "job_poc": 2,
-    "content_pack": 17
+    "content_pack": 15
   },
   "builds": [
+    {
+      "id": "ecom-ai-generated-pet-portrait-keepsakes",
+      "slug": "ecom-ai-generated-pet-portrait-keepsakes",
+      "kind": "ecom_kit",
+      "track": "ecommerce",
+      "title": "AI-Generated Pet Portrait Keepsakes",
+      "summary": "Retail $55 · 64% margin · Max CAC $19",
+      "score": 89,
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-ai-generated-pet-portrait-keepsakes/",
+      "source_id": "pp-ecom-ai-generated-pet-portrait-keepsakes",
+      "status": "live",
+      "human_gate_required": true,
+      "files_count": 6,
+      "created_at": "2026-12-10T05:40:12.600357+00:00",
+      "updated_at": "2026-12-10T05:40:12.600357+00:00"
+    },
+    {
+      "id": "mvp-subscription-cancellation-and-unauthoriz",
+      "slug": "mvp-subscription-cancellation-and-unauthoriz",
+      "kind": "saas_mvp",
+      "track": "saas",
+      "title": "Subscription Cancellation and Unauthorized Charge Prevention",
+      "summary": "A service acting as a 'cancellation agent' using AI to navigate complex cancellation flows and send formal notices to stop billing.",
+      "score": 85,
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/mvp-subscription-cancellation-and-unauthoriz/",
+      "source_id": "pp-saas-subscription-cancellation-and-unauth",
+      "status": "live",
+      "human_gate_required": true,
+      "files_count": 5,
+      "created_at": "2026-12-10T05:40:12.563739+00:00",
+      "updated_at": "2026-12-10T05:40:12.563739+00:00"
+    },
     {
       "id": "post-post-4-1796854643-openai-collaboration",
       "slug": "post-post-4-1796854643-openai-collaboration",
@@ -311,38 +343,6 @@
       "files_count": 5,
       "created_at": "2026-12-07T20:40:45.209583+00:00",
       "updated_at": "2026-12-07T20:40:45.209583+00:00"
-    },
-    {
-      "id": "post-post-3-1796676042-the-case-for-ai-syste",
-      "slug": "post-post-3-1796676042-the-case-for-ai-syste",
-      "kind": "content_pack",
-      "track": "ai_agents",
-      "title": "The Case for AI Systems Engineering",
-      "summary": "אחרי שלוש שנים של הייפ מטורף ב AI, הגיע הזמן לחזור ליסודות של הנדסת מערכות.",
-      "score": 90,
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796676042-the-case-for-ai-syste/",
-      "source_id": "post-3-1796676042",
-      "status": "live",
-      "human_gate_required": true,
-      "files_count": 5,
-      "created_at": "2026-12-07T20:40:45.179570+00:00",
-      "updated_at": "2026-12-07T20:40:45.179570+00:00"
-    },
-    {
-      "id": "post-post-2-1796676042-privacy-violations-in",
-      "slug": "post-post-2-1796676042-privacy-violations-in",
-      "kind": "content_pack",
-      "track": "cyber_soc",
-      "title": "Privacy violations in LLMs",
-      "summary": "הנחת העבודה שמידע רגיש שנשלח למודלי שפה נשאר בתוך הבועה הארגונית היא מסוכנת, והנתונים האחרונים מוכיחים את זה.",
-      "score": 90,
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796676042-privacy-violations-in/",
-      "source_id": "post-2-1796676042",
-      "status": "live",
-      "human_gate_required": true,
-      "files_count": 5,
-      "created_at": "2026-12-07T20:40:45.147738+00:00",
-      "updated_at": "2026-12-07T20:40:45.147738+00:00"
     }
   ]
 }
