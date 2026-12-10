@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T22:18:48.279462+00:00",
+  "generated_at": "2026-12-10T23:57:05.024448+00:00",
   "date": "2026-12-10",
   "market": {
     "regime": "DEFENSIVE",
@@ -32,28 +32,28 @@
   },
   "jobs": [
     {
-      "id": "jobicy-168203",
-      "title": "Data Scientist (Generative AI) (Lingaro)",
+      "id": "jobicy-168395",
+      "title": "Cyber Incident Response Manager (Fever)",
       "platform": "Jobicy (Live Cloud)",
-      "match_score": 79,
-      "has_poc": false,
+      "match_score": 86,
+      "has_poc": true,
       "poc_live_url": ""
     },
     {
-      "id": "jobicy-168199",
-      "title": "BI Frontend Developer (Lingaro)",
-      "platform": "Jobicy (Live Cloud)",
-      "match_score": 78,
+      "id": "remoteok-1138817",
+      "title": "Field Marketing Associate (Skydio)",
+      "platform": "RemoteOK (Live Cloud)",
+      "match_score": 81,
       "has_poc": false,
       "poc_live_url": ""
     }
   ],
   "content": {
-    "id": "post-1-1796882844",
-    "topic": "NemesIIS RCE vulnerability in Microsoft IIS",
+    "id": "post-1-1796947023",
+    "topic": "Unpatched critical vulnerabilities in orjson",
     "category": "cyber_soc",
-    "opening_hook": "אם השרתים שלכם מריצים ASP.NET על IIS ולא עברו עדכון ביומיים האחרונים, אתם בבעיה.",
-    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796882844-nemesiis-rce-vulnerab/"
+    "opening_hook": "אם אתם מריצים פייתון בסביבת הייצור שלכם, כדאי שתבדקו עוד היום אם הספרייה orjson נמצאת בתוך ה Dependencies שלכם.",
+    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796947023-unpatched-critical-vu/"
   },
   "painpoint": {
     "title_en": "Personalized Pet Memorial and Family Keepsake Gifts",
@@ -64,31 +64,31 @@
   },
   "labs_builds": [
     {
-      "slug": "post-post-4-1796882844-openai-and-searchligh",
+      "slug": "post-post-4-1796947023-scaling-git-for-agent",
       "kind": "content_pack",
-      "title": "OpenAI and Searchlight Cyber vulnerability response",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796882844-openai-and-searchligh/",
+      "title": "Scaling Git for Agentic Development",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796947023-scaling-git-for-agent/",
       "status": "live"
     },
     {
-      "slug": "post-post-3-1796882844-apple-s-on-device-beh",
+      "slug": "post-post-3-1796947023-cloud-workload-securi",
       "kind": "content_pack",
-      "title": "Apple's on-device behavioral graph",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796882844-apple-s-on-device-beh/",
+      "title": "Cloud Workload Security CWS Proxy",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796947023-cloud-workload-securi/",
       "status": "live"
     },
     {
-      "slug": "post-post-2-1796882844-using-web-time-travel",
+      "slug": "post-post-2-1796947023-decision-models-for-s",
       "kind": "content_pack",
-      "title": "Using web time travel for AI model post-training",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796882844-using-web-time-travel/",
+      "title": "Decision Models for Security in AI Agents",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796947023-decision-models-for-s/",
       "status": "live"
     },
     {
-      "slug": "post-post-1-1796882844-nemesiis-rce-vulnerab",
+      "slug": "post-post-1-1796947023-unpatched-critical-vu",
       "kind": "content_pack",
-      "title": "NemesIIS RCE vulnerability in Microsoft IIS",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796882844-nemesiis-rce-vulnerab/",
+      "title": "Unpatched critical vulnerabilities in orjson",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796947023-unpatched-critical-vu/",
       "status": "live"
     }
   ]

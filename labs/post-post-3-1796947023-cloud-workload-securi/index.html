@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; connect-src 'self' https://*.workers.dev https://*.up.railway.app; object-src 'none'; base-uri 'self'; frame-ancestors 'none'">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>AI attack campaigns using agent frameworks — Publish Pack</title>
+  <title>Cloud Workload Security CWS Proxy — Publish Pack</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -22,20 +22,26 @@
 
       <section class="card" dir="rtl">
         <h2 style="margin:0 0 8px; font-size:1rem;">2. פוסט מוכן + תגובה ראשונה</h2>
-        <pre id="post-body">כשראיתי את הנתונים על קמפיינים שמשתמשים בשרשרת של סוכני קוד פתוח, הבנתי שהמשחק השתנה. תוקפים היום משתמשים בכלים כמו Strix למציאת חולשות, Cairn לניצול, ו Hermes לניהול הקמפיין. זה לא מדע בדיוני, זה קורה עכשיו, וזה עולה להם גרושים. הם מצליחים להחדיר סקריפטים זדוניים לתוך ספריות מוכרות כמו jQuery או לתוך תגיות גוגל, מה שהופך את הזיהוי שלהם לקשה הרבה יותר עבור צוותי ה SOC.
+        <pre id="post-body">אנחנו רגילים לעבוד עם כלים שסורקים את ה Environment שלנו ומציפים התראות על Misconfigurations שקרו לפני שבוע.
 
-בתכלס, עבור אנליסטים ב SOC, זה אומר שאי אפשר להסתמך רק על התראות קלאסיות. אתם חייבים להתחיל להריץ סוכנים משלכם נגד ה checkout flows שלכם, גם כמשתמשים מחוברים וגם כאורחים. תבדקו כל סקריפט שרץ בדף התשלום שלכם, כי אם זה לא מגיע מהשרת שלכם, זה כנראה לא צריך להיות שם. אם לא תבדקו את שרשרת האספקה של הסקריפטים שלכם, אתם משאירים דלת פתוחה למישהו שיודע להשתמש ב AI כדי למצוא אותה.
+הגישה של Cloud Workload Security מנסה לשנות את זה על ידי הכנסת Proxy ישירות לנתיב ה API.
 
-כמה פעמים יצא לכם לבצע Audit לסקריפטים צד-שלישי שרצים אצלכם באתר בחודש האחרון?
+הרעיון הוא לחסום את יצירת המשאב אם הוא לא עומד במדיניות, עוד לפני שהפקודה עוברת ל Cloud Provider.
 
-#CyberSecurity #SOC #WebSecurity #ThreatHunting #AI</pre>
+בתכלס, זה אומר שצוותי פיתוח מקבלים פידבק מיידי בתוך ה CI/CD במקום לקבל Ticket ב Jira שבוע אחרי.
+
+זה נשמע נהדר, אבל האתגר האמיתי הוא לא הטכנולוגיה, אלא היכולת להגדיר מדיניות שלא תתקע את הפיתוח.
+
+האם אנחנו באמת צריכים עוד שכבת Proxy או שצריך להטמיע את האבטחה עמוק יותר בתוך ה Terraform והקוד?
+
+#CloudSecurity #DevOps #InfrastructureAsCode #CyberSecurity #Cloud</pre>
         <div class="btns" dir="ltr">
           <button type="button" id="btn-copy-post">Copy Post Text</button>
           <button type="button" class="ghost" id="btn-copy-comment">Copy 1st Comment Link</button>
         </div>
         <p style="font-size:12px; color:var(--ink2); margin:14px 0 4px;">תגובה ראשונה (לשמירה על חשיפה אורגנית):</p>
-        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך The Hacker News:
-https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html</pre>
+        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך Cloudflare Blog:
+https://blog.cloudflare.com/introducing-cloud-workload-security/</pre>
         <div id="pack-status" dir="ltr" style="font-size:13px; color:#5ec28f; min-height:20px; margin-top:8px;"></div>
       </section>
     </div>

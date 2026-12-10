@@ -1,98 +1,98 @@
 {
-  "generated_at": "2026-12-10T06:07:24.673362+00:00",
+  "generated_at": "2026-12-10T23:57:03.159516+00:00",
   "stats": {
     "total_drafted": 4,
-    "cyber_count": 2,
-    "ai_count": 2
+    "cyber_count": 3,
+    "ai_count": 1
   },
   "posts": [
     {
-      "id": "post-1-1796882844",
-      "topic": "NemesIIS RCE vulnerability in Microsoft IIS",
+      "id": "post-1-1796947023",
+      "topic": "Unpatched critical vulnerabilities in orjson",
       "category": "cyber_soc",
-      "source_url": "https://isc.sans.edu/diary/rss/33592",
-      "source_platform": "SANS ISC Handler Diaries",
+      "source_url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
+      "source_platform": "Trail of Bits (Security Research & AI)",
       "posted_at": "Updated 2026-12-10 (Auto)",
       "credibility_score": "10/10",
-      "credibility_rationale": "Direct report from SANS Internet Storm Center regarding a critical CVE with active exploitation in the wild.",
+      "credibility_rationale": "Reported by reputable security firm Trail of Bits with independent verification from OpenAI, detailing specific risks and providing actionable migration paths.",
       "key_takeaways": [
-        "NemesIIS CVE-2026-142748 is a pre-authentication RCE in ASP.NET runtime on IIS.",
-        "Default app pool accounts have SeImpersonatePrivilege, making SYSTEM escalation trivial.",
-        "MachineKey rotation is mandatory after patching to prevent deserialization attacks."
+        "Critical arbitrary code execution vulnerabilities found in orjson library",
+        "Over 20,000 packages depend on this library directly or indirectly",
+        "Maintainer has not provided a patch despite multiple outreach attempts"
       ],
-      "post_angle": "SOC and Operations: Focusing on the immediate reality of a critical RCE and the necessity of rapid response in a SOC environment.",
-      "opening_hook": "אם השרתים שלכם מריצים ASP.NET על IIS ולא עברו עדכון ביומיים האחרונים, אתם בבעיה.",
-      "linkedin_post": "אם השרתים שלכם מריצים ASP.NET על IIS ולא עברו עדכון ביומיים האחרונים, אתם בבעיה. מדובר בחולשת NemesIIS שמאפשרת RCE ברמת פרה-אוטנטיקציה, והאקספלויט כבר מסתובב בחוץ בצורה פשוטה להפליא. בתכלס, מה שזה אומר לצוותי ה SOC הוא שצריך לוודא מיידית שכל ה Patch-ים של דצמבר הותקנו, כי המעבר מגישה ראשונית להרשאות SYSTEM הוא עניין של פקודה אחת בלבד בגלל הגדרות ברירת מחדל של SeImpersonatePrivilege.\n\nאל תסתפקו רק ב Patch, כי אם תוקף הספיק לשלוף את ה MachineKey שלכם לפני העדכון, הוא עדיין יכול להריץ קוד דרך Deserialization. בפועל, זה אומר שגם אחרי ה Patch אתם חייבים לבצע רוטציה ל MachineKey כדי לסגור את הדלת האחורית הזו. זה מסוג האירועים שדורשים תגובה מהירה ולא רק תיוק של דוח פגיעות במגירה.\n\nאיך אתם מוודאים שה-Patch עבר בהצלחה בכל ה Fleet שלכם בלי לפספס שרת אחד?\n\n#CyberSecurity #SOC #IIS #VulnerabilityManagement #Infosec",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796882844-nemesiis-rce-vulnerab/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796882844-nemesiis-rce-vulnerab/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך SANS ISC Handler Diaries:\nhttps://isc.sans.edu/diary/rss/33592",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך SANS ISC Handler Diaries: NemesIIS CVE-2026-142748 is a pre-authentication RCE in ASP.NET runtime on IIS."
+      "post_angle": "זווית מהשטח / SOC & Ops: הצפת בעיה קריטית בשרשרת האספקה של תוכנה שדורשת תגובה מיידית של צוותי אבטחה.",
+      "opening_hook": "אם אתם מריצים פייתון בסביבת הייצור שלכם, כדאי שתבדקו עוד היום אם הספרייה orjson נמצאת בתוך ה Dependencies שלכם.",
+      "linkedin_post": "החשיפה האחרונה של Trail of Bits על פגיעויות קריטיות ב orjson היא תזכורת כואבת לסיכון הטמון בספריות צד שלישי.\n\nמדובר על חולשות שמאפשרות הרצת קוד מרחוק ושיבוש נתונים, וזה קורה בספרייה שמותקנת מיליוני פעמים ביום.\n\nבפועל, זה אומר שצוותי ה SOC וצוותי ה DevSecOps צריכים לבצע סריקה מיידית של ה SBOM שלהם ולזהות איפה הספרייה הזו מוטמעת.\n\nאם מצאתם אותה, אל תחכו לעדכון גרסה כי כרגע אין כזה.\n\nבתכלס, המלצת המומחים היא לעבור ל json הסטנדרטי של פייתון או ל pydantic_core כדי לצמצם את שטח התקיפה באופן מיידי.\n\nאל תסמכו על זה שהספרייה תתוקן מחר בבוקר, קחו אחריות על הקוד שרץ אצלכם ב Production.\n\nהאם כבר התחלתם לבדוק את ה Dependencies שלכם?\n\n#CyberSecurity #DevSecOps #Python #SupplyChainSecurity #SOC",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796947023-unpatched-critical-vu/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796947023-unpatched-critical-vu/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Trail of Bits:\nhttps://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Trail of Bits: Critical arbitrary code execution vulnerabilities found in orjson library"
     },
     {
-      "id": "post-2-1796882844",
-      "topic": "Using web time travel for AI model post-training",
+      "id": "post-2-1796947023",
+      "topic": "Decision Models for Security in AI Agents",
       "category": "ai_agents",
-      "source_url": "https://latent.space/p/time-travel/",
+      "source_url": "https://latent.space/p/decision-models-security/",
       "source_platform": "Latent Space (AI Engineering & Agents)",
       "posted_at": "Updated 2026-12-10 (Auto)",
       "credibility_score": "9/10",
-      "credibility_rationale": "High-quality technical analysis of AI engineering practices from a reputable source in the AI agent domain.",
+      "credibility_rationale": "Technical analysis of agent guardrails using empirical benchmarks like JevBench and When2Call to evaluate performance vs cost.",
       "key_takeaways": [
-        "Web time travel tools allow agents to search archived web pages with specific date cutoffs.",
-        "This enables verifiable RL environments for forecasting tasks.",
-        "Date-bound search prevents reward hacking during model post-training."
+        "Decision models are essential for verifying agent tool calls",
+        "Gemini outperforms Jev and Clef in accuracy but latency/cost varies",
+        "Default thresholds in safety gates can lead to high false negative rates"
       ],
-      "post_angle": "Engineering/Development: Breaking down the mechanism of using historical web data to improve AI agent forecasting.",
-      "opening_hook": "איך מאמנים סוכן AI לחזות את העתיד בלי שהוא ירמה ופשוט יחפש את התשובה בגוגל?",
-      "linkedin_post": "איך מאמנים סוכן AI לחזות את העתיד בלי שהוא ירמה ופשוט יחפש את התשובה בגוגל? התשובה נמצאת בשימוש ב Web Time Travel, טכניקה שמאפשרת להגביל את הסוכן לחיפוש בגרסאות היסטוריות של הרשת לפי תאריך מוגדר מראש. במקום לתת למודל גישה חופשית למידע חי, אנחנו יוצרים סביבת RL שבה הסוכן יכול לבצע שאילתות רק על דפי אינטרנט שפורסמו לפני נקודת זמן מסוימת.\n\nבתכלס, עבור מפתחי סוכנים, זה אומר שאפשר להשתמש בכלים כמו Lookback של Parallel כדי להפוך את הרשת לסביבת אימון ורפיקציה מבוקרת. במקום שהסוכן יבצע Reward Hacking וימצא את הפתרון לבעיה אונליין, הוא נאלץ לבצע הסקה מתוך מידע שהיה זמין באותו רגע היסטורי. זה משנה את כללי המשחק בכל מה שקשור ל Forecasting וקבלת החלטות מבוססת נתונים.\n\nהאם אתם רואים שימוש בטכניקות כאלו גם באוטומציות של ה SOC שלכם, למשל בתיחקור אירועי עבר?\n\n#AI #Agents #MachineLearning #LLM #Engineering",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796882844-using-web-time-travel/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796882844-using-web-time-travel/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Latent Space:\nhttps://latent.space/p/time-travel/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Latent Space: Web time travel tools allow agents to search archived web pages with specific date cutoffs."
+      "post_angle": "פירוק מנגנון הנדסי: ניתוח השוואתי של מודלי החלטה לאבטחת סוכני AI.",
+      "opening_hook": "איך מוודאים שסוכן ה AI שלכם לא מבצע פעולות זדוניות בלי לחסום כל פעולה לגיטימית?",
+      "linkedin_post": "האתגר הכי גדול בבניית סוכני AI הוא ה Bouncer שיושב בכניסה לכל קריאת כלי.\n\nהמחקר האחרון ב Latent Space מפרק את הביצועים של מודלי החלטה כמו Gemini, Jev ו Clef שמנסים לעצור Prompt Injection בזמן אמת.\n\nהממצאים מראים ש Gemini מוביל בדיוק, בעוד Jev מציע מהירות ועלות נמוכה אך עם סיכון גבוה יותר לפספוס התקפות.\n\nבתכלס, עבור מפתחי סוכנים, זה אומר שאי אפשר להסתמך על הגדרות ברירת מחדל.\n\nצריך לבצע Benchmarking מותאם אישית ללוגיקה של הסוכן שלכם כדי למצוא את האיזון הנכון בין חסימה אגרסיבית לבין חווית משתמש תקינה.\n\nהנדסת אבטחה לסוכנים היא לא רק Prompt Engineering, היא בניית ארכיטקטורת הגנה שכבתית.\n\nאיזה מודל החלטה אתם משלבים ב Pipeline שלכם?\n\n#AIAgents #LLM #SecurityEngineering #PromptInjection #AI",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796947023-decision-models-for-s/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796947023-decision-models-for-s/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Latent Space:\nhttps://latent.space/p/decision-models-security/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Latent Space: Decision models are essential for verifying agent tool calls"
     },
     {
-      "id": "post-3-1796882844",
-      "topic": "Apple's on-device behavioral graph",
+      "id": "post-3-1796947023",
+      "topic": "Cloud Workload Security CWS Proxy",
       "category": "cyber_soc",
-      "source_url": "https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html",
-      "source_platform": "Schneier on Security (Cryptography, Security & AI)",
-      "posted_at": "Updated 2026-12-10 (Auto)",
-      "credibility_score": "8/10",
-      "credibility_rationale": "Analysis by Bruce Schneier on a significant privacy and architecture concern regarding local data processing.",
-      "key_takeaways": [
-        "Mac devices run background daemons that build a comprehensive behavioral graph of the user.",
-        "The graph correlates data from Contacts, Calendar, Photos, Messages, and Mail.",
-        "This queryable store is used by LLMs locally, raising questions about data transparency."
-      ],
-      "post_angle": "Reality Check: Challenging the assumption that local processing is inherently opaque and secure without documentation.",
-      "opening_hook": "חשבתם שמה שקורה על המכשיר שלכם נשאר רק שלכם?",
-      "linkedin_post": "חשבתם שמה שקורה על המכשיר שלכם נשאר רק שלכם? מסתבר שעל כל Mac רצים Daemons שתפקידם היחיד הוא לבנות גרף התנהגות מפורט עליכם ועל האנשים סביבכם. המערכת הזו מצליבה נתונים מכל מקום אפשרי, מאנשי קשר ולוחות שנה ועד תמונות והודעות, ויוצרת מאגר מידע שניתן לשאילתות על ידי מודלי שפה מקומיים.\n\nבתכלס, זה אומר שגם אם המידע לא יוצא החוצה לאפל, נוצרת כאן שכבת אינטליגנציה עמוקה ובלתי מתועדת על המשתמש שנמצאת בתוך ה OS. עבור אנשי אבטחה, זו תזכורת לכך שפרטיות היא לא רק עניין של ענן, ושל מה שקורה בתוך ה Endpoint עצמו ואיך המערכת מנתחת את המידע שלנו בזמן אמת.\n\nהאם אנחנו באמת מבינים את כל מה שרץ ב Background של המערכות שאנחנו עובדים איתן כל יום?\n\n#Privacy #Security #Apple #MacOS #DataSecurity",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796882844-apple-s-on-device-beh/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796882844-apple-s-on-device-beh/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Schneier on Security:\nhttps://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Schneier on Security: Mac devices run background daemons that build a comprehensive behavioral graph of the user."
-    },
-    {
-      "id": "post-4-1796882844",
-      "topic": "OpenAI and Searchlight Cyber vulnerability response",
-      "category": "ai_agents",
-      "source_url": "https://openai.com/index/vulnerability-response-with-ai",
-      "source_platform": "OpenAI (AI Releases & Research)",
+      "source_url": "https://blog.cloudflare.com/introducing-cloud-workload-security/",
+      "source_platform": "Cloudflare Blog (Security & Engineering)",
       "posted_at": "Updated 2026-12-10 (Auto)",
       "credibility_score": "9/10",
-      "credibility_rationale": "Official report from OpenAI regarding collaborative research and AI-assisted vulnerability analysis.",
+      "credibility_rationale": "Technical explanation of a new security proxy architecture that intercepts API calls to prevent misconfigurations before they occur.",
       "key_takeaways": [
-        "AI models like Codex and Daybreak are used to trace vulnerabilities across different products.",
-        "AI automates labor-intensive tasks like installing and comparing software versions.",
-        "Coordinated response allows for testing protections before public disclosure."
+        "Reactive security tools often alert too late after resources are live",
+        "CWS operates as an inline proxy to evaluate API calls against policies",
+        "Provides immediate feedback to developers within CI/CD pipelines"
       ],
-      "post_angle": "Lessons for Developers/Automation: How AI shifts the burden of vulnerability research from manual labor to automated analysis.",
-      "opening_hook": "העבודה הכי שוחקת ב Cyber היא בדרך כלל התיחקור של פגיעויות חדשות, אבל AI מתחיל לשנות את זה.",
-      "linkedin_post": "העבודה הכי שוחקת ב Cyber היא בדרך כלל התיחקור של פגיעויות חדשות, אבל AI מתחיל לשנות את זה. במקום שחוקרים יבזבזו שעות על התקנה והשוואה של גרסאות תוכנה שונות, מודלים כמו Codex עוזרים לנתח בינאריים ולמצוא את טווח ההשפעה של פגיעות בצורה אוטומטית. זה מאפשר לצוותי פיתוח ו Security להבין איפה הם חשופים עוד לפני שה-Patch משוחרר לציבור.\n\nבתכלס, זה אומר שהיכולת שלנו לבנות אוטומציות ל Vulnerability Response צריכה להשתדרג. במקום רק לסרוק, אנחנו יכולים להשתמש במודלים כדי לבצע וריפיקציה עצמאית בסביבות מחקר מבודדות. זה הופך את התהליך של Coordinated Disclosure להרבה יותר יעיל ומצמצם את חלון הזמן שבו התוקפים יכולים לנצל פגיעות ידועה.\n\nאיך אתם משלבים AI בתהליכי ה Patching והתיחקור שלכם בארגון?\n\n#AI #CyberSecurity #Automation #DevSecOps #VulnerabilityResearch",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796882844-openai-and-searchligh/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796882844-openai-and-searchligh/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך OpenAI:\nhttps://openai.com/index/vulnerability-response-with-ai",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך OpenAI: AI models like Codex and Daybreak are used to trace vulnerabilities across different products."
+      "post_angle": "זווית סקפטית / Reality Check: האם אנחנו צריכים עוד שכבת הגנה או שפשוט צריך לשנות את הגישה לניהול ענן?",
+      "opening_hook": "רוב כלי האבטחה בענן מתעוררים לחיים רק אחרי שהמשאב המסוכן כבר באוויר.",
+      "linkedin_post": "אנחנו רגילים לעבוד עם כלים שסורקים את ה Environment שלנו ומציפים התראות על Misconfigurations שקרו לפני שבוע.\n\nהגישה של Cloud Workload Security מנסה לשנות את זה על ידי הכנסת Proxy ישירות לנתיב ה API.\n\nהרעיון הוא לחסום את יצירת המשאב אם הוא לא עומד במדיניות, עוד לפני שהפקודה עוברת ל Cloud Provider.\n\nבתכלס, זה אומר שצוותי פיתוח מקבלים פידבק מיידי בתוך ה CI/CD במקום לקבל Ticket ב Jira שבוע אחרי.\n\nזה נשמע נהדר, אבל האתגר האמיתי הוא לא הטכנולוגיה, אלא היכולת להגדיר מדיניות שלא תתקע את הפיתוח.\n\nהאם אנחנו באמת צריכים עוד שכבת Proxy או שצריך להטמיע את האבטחה עמוק יותר בתוך ה Terraform והקוד?\n\n#CloudSecurity #DevOps #InfrastructureAsCode #CyberSecurity #Cloud",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796947023-cloud-workload-securi/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796947023-cloud-workload-securi/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Cloudflare Blog:\nhttps://blog.cloudflare.com/introducing-cloud-workload-security/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Cloudflare Blog: Reactive security tools often alert too late after resources are live"
+    },
+    {
+      "id": "post-4-1796947023",
+      "topic": "Scaling Git for Agentic Development",
+      "category": "cyber_soc",
+      "source_url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
+      "source_platform": "Cloudflare Blog (Security & Engineering)",
+      "posted_at": "Updated 2026-12-10 (Auto)",
+      "credibility_score": "9/10",
+      "credibility_rationale": "Detailed engineering report on scaling infrastructure to support 40 million repositories, focusing on isolation and performance.",
+      "key_takeaways": [
+        "Scaling Git for agents requires moving away from massive monorepos",
+        "On-demand repository creation provides better isolation and lower overhead",
+        "High frequency of forking and short-lived repositories is the new standard"
+      ],
+      "post_angle": "לקח לבוני מערכות ואוטומציות: איך ארכיטקטורת הנתונים משפיעה על היכולת להריץ סוכני AI בקנה מידה רחב.",
+      "opening_hook": "אם אתם בונים מערכות שמריצות סוכני AI, כנראה שהגיע הזמן לחשוב מחדש על איך אתם מנהלים את ה Codebase שלכם.",
+      "linkedin_post": "התעשייה רצה לכיוון של Monorepo ענק לכל הסוכנים, אבל הנתונים מראים שזה הופך לצוואר בקבוק רציני.\n\nב Cloudflare גילו שניהול של 40 מיליון רפוזיטורים קטנים וקצרי מועד מאפשר ביצועים הרבה יותר טובים ובידוד מלא לכל סוכן.\n\nבפועל, זה אומר שסוכני AI צריכים לעבוד עם סביבות עבודה דינמיות שנוצרות ומושמדות לפי משימה, ולא בתוך סביבה אחת גדולה ומסורבלת.\n\nבתכלס, למפתחי אוטומציות, זה דורש תכנון של מערכת שיודעת להקצות משאבים בצורה כמעט מיידית בלי Overhead של Sandbox כבד.\n\nהארכיטקטורה הזו היא המפתח ליכולת להריץ אלפי סוכנים במקביל בלי לחכות ל Git Clone אינסופי.\n\nאיך אתם מנהלים את ה Context של הסוכנים שלכם?\n\n#AI #SoftwareEngineering #Git #CloudArchitecture #Automation",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796947023-scaling-git-for-agent/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796947023-scaling-git-for-agent/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Cloudflare Blog:\nhttps://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Cloudflare Blog: Scaling Git for agents requires moving away from massive monorepos"
     }
   ]
 }

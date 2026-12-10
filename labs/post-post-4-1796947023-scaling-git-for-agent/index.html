@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; connect-src 'self' https://*.workers.dev https://*.up.railway.app; object-src 'none'; base-uri 'self'; frame-ancestors 'none'">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Automated patching workflows using AI agents — Publish Pack</title>
+  <title>Scaling Git for Agentic Development — Publish Pack</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -22,20 +22,26 @@
 
       <section class="card" dir="rtl">
         <h2 style="margin:0 0 8px; font-size:1rem;">2. פוסט מוכן + תגובה ראשונה</h2>
-        <pre id="post-body">הזמן שעובר מרגע זיהוי חולשה ועד למיזוג התיקון הוא החלון הכי מסוכן שלכם. במקום להסתמך על תהליכים ידניים איטיים, הגיע הזמן להסתכל על איך בונים אוטומציה לתיקון באגים בצורה הנדסית. מחקר של Trail of Bits על מעל 500 תיקונים מראה שסוכני AI יכולים להאיץ משמעותית את תהליך ה Patching אם נותנים להם את התשתית הנכונה. לתת למודל לכתוב קוד, אלא לבנות לו סביבה עם PATCHING_GUIDELINES.md ברור, דרישות בדיקה מוגדרות ו Threat Model שמכוון אותו מה באמת קריטי.
+        <pre id="post-body">התעשייה רצה לכיוון של Monorepo ענק לכל הסוכנים, אבל הנתונים מראים שזה הופך לצוואר בקבוק רציני.
 
-בתכלס, עבור צוותי הפיתוח והאבטחה, זה אומר שצריך להפסיק להתייחס לתיקונים כאל משימה אד-הוק. אם תגדירו מראש את ה CI/CD שלכם עם יכולות כמו regression-hunt ו review-walkthrough, אתם הופכים את תהליך ה Review למשהו שהסוכן מכין עבורכם, במקום שהאדם יצטרך לחפור בכל שורת קוד מחדש. זה הופך את ה Pull Request שלכם למבוסס ראיות ולא רק לניחוש מושכל.
+ב Cloudflare גילו שניהול של 40 מיליון רפוזיטורים קטנים וקצרי מועד מאפשר ביצועים הרבה יותר טובים ובידוד מלא לכל סוכן.
 
-איך נראית האוטומציה שלכם כשצריך להוציא Patch דחוף בסוף יום עבודה?
+בפועל, זה אומר שסוכני AI צריכים לעבוד עם סביבות עבודה דינמיות שנוצרות ומושמדות לפי משימה, ולא בתוך סביבה אחת גדולה ומסורבלת.
 
-#CyberSecurity #DevSecOps #Automation #SoftwareEngineering #PatchManagement</pre>
+בתכלס, למפתחי אוטומציות, זה דורש תכנון של מערכת שיודעת להקצות משאבים בצורה כמעט מיידית בלי Overhead של Sandbox כבד.
+
+הארכיטקטורה הזו היא המפתח ליכולת להריץ אלפי סוכנים במקביל בלי לחכות ל Git Clone אינסופי.
+
+איך אתם מנהלים את ה Context של הסוכנים שלכם?
+
+#AI #SoftwareEngineering #Git #CloudArchitecture #Automation</pre>
         <div class="btns" dir="ltr">
           <button type="button" id="btn-copy-post">Copy Post Text</button>
           <button type="button" class="ghost" id="btn-copy-comment">Copy 1st Comment Link</button>
         </div>
         <p style="font-size:12px; color:var(--ink2); margin:14px 0 4px;">תגובה ראשונה (לשמירה על חשיפה אורגנית):</p>
-        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך Trail of Bits:
-https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/</pre>
+        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך Cloudflare Blog:
+https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/</pre>
         <div id="pack-status" dir="ltr" style="font-size:13px; color:#5ec28f; min-height:20px; margin-top:8px;"></div>
       </section>
     </div>

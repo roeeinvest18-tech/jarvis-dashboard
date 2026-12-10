@@ -1,0 +1,8 @@
+{
+  "slug": "post-post-1-1796947023-unpatched-critical-vu",
+  "kind": "content_pack",
+  "track": "cyber_soc",
+  "title": "Unpatched critical vulnerabilities in orjson",
+  "source_id": "post-1-1796947023",
+  "human_gate_required": true
+}

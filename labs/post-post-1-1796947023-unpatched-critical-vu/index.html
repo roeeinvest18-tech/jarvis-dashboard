@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; connect-src 'self' https://*.workers.dev https://*.up.railway.app; object-src 'none'; base-uri 'self'; frame-ancestors 'none'">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>The reality of Agentic Offensive Frameworks — Publish Pack</title>
+  <title>Unpatched critical vulnerabilities in orjson — Publish Pack</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -22,20 +22,28 @@
 
       <section class="card" dir="rtl">
         <h2 style="margin:0 0 8px; font-size:1rem;">2. פוסט מוכן + תגובה ראשונה</h2>
-        <pre id="post-body">אם תקשיבו לכל אנשי המכירות, תחשבו שסוכני AI הם האיום הכי מתוחכם שפגשנו אי פעם. בפועל, כשאנחנו מסתכלים על הלוגים מהשטח, התמונה שונה לגמרי. סוכני תקיפה הם לרוב רועשים, מבצעים פעולות מיותרות, וחוזרים על עצמם בדרכים שלא תמיד הגיוניות. הם לא ממציאים קטגוריות חדשות של התקפות, אלא פשוט עושים את מה שתוקפים עשו תמיד, רק הרבה יותר מהר ובפחות עלות.
+        <pre id="post-body">החשיפה האחרונה של Trail of Bits על פגיעויות קריטיות ב orjson היא תזכורת כואבת לסיכון הטמון בספריות צד שלישי.
 
-בתכלס, זה אומר שהאיום האמיתי הוא לא ה AI עצמו, אלא העובדה שחשיפה שהייתה נשארת מתחת לרדאר חודשים, עכשיו מתגלה תוך שעות. אם אתם עדיין חושבים שרשימת IP היא ניהול נכסים, אתם בבעיה. אתם צריכים להבין מה באמת רץ שם, איזה דאטה עובר, ומי הבעלים של כל שירות שחשוף החוצה. האוטומציה של התוקפים לא צריכה להפחיד אתכם, היא צריכה להכריח אתכם לעשות את הבסיס מהר יותר.
+מדובר על חולשות שמאפשרות הרצת קוד מרחוק ושיבוש נתונים, וזה קורה בספרייה שמותקנת מיליוני פעמים ביום.
 
-האם הלוגים שלכם מראים עלייה בפעילות רועשת לאחרונה או שזה עדיין נראה כמו התקפות מסורתיות?
+בפועל, זה אומר שצוותי ה SOC וצוותי ה DevSecOps צריכים לבצע סריקה מיידית של ה SBOM שלהם ולזהות איפה הספרייה הזו מוטמעת.
 
-#CyberSecurity #SOC #ThreatIntelligence #InfoSec #AI</pre>
+אם מצאתם אותה, אל תחכו לעדכון גרסה כי כרגע אין כזה.
+
+בתכלס, המלצת המומחים היא לעבור ל json הסטנדרטי של פייתון או ל pydantic_core כדי לצמצם את שטח התקיפה באופן מיידי.
+
+אל תסמכו על זה שהספרייה תתוקן מחר בבוקר, קחו אחריות על הקוד שרץ אצלכם ב Production.
+
+האם כבר התחלתם לבדוק את ה Dependencies שלכם?
+
+#CyberSecurity #DevSecOps #Python #SupplyChainSecurity #SOC</pre>
         <div class="btns" dir="ltr">
           <button type="button" id="btn-copy-post">Copy Post Text</button>
           <button type="button" class="ghost" id="btn-copy-comment">Copy 1st Comment Link</button>
         </div>
         <p style="font-size:12px; color:var(--ink2); margin:14px 0 4px;">תגובה ראשונה (לשמירה על חשיפה אורגנית):</p>
-        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך SANS ISC Handler Diaries:
-https://isc.sans.edu/diary/rss/33582</pre>
+        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך Trail of Bits:
+https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/</pre>
         <div id="pack-status" dir="ltr" style="font-size:13px; color:#5ec28f; min-height:20px; margin-top:8px;"></div>
       </section>
     </div>
