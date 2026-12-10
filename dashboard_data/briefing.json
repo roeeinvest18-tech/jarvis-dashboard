@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-10T06:07:25.868955+00:00",
+  "generated_at": "2026-12-10T10:03:55.240990+00:00",
   "date": "2026-12-10",
   "market": {
     "regime": "DEFENSIVE",
     "top3": [
       {
-        "ticker": "GO",
-        "price": 11.385000228881836,
-        "pct_sma150": 6.499745047308959,
+        "ticker": "ALGT",
+        "price": 89.37000274658203,
+        "pct_sma150": 2.0920309583780043,
         "catalyst_label": "News catalyst"
       },
       {
-        "ticker": "AR",
-        "price": 36.529998779296875,
-        "pct_sma150": 0.05020870853504794,
+        "ticker": "W",
+        "price": 94.94999694824219,
+        "pct_sma150": 0.14237966494753018,
         "catalyst_label": "News catalyst"
       },
       {
-        "ticker": "ISRG",
-        "price": 423.1700134277344,
-        "pct_sma150": 3.869345425467891,
+        "ticker": "KDP",
+        "price": 34.18000030517578,
+        "pct_sma150": 6.377681906657587,
         "catalyst_label": "News catalyst"
       }
     ]
