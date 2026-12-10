@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T22:17:23.358006+00:00",
+  "generated_at": "2026-12-10T06:07:24.673362+00:00",
   "stats": {
     "total_drafted": 4,
     "cyber_count": 2,
@@ -7,92 +7,92 @@
   },
   "posts": [
     {
-      "id": "post-1-1796854643",
-      "topic": "NemesIIS pre-auth RCE vulnerability in ASP.NET runtime compilation pipeline",
+      "id": "post-1-1796882844",
+      "topic": "NemesIIS RCE vulnerability in Microsoft IIS",
       "category": "cyber_soc",
-      "source_url": "https://isc.sans.edu/diary/rss/33594",
+      "source_url": "https://isc.sans.edu/diary/rss/33592",
       "source_platform": "SANS ISC Handler Diaries",
-      "posted_at": "Updated 2026-12-09 (Auto)",
+      "posted_at": "Updated 2026-12-10 (Auto)",
       "credibility_score": "10/10",
-      "credibility_rationale": "High-severity SANS ISC Handler advisory with active POC exploits and explicit risk breakdown for IIS environments.",
+      "credibility_rationale": "Direct report from SANS Internet Storm Center regarding a critical CVE with active exploitation in the wild.",
       "key_takeaways": [
-        "Pre-auth RCE exists in ASP.NET runtime compilation pipeline on Microsoft IIS.",
-        "Default app pool privileges allow trivial privilege escalation to SYSTEM.",
-        "Exposed servers require MachineKey rotation alongside patching to block deserialization vectors."
+        "NemesIIS CVE-2026-142748 is a pre-authentication RCE in ASP.NET runtime on IIS.",
+        "Default app pool accounts have SeImpersonatePrivilege, making SYSTEM escalation trivial.",
+        "MachineKey rotation is mandatory after patching to prevent deserialization attacks."
       ],
-      "post_angle": "פוסט א (זווית מהשטח / SOC & Ops)",
-      "opening_hook": "כל מי שמנהל שרתי IIS בסביבת הייצור צריך לעצור רגע ולבדוק את לוגי האבטחה.",
-      "linkedin_post": "כל מי שמנהל שרתי IIS בסביבת הייצור צריך לעצור רגע ולבדוק את לוגי האבטחה.\n\nפגיעות חדשה בשם NemesIIS מסוג Pre-Authentication Remote Code Execution רצה בטבע עם קוד ניצול פעיל ברשת.\n\nהפגיעות הזו יושבת ישירות בצינור הידור זמן הריצה של ASP.NET ומאפשרת תקיפה ישירה בלי שום אימות מוקדם.\n\nבפועל, אם השרת חשוף החוצה ולא קיבל את עדכוני האבטחה האחרונים של מיקרוסופט, תקיפה בודדת מספיקה כדי להגיע להרצת קוד מרחוק.\n\nהדבר המסוכן הוא שחשבון ברירת המחדל מגיע עם הרשאות SeImpersonatePrivilege, מה שאומר שהמעבר להרשאות SYSTEM הוא עניין של פקודה פשוטה עבור תוקף.\n\nבתכלס, צוותי SOC ואי",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796854643-nemesiis-pre-auth-rce/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796854643-nemesiis-pre-auth-rce/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך SANS ISC Handler Diaries:\nhttps://isc.sans.edu/diary/rss/33594",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך SANS ISC Handler Diaries: Pre-auth RCE exists in ASP.NET runtime compilation pipeline on Microsoft IIS."
+      "post_angle": "SOC and Operations: Focusing on the immediate reality of a critical RCE and the necessity of rapid response in a SOC environment.",
+      "opening_hook": "אם השרתים שלכם מריצים ASP.NET על IIS ולא עברו עדכון ביומיים האחרונים, אתם בבעיה.",
+      "linkedin_post": "אם השרתים שלכם מריצים ASP.NET על IIS ולא עברו עדכון ביומיים האחרונים, אתם בבעיה. מדובר בחולשת NemesIIS שמאפשרת RCE ברמת פרה-אוטנטיקציה, והאקספלויט כבר מסתובב בחוץ בצורה פשוטה להפליא. בתכלס, מה שזה אומר לצוותי ה SOC הוא שצריך לוודא מיידית שכל ה Patch-ים של דצמבר הותקנו, כי המעבר מגישה ראשונית להרשאות SYSTEM הוא עניין של פקודה אחת בלבד בגלל הגדרות ברירת מחדל של SeImpersonatePrivilege.\n\nאל תסתפקו רק ב Patch, כי אם תוקף הספיק לשלוף את ה MachineKey שלכם לפני העדכון, הוא עדיין יכול להריץ קוד דרך Deserialization. בפועל, זה אומר שגם אחרי ה Patch אתם חייבים לבצע רוטציה ל MachineKey כדי לסגור את הדלת האחורית הזו. זה מסוג האירועים שדורשים תגובה מהירה ולא רק תיוק של דוח פגיעות במגירה.\n\nאיך אתם מוודאים שה-Patch עבר בהצלחה בכל ה Fleet שלכם בלי לפספס שרת אחד?\n\n#CyberSecurity #SOC #IIS #VulnerabilityManagement #Infosec",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796882844-nemesiis-rce-vulnerab/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796882844-nemesiis-rce-vulnerab/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך SANS ISC Handler Diaries:\nhttps://isc.sans.edu/diary/rss/33592",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך SANS ISC Handler Diaries: NemesIIS CVE-2026-142748 is a pre-authentication RCE in ASP.NET runtime on IIS."
     },
     {
-      "id": "post-2-1796854643",
-      "topic": "Cloudflare open-sourcing the security-audit-skill harness",
+      "id": "post-2-1796882844",
+      "topic": "Using web time travel for AI model post-training",
+      "category": "ai_agents",
+      "source_url": "https://latent.space/p/time-travel/",
+      "source_platform": "Latent Space (AI Engineering & Agents)",
+      "posted_at": "Updated 2026-12-10 (Auto)",
+      "credibility_score": "9/10",
+      "credibility_rationale": "High-quality technical analysis of AI engineering practices from a reputable source in the AI agent domain.",
+      "key_takeaways": [
+        "Web time travel tools allow agents to search archived web pages with specific date cutoffs.",
+        "This enables verifiable RL environments for forecasting tasks.",
+        "Date-bound search prevents reward hacking during model post-training."
+      ],
+      "post_angle": "Engineering/Development: Breaking down the mechanism of using historical web data to improve AI agent forecasting.",
+      "opening_hook": "איך מאמנים סוכן AI לחזות את העתיד בלי שהוא ירמה ופשוט יחפש את התשובה בגוגל?",
+      "linkedin_post": "איך מאמנים סוכן AI לחזות את העתיד בלי שהוא ירמה ופשוט יחפש את התשובה בגוגל? התשובה נמצאת בשימוש ב Web Time Travel, טכניקה שמאפשרת להגביל את הסוכן לחיפוש בגרסאות היסטוריות של הרשת לפי תאריך מוגדר מראש. במקום לתת למודל גישה חופשית למידע חי, אנחנו יוצרים סביבת RL שבה הסוכן יכול לבצע שאילתות רק על דפי אינטרנט שפורסמו לפני נקודת זמן מסוימת.\n\nבתכלס, עבור מפתחי סוכנים, זה אומר שאפשר להשתמש בכלים כמו Lookback של Parallel כדי להפוך את הרשת לסביבת אימון ורפיקציה מבוקרת. במקום שהסוכן יבצע Reward Hacking וימצא את הפתרון לבעיה אונליין, הוא נאלץ לבצע הסקה מתוך מידע שהיה זמין באותו רגע היסטורי. זה משנה את כללי המשחק בכל מה שקשור ל Forecasting וקבלת החלטות מבוססת נתונים.\n\nהאם אתם רואים שימוש בטכניקות כאלו גם באוטומציות של ה SOC שלכם, למשל בתיחקור אירועי עבר?\n\n#AI #Agents #MachineLearning #LLM #Engineering",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796882844-using-web-time-travel/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796882844-using-web-time-travel/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Latent Space:\nhttps://latent.space/p/time-travel/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Latent Space: Web time travel tools allow agents to search archived web pages with specific date cutoffs."
+    },
+    {
+      "id": "post-3-1796882844",
+      "topic": "Apple's on-device behavioral graph",
       "category": "cyber_soc",
-      "source_url": "https://blog.cloudflare.com/new-security-audit-skill/",
-      "source_platform": "Cloudflare Blog (Security & Engineering)",
-      "posted_at": "Updated 2026-12-09 (Auto)",
-      "credibility_score": "10/10",
-      "credibility_rationale": "Direct engineering release from Cloudflare detailing internal vulnerability discovery tooling running on frontier models.",
+      "source_url": "https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html",
+      "source_platform": "Schneier on Security (Cryptography, Security & AI)",
+      "posted_at": "Updated 2026-12-10 (Auto)",
+      "credibility_score": "8/10",
+      "credibility_rationale": "Analysis by Bruce Schneier on a significant privacy and architecture concern regarding local data processing.",
       "key_takeaways": [
-        "Cloudflare open-sourced an upgraded security audit harness built from real bug findings.",
-        "Runs on standard frontier models without requiring special cyber fine-tuning.",
-        "Detects code vulnerabilities missed by traditional open source scanners across large codebases."
+        "Mac devices run background daemons that build a comprehensive behavioral graph of the user.",
+        "The graph correlates data from Contacts, Calendar, Photos, Messages, and Mail.",
+        "This queryable store is used by LLMs locally, raising questions about data transparency."
       ],
-      "post_angle": "פוסט ב (פירוק מנגנון הנדסי)",
-      "opening_hook": "ההנחה הישנה שקוד מאובטח רק כי הוא מאחורי חומת אש או כי קרא אותו רק מפתח פנימי כבר פסה מן העולם.",
-      "linkedin_post": "ההנחה הישנה שקוד מאובטח רק כי הוא מאחורי חומת אש או כי קרא אותו רק מפתח פנימי כבר פסה מן העולם.\n\nבגלל שסוכנים כותבים קוד במהירות מסחררת, אף אחד לא חוזר לקרוא את התיעוד הישן כשהקונטקסט משתנה סביב הפונקציה.\n\nפרויקט האבטחה החדש שקלאודפלייר שחררו בקוד פתוח מציג גישה מעניינת שבה מה שהתחיל כסקיל פשוט הפך להארנס שרץ על מודלי שפה סטנדרטיים.\n\nהמערכת מריצה סריקות עומק על בסיסי קוד גדולים ומזהה חולשות תכנותיות שכלים מסורתיים מפספסים לחלוטין.\n\nבתכלס, במקום לחכות לתקיפה הבאה, מפתחים ואנליסטים יכולים להריץ את הכלי הזה בעלות נמוכה יחסית ולתפוס באגים ארכיטקטוניים לפני שהם מגיעים לפרודקשן.\n\nאיך צוות הפיתוח אצליכם מוודא ששינוי קטן בקונפיגורציה לא שובר את הנחות האבטחה של המערכת?\n\n#AppSec #CodeSecurity #Cloudflare #VulnerabilityResearch #DevSecOps",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796854643-cloudflare-open-sourc/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796854643-cloudflare-open-sourc/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Cloudflare Blog:\nhttps://blog.cloudflare.com/new-security-audit-skill/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Cloudflare Blog: Cloudflare open-sourced an upgraded security audit harness built from real bug findings."
+      "post_angle": "Reality Check: Challenging the assumption that local processing is inherently opaque and secure without documentation.",
+      "opening_hook": "חשבתם שמה שקורה על המכשיר שלכם נשאר רק שלכם?",
+      "linkedin_post": "חשבתם שמה שקורה על המכשיר שלכם נשאר רק שלכם? מסתבר שעל כל Mac רצים Daemons שתפקידם היחיד הוא לבנות גרף התנהגות מפורט עליכם ועל האנשים סביבכם. המערכת הזו מצליבה נתונים מכל מקום אפשרי, מאנשי קשר ולוחות שנה ועד תמונות והודעות, ויוצרת מאגר מידע שניתן לשאילתות על ידי מודלי שפה מקומיים.\n\nבתכלס, זה אומר שגם אם המידע לא יוצא החוצה לאפל, נוצרת כאן שכבת אינטליגנציה עמוקה ובלתי מתועדת על המשתמש שנמצאת בתוך ה OS. עבור אנשי אבטחה, זו תזכורת לכך שפרטיות היא לא רק עניין של ענן, ושל מה שקורה בתוך ה Endpoint עצמו ואיך המערכת מנתחת את המידע שלנו בזמן אמת.\n\nהאם אנחנו באמת מבינים את כל מה שרץ ב Background של המערכות שאנחנו עובדים איתן כל יום?\n\n#Privacy #Security #Apple #MacOS #DataSecurity",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796882844-apple-s-on-device-beh/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796882844-apple-s-on-device-beh/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Schneier on Security:\nhttps://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Schneier on Security: Mac devices run background daemons that build a comprehensive behavioral graph of the user."
     },
     {
-      "id": "post-3-1796854643",
-      "topic": "Anthropic policy updates prohibiting using Claude for cryptanalysis research",
+      "id": "post-4-1796882844",
+      "topic": "OpenAI and Searchlight Cyber vulnerability response",
       "category": "ai_agents",
-      "source_url": "https://simonwillison.net/2026/Dec/8/anthropic/",
-      "source_platform": "Simon Willison (AI Agents & LLM Architecture)",
-      "posted_at": "Updated 2026-12-09 (Auto)",
-      "credibility_score": "9/10",
-      "credibility_rationale": "Primary source reference to updated safety policies regarding cryptanalysis and algorithmic security.",
-      "key_takeaways": [
-        "Anthropic updated usage policies to explicitly ban developing methods to break standard cryptography.",
-        "Reflects growing capability of frontier AI models in mathematical reasoning and cryptanalysis.",
-        "Highlights intersection between advanced AI safety safeguards and core cryptographic foundations."
-      ],
-      "post_angle": "פוסט ג (זווית סקפטית / Reality Check)",
-      "opening_hook": "ההחלטה של אנתרופיק לאסור שימוש במודלים לפיתוח שיטות פיצוח לקריפטוגרפיה מעלה שאלות מעניינות על גבולות המחקר.",
-      "linkedin_post": "ההחלטה של אנתרופיק לאסור שימוש במודלים לפיתוח שיטות פיצוח לקריפטוגרפיה מעלה שאלות מעניינות על גבולות המחקר.\n\nהמדיניות המעודכנת חוסמת במפורש ניסיונות לבנות אלגוריתמים חדשים שנועדו לשבור הצפנות נפוצות או לפתור בעיות מתמטיות שעליהן נשנית אבטחת המידע שלנו.\n\nמצד אחד, מודלי שפה מציגים יכולות מתקדמות בניתוח מתמטי שגורמות לחוקרים לבחון מחדש את החוזק של אלגוריתמים ישנים.\n\nמצד שני, ההגבלה הזו מזכירה לנו שהסיכונים סביב יכולות אוטונומיות מתקדמות מחייבים קווים אדומים ברורים ברמת הספק.\n\nבתכלס, עבור מי שבונה סוכנים ומערכות מבוססות LLM, זה אומר שתכנון מערכות צריך לקחת בחשבון לא רק את האינטראקציה הרגילה, ואת האופן שבו המודל מנוצל למחקרים רגישים.\n\nהאם הגבלות שימוש של ספקיות ענן באמת יעצרו חוקרים שרוצים לבדוק את הגבולות של אלגוריתמים מוצפנים?\n\n#AISafety #Cryptograhpy #LLM #CyberSecurity #ArtificialIntelligence",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796854643-anthropic-policy-upda/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796854643-anthropic-policy-upda/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Simon Willison:\nhttps://simonwillison.net/2026/Dec/8/anthropic/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Simon Willison: Anthropic updated usage policies to explicitly ban developing methods to break standard cryptography."
-    },
-    {
-      "id": "post-4-1796854643",
-      "topic": "OpenAI collaboration with Mazda using Astra for physical engineering and automated design",
-      "category": "ai_agents",
-      "source_url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "source_url": "https://openai.com/index/vulnerability-response-with-ai",
       "source_platform": "OpenAI (AI Releases & Research)",
-      "posted_at": "Updated 2026-12-09 (Auto)",
+      "posted_at": "Updated 2026-12-10 (Auto)",
       "credibility_score": "9/10",
-      "credibility_rationale": "Official engineering case study detailing autonomous design loops using CAD software and simulation tools.",
+      "credibility_rationale": "Official report from OpenAI regarding collaborative research and AI-assisted vulnerability analysis.",
       "key_takeaways": [
-        "Astra agents automated the iterative design and simulation of automotive crash components.",
-        "Integrated Codex skills to interact directly with Siemens NX and HyperMesh tools.",
-        "Achieved double the energy absorption in simulation compared to standard manual design blanks."
+        "AI models like Codex and Daybreak are used to trace vulnerabilities across different products.",
+        "AI automates labor-intensive tasks like installing and comparing software versions.",
+        "Coordinated response allows for testing protections before public disclosure."
       ],
-      "post_angle": "פוסט ד (לקח לבוני מערכות ואוטומציות)",
-      "opening_hook": "המעבר של סוכני AI מעולם הטקסט אל תוך תהליכי הנדסה פיזיים מציג שינוי אמיתי באופן שבו בונים לולאות אוטומציה.",
-      "linkedin_post": "המעבר של סוכני AI מעולם הטקסט אל תוך תהליכי הנדסה פיזיים מציג שינוי אמיתי באופן שבו בונים לולאות אוטומציה.\n\nבמסגרת שיתוף פעולה בין מאזדה לבין OpenAI, סוכן אוטונומי בשם Astra שולב ישירות בכלי הנדסה כמו סימנס אן-איקס כדי לתכנן רכיבי בטיחות לרכב.\n\nהסוכן יצר צורות חדשות, הריץ עליהן סימולציות מורכבות, ניתח את תוצאות הקריסה ותיקן את המודל עשרות פעמים ברציפות בלי התערבות ידנית.\n\nהתוצאה הייתה חלק שהדגים בסימולציה יכולת ספיגת אנרגיה גבוהה משמעותית בהשוואה לתכנון הידני המקורי.\n\nבתכלס, עבור מפתחי מערכות ואוטומציות, המפתח כאן הוא שילוב של יכולות קוגניטיביות יחד עם סביבת עבודה הנדסית שמספקת פידבק מדויק.\n\nהאם האוטומציות שלכם יודעות לקרוא תוצאות של סימולציה ולתקן את עצמן לבד בלופ סגור?\n\n#AIAgents #Automation #Engineering #Innovation #OpenAI",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796854643-openai-collaboration/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796854643-openai-collaboration/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך OpenAI:\nhttps://openai.com/index/mazda-openai-automotive-design-astra",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך OpenAI: Astra agents automated the iterative design and simulation of automotive crash components."
+      "post_angle": "Lessons for Developers/Automation: How AI shifts the burden of vulnerability research from manual labor to automated analysis.",
+      "opening_hook": "העבודה הכי שוחקת ב Cyber היא בדרך כלל התיחקור של פגיעויות חדשות, אבל AI מתחיל לשנות את זה.",
+      "linkedin_post": "העבודה הכי שוחקת ב Cyber היא בדרך כלל התיחקור של פגיעויות חדשות, אבל AI מתחיל לשנות את זה. במקום שחוקרים יבזבזו שעות על התקנה והשוואה של גרסאות תוכנה שונות, מודלים כמו Codex עוזרים לנתח בינאריים ולמצוא את טווח ההשפעה של פגיעות בצורה אוטומטית. זה מאפשר לצוותי פיתוח ו Security להבין איפה הם חשופים עוד לפני שה-Patch משוחרר לציבור.\n\nבתכלס, זה אומר שהיכולת שלנו לבנות אוטומציות ל Vulnerability Response צריכה להשתדרג. במקום רק לסרוק, אנחנו יכולים להשתמש במודלים כדי לבצע וריפיקציה עצמאית בסביבות מחקר מבודדות. זה הופך את התהליך של Coordinated Disclosure להרבה יותר יעיל ומצמצם את חלון הזמן שבו התוקפים יכולים לנצל פגיעות ידועה.\n\nאיך אתם משלבים AI בתהליכי ה Patching והתיחקור שלכם בארגון?\n\n#AI #CyberSecurity #Automation #DevSecOps #VulnerabilityResearch",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796882844-openai-and-searchligh/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796882844-openai-and-searchligh/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך OpenAI:\nhttps://openai.com/index/vulnerability-response-with-ai",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך OpenAI: AI models like Codex and Daybreak are used to trace vulnerabilities across different products."
     }
   ]
 }

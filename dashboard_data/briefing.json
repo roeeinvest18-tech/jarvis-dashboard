@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T05:40:12.839538+00:00",
+  "generated_at": "2026-12-10T06:07:25.868955+00:00",
   "date": "2026-12-10",
   "market": {
     "regime": "DEFENSIVE",
@@ -35,25 +35,25 @@
       "id": "jobicy-168203",
       "title": "Data Scientist (Generative AI) (Lingaro)",
       "platform": "Jobicy (Live Cloud)",
-      "match_score": 93,
-      "has_poc": true,
-      "poc_live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/poc-jobicy-168203-data-scientist-generati/"
+      "match_score": 79,
+      "has_poc": false,
+      "poc_live_url": ""
     },
     {
       "id": "jobicy-168199",
       "title": "BI Frontend Developer (Lingaro)",
       "platform": "Jobicy (Live Cloud)",
-      "match_score": 92,
-      "has_poc": true,
-      "poc_live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/poc-jobicy-168199-bi-frontend-developer-l/"
+      "match_score": 78,
+      "has_poc": false,
+      "poc_live_url": ""
     }
   ],
   "content": {
-    "id": "post-1-1796854643",
-    "topic": "NemesIIS pre-auth RCE vulnerability in ASP.NET runtime compilation pipeline",
+    "id": "post-1-1796882844",
+    "topic": "NemesIIS RCE vulnerability in Microsoft IIS",
     "category": "cyber_soc",
-    "opening_hook": "כל מי שמנהל שרתי IIS בסביבת הייצור צריך לעצור רגע ולבדוק את לוגי האבטחה.",
-    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796854643-nemesiis-pre-auth-rce/"
+    "opening_hook": "אם השרתים שלכם מריצים ASP.NET על IIS ולא עברו עדכון ביומיים האחרונים, אתם בבעיה.",
+    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796882844-nemesiis-rce-vulnerab/"
   },
   "painpoint": {
     "title_en": "AI-Generated Pet Portrait Keepsakes",
@@ -64,31 +64,31 @@
   },
   "labs_builds": [
     {
-      "slug": "ecom-ai-generated-pet-portrait-keepsakes",
-      "kind": "ecom_kit",
-      "title": "AI-Generated Pet Portrait Keepsakes",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-ai-generated-pet-portrait-keepsakes/",
-      "status": "live"
-    },
-    {
-      "slug": "mvp-subscription-cancellation-and-unauthoriz",
-      "kind": "saas_mvp",
-      "title": "Subscription Cancellation and Unauthorized Charge Prevention",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/mvp-subscription-cancellation-and-unauthoriz/",
-      "status": "live"
-    },
-    {
-      "slug": "post-post-4-1796854643-openai-collaboration",
+      "slug": "post-post-4-1796882844-openai-and-searchligh",
       "kind": "content_pack",
-      "title": "OpenAI collaboration with Mazda using Astra for physical engineering and automated design",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796854643-openai-collaboration/",
+      "title": "OpenAI and Searchlight Cyber vulnerability response",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796882844-openai-and-searchligh/",
       "status": "live"
     },
     {
-      "slug": "post-post-3-1796854643-anthropic-policy-upda",
+      "slug": "post-post-3-1796882844-apple-s-on-device-beh",
       "kind": "content_pack",
-      "title": "Anthropic policy updates prohibiting using Claude for cryptanalysis research",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796854643-anthropic-policy-upda/",
+      "title": "Apple's on-device behavioral graph",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796882844-apple-s-on-device-beh/",
+      "status": "live"
+    },
+    {
+      "slug": "post-post-2-1796882844-using-web-time-travel",
+      "kind": "content_pack",
+      "title": "Using web time travel for AI model post-training",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796882844-using-web-time-travel/",
+      "status": "live"
+    },
+    {
+      "slug": "post-post-1-1796882844-nemesiis-rce-vulnerab",
+      "kind": "content_pack",
+      "title": "NemesIIS RCE vulnerability in Microsoft IIS",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796882844-nemesiis-rce-vulnerab/",
       "status": "live"
     }
   ]

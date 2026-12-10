@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; connect-src 'self' https://*.workers.dev https://*.up.railway.app; object-src 'none'; base-uri 'self'; frame-ancestors 'none'">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>הרחבת מודלי שפה ב CLI ושילוב מנגנוני Reasoning באמצעות סביבת Python — Publish Pack</title>
+  <title>Using web time travel for AI model post-training — Publish Pack</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -22,24 +22,20 @@
 
       <section class="card" dir="rtl">
         <h2 style="margin:0 0 8px; font-size:1rem;">2. פוסט מוכן + תגובה ראשונה</h2>
-        <pre id="post-body">היכולת להציג ולתעד טוקני חשיבה ישירות מתוך הטרמינל משנה את הדרך שבה אנחנו מפתחים ומנטרים סוכנים.
+        <pre id="post-body">איך מאמנים סוכן AI לחזות את העתיד בלי שהוא ירמה ופשוט יחפש את התשובה בגוגל? התשובה נמצאת בשימוש ב Web Time Travel, טכניקה שמאפשרת להגביל את הסוכן לחיפוש בגרסאות היסטוריות של הרשת לפי תאריך מוגדר מראש. במקום לתת למודל גישה חופשית למידע חי, אנחנו יוצרים סביבת RL שבה הסוכן יכול לבצע שאילתות רק על דפי אינטרנט שפורסמו לפני נקודת זמן מסוימת.
 
-עדכון כלי ה CLI של LLM בגרסה 0.32 מביא איתו תמיכה מובנית שבה טוקני ה Reasoning מוצגים כטקסט אפור ב standard error ונשמרים דרך ה Python API.
+בתכלס, עבור מפתחי סוכנים, זה אומר שאפשר להשתמש בכלים כמו Lookback של Parallel כדי להפוך את הרשת לסביבת אימון ורפיקציה מבוקרת. במקום שהסוכן יבצע Reward Hacking וימצא את הפתרון לבעיה אונליין, הוא נאלץ לבצע הסקה מתוך מידע שהיה זמין באותו רגע היסטורי. זה משנה את כללי המשחק בכל מה שקשור ל Forecasting וקבלת החלטות מבוססת נתונים.
 
-בתכלס, למפתחי מערכות ובוני סוכנים, זה אומר שאפשר לבדוק מודלים מקומיים כמו Qwen מול כל Endpoint תואם OpenAI בלחיצת כפתור אחת ובלי תהליכי התקנה מורכבים.
+האם אתם רואים שימוש בטכניקות כאלו גם באוטומציות של ה SOC שלכם, למשל בתיחקור אירועי עבר?
 
-כשאתה רואה את שלבי החשיבה של המודל רצים בטרמינל בזמן אמת, קל הרבה יותר לאתר מאיפה הגיעה התקלה בקוד.
-
-איך אתם מנהלים את הלוגים של תהליכי החשיבה במערכות שלכם?
-
-#AIEngineering #LLM #Python #CliTools #AI</pre>
+#AI #Agents #MachineLearning #LLM #Engineering</pre>
         <div class="btns" dir="ltr">
           <button type="button" id="btn-copy-post">Copy Post Text</button>
           <button type="button" class="ghost" id="btn-copy-comment">Copy 1st Comment Link</button>
         </div>
         <p style="font-size:12px; color:var(--ink2); margin:14px 0 4px;">תגובה ראשונה (לשמירה על חשיפה אורגנית):</p>
-        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך Simon Willison:
-https://simonwillison.net/2026/Dec/7/llm/</pre>
+        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך Latent Space:
+https://latent.space/p/time-travel/</pre>
         <div id="pack-status" dir="ltr" style="font-size:13px; color:#5ec28f; min-height:20px; margin-top:8px;"></div>
       </section>
     </div>
