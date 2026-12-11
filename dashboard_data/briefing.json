@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T07:35:10.467352+00:00",
+  "generated_at": "2026-12-11T07:56:01.113875+00:00",
   "date": "2026-12-11",
   "market": {
     "regime": "DEFENSIVE",
@@ -32,28 +32,28 @@
   },
   "jobs": [
     {
-      "id": "jobicy-168395",
-      "title": "Cyber Incident Response Manager (Fever)",
-      "platform": "Jobicy (Live Cloud)",
-      "match_score": 86,
-      "has_poc": true,
+      "id": "remoteok-1138743",
+      "title": "Senior Project Manager, Automation & AI Transformation (Ensono)",
+      "platform": "RemoteOK (Live Cloud)",
+      "match_score": 75,
+      "has_poc": false,
       "poc_live_url": ""
     },
     {
-      "id": "remoteok-1138817",
-      "title": "Field Marketing Associate (Skydio)",
-      "platform": "RemoteOK (Live Cloud)",
-      "match_score": 81,
+      "id": "arbeitnow-remote-customer-incident-response-manager-313067",
+      "title": "Customer Incident Response Manager (ElevenLabs)",
+      "platform": "Arbeitnow Remote (Live Cloud)",
+      "match_score": 75,
       "has_poc": false,
       "poc_live_url": ""
     }
   ],
   "content": {
-    "id": "post-1-1796947023",
-    "topic": "Unpatched critical vulnerabilities in orjson",
+    "id": "post-1-1796975760",
+    "topic": "NemesIIS Update and CVE-2026-105519 Out-of-band Patch",
     "category": "cyber_soc",
-    "opening_hook": "אם אתם מריצים פייתון בסביבת הייצור שלכם, כדאי שתבדקו עוד היום אם הספרייה orjson נמצאת בתוך ה Dependencies שלכם.",
-    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796947023-unpatched-critical-vu/"
+    "opening_hook": "כשאנליסט ב SOC רואה בקשות GET מוזרות שמריצות שאילתות על משתמשי מערכת וקבוצות Windows ישירות מתוך ה URL, ברור שמדובר במשהו חריג.",
+    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796975760-nemesiis-update-and-c/"
   },
   "painpoint": {
     "title_en": "Advanced Digital Planners and Tablet Productivity Templates",
@@ -64,31 +64,31 @@
   },
   "labs_builds": [
     {
-      "slug": "ecom-advanced-digital-planners-and-tablet-pr",
-      "kind": "ecom_kit",
-      "title": "Advanced Digital Planners and Tablet Productivity Templates",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-advanced-digital-planners-and-tablet-pr/",
-      "status": "live"
-    },
-    {
-      "slug": "mvp-automated-product-research-and-trend-sco",
-      "kind": "saas_mvp",
-      "title": "Automated Product Research and Trend Scouting for E-commerce Sellers",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/mvp-automated-product-research-and-trend-sco/",
-      "status": "live"
-    },
-    {
-      "slug": "post-post-4-1796947023-scaling-git-for-agent",
+      "slug": "post-post-4-1796975760-router-hygiene-and-pe",
       "kind": "content_pack",
-      "title": "Scaling Git for Agentic Development",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796947023-scaling-git-for-agent/",
+      "title": "Router Hygiene and Persistent Exploitation of Legacy Devices",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796975760-router-hygiene-and-pe/",
       "status": "live"
     },
     {
-      "slug": "post-post-3-1796947023-cloud-workload-securi",
+      "slug": "post-post-3-1796975760-ai-cryptography-break",
       "kind": "content_pack",
-      "title": "Cloud Workload Security CWS Proxy",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796947023-cloud-workload-securi/",
+      "title": "AI Cryptography Breakthroughs and Real Security Margins",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796975760-ai-cryptography-break/",
+      "status": "live"
+    },
+    {
+      "slug": "post-post-2-1796975760-claude-model-4-and-pr",
+      "kind": "content_pack",
+      "title": "Claude Model 4 and Pretraining Data Misalignment",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796975760-claude-model-4-and-pr/",
+      "status": "live"
+    },
+    {
+      "slug": "post-post-1-1796975760-nemesiis-update-and-c",
+      "kind": "content_pack",
+      "title": "NemesIIS Update and CVE-2026-105519 Out-of-band Patch",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796975760-nemesiis-update-and-c/",
       "status": "live"
     }
   ]

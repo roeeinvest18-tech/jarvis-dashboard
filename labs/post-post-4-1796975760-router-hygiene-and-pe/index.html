@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; connect-src 'self' https://*.workers.dev https://*.up.railway.app; object-src 'none'; base-uri 'self'; frame-ancestors 'none'">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Hugging Face post-quantum SSH migration — Publish Pack</title>
+  <title>Router Hygiene and Persistent Exploitation of Legacy Devices — Publish Pack</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -22,24 +22,26 @@
 
       <section class="card" dir="rtl">
         <h2 style="margin:0 0 8px; font-size:1rem;">2. פוסט מוכן + תגובה ראשונה</h2>
-        <pre id="post-body">אם ה CI/CD שלכם נשבר הבוקר מול Hugging Face, כנראה שפספסתם את המעבר ל Post-Quantum SSH.
+        <pre id="post-body">זה מדהים לראות איך חולשות אבטחה שפורסמו לפני שנים ממשיכות להפיל ראוטרים ומכשירים ביתיים כי אף אחד לא טורח לעשות להם פאטץ.
 
-המעבר הזה הוא תזכורת מצוינת לכך שקריפטוגרפיה היא לא משהו שמגדירים פעם אחת ושוכחים ממנו.
+הניתוח של SANS על קמפיינים כמו Operation WrtHug מראה שחמישים אלף מכשירים ישנים נפלו רק כי שרשרו עליהם שש חולשות מוכרות וישנות של שירותי ניהול מרחוק.
 
-בתכלס, עבור מפתחים ואנשי DevOps, זה אומר שצריך להפסיק להסתמך על ssh-keyscan אוטומטי ולהתחיל לנהל את ה known_hosts בצורה מנוהלת ומאובטחת בתוך ה Pipeline.
+מתחת לכסה המנוע מדובר באותן בעיות בסיסיות שחוזרות על עצמן: קושחה ישנה שלא עודכנה במשך שנים וחשיפה מיותרת לרשת החיצונית.
 
-אם אתם עובדים עם מודלים וסוכני AI, תוודאו שהסביבות שלכם תומכות בסטנדרטים החדשים כדי למנוע כשלים בחיבורים אוטומטיים.
+בפועל, כשמתכננים ארכיטקטורה של רשת או מערכת אוטומציה מבוזרת, חייבים להגדיר מדיניות קשיחה של הוצאת רכיבים ישנים לפנסיה.
 
-זה הזמן לבדוק את הקינפוגים שלכם לפני שהשינויים האלו יהפכו לסטנדרט בכל פלטפורמה שאנחנו עובדים איתה.
+בתכלס, ההגנה הטובה ביותר באבטחת מידע היא עדיין לעשות סדר ביסודות הפשוטים ביותר ולא רק לחפש פתרונות קסם מבוססי AI.
 
-#DevOps #SSH #PostQuantum #HuggingFace #Automation</pre>
+איזה ציוד ישן עדיין יושב אצלכם בקצה הרשת בלי השגחה?
+
+cybersecurity networking routersecurity patchmanagement infosec</pre>
         <div class="btns" dir="ltr">
           <button type="button" id="btn-copy-post">Copy Post Text</button>
           <button type="button" class="ghost" id="btn-copy-comment">Copy 1st Comment Link</button>
         </div>
         <p style="font-size:12px; color:var(--ink2); margin:14px 0 4px;">תגובה ראשונה (לשמירה על חשיפה אורגנית):</p>
-        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך Hugging Face Blog:
-https://huggingface.co/blog/ssh-post-quantum</pre>
+        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך SANS ISC Handler Diaries:
+https://isc.sans.edu/diary/rss/33604</pre>
         <div id="pack-status" dir="ltr" style="font-size:13px; color:#5ec28f; min-height:20px; margin-top:8px;"></div>
       </section>
     </div>
