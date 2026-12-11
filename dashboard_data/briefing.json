@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-11T07:56:01.113875+00:00",
+  "generated_at": "2026-12-11T11:12:28.541101+00:00",
   "date": "2026-12-11",
   "market": {
     "regime": "DEFENSIVE",
     "top3": [
       {
-        "ticker": "ALGT",
-        "price": 89.37000274658203,
-        "pct_sma150": 2.0920309583780043,
+        "ticker": "UHS",
+        "price": 178.3000030517578,
+        "pct_sma150": 5.368371241416221,
         "catalyst_label": "News catalyst"
       },
       {
-        "ticker": "W",
-        "price": 94.94999694824219,
-        "pct_sma150": 0.14237966494753018,
+        "ticker": "SR",
+        "price": 83.12000274658203,
+        "pct_sma150": 0.800391708623198,
         "catalyst_label": "News catalyst"
       },
       {
-        "ticker": "KDP",
-        "price": 34.18000030517578,
-        "pct_sma150": 6.377681906657587,
+        "ticker": "WST",
+        "price": 365.010009765625,
+        "pct_sma150": 2.160121369670702,
         "catalyst_label": "News catalyst"
       }
     ]
   },
   "paper_audit": {
-    "best_strategy": "overall",
+    "best_strategy": "mean_rev",
     "win_rate_pct": 100.0,
-    "expectancy_r": 4.73,
+    "expectancy_r": 2.75,
     "live_trades": 15
   },
   "jobs": [
