@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T11:12:28.541101+00:00",
+  "generated_at": "2026-12-11T23:08:59.655290+00:00",
   "date": "2026-12-11",
   "market": {
     "regime": "DEFENSIVE",
@@ -56,11 +56,11 @@
     "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796975760-nemesiis-update-and-c/"
   },
   "painpoint": {
-    "title_en": "Advanced Digital Planners and Tablet Productivity Templates",
-    "title_he": "מתכננים דיגיטליים ותבניות פרודוקטיביות לטאבלטים",
-    "validation_score": 94,
-    "weekend_mvp_verdict_en": "Days 1-3: Design hyperlinked PDF planner in InDesign. Days 4-7: Upload product to Gumroad and Etsy with polished mockup visuals. Days 8-14: Publish 5 TikTok demo videos and launch Pinterest ad campaign.",
-    "mvp_live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-advanced-digital-planners-and-tablet-pr/"
+    "title_en": "Personalized Pet Memorial Gifts and Custom Pet Merchandise",
+    "title_he": "מוצרי הנצחה ומתנות אישיות לחיות מחמד בהתאמה אישית",
+    "validation_score": 91,
+    "weekend_mvp_verdict_en": "Days 1-3: Setup Shopify store and connect Printify API. Days 4-7: Create design templates and AI preview widget. Days 8-10: Launch initial Meta UGC campaigns. Days 11-14: Optimize checkout funnel and fulfill first 10 orders.",
+    "mvp_live_url": ""
   },
   "labs_builds": [
     {
