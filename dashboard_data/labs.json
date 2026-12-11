@@ -1,13 +1,45 @@
 {
-  "generated_at": "2026-12-10T23:57:04.822359+00:00",
+  "generated_at": "2026-12-11T07:35:10.165849+00:00",
   "stats": {
     "total_live": 21,
-    "saas_mvp": 1,
+    "saas_mvp": 2,
     "ecom_kit": 2,
     "job_poc": 2,
-    "content_pack": 16
+    "content_pack": 15
   },
   "builds": [
+    {
+      "id": "ecom-advanced-digital-planners-and-tablet-pr",
+      "slug": "ecom-advanced-digital-planners-and-tablet-pr",
+      "kind": "ecom_kit",
+      "track": "ecommerce",
+      "title": "Advanced Digital Planners and Tablet Productivity Templates",
+      "summary": "Retail $27 · 96% margin · Max CAC $15",
+      "score": 94,
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-advanced-digital-planners-and-tablet-pr/",
+      "source_id": "pp-ecom-advanced-digital-planners-and-tablet",
+      "status": "live",
+      "human_gate_required": true,
+      "files_count": 6,
+      "created_at": "2026-12-11T07:35:10.155170+00:00",
+      "updated_at": "2026-12-11T07:35:10.155170+00:00"
+    },
+    {
+      "id": "mvp-automated-product-research-and-trend-sco",
+      "slug": "mvp-automated-product-research-and-trend-sco",
+      "kind": "saas_mvp",
+      "track": "saas",
+      "title": "Automated Product Research and Trend Scouting for E-commerce Sellers",
+      "summary": "An AI-powered intelligence platform that analyzes real-time demand data across eBay, Etsy, and POD platforms to generate automated profitability reports and product recommendations.",
+      "score": 90,
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/mvp-automated-product-research-and-trend-sco/",
+      "source_id": "pp-saas-automated-product-research-and-trend",
+      "status": "live",
+      "human_gate_required": true,
+      "files_count": 5,
+      "created_at": "2026-12-11T07:35:10.116164+00:00",
+      "updated_at": "2026-12-11T07:35:10.116164+00:00"
+    },
     {
       "id": "post-post-4-1796947023-scaling-git-for-agent",
       "slug": "post-post-4-1796947023-scaling-git-for-agent",
@@ -311,38 +343,6 @@
       "files_count": 5,
       "created_at": "2026-12-09T01:41:13.141846+00:00",
       "updated_at": "2026-12-09T01:41:13.141846+00:00"
-    },
-    {
-      "id": "post-post-1-1796780470-microsoft-patch-tuesd",
-      "slug": "post-post-1-1796780470-microsoft-patch-tuesd",
-      "kind": "content_pack",
-      "track": "cyber_soc",
-      "title": "Microsoft Patch Tuesday and Exchange Zero-Day",
-      "summary": "עוד חודש, עוד סבב של 1,300 פאצ'ים שצריך להטמיע בארגון.",
-      "score": 90,
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796780470-microsoft-patch-tuesd/",
-      "source_id": "post-1-1796780470",
-      "status": "live",
-      "human_gate_required": true,
-      "files_count": 5,
-      "created_at": "2026-12-09T01:41:13.113290+00:00",
-      "updated_at": "2026-12-09T01:41:13.113290+00:00"
-    },
-    {
-      "id": "ecom-ai-generated-pet-portraits-and-memorial",
-      "slug": "ecom-ai-generated-pet-portraits-and-memorial",
-      "kind": "ecom_kit",
-      "track": "ecommerce",
-      "title": "AI-Generated Pet Portraits and Memorial Keepsakes",
-      "summary": "Retail $75 · 67% margin · Max CAC $27",
-      "score": 90,
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-ai-generated-pet-portraits-and-memorial/",
-      "source_id": "pp-ecom-ai-generated-pet-portraits-and-memor",
-      "status": "live",
-      "human_gate_required": true,
-      "files_count": 6,
-      "created_at": "2026-12-09T01:19:44.504978+00:00",
-      "updated_at": "2026-12-09T01:19:44.504978+00:00"
     }
   ]
 }

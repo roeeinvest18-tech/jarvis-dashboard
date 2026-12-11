@@ -1,3 +1,3 @@
-# AI-Generated Pet Portraits and Memorial Keepsakes — E-Commerce Launch Kit
+# Advanced Digital Planners and Tablet Productivity Templates — E-Commerce Launch Kit
 
 Sandbox storefront preview and manual launch kit. No marketplace store is opened automatically.

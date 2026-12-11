@@ -1,5 +1,5 @@
 (function () {
-  const SLUG = "ecom-ai-generated-pet-portraits-and-memorial";
+  const SLUG = "ecom-advanced-digital-planners-and-tablet-pr";
   const textIn = document.getElementById('custom-text');
   const styleIn = document.getElementById('custom-style');
   const outText = document.getElementById('preview-text');
