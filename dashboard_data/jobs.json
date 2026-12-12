@@ -1,56 +1,223 @@
 {
-  "generated_at": "2026-12-11T07:55:40.201300+00:00",
+  "generated_at": "2026-12-12T00:21:13.346284+00:00",
   "stats": {
-    "total_scanned": 15,
-    "matched_count": 9,
-    "ai_count": 3,
+    "total_scanned": 23,
+    "matched_count": 14,
+    "ai_count": 5,
     "cyber_count": 3,
     "scraping_count": 0,
-    "web_count": 3
+    "web_count": 6
   },
   "jobs": [
     {
-      "id": "remoteok-1138743",
-      "title": "Senior Project Manager, Automation & AI Transformation (Ensono)",
-      "platform": "RemoteOK (Live Cloud)",
-      "track": "ai_automation",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-project-manager-automation-ai-transformation-ensono-1138743",
-      "posted_at": "2026-12-08",
-      "budget": "Remote / Competitive",
-      "budget_type": "remote",
+      "id": "hn-50856553",
+      "title": "HN Contract: Location: Tallinn, Estonia Remote: Yes Willing to relocate: No Technologies: React, Next",
+      "platform": "HackerNews Freelance (Live)",
+      "track": "web_dashboards",
+      "url": "https://news.ycombinator.com/item?id=50856553",
+      "posted_at": "2026-12-11",
+      "budget": "Direct Contract / Freelance",
+      "budget_type": "contract",
       "budget_val": 0,
-      "match_score": 75,
+      "match_score": 99,
       "skills": [
-        "Ai",
-        "Automation",
-        "Workflow"
+        "Next.Js",
+        "React",
+        "Tailwind",
+        "Dashboard",
+        "Frontend"
       ],
-      "first_seen_at": "2026-12-09T22:15:49.063462+00:00",
-      "poc_blueprint": "",
-      "client_problem": "The company needs a senior project manager to lead cross-functional automation and AI transformation initiatives.",
-      "proposal_draft": "Hey, I saw you are scaling your automation portfolio and need someone to bridge technical execution with business value. I have built multiple custom AI workflows and managed end-to-end integration projects using Python and n8n. How are you currently tracking dependencies across your cross-functional AI pipeline rollouts?\n\nBest,\nRoee"
+      "first_seen_at": "2026-12-12T00:21:13.346284+00:00",
+      "poc_blueprint": "Architecture: Modular Next.js app with TypeScript, Zustand for state, and Tailwind CSS. 3-Step MVP: Initialize base layouts, wire up dynamic page routing with state hooks, and configure Vitest for component testing. Flow: User Input -> State Action -> Rendered Component UI.",
+      "client_problem": "The client needs a frontend engineer proficient in React, Next.js, and TypeScript to build scalable web applications.",
+      "proposal_draft": "I saw your stack and have deep experience shipping high-performance React and Next.js applications with TypeScript and Tailwind. I regularly build custom web interfaces with strict type safety and optimized bundle sizes. How are you currently handling state management and your test coverage for components?\n\nI also put together a small working prototype for your setup so you can test the flow directly: https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/poc-hn-50856553-hn-contract-location-t/\n\nBest,\nRoee",
+      "poc_live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/poc-hn-50856553-hn-contract-location-t/",
+      "poc_verified": true
     },
     {
-      "id": "arbeitnow-remote-customer-incident-response-manager-313067",
-      "title": "Customer Incident Response Manager (ElevenLabs)",
-      "platform": "Arbeitnow Remote (Live Cloud)",
+      "id": "jobicy-168495",
+      "title": "Fullstack Data Scientist - freelancer (Lingaro)",
+      "platform": "Jobicy (Live Cloud)",
+      "track": "web_dashboards",
+      "url": "https://jobicy.com/jobs/168495-fullstack-data-scientist-freelancer",
+      "posted_at": "2026-12-11",
+      "budget": "Remote / Contract",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 92,
+      "skills": [
+        "Analytics",
+        "Fullstack"
+      ],
+      "first_seen_at": "2026-12-12T00:21:13.346284+00:00",
+      "poc_blueprint": "Architecture: Python FastAPI backend paired with LangChain, ChromaDB vector store, and a lightweight React UI. 3-Step MVP: Build the document ingestion pipeline, set up vector retrieval with a reranker, and wrap the agent logic in an API endpoint. Flow: Raw Document -> Chunking & Embedding -> Retrieved Context LLM Response.",
+      "client_problem": "The client needs a fullstack data scientist to design and build end-to-end GenAI and RAG applications.",
+      "proposal_draft": "I build custom GenAI apps using LangGraph and Python, pairing robust RAG pipelines with clean operational backends. I can help implement hybrid search and vector database retrieval with solid guardrails. What vector store and embedding models are you planning to use for the ingestion layer?\n\nI also put together a small working prototype for your setup so you can test the flow directly: https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/poc-jobicy-168495-fullstack-data-scientist/\n\nBest,\nRoee",
+      "poc_live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/poc-jobicy-168495-fullstack-data-scientist/",
+      "poc_verified": true
+    },
+    {
+      "id": "wwr-710977253",
+      "title": "GitLab: Fullstack Engineer (Typescript), AI Engineering: Duo Client SDK",
+      "platform": "WeWorkRemotely (Live Cloud)",
+      "track": "ai_automation",
+      "url": "https://weworkremotely.com/remote-jobs/gitlab-fullstack-engineer-typescript-ai-engineering-duo-client-sdk?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "posted_at": "Fri, 11 Dec 2026",
+      "budget": "Remote / Contract",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 81,
+      "skills": [
+        "Ai",
+        "Workflow"
+      ],
+      "first_seen_at": "2026-12-12T00:21:13.346284+00:00",
+      "poc_blueprint": "",
+      "client_problem": "The client requires a fullstack engineer to work on TypeScript-based AI engineering and client SDKs.",
+      "proposal_draft": "I develop TypeScript applications and custom AI workflows that integrate tightly with client SDKs and backend services. My focus is clean developer tooling and reliable API interfaces. What specific client SDK features are you prioritizing for the upcoming release?\n\nBest,\nRoee"
+    },
+    {
+      "id": "wwr-271818063",
+      "title": "Anthropic: Data Center Electrical Engineer",
+      "platform": "WeWorkRemotely (Live Cloud)",
+      "track": "ai_automation",
+      "url": "https://weworkremotely.com/remote-jobs/anthropic-data-center-electrical-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "posted_at": "Fri, 11 Dec 2026",
+      "budget": "Remote / Contract",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 81,
+      "skills": [
+        "Anthropic",
+        "Ai"
+      ],
+      "first_seen_at": "2026-12-12T00:21:13.346284+00:00",
+      "poc_blueprint": "",
+      "client_problem": "The client needs a data center electrical engineer to support power infrastructure for frontier AI systems.",
+      "proposal_draft": "I am an engineer focused on automation, infrastructure, and technical execution for high-demand technical environments. While my core background leans toward software and AI systems, I adapt quickly to hardware challenges. What specific power distribution milestones are on your roadmap for this quarter?\n\nBest,\nRoee"
+    },
+    {
+      "id": "jobicy-168527",
+      "title": "Senior Software Engineer, Internal Tools & AI Automation (TRM Labs)",
+      "platform": "Jobicy (Live Cloud)",
+      "track": "ai_automation",
+      "url": "https://jobicy.com/jobs/168527-senior-software-engineer-internal-tools-ai-automation",
+      "posted_at": "2026-12-11",
+      "budget": "Remote / Contract",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 81,
+      "skills": [
+        "Ai",
+        "Ai Automation",
+        "Automation"
+      ],
+      "first_seen_at": "2026-12-12T00:21:13.346284+00:00",
+      "poc_blueprint": "",
+      "client_problem": "The client needs a senior software engineer to build internal tools and AI automation pipelines.",
+      "proposal_draft": "I build custom internal tools, automation scripts, and LLM agents using Python and n8n to streamline operational workflows. I can help connect your internal databases to secure agentic tooling. What internal systems are you looking to automate first?\n\nBest,\nRoee"
+    },
+    {
+      "id": "jobicy-168525",
+      "title": "Security Operations Analyst (Huntress)",
+      "platform": "Jobicy (Live Cloud)",
       "track": "cyber_soc",
-      "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-customer-incident-response-manager-313067",
-      "posted_at": "Recent",
-      "budget": "Remote",
+      "url": "https://jobicy.com/jobs/168525-security-operations-analyst-3",
+      "posted_at": "2026-12-11",
+      "budget": "Remote / Contract",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 81,
+      "skills": [
+        "Cybersecurity",
+        "Soc",
+        "Threat"
+      ],
+      "first_seen_at": "2026-12-12T00:21:13.346284+00:00",
+      "poc_blueprint": "",
+      "client_problem": "The client needs a security operations analyst to monitor threats and handle incident response.",
+      "proposal_draft": "I am a SOC Tier 1 analyst experienced in monitoring threat telemetry, triaging security alerts, and hardening defensive postures. I can jump into alert queues and assist with log analysis right away. What SIEM platform are you currently using for your log aggregation?\n\nBest,\nRoee"
+    },
+    {
+      "id": "jobicy-168487",
+      "title": "SEO & AI Search Specialist (saas.group)",
+      "platform": "Jobicy (Live Cloud)",
+      "track": "ai_automation",
+      "url": "https://jobicy.com/jobs/168487-seo-ai-search-specialist",
+      "posted_at": "2026-12-11",
+      "budget": "Remote / Contract",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 81,
+      "skills": [
+        "Ai",
+        "Claude",
+        "Chatgpt"
+      ],
+      "first_seen_at": "2026-12-12T00:21:13.346284+00:00",
+      "poc_blueprint": "",
+      "client_problem": "The client needs an SEO and AI search specialist to optimize web scraping and search performance for ScraperAPI.",
+      "proposal_draft": "I build data extraction pipelines and AI search integrations that help process web data at scale. I understand how to handle scraping bottlenecks and structured output generation. What data extraction volume are you processing daily right now?\n\nBest,\nRoee"
+    },
+    {
+      "id": "jobicy-168492",
+      "title": "Customer Incident Response Manager (Elevenlabs)",
+      "platform": "Jobicy (Live Cloud)",
+      "track": "cyber_soc",
+      "url": "https://jobicy.com/jobs/168492-customer-incident-response-manager",
+      "posted_at": "2026-12-11",
+      "budget": "Remote / Contract",
       "budget_type": "remote",
       "budget_val": 0,
       "match_score": 75,
       "skills": [
         "Incident Response"
       ],
-      "first_seen_at": "2026-12-11T07:55:40.201300+00:00",
+      "first_seen_at": "2026-12-12T00:21:13.346284+00:00",
       "poc_blueprint": "",
-      "client_problem": "The company requires a customer incident response manager to handle complex technical escalations and security issues.",
-      "proposal_draft": "Hey, I saw your incident response team is scaling up to support enterprise users across multiple regions. My background as a SOC Tier 1 analyst helps me triage alerts and structure clean remediation workflows quickly. What specific ticketing or SIEM integrations are you using for initial alert triage right now?\n\nBest,\nRoee"
+      "client_problem": "The client needs a customer incident response manager to handle user security and technical issues.",
+      "proposal_draft": "I have experience working in security operations and handling complex technical incidents with clear communication. I can help streamline your escalation workflows and response playbooks. How do you currently categorize incoming customer incidents by severity?\n\nBest,\nRoee"
     },
     {
-      "id": "wwr-486231569",
+      "id": "remoteok-1138848",
+      "title": "Business Operations & Admin Coordinator (D2B)",
+      "platform": "RemoteOK (Live Cloud)",
+      "track": "web_dashboards",
+      "url": "https://remoteOK.com/remote-jobs/remote-business-operations-admin-coordinator-d2b-1138848",
+      "posted_at": "2026-12-10",
+      "budget": "Remote / Competitive",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 75,
+      "skills": [
+        "Shopify"
+      ],
+      "first_seen_at": "2026-12-12T00:21:13.346284+00:00",
+      "poc_blueprint": "",
+      "client_problem": "The client needs a business operations and admin coordinator to manage operational workflows.",
+      "proposal_draft": "I am highly organized with strong technical proficiency in managing digital workflows and operational dashboards. I can help streamline your day-to-day administrative tracking and client communications. What tools are you currently using for your primary operations tracking?\n\nBest,\nRoee"
+    },
+    {
+      "id": "arbeitnow-ai-engineer-agentic-ai-berlin-31383",
+      "title": "AI Engineer, Agentic AI (m/w/d) (Weiler Consult GmbH)",
+      "platform": "Arbeitnow Remote (Live Cloud)",
+      "track": "ai_automation",
+      "url": "https://www.arbeitnow.com/jobs/companies/weiler-consult-gmbh/ai-engineer-agentic-ai-berlin-31383",
+      "posted_at": "Recent",
+      "budget": "Remote",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 75,
+      "skills": [
+        "Ai"
+      ],
+      "first_seen_at": "2026-12-12T00:21:13.346284+00:00",
+      "poc_blueprint": "",
+      "client_problem": "The client needs an AI engineer to build agentic AI workflows and systems for enterprise clients.",
+      "proposal_draft": "I build modular AI agents and Python automation workflows tailored to complex business reporting needs. I focus on creating reliable, autonomous task loops that integrate smoothly into existing stacks. What specific business processes are your current agents struggling with?\n\nBest,\nRoee"
+    },
+    {
+      "id": "wwr-44961324",
       "title": "Tailscale: Product Designer, Docs & Learning",
       "platform": "WeWorkRemotely (Live Cloud)",
       "track": "web_dashboards",
@@ -66,11 +233,11 @@
       ],
       "first_seen_at": "2026-12-10T06:05:27.972818+00:00",
       "poc_blueprint": "",
-      "client_problem": "The company is looking for a product designer to shape technical documentation and learning experiences.",
-      "proposal_draft": "Hey, I saw you are looking for a product designer to make complex networking docs and learning tools easier to navigate. I design developer interfaces, dashboards, and landing pages with a strong focus on UX clarity using Figma and Next.js. What framework are your current documentation pages built with?\n\nBest,\nRoee"
+      "client_problem": "The client needs a product designer to create clear developer documentation and learning resources.",
+      "proposal_draft": "I design clean documentation interfaces and technical dashboards in Figma with a strong focus on user experience. I understand how to present complex technical concepts clearly to developers. What documentation framework or static site generator are you using?\n\nBest,\nRoee"
     },
     {
-      "id": "wwr-719277472",
+      "id": "wwr-25035247",
       "title": "Tailscale: Product Designer, Docs & Learning",
       "platform": "WeWorkRemotely (Live Cloud)",
       "track": "web_dashboards",
@@ -86,8 +253,8 @@
       ],
       "first_seen_at": "2026-12-10T06:05:27.972818+00:00",
       "poc_blueprint": "",
-      "client_problem": "The company needs a product designer to improve technical documentation and learning flows for Canadian remote users.",
-      "proposal_draft": "Hey, I saw you are expanding your design efforts for developer documentation and learning portals. I build clean, intuitive UI components and dashboards in Figma and Tailwind. Are you currently using a headless CMS to manage your docs content?\n\nBest,\nRoee"
+      "client_problem": "The client needs a product designer to create technical documentation and learning materials.",
+      "proposal_draft": "I design intuitive UI layouts and technical documentation experiences with a strong emphasis on readability and structure. I can help organize your guides into a cohesive, developer-friendly layout in Figma. What format are your current learning materials stored in?\n\nBest,\nRoee"
     },
     {
       "id": "remoteok-1138817",
@@ -105,11 +272,11 @@
       ],
       "first_seen_at": "2026-12-10T23:55:35.412258+00:00",
       "poc_blueprint": "",
-      "client_problem": "The company needs a field marketing associate to support autonomous drone operations and customer engagement.",
-      "proposal_draft": "Hey, I saw you are expanding field operations and marketing for autonomous drone technology. While my primary focus is building AI applications and dashboards, I understand how to present technical products clearly to users. What channels are you focusing on for your upcoming field demos?\n\nBest,\nRoee"
+      "client_problem": "The client needs a field marketing associate to support autonomous drone technology campaigns.",
+      "proposal_draft": "I combine technical understanding with strong communication skills to support product launches and outreach campaigns. I can help produce technical collateral that clearly explains complex hardware and software features. What key markets are you targeting for your upcoming campaigns?\n\nBest,\nRoee"
     },
     {
-      "id": "wwr-583517263",
+      "id": "wwr-563105001",
       "title": "Samsara: Director, Product Design",
       "platform": "WeWorkRemotely (Live Cloud)",
       "track": "web_dashboards",
@@ -124,67 +291,8 @@
       ],
       "first_seen_at": "2026-12-10T06:05:27.972818+00:00",
       "poc_blueprint": "",
-      "client_problem": "The company requires a director of product design to oversee the Connected Operations Cloud platform experience.",
-      "proposal_draft": "Hey, I saw you are scaling design leadership for your IoT and physical operations cloud platform. I design data-dense analytics dashboards and administrative panels with a strong focus on workflow efficiency. What is your current design system stack for web applications?\n\nBest,\nRoee"
-    },
-    {
-      "id": "remoteok-1138810",
-      "title": "AI Research Engineer (Multi-Modal Agents) (Tether Operations Limited)",
-      "platform": "RemoteOK (Live Cloud)",
-      "track": "ai_automation",
-      "url": "https://remoteOK.com/remote-jobs/remote-ai-research-engineer-multi-modal-agents-tether-operations-limited-1138810",
-      "posted_at": "2026-12-09",
-      "budget": "Remote / Competitive",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 61,
-      "skills": [
-        "Ai"
-      ],
-      "first_seen_at": "2026-12-10T23:55:35.412258+00:00",
-      "poc_blueprint": "",
-      "client_problem": "The company is seeking an AI research engineer to develop multi-modal agent systems for digital finance products.",
-      "proposal_draft": "Hey, I saw you are building multi-modal AI agents for blockchain and financial infrastructure integration. I develop custom AI apps and automated pipelines using Python and vector stores. What model framework are you using for your multi-modal agent orchestration?\n\nBest,\nRoee"
-    },
-    {
-      "id": "remoteok-1138803",
-      "title": "Core Systems Automation Engineer (Intermedia)",
-      "platform": "RemoteOK (Live Cloud)",
-      "track": "ai_automation",
-      "url": "https://remoteOK.com/remote-jobs/remote-core-systems-automation-engineer-intermedia-1138803",
-      "posted_at": "2026-12-09",
-      "budget": "Remote / Competitive",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 61,
-      "skills": [
-        "Automation"
-      ],
-      "first_seen_at": "2026-12-10T06:05:27.972818+00:00",
-      "poc_blueprint": "",
-      "client_problem": "The company needs a core systems automation engineer to build operational workflows in Georgia.",
-      "proposal_draft": "Hey, I saw you are looking to scale your core cloud communications infrastructure through automation. I build robust backend workflows using Python and n8n to connect disparate enterprise systems. What is the primary scripting language your team uses for cloud automation right now?\n\nBest,\nRoee"
-    },
-    {
-      "id": "remoteok-1138820",
-      "title": "Senior Detection Engineer (Graylog)",
-      "platform": "RemoteOK (Live Cloud)",
-      "track": "cyber_soc",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-detection-engineer-graylog-1138820",
-      "posted_at": "2026-12-09",
-      "budget": "Remote / Competitive",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 55,
-      "skills": [
-        "Detection",
-        "Siem",
-        "Threat"
-      ],
-      "first_seen_at": "2026-12-10T23:55:35.412258+00:00",
-      "poc_blueprint": "",
-      "client_problem": "The company needs a senior detection engineer to build threat detection rules for an AI-powered SIEM platform.",
-      "proposal_draft": "Hey, I saw you are expanding your detection engineering team for an AI-driven SIEM platform. My background as a SOC Tier 1 analyst gives me direct insight into writing reliable log queries and reducing false positives. What log ingestion formats do you prioritize for your current detection rules?\n\nBest,\nRoee"
+      "client_problem": "The client needs a director of product design to lead design operations for an IoT cloud platform.",
+      "proposal_draft": "I design complex analytics dashboards and admin panels, ensuring data from physical operations is easy for users to interpret. I bring a strong eye for UI systems and user workflow efficiency. How large is your current product design team?\n\nBest,\nRoee"
     }
   ]
 }

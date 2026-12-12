@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T23:08:59.655290+00:00",
-  "date": "2026-12-11",
+  "generated_at": "2026-12-12T00:22:35.737566+00:00",
+  "date": "2026-12-12",
   "market": {
     "regime": "DEFENSIVE",
     "top3": [
@@ -32,28 +32,28 @@
   },
   "jobs": [
     {
-      "id": "remoteok-1138743",
-      "title": "Senior Project Manager, Automation & AI Transformation (Ensono)",
-      "platform": "RemoteOK (Live Cloud)",
-      "match_score": 75,
-      "has_poc": false,
-      "poc_live_url": ""
+      "id": "hn-50856553",
+      "title": "HN Contract: Location: Tallinn, Estonia Remote: Yes Willing to relocate: No Technologies: ",
+      "platform": "HackerNews Freelance (Live)",
+      "match_score": 99,
+      "has_poc": true,
+      "poc_live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/poc-hn-50856553-hn-contract-location-t/"
     },
     {
-      "id": "arbeitnow-remote-customer-incident-response-manager-313067",
-      "title": "Customer Incident Response Manager (ElevenLabs)",
-      "platform": "Arbeitnow Remote (Live Cloud)",
-      "match_score": 75,
-      "has_poc": false,
-      "poc_live_url": ""
+      "id": "jobicy-168495",
+      "title": "Fullstack Data Scientist - freelancer (Lingaro)",
+      "platform": "Jobicy (Live Cloud)",
+      "match_score": 92,
+      "has_poc": true,
+      "poc_live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/poc-jobicy-168495-fullstack-data-scientist/"
     }
   ],
   "content": {
-    "id": "post-1-1796975760",
-    "topic": "NemesIIS Update and CVE-2026-105519 Out-of-band Patch",
+    "id": "post-1-1797034952",
+    "topic": "NemesIIS Exploits Using Cmd-X Headers For Command Execution",
     "category": "cyber_soc",
-    "opening_hook": "כשאנליסט ב SOC רואה בקשות GET מוזרות שמריצות שאילתות על משתמשי מערכת וקבוצות Windows ישירות מתוך ה URL, ברור שמדובר במשהו חריג.",
-    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796975760-nemesiis-update-and-c/"
+    "opening_hook": "כשאתה בודק לוגים של IIS ורואה פתאום בקשות עם כותרות מוזרות, אתה מבין מיד שהתקיפה עברה לשלב הבא.",
+    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797034952-nemesiis-exploits-usi/"
   },
   "painpoint": {
     "title_en": "Personalized Pet Memorial Gifts and Custom Pet Merchandise",
@@ -64,31 +64,31 @@
   },
   "labs_builds": [
     {
-      "slug": "post-post-4-1796975760-router-hygiene-and-pe",
+      "slug": "post-post-4-1797034952-open-sourcing-infire",
       "kind": "content_pack",
-      "title": "Router Hygiene and Persistent Exploitation of Legacy Devices",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1796975760-router-hygiene-and-pe/",
+      "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797034952-open-sourcing-infire/",
       "status": "live"
     },
     {
-      "slug": "post-post-3-1796975760-ai-cryptography-break",
+      "slug": "post-post-3-1797034952-datasette-llama-serve",
       "kind": "content_pack",
-      "title": "AI Cryptography Breakthroughs and Real Security Margins",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1796975760-ai-cryptography-break/",
+      "title": "datasette-llama-server 0.1a0",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797034952-datasette-llama-serve/",
       "status": "live"
     },
     {
-      "slug": "post-post-2-1796975760-claude-model-4-and-pr",
+      "slug": "post-post-2-1797034952-ai-s-cryptography-bre",
       "kind": "content_pack",
-      "title": "Claude Model 4 and Pretraining Data Misalignment",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1796975760-claude-model-4-and-pr/",
+      "title": "AI's Cryptography Breakthroughs Present a Danger and an Opportunity",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797034952-ai-s-cryptography-bre/",
       "status": "live"
     },
     {
-      "slug": "post-post-1-1796975760-nemesiis-update-and-c",
+      "slug": "post-post-1-1797034952-nemesiis-exploits-usi",
       "kind": "content_pack",
-      "title": "NemesIIS Update and CVE-2026-105519 Out-of-band Patch",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1796975760-nemesiis-update-and-c/",
+      "title": "NemesIIS Exploits Using Cmd-X Headers For Command Execution",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797034952-nemesiis-exploits-usi/",
       "status": "live"
     }
   ]

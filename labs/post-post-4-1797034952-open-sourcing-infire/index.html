@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; connect-src 'self' https://*.workers.dev https://*.up.railway.app; object-src 'none'; base-uri 'self'; frame-ancestors 'none'">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Anthropic policy updates prohibiting using Claude for cryptanalysis research — Publish Pack</title>
+  <title>Open-sourcing Infire: Lessons from building an inference engine in Rust — Publish Pack</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -22,26 +22,20 @@
 
       <section class="card" dir="rtl">
         <h2 style="margin:0 0 8px; font-size:1rem;">2. פוסט מוכן + תגובה ראשונה</h2>
-        <pre id="post-body">ההחלטה של אנתרופיק לאסור שימוש במודלים לפיתוח שיטות פיצוח לקריפטוגרפיה מעלה שאלות מעניינות על גבולות המחקר.
+        <pre id="post-body">כשאתה בונה מנוע הסקה מותאם אישית בשפת רוסט, אתה מגלה כמה שליטה על הזיכרון חסרה לך במערכות סטנדרטיות. הצורך לייעל את ניצולת כוח החישוב וה-GPU דוחף צוותי פיתוח לרדת לרמת הקוד הנמוכה ביותר, לנהל את זיכרון ה KV בצורה ידנית ולבנות קרנלים מותאמים אישית שיודעים להריץ מודלים בכמות משאבים מינימלית.
 
-המדיניות המעודכנת חוסמת במפורש ניסיונות לבנות אלגוריתמים חדשים שנועדו לשבור הצפנות נפוצות או לפתור בעיות מתמטיות שעליהן נשנית אבטחת המידע שלנו.
+בתכלס, ההחלטה הנדסית הזו מוכיחה שמי שרוצה ביצועים אמיתי במערכות AI חייב לגעת בקרביים של ניהול הזיכרון. השימוש בשפות בטוחות מבחינת זיכרון מונע באגים קריטיים שמתגלים בדרך כלל רק תחת עומס ייצור כבד, ומאפשר לארכיטקטים לשלוט בביצועים מקצה לקצה בלי הפתעות.
 
-מצד אחד, מודלי שפה מציגים יכולות מתקדמות בניתוח מתמטי שגורמות לחוקרים לבחון מחדש את החוזק של אלגוריתמים ישנים.
+האם הארכיטקטורה שלכם בנויה לעמוד בעומסי זיכרון קיצוניים של סוכני AI מורכבים?
 
-מצד שני, ההגבלה הזו מזכירה לנו שהסיכונים סביב יכולות אוטונומיות מתקדמות מחייבים קווים אדומים ברורים ברמת הספק.
-
-בתכלס, עבור מי שבונה סוכנים ומערכות מבוססות LLM, זה אומר שתכנון מערכות צריך לקחת בחשבון לא רק את האינטראקציה הרגילה, ואת האופן שבו המודל מנוצל למחקרים רגישים.
-
-האם הגבלות שימוש של ספקיות ענן באמת יעצרו חוקרים שרוצים לבדוק את הגבולות של אלגוריתמים מוצפנים?
-
-#AISafety #Cryptograhpy #LLM #CyberSecurity #ArtificialIntelligence</pre>
+#SoftwareEngineering #Rust #Cloudflare #Infrastructure #AI</pre>
         <div class="btns" dir="ltr">
           <button type="button" id="btn-copy-post">Copy Post Text</button>
           <button type="button" class="ghost" id="btn-copy-comment">Copy 1st Comment Link</button>
         </div>
         <p style="font-size:12px; color:var(--ink2); margin:14px 0 4px;">תגובה ראשונה (לשמירה על חשיפה אורגנית):</p>
-        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך Simon Willison:
-https://simonwillison.net/2026/Dec/8/anthropic/</pre>
+        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך Cloudflare Blog:
+https://blog.cloudflare.com/open-sourcing-infire/</pre>
         <div id="pack-status" dir="ltr" style="font-size:13px; color:#5ec28f; min-height:20px; margin-top:8px;"></div>
       </section>
     </div>
