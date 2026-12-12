@@ -1,0 +1,33 @@
+{
+  "title": "Custom Wall Art with AI Room Visualizer",
+  "sandbox_only": true,
+  "no_external_shop_created": true,
+  "unit_economics": {
+    "retail_usd": 110,
+    "cogs_usd": 45,
+    "platform_fee_usd": 12,
+    "net_profit_usd": 53,
+    "gross_margin_pct": 59,
+    "max_cac_usd": 34,
+    "breakeven_roas": 2.08
+  },
+  "supplier_recommendation": "Prodigi or Gelato for high-quality printing and framing.",
+  "target_platforms": "Shopify, Etsy, Meta Ads",
+  "ad_hooks_en": [
+    "Watch a raw memory turn into a custom Custom Wall Art with AI Room Visualizer in 15 seconds.",
+    "Why generic gifts get forgotten \u2014 and how custom Custom Wall Art with AI Room Visualizer stands out.",
+    "Preview your exact personalization live before it goes to print."
+  ],
+  "seo_keywords": [
+    "custom wall art",
+    "custom made to order",
+    "personalized keepsake",
+    "instant preview gift"
+  ],
+  "supplier_setup_checklist": [
+    "Review prototype & unit economics manually (no store has been opened automatically).",
+    "Create draft SKU in Prodigi or Gelato for high-quality printing and framing. and order 1 sample or verify print DPI.",
+    "Upload 4 lifestyle mockups + 15-sec live-preview screen recording.",
+    "Set retail price at $110 (Max profitable CAC: $34)."
+  ]
+}

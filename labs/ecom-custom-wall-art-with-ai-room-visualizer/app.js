@@ -1,5 +1,5 @@
 (function () {
-  const SLUG = "ecom-ai-generated-pet-portrait-keepsakes";
+  const SLUG = "ecom-custom-wall-art-with-ai-room-visualizer";
   const textIn = document.getElementById('custom-text');
   const styleIn = document.getElementById('custom-style');
   const outText = document.getElementById('preview-text');

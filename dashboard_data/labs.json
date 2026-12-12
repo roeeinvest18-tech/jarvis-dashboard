@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T00:22:35.577240+00:00",
+  "generated_at": "2026-12-12T07:38:34.278341+00:00",
   "stats": {
     "total_live": 21,
     "saas_mvp": 1,
@@ -8,6 +8,22 @@
     "content_pack": 16
   },
   "builds": [
+    {
+      "id": "ecom-custom-wall-art-with-ai-room-visualizer",
+      "slug": "ecom-custom-wall-art-with-ai-room-visualizer",
+      "kind": "ecom_kit",
+      "track": "ecommerce",
+      "title": "Custom Wall Art with AI Room Visualizer",
+      "summary": "Retail $110 · 59% margin · Max CAC $34",
+      "score": 82,
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-custom-wall-art-with-ai-room-visualizer/",
+      "source_id": "pp-ecom-custom-wall-art-with-ai-room-visuali",
+      "status": "live",
+      "human_gate_required": true,
+      "files_count": 6,
+      "created_at": "2026-12-12T07:38:34.260726+00:00",
+      "updated_at": "2026-12-12T07:38:34.260726+00:00"
+    },
     {
       "id": "post-post-4-1797034952-open-sourcing-infire",
       "slug": "post-post-4-1797034952-open-sourcing-infire",
@@ -327,22 +343,6 @@
       "files_count": 5,
       "created_at": "2026-12-10T06:07:25.539859+00:00",
       "updated_at": "2026-12-10T06:07:25.539859+00:00"
-    },
-    {
-      "id": "ecom-ai-generated-pet-portrait-keepsakes",
-      "slug": "ecom-ai-generated-pet-portrait-keepsakes",
-      "kind": "ecom_kit",
-      "track": "ecommerce",
-      "title": "AI-Generated Pet Portrait Keepsakes",
-      "summary": "Retail $55 · 64% margin · Max CAC $19",
-      "score": 89,
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-ai-generated-pet-portrait-keepsakes/",
-      "source_id": "pp-ecom-ai-generated-pet-portrait-keepsakes",
-      "status": "live",
-      "human_gate_required": true,
-      "files_count": 6,
-      "created_at": "2026-12-10T05:40:12.600357+00:00",
-      "updated_at": "2026-12-10T05:40:12.600357+00:00"
     }
   ]
 }

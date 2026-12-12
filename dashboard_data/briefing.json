@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T00:22:35.737566+00:00",
+  "generated_at": "2026-12-12T07:38:34.442672+00:00",
   "date": "2026-12-12",
   "market": {
     "regime": "DEFENSIVE",
@@ -56,13 +56,20 @@
     "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797034952-nemesiis-exploits-usi/"
   },
   "painpoint": {
-    "title_en": "Personalized Pet Memorial Gifts and Custom Pet Merchandise",
-    "title_he": "מוצרי הנצחה ומתנות אישיות לחיות מחמד בהתאמה אישית",
-    "validation_score": 91,
-    "weekend_mvp_verdict_en": "Days 1-3: Setup Shopify store and connect Printify API. Days 4-7: Create design templates and AI preview widget. Days 8-10: Launch initial Meta UGC campaigns. Days 11-14: Optimize checkout funnel and fulfill first 10 orders.",
+    "title_en": "Native Stripe Subscription Billing Widget for WordPress Dashboards",
+    "title_he": "הוספת מנגנון חיוב מנויים מבוסס Stripe ישירות ללוחות הבקרה של WordPress",
+    "validation_score": 88,
+    "weekend_mvp_verdict_en": "Build a WordPress plugin integrating Stripe Checkout embeds and basic subscription status tracking tables.",
     "mvp_live_url": ""
   },
   "labs_builds": [
+    {
+      "slug": "ecom-custom-wall-art-with-ai-room-visualizer",
+      "kind": "ecom_kit",
+      "title": "Custom Wall Art with AI Room Visualizer",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-custom-wall-art-with-ai-room-visualizer/",
+      "status": "live"
+    },
     {
       "slug": "post-post-4-1797034952-open-sourcing-infire",
       "kind": "content_pack",
@@ -82,13 +89,6 @@
       "kind": "content_pack",
       "title": "AI's Cryptography Breakthroughs Present a Danger and an Opportunity",
       "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797034952-ai-s-cryptography-bre/",
-      "status": "live"
-    },
-    {
-      "slug": "post-post-1-1797034952-nemesiis-exploits-usi",
-      "kind": "content_pack",
-      "title": "NemesIIS Exploits Using Cmd-X Headers For Command Execution",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797034952-nemesiis-exploits-usi/",
       "status": "live"
     }
   ]
