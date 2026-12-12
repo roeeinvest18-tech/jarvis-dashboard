@@ -1,98 +1,98 @@
 {
-  "generated_at": "2026-12-12T00:22:32.172784+00:00",
+  "generated_at": "2026-12-12T08:03:16.370041+00:00",
   "stats": {
     "total_drafted": 4,
-    "cyber_count": 3,
-    "ai_count": 1
+    "cyber_count": 2,
+    "ai_count": 2
   },
   "posts": [
     {
-      "id": "post-1-1797034952",
-      "topic": "NemesIIS Exploits Using Cmd-X Headers For Command Execution",
+      "id": "post-1-1797062596",
+      "topic": "SharePoint 0-Day exploited before patch and in-memory persistence",
       "category": "cyber_soc",
-      "source_url": "https://isc.sans.edu/diary/rss/33616",
-      "source_platform": "SANS ISC Handler Diaries",
+      "source_url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+      "source_platform": "The Hacker News (Cybersecurity & Threats)",
       "posted_at": "Updated 2026-12-12 (Auto)",
       "credibility_score": "9/10",
-      "credibility_rationale": "High-fidelity incident diary from SANS ISC detailing real-world active exploitation telemetry against IIS web servers.",
+      "credibility_rationale": "Direct threat intelligence report based on investigations by Google Threat Intelligence Group GTIG and Mandiant regarding campaign Storm-2562 / Plume Castle.",
       "key_takeaways": [
-        "Attackers are leveraging custom X-Cmd HTTP headers to achieve remote code execution on vulnerable Internet Information Services setups.",
-        "Analyst telemetry confirms complex payload delivery embedded directly inside ASP.NET web admin paths.",
-        "SOC teams need to inspect raw HTTP header streams for anomalous command execution patterns rather than relying solely on signature alerts."
+        "SharePoint flaw CVE-2026-56164 was actively exploited two months prior to public patch availability.",
+        "Attackers utilized in-memory framework COLDSTART and firmware-persistent bootkit FLASHHILL on Citrix NetScaler.",
+        "Lateral movement relied on stolen ASP.NET cryptographic keys and fileless WinRM deserialization gadgets."
       ],
-      "post_angle": "זווית מהשטח / SOC & Ops",
-      "opening_hook": "כשאתה בודק לוגים של IIS ורואה פתאום בקשות עם כותרות מוזרות, אתה מבין מיד שהתקיפה עברה לשלב הבא.",
-      "linkedin_post": "כשאתה בודק לוגים של IIS ורואה פתאום בקשות עם כותרות מוזרות, אתה מבין מיד שהתקיפה עברה לשלב הבא. בתצפיות מהשטח ראינו קמפיינים שמשתמשים בכותרת HTTP ייעודית כדי להעביר פקודות ישירות אל תוך הסביבה. הפקודות האלו רצות דרך מנגנונים פנימיים ומנסים לייצר תיקיות נסתרות מבלי להשאיר רעש בבקשות הסטנדרטיות.\n\nבתכלס, עבור אנליסט SOC ביום יום, זה אומר שחייבים להרחיב את הניטור מעבר לבדיקת פרמטרים רגילים ב URL. אם ה SIEM שלכם אינו מוגדר לנתח כותרות מותאמות אישית שמגיעות מבקשות רשת חשודות, אתם עלולים לפספס את שלב הריצה הראשוני של התוקף. צריך לעבור על הכלים ולחפש חריגות במבנה הבקשה עצמה.\n\nאיך אתם מוודאים שהמוצבים שלכם תופסים כותרות זדוניות כאלו בתוך שטף התעבורה?\n\n#CyberSecurity #SOC #ThreatHunting #Infosec #IIS",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797034952-nemesiis-exploits-usi/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797034952-nemesiis-exploits-usi/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך SANS ISC Handler Diaries:\nhttps://isc.sans.edu/diary/rss/33616",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך SANS ISC Handler Diaries: Attackers are leveraging custom X-Cmd HTTP headers to achieve remote code execution on vulnerable Internet Inf"
+      "post_angle": "זווית מהשטח / SOC & Ops: התמודדות עם תקיפות שאינן משאירות עקבות בדיסק ומנטרלות את ההנחה שאתחול או פאץ' פותרים את הבעיה.",
+      "opening_hook": "ההנחה הרווחת בקרב צוותי תגובה שאתחול שרת או התקנת פאץ' מנקים אחיזה של תוקף מתרסקת מול קמפיינים מודרניים.",
+      "linkedin_post": "ההנחה הרווחת בקרב צוותי תגובה שאתחול שרת או התקנת פאץ' מנקים אחיזה של תוקף מתרסקת מול קמפיינים מודרניים.\n\nבאירועי תקיפה של קבוצת Plume Castle שנחשפו על ידי מנדיאנט וגוגל, חולשת Zero-Day בשרתי SharePoint המסומנת כ CVE-2026-56164 נוצלה חודשיים שלמים לפני ששוחרר לה תיקון רשמי. התוקפים לא הסתפקו רק בגישה ראשונית דרך הרשת החיצונית, אלא עברו באופן שקט לשרתי IIS פנימיים תוך גניבת מפתחות הצפנה של ASP.NET וביצוע תנועה רוחבית נטולת קבצים באמצעות WinRM וגאדג'טים של דה-סריאליזציה. מה שהפך את האירוע לקשה במיוחד לזיהוי הוא השימוש בפריימוורק בשם COLDSTART שפועל בתוך הזיכרון החי של השרת בלבד, מרכיב מחדש מטענים זדוניים ומקבל פקודות דרך עוגיות HTTP מוצפנות בלי לגעת במערכת הקבצים.\n\nבתכלס, עבור אנליסטים במשמרת SOC וצוותי Incident Response, המשמעות היא שניטור של יצירת קבצים חדשים או בדיקות תוכנה זדונית שגרתיות בדיסק פשוט מפספסים את האירוע לחלוטין. במקום לחפש קבצים חשודים בתיקיות זמניות, חייבים להתרכז בבדיקות של תהליכי w3wp.exe בזמן אמת, ניתוח תעבורת RPC וחיבורי WinRM פנימיים בין שרתי שער לשרתי יישומים, ואימות עקביות של מודולים שנטענים לזיכרון השרת. במקביל, כשיש חשד לפריצה בשערי NetScaler, יש לוודא שהבדיקה יורדת עד לרמת ה Bootkit ולא נעצרת בעדכון גרסת קושחה שטחית.\n\nהאם מנגנוני הניטור שלכם מזהים תנועה רוחבית מבוססת WinRM בין שרתים ללא יצירת קובץ על הדיסק?\n\n#CyberSecurity #SOC #IncidentResponse #ThreatHunting #SharePoint",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797062596-sharepoint-0-day-expl/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797062596-sharepoint-0-day-expl/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך The Hacker News:\nhttps://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך The Hacker News: SharePoint flaw CVE-2026-56164 was actively exploited two months prior to public patch availability."
     },
     {
-      "id": "post-2-1797034952",
-      "topic": "AI's Cryptography Breakthroughs Present a Danger and an Opportunity",
+      "id": "post-2-1797062596",
+      "topic": "Look-Alike Address Poisoning in Cryptocurrency Transfers",
       "category": "cyber_soc",
-      "source_url": "https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html",
+      "source_url": "https://www.schneier.com/blog/archives/2026/12/stealing-cryptocurrency-using-look-alike-addresses.html",
       "source_platform": "Schneier on Security (Cryptography, Security & AI)",
       "posted_at": "Updated 2026-12-12 (Auto)",
       "credibility_score": "9/10",
-      "credibility_rationale": "Expert analysis by Bruce Schneier on cryptographic vulnerabilities discovered by modern AI systems and the required industry response.",
+      "credibility_rationale": "Bruce Schneier analysis based on empirical on-chain data tracking tens of millions of dollars stolen via vanity address collisions.",
       "key_takeaways": [
-        "AI systems are accelerating mathematical cryptanalysis and finding weaknesses in classical cryptographic algorithms.",
-        "Cryptographers design safety margins anticipating advanced computing power, meaning theoretical breaks do not immediately equal mass decryption.",
-        "Organizations must accelerate their migration to post-quantum cryptography to match the increased speed of AI research."
+        "Attackers generate addresses matching the first 3 and last 5 characters of victims' frequent counterparties.",
+        "Dust transactions are injected into transaction histories to exploit copy-paste habits.",
+        "Over 89 million USDT was stolen across nearly 4,000 transactions using this technique."
       ],
-      "post_angle": "זווית סקפטית / Reality Check",
-      "opening_hook": "השבוע שוב שמענו על פריצת דרך מטרידה שבה מערכות AI הצליחו לערער על מתמטיקה קלאסית של הצפנה.",
-      "linkedin_post": "השבוע שוב שמענו על פריצת דרך מטרידה שבה מערכות AI הצליחו לערער על מתמטיקה קלאסית של הצפנה. כולם רצים לצעוק שכל המערכות קרסו ושצריך להיכנס לפאניקה, אבל המציאות המקצועית מורכבת הרבה יותר. מי שמכיר לעומק את תחום הקריפטוגרפיה יודע שמתכנני אלגוריתמים תמיד משאירים מרשמי ביטחון עצומים שנועדו בדיוק למצבים שבהם כוח החישוב מזנק.\n\nבתכלס, כשמדברים על שבירה מתמטית בשטח, הכוונה היא בדרך כלל ליכולת שדורשת משאבים דמיוניים ואינה מאפשרת לקרוא מיילים או רובד בנקאי מחר בבוקר. עם זאת, עצם העובדה שה AI מאיץ את הקריפטואנליזה מחייבת אותנו להפסיק לדחות את המעבר להגנות חדשות. ההיערכות לפוסט-קואנטום אינה עוד פרויקט עתידי אלא צו שעה ארכיטקטוני.\n\nהאם הארגון שלכם באמת מתקדם בקצב שבו האיומים המתמטיים מתפתחים?\n\n#Cryptography #CyberSecurity #AI #PostQuantum #SecOps",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797034952-ai-s-cryptography-bre/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797034952-ai-s-cryptography-bre/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Schneier on Security:\nhttps://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Schneier on Security: AI systems are accelerating mathematical cryptanalysis and finding weaknesses in classical cryptographic algor"
+      "post_angle": "פירוק מנגנון הנדסי: כיצד התוקפים מנצלים את אופטימיזציית הממשק של ארנקים והרגל אנושי כדי לעקוף עקרונות הצפנה חזקים.",
+      "opening_hook": "כדי לגנוב עשרות מיליוני דולרים לא צריך לפצח עקום אליפטי, מספיק לייצר התנגשות חזותית בשמונה תווים בלבד.",
+      "linkedin_post": "כדי לגנוב עשרות מיליוני דולרים לא צריך לפצח עקום אליפטי, מספיק לייצר התנגשות חזותית בשמונה תווים בלבד.\n\nהמתקפה הידועה כ Address Poisoning פועלת באמצעות ניצול תכונה בסיסית של ארנקים דיגיטליים: כתובות ארוכות מדי לקריאה מלאה ולכן הממשק מקצר אותן ומציג רק את התווים הראשונים והאחרונים. תוקפים סורקים את הבלוקצ'יין, מאתרים העברות כספים חוזרות בין יעדים קבועים, ומייצרים בעזרת כוח מחשוב כתובת חדשה שזהה לכתובת היעד בשלושת התווים הראשונים ובחמשת התווים האחרונים שלה. מיד לאחר מכן הם שולחים אל הקורבן העברה זעירה וחסרת ערך מהכתובת המזויפת, פעולה שמכניסה את הכתובת החדשה ישירות אל ראש היסטוריית הפעולות של הארנק וממתינה לרגע שבו המשתמש יעתיק כתובת מההיסטוריה במקום להקליד אותה מחדש.\n\nבפועל, הנתונים מראים ש 89 מיליון דולר ב USDT נגנבו בשיטה הזו, כאשר הרוב המכריע מגיע ממספר קטן של העברות ענק של מעל מאה אלף דולר שבוצעו דקות בודדות אחרי קבלת הפיתיון. בתכלס עבור צוותי אבטחה וארכיטקטורת מוצר, הלקח כאן חורג מעולם המטבעות הדיגיטליים ונוגע לכל ממשק ניהול אוטומטי שבו מפתחים מקצרים מזהים ייחודיים כמו מפתחות API, מזהי שרתים או טוקנים. הסתמכות על תצוגה חלקית לצורך נוחות משתמש מבטלת את מנגנון ההגנה של המחרוזת המלאה ויוצרת פתח להטעיה שמערכות זיהוי מסורתיות לא יסמנו לעולם כאנומליה.\n\nכמה פעמים יצא לכם להעתיק מזהה או מפתח רק על בסיס התאמה של התווים הראשונים והאחרונים?\n\n#Cryptography #CyberSecurity #AppSec #SecurityArchitecture #FraudDetection",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797062596-look-alike-address-po/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797062596-look-alike-address-po/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Schneier on Security:\nhttps://www.schneier.com/blog/archives/2026/12/stealing-cryptocurrency-using-look-alike-addresses.html",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Schneier on Security: Attackers generate addresses matching the first 3 and last 5 characters of victims' frequent counterparties."
     },
     {
-      "id": "post-3-1797034952",
-      "topic": "datasette-llama-server 0.1a0",
+      "id": "post-3-1797062596",
+      "topic": "TRACE Act and Regulatory Identity Tracking for Open Weight Models",
       "category": "ai_agents",
-      "source_url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
+      "source_url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
+      "source_platform": "Latent Space (AI Engineering & Agents)",
+      "posted_at": "Updated 2026-12-12 (Auto)",
+      "credibility_score": "8/10",
+      "credibility_rationale": "Detailed legal and technical breakdown from Latent Space of congressional draft legislation impacting Hugging Face and open model distribution.",
+      "key_takeaways": [
+        "The proposed TRACE Act introduces government ID verification for uploading models and verified KYC for CLI downloads.",
+        "Quantization to 4-bit or MoE parameter routing does not reduce the legal total parameter count under the bill.",
+        "Fine amounts target both distribution platforms with up to 50,000 dollars and individual downloaders."
+      ],
+      "post_angle": "זווית סקפטית / Reality Check: בדיקת מציאות סביב ההנחה שמודלי משקולות פתוחות חסינים לרגולציה ושכיחוד קוונטיזציה מוחק שיוך מקור.",
+      "opening_hook": "הרעיון שמשקולות קוד פתוח של מודלי שפה יכולות להישאר לנצח מחוץ להישג ידם של חוקי KYC רגולטוריים מתחיל להתפוגג.",
+      "linkedin_post": "הרעיון שמשקולות קוד פתוח של מודלי שפה יכולות להישאר לנצח מחוץ להישג ידם של חוקי KYC רגולטוריים מתחיל להתפוגג.\n\nהצעת החוק האמריקאית TRACE Act מציגה דרישה תקדימית לחייב פלטפורמות כמו Hugging Face ו GitHub באימות זהות מלא באמצעות תעודות ממשלתיות עבור מי שמעלה מודלים, ופרטי אימות מחמירים עבור מי שמוריד אותם אפילו משורת הפקודה. הניסיון הטכני של חלק מהמפתחים לטעון שדחיסה והקטנת גודל הקובץ משנות את מהות המודל נתקל בהגדרה משפטית קשיחה: הצעת החוק מודדת את סך הפרמטרים הכולל של המודל המקורי, כך שקוונטיזציה ל 4 ביט או ניתוב מומחים שמפעיל רק חלק קטן מהפרמטרים בכל טוקן אינם מפחיתים את מעמדו החוקי של המודל הנגזר.\n\nבתכלס, עבור צוותי פיתוח ומהנדסי אוטומציה שבונים פתרונות מבוססי סוכנים מקומיים, מדובר בשינוי גישה דרמטי בניהול שרשרת האספקה של קוד ומשקולות. אם התרגלנו להריץ תהליכי CI/CD שמורידים צ'קפוינטים של מודלים זרים ישירות לתוך קונטיינרים בענן ללא זיהוי פרסונלי, המגמה הרגולטורית הנוכחית מאותתת שצוותי אבטחה יידרשו להחיל בקרוב נהלי Provenance ובקרת מקור מחמירים גם על משקולות פתוחות, בדיוק כפי שעושים היום מול ספריות צד שלישי או חבילות קוד סגורות.\n\nהאם הארגון שלכם מחזיק כיום רישום ובקרה מסודרים על מקור המשקולות שמורצות בסביבות העבודה הפנימיות?\n\n#AIEngineering #MachineLearning #OpenSource #DevOps #AIRegulation",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797062596-trace-act-and-regulat/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797062596-trace-act-and-regulat/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Latent Space:\nhttps://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Latent Space: The proposed TRACE Act introduces government ID verification for uploading models and verified KYC for CLI dow"
+    },
+    {
+      "id": "post-4-1797062596",
+      "topic": "GPT-6.3 Astra Persistent Reasoning and Client-Side Video Tools",
+      "category": "ai_agents",
+      "source_url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
       "source_platform": "Simon Willison (AI Agents & LLM Architecture)",
       "posted_at": "Updated 2026-12-12 (Auto)",
       "credibility_score": "9/10",
-      "credibility_rationale": "Practical technical release from Simon Willison demonstrating local agent infrastructure running GGUF models.",
+      "credibility_rationale": "First-hand technical inspection by Simon Willison analyzing the API contracts, persistent execution deadlines, and payload requirements.",
       "key_takeaways": [
-        "New plugins allow spinning up local model servers directly inside management tools using simple CLI commands.",
-        "Running local models enables offline data exploration and custom dashboard building without depending on external APIs.",
-        "Engineers can now orchestrate subprocesse models like Qwen locally for secure data analysis."
+        "Persistent reasoning mode allows multi-hour asynchronous runs via explicit JSON deadline controls in API calls.",
+        "Video understanding shifts to client-side frame sampling tools rather than full payload ingestion.",
+        "Higher cost efficiency per task allows deeper reasoning chains within existing token and budget budgets."
       ],
-      "post_angle": "פירוק מנגנון הנדסי",
-      "opening_hook": "היכולת להריץ מודלי שפה מקומיים כמודול בתוך כלי ניהול נתונים פותחת מחדש את הארכיטקטורה של סוכני AI.",
-      "linkedin_post": "היכולת להריץ מודלי שפה מקומיים כמודול בתוך כלי ניהול נתונים פותחת מחדש את הארכיטקטורה של סוכני AI. במקום לשלוח כל בקשה לענן חיצוני, שילוב של שרת מקומי מבוסס מנועי C פלוס פלוס מאפשר לטעון מודלים ישירות דרך פקודות פשוטות. המערכת מנהלת תהליך משנה שרץ אופליין לחלוטין ומספק ממשק תואם למפרטים המוכרים בשוק.\n\nבתכלס, עבור מפתחי מערכות ובוני סוכנים, זה אומר שאפשר לבנות סביבות עבודה מנותקות לחלוטין שבהן המודל מנתח נתונים רגישים מקומית. אין חשש דליפת מידע החוצה, ויש שליטה מוחלטת בזיכרון ובמשאבים בזמן שהסוכן לומד את מבנה הנתונים בתוך מאגר מקומי.\n\nאיך אתם משלבים מודלים מקומיים בארכיטקטורה שלכם מבלי לפגוע בביצועים?\n\n#AIAgents #LLM #Rust #LocalAI #Development",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797034952-datasette-llama-serve/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797034952-datasette-llama-serve/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Simon Willison:\nhttps://simonwillison.net/2026/Dec/9/datasette-llama-server/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Simon Willison: New plugins allow spinning up local model servers directly inside management tools using simple CLI commands."
-    },
-    {
-      "id": "post-4-1797034952",
-      "topic": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
-      "category": "cyber_soc",
-      "source_url": "https://blog.cloudflare.com/open-sourcing-infire/",
-      "source_platform": "Cloudflare Blog (Security & Engineering)",
-      "posted_at": "Updated 2026-12-12 (Auto)",
-      "credibility_score": "9/10",
-      "credibility_rationale": "Deep engineering write-up by Cloudflare on custom inference engine optimization and memory management in Rust.",
-      "key_takeaways": [
-        "Building a custom inference engine in Rust provides granular control over GPU memory usage and CUDA kernels.",
-        "Optimizing batching and KV cache management directly impacts throughput and overall latency for serving models.",
-        "Open-sourcing research inference engines serves as a reference implementation for type-safe and memory-safe AI workloads."
-      ],
-      "post_angle": "לקח לבוני מערכות ואוטומציות",
-      "opening_hook": "כשאתה בונה מנוע הסקה מותאם אישית בשפת רוסט, אתה מגלה כמה שליטה על הזיכרון חסרה לך במערכות סטנדרטיות.",
-      "linkedin_post": "כשאתה בונה מנוע הסקה מותאם אישית בשפת רוסט, אתה מגלה כמה שליטה על הזיכרון חסרה לך במערכות סטנדרטיות. הצורך לייעל את ניצולת כוח החישוב וה-GPU דוחף צוותי פיתוח לרדת לרמת הקוד הנמוכה ביותר, לנהל את זיכרון ה KV בצורה ידנית ולבנות קרנלים מותאמים אישית שיודעים להריץ מודלים בכמות משאבים מינימלית.\n\nבתכלס, ההחלטה הנדסית הזו מוכיחה שמי שרוצה ביצועים אמיתי במערכות AI חייב לגעת בקרביים של ניהול הזיכרון. השימוש בשפות בטוחות מבחינת זיכרון מונע באגים קריטיים שמתגלים בדרך כלל רק תחת עומס ייצור כבד, ומאפשר לארכיטקטים לשלוט בביצועים מקצה לקצה בלי הפתעות.\n\nהאם הארכיטקטורה שלכם בנויה לעמוד בעומסי זיכרון קיצוניים של סוכני AI מורכבים?\n\n#SoftwareEngineering #Rust #Cloudflare #Infrastructure #AI",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797034952-open-sourcing-infire/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797034952-open-sourcing-infire/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Cloudflare Blog:\nhttps://blog.cloudflare.com/open-sourcing-infire/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Cloudflare Blog: Building a custom inference engine in Rust provides granular control over GPU memory usage and CUDA kernels."
+      "post_angle": "לקח לבוני מערכות ואוטומציות: כיצד ארכיטקטורת סוכנים משתנה ממענה סינכרוני קצר למשימות תשתית מתמשכות עם כלים מבוססי לקוח.",
+      "opening_hook": "המעבר של מודלי שפה מהמתנה סינכרונית לתשובה בודדת אל עבר תהליכי חשיבה ארוכים משנה את כל האופן שבו מתכננים סוכני אוטומציה.",
+      "linkedin_post": "המעבר של מודלי שפה מהמתנה סינכרונית לתשובה בודדת אל עבר תהליכי חשיבה ארוכים משנה את כל האופן שבו מתכננים סוכני אוטומציה.\n\nבדגם GPT-6.3 Astra של OpenAI נחשף מנגנון Persistent Reasoning המאפשר להגדיר דרך ה API יעד זמן של עד 24 שעות לפתרון בעיה מורכבת במקום לצפות לפלט מיידי. במקביל, ארכיטקטורת הראייה עבור וידאו עברה מהעלאת קבצים כבדים למודל אל מימוש כלי לקוח בשם video_read_call שבו הסוכן פונה לקוד המקומי, מבקש דגימת פריימים ספציפית של תמונות ושמע בקידוד base64 בטווח שניות מסוים, וממשיך את החקירה בהתאם למידע שחזר. השילוב הזה, לצד ירידה חדה בכמות הטוקנים שנדרשת להשגת דיוק גבוה, מאפשר למודל לבצע איטרציות מרובות בלי לחרוג ממסגרות תקציב ומגבלות קצב.\n\nבפועל, עבור מהנדסים שמפתחים סוכנים אוטומטיים לתחקור אירועי אבטחה או בדיקות תוכנה מורכבות, מדובר בהחלטת תכנון יסודית. במקום לבנות מערכות שמתאמצות לדחוס את כל הנתונים, התמונות והלוגים לתוך Prompt בודד ולקוות לתשובה מדויקת, הארכיטקטורה הנכונה הופכת להיות מונחית כלים עצמאיים. הסוכן מנהל מצב מתמשך, מחליט בעצמו איזה פלח נתונים לדגום מהמערכת בכל רגע נתון, ומריץ לולאות בדיקה ארוכות שמחזירות תוצאה רק לאחר מיצוי שלבי החקירה.\n\nאיך אתם מתכננים את הארכיטקטורה של הסוכנים שלכם לקראת משימות הדורשות שעות של ניתוח רציף?\n\n#AIAgents #LLMArchitecture #SoftwareEngineering #Automation #Python",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797062596-gpt-6-3-astra-persist/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797062596-gpt-6-3-astra-persist/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Simon Willison:\nhttps://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Simon Willison: Persistent reasoning mode allows multi-hour asynchronous runs via explicit JSON deadline controls in API calls"
     }
   ]
 }

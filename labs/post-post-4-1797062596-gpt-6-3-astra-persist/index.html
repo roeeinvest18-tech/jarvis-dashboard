@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="he">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; connect-src 'self' https://*.workers.dev https://*.up.railway.app; object-src 'none'; base-uri 'self'; frame-ancestors 'none'">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GPT-6.3 Astra Persistent Reasoning and Client-Side Video Tools — Publish Pack</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="wrap">
+    <div class="note" dir="ltr">MANUAL PUBLISH PACK · Never auto-posted to LinkedIn without your click.</div>
+    <div class="grid">
+      <section class="card" dir="ltr">
+        <h2 style="margin:0 0 10px; font-size:1rem;">1. Visual Card (1080x1080)</h2>
+        <img id="card-preview" src="card.svg" alt="Technical Insight Card">
+        <div class="btns">
+          <button type="button" id="btn-dl-png">Download PNG</button>
+          <a class="btn ghost" href="https://www.linkedin.com/feed/" target="_blank" rel="noopener noreferrer">Open LinkedIn Composer</a>
+        </div>
+      </section>
+
+      <section class="card" dir="rtl">
+        <h2 style="margin:0 0 8px; font-size:1rem;">2. פוסט מוכן + תגובה ראשונה</h2>
+        <pre id="post-body">המעבר של מודלי שפה מהמתנה סינכרונית לתשובה בודדת אל עבר תהליכי חשיבה ארוכים משנה את כל האופן שבו מתכננים סוכני אוטומציה.
+
+בדגם GPT-6.3 Astra של OpenAI נחשף מנגנון Persistent Reasoning המאפשר להגדיר דרך ה API יעד זמן של עד 24 שעות לפתרון בעיה מורכבת במקום לצפות לפלט מיידי. במקביל, ארכיטקטורת הראייה עבור וידאו עברה מהעלאת קבצים כבדים למודל אל מימוש כלי לקוח בשם video_read_call שבו הסוכן פונה לקוד המקומי, מבקש דגימת פריימים ספציפית של תמונות ושמע בקידוד base64 בטווח שניות מסוים, וממשיך את החקירה בהתאם למידע שחזר. השילוב הזה, לצד ירידה חדה בכמות הטוקנים שנדרשת להשגת דיוק גבוה, מאפשר למודל לבצע איטרציות מרובות בלי לחרוג ממסגרות תקציב ומגבלות קצב.
+
+בפועל, עבור מהנדסים שמפתחים סוכנים אוטומטיים לתחקור אירועי אבטחה או בדיקות תוכנה מורכבות, מדובר בהחלטת תכנון יסודית. במקום לבנות מערכות שמתאמצות לדחוס את כל הנתונים, התמונות והלוגים לתוך Prompt בודד ולקוות לתשובה מדויקת, הארכיטקטורה הנכונה הופכת להיות מונחית כלים עצמאיים. הסוכן מנהל מצב מתמשך, מחליט בעצמו איזה פלח נתונים לדגום מהמערכת בכל רגע נתון, ומריץ לולאות בדיקה ארוכות שמחזירות תוצאה רק לאחר מיצוי שלבי החקירה.
+
+איך אתם מתכננים את הארכיטקטורה של הסוכנים שלכם לקראת משימות הדורשות שעות של ניתוח רציף?
+
+#AIAgents #LLMArchitecture #SoftwareEngineering #Automation #Python</pre>
+        <div class="btns" dir="ltr">
+          <button type="button" id="btn-copy-post">Copy Post Text</button>
+          <button type="button" class="ghost" id="btn-copy-comment">Copy 1st Comment Link</button>
+        </div>
+        <p style="font-size:12px; color:var(--ink2); margin:14px 0 4px;">תגובה ראשונה (לשמירה על חשיפה אורגנית):</p>
+        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך Simon Willison:
+https://simonwillison.net/2026/Dec/11/gpt-63-astra/</pre>
+        <div id="pack-status" dir="ltr" style="font-size:13px; color:#5ec28f; min-height:20px; margin-top:8px;"></div>
+      </section>
+    </div>
+  </main>
+  <script src="app.js" defer></script>
+</body>
+</html>

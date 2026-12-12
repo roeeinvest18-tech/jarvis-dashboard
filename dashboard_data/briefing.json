@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T07:38:34.442672+00:00",
+  "generated_at": "2026-12-12T08:03:17.896674+00:00",
   "date": "2026-12-12",
   "market": {
     "regime": "DEFENSIVE",
@@ -35,25 +35,25 @@
       "id": "hn-50856553",
       "title": "HN Contract: Location: Tallinn, Estonia Remote: Yes Willing to relocate: No Technologies: ",
       "platform": "HackerNews Freelance (Live)",
-      "match_score": 99,
+      "match_score": 85,
       "has_poc": true,
-      "poc_live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/poc-hn-50856553-hn-contract-location-t/"
+      "poc_live_url": ""
     },
     {
-      "id": "jobicy-168495",
-      "title": "Fullstack Data Scientist - freelancer (Lingaro)",
+      "id": "jobicy-161438",
+      "title": "Full Stack AI Engineer (3Y Health)",
       "platform": "Jobicy (Live Cloud)",
-      "match_score": 92,
-      "has_poc": true,
-      "poc_live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/poc-jobicy-168495-fullstack-data-scientist/"
+      "match_score": 81,
+      "has_poc": false,
+      "poc_live_url": ""
     }
   ],
   "content": {
-    "id": "post-1-1797034952",
-    "topic": "NemesIIS Exploits Using Cmd-X Headers For Command Execution",
+    "id": "post-1-1797062596",
+    "topic": "SharePoint 0-Day exploited before patch and in-memory persistence",
     "category": "cyber_soc",
-    "opening_hook": "כשאתה בודק לוגים של IIS ורואה פתאום בקשות עם כותרות מוזרות, אתה מבין מיד שהתקיפה עברה לשלב הבא.",
-    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797034952-nemesiis-exploits-usi/"
+    "opening_hook": "ההנחה הרווחת בקרב צוותי תגובה שאתחול שרת או התקנת פאץ' מנקים אחיזה של תוקף מתרסקת מול קמפיינים מודרניים.",
+    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797062596-sharepoint-0-day-expl/"
   },
   "painpoint": {
     "title_en": "Native Stripe Subscription Billing Widget for WordPress Dashboards",
@@ -64,31 +64,31 @@
   },
   "labs_builds": [
     {
-      "slug": "ecom-custom-wall-art-with-ai-room-visualizer",
-      "kind": "ecom_kit",
-      "title": "Custom Wall Art with AI Room Visualizer",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-custom-wall-art-with-ai-room-visualizer/",
+      "slug": "post-post-4-1797062596-gpt-6-3-astra-persist",
+      "kind": "content_pack",
+      "title": "GPT-6.3 Astra Persistent Reasoning and Client-Side Video Tools",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797062596-gpt-6-3-astra-persist/",
       "status": "live"
     },
     {
-      "slug": "post-post-4-1797034952-open-sourcing-infire",
+      "slug": "post-post-3-1797062596-trace-act-and-regulat",
       "kind": "content_pack",
-      "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797034952-open-sourcing-infire/",
+      "title": "TRACE Act and Regulatory Identity Tracking for Open Weight Models",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797062596-trace-act-and-regulat/",
       "status": "live"
     },
     {
-      "slug": "post-post-3-1797034952-datasette-llama-serve",
+      "slug": "post-post-2-1797062596-look-alike-address-po",
       "kind": "content_pack",
-      "title": "datasette-llama-server 0.1a0",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797034952-datasette-llama-serve/",
+      "title": "Look-Alike Address Poisoning in Cryptocurrency Transfers",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797062596-look-alike-address-po/",
       "status": "live"
     },
     {
-      "slug": "post-post-2-1797034952-ai-s-cryptography-bre",
+      "slug": "post-post-1-1797062596-sharepoint-0-day-expl",
       "kind": "content_pack",
-      "title": "AI's Cryptography Breakthroughs Present a Danger and an Opportunity",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797034952-ai-s-cryptography-bre/",
+      "title": "SharePoint 0-Day exploited before patch and in-memory persistence",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797062596-sharepoint-0-day-expl/",
       "status": "live"
     }
   ]

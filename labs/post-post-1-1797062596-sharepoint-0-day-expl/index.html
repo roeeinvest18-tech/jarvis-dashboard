@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="he">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; connect-src 'self' https://*.workers.dev https://*.up.railway.app; object-src 'none'; base-uri 'self'; frame-ancestors 'none'">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SharePoint 0-Day exploited before patch and in-memory persistence — Publish Pack</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="wrap">
+    <div class="note" dir="ltr">MANUAL PUBLISH PACK · Never auto-posted to LinkedIn without your click.</div>
+    <div class="grid">
+      <section class="card" dir="ltr">
+        <h2 style="margin:0 0 10px; font-size:1rem;">1. Visual Card (1080x1080)</h2>
+        <img id="card-preview" src="card.svg" alt="Technical Insight Card">
+        <div class="btns">
+          <button type="button" id="btn-dl-png">Download PNG</button>
+          <a class="btn ghost" href="https://www.linkedin.com/feed/" target="_blank" rel="noopener noreferrer">Open LinkedIn Composer</a>
+        </div>
+      </section>
+
+      <section class="card" dir="rtl">
+        <h2 style="margin:0 0 8px; font-size:1rem;">2. פוסט מוכן + תגובה ראשונה</h2>
+        <pre id="post-body">ההנחה הרווחת בקרב צוותי תגובה שאתחול שרת או התקנת פאץ&#x27; מנקים אחיזה של תוקף מתרסקת מול קמפיינים מודרניים.
+
+באירועי תקיפה של קבוצת Plume Castle שנחשפו על ידי מנדיאנט וגוגל, חולשת Zero-Day בשרתי SharePoint המסומנת כ CVE-2026-56164 נוצלה חודשיים שלמים לפני ששוחרר לה תיקון רשמי. התוקפים לא הסתפקו רק בגישה ראשונית דרך הרשת החיצונית, אלא עברו באופן שקט לשרתי IIS פנימיים תוך גניבת מפתחות הצפנה של ASP.NET וביצוע תנועה רוחבית נטולת קבצים באמצעות WinRM וגאדג&#x27;טים של דה-סריאליזציה. מה שהפך את האירוע לקשה במיוחד לזיהוי הוא השימוש בפריימוורק בשם COLDSTART שפועל בתוך הזיכרון החי של השרת בלבד, מרכיב מחדש מטענים זדוניים ומקבל פקודות דרך עוגיות HTTP מוצפנות בלי לגעת במערכת הקבצים.
+
+בתכלס, עבור אנליסטים במשמרת SOC וצוותי Incident Response, המשמעות היא שניטור של יצירת קבצים חדשים או בדיקות תוכנה זדונית שגרתיות בדיסק פשוט מפספסים את האירוע לחלוטין. במקום לחפש קבצים חשודים בתיקיות זמניות, חייבים להתרכז בבדיקות של תהליכי w3wp.exe בזמן אמת, ניתוח תעבורת RPC וחיבורי WinRM פנימיים בין שרתי שער לשרתי יישומים, ואימות עקביות של מודולים שנטענים לזיכרון השרת. במקביל, כשיש חשד לפריצה בשערי NetScaler, יש לוודא שהבדיקה יורדת עד לרמת ה Bootkit ולא נעצרת בעדכון גרסת קושחה שטחית.
+
+האם מנגנוני הניטור שלכם מזהים תנועה רוחבית מבוססת WinRM בין שרתים ללא יצירת קובץ על הדיסק?
+
+#CyberSecurity #SOC #IncidentResponse #ThreatHunting #SharePoint</pre>
+        <div class="btns" dir="ltr">
+          <button type="button" id="btn-copy-post">Copy Post Text</button>
+          <button type="button" class="ghost" id="btn-copy-comment">Copy 1st Comment Link</button>
+        </div>
+        <p style="font-size:12px; color:var(--ink2); margin:14px 0 4px;">תגובה ראשונה (לשמירה על חשיפה אורגנית):</p>
+        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך The Hacker News:
+https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html</pre>
+        <div id="pack-status" dir="ltr" style="font-size:13px; color:#5ec28f; min-height:20px; margin-top:8px;"></div>
+      </section>
+    </div>
+  </main>
+  <script src="app.js" defer></script>
+</body>
+</html>

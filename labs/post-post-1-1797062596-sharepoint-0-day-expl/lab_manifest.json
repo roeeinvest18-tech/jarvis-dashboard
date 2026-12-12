@@ -1,0 +1,8 @@
+{
+  "slug": "post-post-1-1797062596-sharepoint-0-day-expl",
+  "kind": "content_pack",
+  "track": "cyber_soc",
+  "title": "SharePoint 0-Day exploited before patch and in-memory persistence",
+  "source_id": "post-1-1797062596",
+  "human_gate_required": true
+}

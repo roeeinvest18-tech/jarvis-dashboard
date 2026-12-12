@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="he">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; connect-src 'self' https://*.workers.dev https://*.up.railway.app; object-src 'none'; base-uri 'self'; frame-ancestors 'none'">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Look-Alike Address Poisoning in Cryptocurrency Transfers — Publish Pack</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="wrap">
+    <div class="note" dir="ltr">MANUAL PUBLISH PACK · Never auto-posted to LinkedIn without your click.</div>
+    <div class="grid">
+      <section class="card" dir="ltr">
+        <h2 style="margin:0 0 10px; font-size:1rem;">1. Visual Card (1080x1080)</h2>
+        <img id="card-preview" src="card.svg" alt="Technical Insight Card">
+        <div class="btns">
+          <button type="button" id="btn-dl-png">Download PNG</button>
+          <a class="btn ghost" href="https://www.linkedin.com/feed/" target="_blank" rel="noopener noreferrer">Open LinkedIn Composer</a>
+        </div>
+      </section>
+
+      <section class="card" dir="rtl">
+        <h2 style="margin:0 0 8px; font-size:1rem;">2. פוסט מוכן + תגובה ראשונה</h2>
+        <pre id="post-body">כדי לגנוב עשרות מיליוני דולרים לא צריך לפצח עקום אליפטי, מספיק לייצר התנגשות חזותית בשמונה תווים בלבד.
+
+המתקפה הידועה כ Address Poisoning פועלת באמצעות ניצול תכונה בסיסית של ארנקים דיגיטליים: כתובות ארוכות מדי לקריאה מלאה ולכן הממשק מקצר אותן ומציג רק את התווים הראשונים והאחרונים. תוקפים סורקים את הבלוקצ&#x27;יין, מאתרים העברות כספים חוזרות בין יעדים קבועים, ומייצרים בעזרת כוח מחשוב כתובת חדשה שזהה לכתובת היעד בשלושת התווים הראשונים ובחמשת התווים האחרונים שלה. מיד לאחר מכן הם שולחים אל הקורבן העברה זעירה וחסרת ערך מהכתובת המזויפת, פעולה שמכניסה את הכתובת החדשה ישירות אל ראש היסטוריית הפעולות של הארנק וממתינה לרגע שבו המשתמש יעתיק כתובת מההיסטוריה במקום להקליד אותה מחדש.
+
+בפועל, הנתונים מראים ש 89 מיליון דולר ב USDT נגנבו בשיטה הזו, כאשר הרוב המכריע מגיע ממספר קטן של העברות ענק של מעל מאה אלף דולר שבוצעו דקות בודדות אחרי קבלת הפיתיון. בתכלס עבור צוותי אבטחה וארכיטקטורת מוצר, הלקח כאן חורג מעולם המטבעות הדיגיטליים ונוגע לכל ממשק ניהול אוטומטי שבו מפתחים מקצרים מזהים ייחודיים כמו מפתחות API, מזהי שרתים או טוקנים. הסתמכות על תצוגה חלקית לצורך נוחות משתמש מבטלת את מנגנון ההגנה של המחרוזת המלאה ויוצרת פתח להטעיה שמערכות זיהוי מסורתיות לא יסמנו לעולם כאנומליה.
+
+כמה פעמים יצא לכם להעתיק מזהה או מפתח רק על בסיס התאמה של התווים הראשונים והאחרונים?
+
+#Cryptography #CyberSecurity #AppSec #SecurityArchitecture #FraudDetection</pre>
+        <div class="btns" dir="ltr">
+          <button type="button" id="btn-copy-post">Copy Post Text</button>
+          <button type="button" class="ghost" id="btn-copy-comment">Copy 1st Comment Link</button>
+        </div>
+        <p style="font-size:12px; color:var(--ink2); margin:14px 0 4px;">תגובה ראשונה (לשמירה על חשיפה אורגנית):</p>
+        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך Schneier on Security:
+https://www.schneier.com/blog/archives/2026/12/stealing-cryptocurrency-using-look-alike-addresses.html</pre>
+        <div id="pack-status" dir="ltr" style="font-size:13px; color:#5ec28f; min-height:20px; margin-top:8px;"></div>
+      </section>
+    </div>
+  </main>
+  <script src="app.js" defer></script>
+</body>
+</html>
