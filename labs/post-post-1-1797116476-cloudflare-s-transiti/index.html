@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; connect-src 'self' https://*.workers.dev https://*.up.railway.app; object-src 'none'; base-uri 'self'; frame-ancestors 'none'">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Decision Models for Security in AI Agents — Publish Pack</title>
+  <title>Cloudflare&#x27;s transition to Post-Quantum Cryptography — Publish Pack</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -22,28 +22,26 @@
 
       <section class="card" dir="rtl">
         <h2 style="margin:0 0 8px; font-size:1rem;">2. פוסט מוכן + תגובה ראשונה</h2>
-        <pre id="post-body">האתגר הכי גדול בבניית סוכני AI הוא ה Bouncer שיושב בכניסה לכל קריאת כלי.
+        <pre id="post-body">המעבר ל Post-Quantum Cryptography הוא כבר לא תיאוריה אקדמית אלא משימה תפעולית דחופה.
 
-המחקר האחרון ב Latent Space מפרק את הביצועים של מודלי החלטה כמו Gemini, Jev ו Clef שמנסים לעצור Prompt Injection בזמן אמת.
+עם ההכרזות האחרונות של גוגל ומיקרוסופט על הפסקת התמיכה בתעודות מבוססות P-256 בתחילת 2027, צוותי ה SOC וה-IT צריכים להתחיל במיפוי מחדש של שרשראות האמון שלהם כבר עכשיו.
 
-הממצאים מראים ש Gemini מוביל בדיוק, בעוד Jev מציע מהירות ועלות נמוכה אך עם סיכון גבוה יותר לפספוס התקפות.
+בתכלס, זה אומר שכל תעודה שאתם מנהלים ידנית צריכה לעבור Review ועדכון לפני פברואר 2027 כדי למנוע חסימות גישה גורפות ב Edge וב-Chrome.
 
-בתכלס, עבור מפתחי סוכנים, זה אומר שאי אפשר להסתמך על הגדרות ברירת מחדל.
+אל תחכו לרגע האחרון כשה-Browser יתחיל לזרוק שגיאות אבטחה למשתמשים שלכם.
 
-צריך לבצע Benchmarking מותאם אישית ללוגיקה של הסוכן שלכם כדי למצוא את האיזון הנכון בין חסימה אגרסיבית לבין חווית משתמש תקינה.
+זה הזמן לבדוק מה מנוהל על ידי ספקים כמו Cloudflare ומה דורש התערבות ידנית שלכם ב CI/CD.
 
-הנדסת אבטחה לסוכנים היא לא רק Prompt Engineering, היא בניית ארכיטקטורת הגנה שכבתית.
+תתחילו לתכנן את ה Patching הזה עכשיו לפני שהלחץ יתחיל לעלות.
 
-איזה מודל החלטה אתם משלבים ב Pipeline שלכם?
-
-#AIAgents #LLM #SecurityEngineering #PromptInjection #AI</pre>
+#CyberSecurity #CloudSecurity #Cryptography #SOC #Infrastructure</pre>
         <div class="btns" dir="ltr">
           <button type="button" id="btn-copy-post">Copy Post Text</button>
           <button type="button" class="ghost" id="btn-copy-comment">Copy 1st Comment Link</button>
         </div>
         <p style="font-size:12px; color:var(--ink2); margin:14px 0 4px;">תגובה ראשונה (לשמירה על חשיפה אורגנית):</p>
-        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך Latent Space:
-https://latent.space/p/decision-models-security/</pre>
+        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך Cloudflare Blog:
+https://blog.cloudflare.com/pq-your-domain/</pre>
         <div id="pack-status" dir="ltr" style="font-size:13px; color:#5ec28f; min-height:20px; margin-top:8px;"></div>
       </section>
     </div>
