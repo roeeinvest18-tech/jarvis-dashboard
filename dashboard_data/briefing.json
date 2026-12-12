@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-12T08:03:17.896674+00:00",
+  "generated_at": "2026-12-12T11:30:09.506992+00:00",
   "date": "2026-12-12",
   "market": {
     "regime": "DEFENSIVE",
     "top3": [
       {
+        "ticker": "MIDD",
+        "price": 130.44000244140625,
+        "pct_sma150": 5.767239707045279,
+        "catalyst_label": "News catalyst"
+      },
+      {
+        "ticker": "PYPL",
+        "price": 55.4900016784668,
+        "pct_sma150": 4.694560854815089,
+        "catalyst_label": "News catalyst"
+      },
+      {
         "ticker": "UHS",
-        "price": 178.3000030517578,
-        "pct_sma150": 5.368371241416221,
-        "catalyst_label": "News catalyst"
-      },
-      {
-        "ticker": "SR",
-        "price": 83.12000274658203,
-        "pct_sma150": 0.800391708623198,
-        "catalyst_label": "News catalyst"
-      },
-      {
-        "ticker": "WST",
-        "price": 365.010009765625,
-        "pct_sma150": 2.160121369670702,
+        "price": 178.02000427246094,
+        "pct_sma150": 5.169507003861111,
         "catalyst_label": "News catalyst"
       }
     ]
