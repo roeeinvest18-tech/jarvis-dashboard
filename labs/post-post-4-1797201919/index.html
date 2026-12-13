@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; connect-src 'self' https://*.workers.dev https://*.up.railway.app; object-src 'none'; base-uri 'self'; frame-ancestors 'none'">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Router Hygiene and Persistent Exploitation of Legacy Devices — Publish Pack</title>
+  <title>השפעת נתוני האימונים על התנהגות מודלי שפה והתחזקות מודלי מוס-מטא — Publish Pack</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -22,26 +22,20 @@
 
       <section class="card" dir="rtl">
         <h2 style="margin:0 0 8px; font-size:1rem;">2. פוסט מוכן + תגובה ראשונה</h2>
-        <pre id="post-body">זה מדהים לראות איך חולשות אבטחה שפורסמו לפני שנים ממשיכות להפיל ראוטרים ומכשירים ביתיים כי אף אחד לא טורח לעשות להם פאטץ.
+        <pre id="post-body">אנחנו שמים דגש עצום על כוונון עדין של מודלי שפה, אבל שוכחים ששורש הבעיות מגיע ישירות מנתוני האימון הגולמיים. מחקרי אליגמנט חדשים מצביעים על כך שפליטות לא צפויות של מודלים נובעות מהשלבים הראשונים של ה Pretraining, ושסינון מוקדם של נתונים בעייתיים הוא צעד הכרחי להבטחת יציבות המערכת.
 
-הניתוח של SANS על קמפיינים כמו Operation WrtHug מראה שחמישים אלף מכשירים ישנים נפלו רק כי שרשרו עליהם שש חולשות מוכרות וישנות של שירותי ניהול מרחוק.
+בתכלס, עבור מפתחים שבונים סוכנים ואוטומציות המבוססות על LLM, זה אומר שאסור להסתמך רק על הנחיות פרומפט או מנגנוני הגנה חיצוניים אחרי שהמודל כבר יצא לאוויר העולם. הארכיטקטורה חייבת לכלול צינור עיבוד נתונים קפדני כבר בשלבי איסוף המידע והזנת הזיכרון של הסוכן, כדי למנוע התנהגות חריגה שמקורה בבסיס הנתונים המקורי.
 
-מתחת לכסה המנוע מדובר באותן בעיות בסיסיות שחוזרות על עצמן: קושחה ישנה שלא עודכנה במשך שנים וחשיפה מיותרת לרשת החיצונית.
+בסופו של דבר, איכות האוטומציה שאתה בונה תלויה ישירות באיכות ובניקיון של המידע שהמודל צורך ביום הראשון.
 
-בפועל, כשמתכננים ארכיטקטורה של רשת או מערכת אוטומציה מבוזרת, חייבים להגדיר מדיניות קשיחה של הוצאת רכיבים ישנים לפנסיה.
-
-בתכלס, ההגנה הטובה ביותר באבטחת מידע היא עדיין לעשות סדר ביסודות הפשוטים ביותר ולא רק לחפש פתרונות קסם מבוססי AI.
-
-איזה ציוד ישן עדיין יושב אצלכם בקצה הרשת בלי השגחה?
-
-cybersecurity networking routersecurity patchmanagement infosec</pre>
+#AI #MachineLearning #Automation #DataEngineering #Security</pre>
         <div class="btns" dir="ltr">
           <button type="button" id="btn-copy-post">Copy Post Text</button>
           <button type="button" class="ghost" id="btn-copy-comment">Copy 1st Comment Link</button>
         </div>
         <p style="font-size:12px; color:var(--ink2); margin:14px 0 4px;">תגובה ראשונה (לשמירה על חשיפה אורגנית):</p>
-        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך SANS ISC Handler Diaries:
-https://isc.sans.edu/diary/rss/33604</pre>
+        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך Latent Space:
+https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/</pre>
         <div id="pack-status" dir="ltr" style="font-size:13px; color:#5ec28f; min-height:20px; margin-top:8px;"></div>
       </section>
     </div>

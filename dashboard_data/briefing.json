@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T21:12:49.868164+00:00",
+  "generated_at": "2026-12-13T22:45:20.507360+00:00",
   "date": "2026-12-13",
   "market": {
     "regime": "DEFENSIVE",
@@ -32,28 +32,28 @@
   },
   "jobs": [
     {
+      "id": "arbeitnow-ux-ui-designer-e-commerce-cro-berlin-348584",
+      "title": "UX/UI Designer (m/w/d) – E-Commerce & CRO (Sectionheroes)",
+      "platform": "Arbeitnow Remote (Live Cloud)",
+      "match_score": 89,
+      "has_poc": true,
+      "poc_live_url": ""
+    },
+    {
       "id": "hn-50856553",
       "title": "HN Contract: Location: Tallinn, Estonia Remote: Yes Willing to relocate: No Technologies: ",
       "platform": "HackerNews Freelance (Live)",
       "match_score": 85,
       "has_poc": true,
       "poc_live_url": ""
-    },
-    {
-      "id": "jobicy-168632",
-      "title": "Full Stack Developer - Java & React (f/m/d) (ecosio)",
-      "platform": "Jobicy (Live Cloud)",
-      "match_score": 75,
-      "has_poc": false,
-      "poc_live_url": ""
     }
   ],
   "content": {
-    "id": "post-1-1797142534",
-    "topic": "AI-powered cyberattacks disrupted by video games and deception lures",
+    "id": "post-1-1797201919",
+    "topic": "חולשת זיכרון קריטית ב GnuPG דרך מפתחות OpenPGP זדוניים",
     "category": "cyber_soc",
-    "opening_hook": "מתברר שהדרך היעילה ביותר לעצור סוכן תקיפה מבוסס AI היא לא בהכרח חומת אש נוקשה, אלא משחק נוסטלגי של טטריס.",
-    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797142534-ai-powered-cyberattac/"
+    "opening_hook": "כשאתה מאמת מפתח קריפטוגרפאי חדש בשרשרת האספקה, אתה סומך עליו עיוור כי החתימה מתמטית נקייה.",
+    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797201919/"
   },
   "painpoint": {
     "title_en": "Digital Planners and Advanced Productivity Templates for Tablets",
@@ -64,31 +64,31 @@
   },
   "labs_builds": [
     {
-      "slug": "post-post-4-1797142534-datasette-auth-plugin",
+      "slug": "post-post-4-1797201919",
       "kind": "content_pack",
-      "title": "Datasette auth plugin utilizing AT Protocol for decentralized authentication",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797142534-datasette-auth-plugin/",
+      "title": "השפעת נתוני האימונים על התנהגות מודלי שפה והתחזקות מודלי מוס-מטא",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797201919/",
       "status": "live"
     },
     {
-      "slug": "post-post-3-1797142534-logitech-harmony-clou",
+      "slug": "post-post-3-1797201919",
       "kind": "content_pack",
-      "title": "Logitech Harmony cloud outage and emergency security maintenance",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797142534-logitech-harmony-clou/",
+      "title": "הנדסת מולטי-אג'נטים והתלבטויות ארכיטקטוניות ב Lovable",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797201919/",
       "status": "live"
     },
     {
-      "slug": "post-post-2-1797142534-detecting-unreported",
+      "slug": "post-post-2-1797201919",
       "kind": "content_pack",
-      "title": "Detecting unreported random number generator usage in scientific datasets using cryptograp",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797142534-detecting-unreported/",
+      "title": "מתקפת פישינג מתוחכמת של קבוצת StormBamboo עם יישום Sliver",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797201919/",
       "status": "live"
     },
     {
-      "slug": "post-post-1-1797142534-ai-powered-cyberattac",
+      "slug": "post-post-1-1797201919",
       "kind": "content_pack",
-      "title": "AI-powered cyberattacks disrupted by video games and deception lures",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797142534-ai-powered-cyberattac/",
+      "title": "חולשת זיכרון קריטית ב GnuPG דרך מפתחות OpenPGP זדוניים",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797201919/",
       "status": "live"
     }
   ]

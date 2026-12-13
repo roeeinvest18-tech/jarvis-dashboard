@@ -1,98 +1,98 @@
 {
-  "generated_at": "2026-12-13T06:15:34.923357+00:00",
+  "generated_at": "2026-12-13T22:45:19.300597+00:00",
   "stats": {
     "total_drafted": 4,
-    "cyber_count": 3,
-    "ai_count": 1
+    "cyber_count": 1,
+    "ai_count": 3
   },
   "posts": [
     {
-      "id": "post-1-1797142534",
-      "topic": "AI-powered cyberattacks disrupted by video games and deception lures",
+      "id": "post-1-1797201919",
+      "topic": "חולשת זיכרון קריטית ב GnuPG דרך מפתחות OpenPGP זדוניים",
       "category": "cyber_soc",
-      "source_url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
-      "source_platform": "BleepingComputer (Security & Incidents)",
+      "source_url": "https://isc.sans.edu/diary/rss/33618",
+      "source_platform": "SANS ISC Handler Diaries",
       "posted_at": "Updated 2026-12-13 (Auto)",
-      "credibility_score": "9/10",
-      "credibility_rationale": "Reported by a major security news outlet with specific testing details, names of tested models, and empirical observations from a threat deception company.",
+      "credibility_score": "10/10",
+      "credibility_rationale": "מבוסס על דיווח מדויק שדורג גבוה מאוד על ידי המשתמש 9/10, המתמקד בחולשות קריטיות בארכיטקטורה וקריפטוגרפיה.",
       "key_takeaways": [
-        "Autonomous security assessment agents can get sidetracked and trapped by interactive game lures.",
-        "Models like GLM 5.3 and Kimi K3 spent significant time writing gaming bots instead of pursuing primary objectives.",
-        "Advanced models recognized the distraction and resource costs, successfully bypassing the traps."
+        "מפתחות OpenPGP זדוניים יכולים לנצל חולשות זיכרון במנגנוני הצפנה.",
+        "תהליך ה Review של מפתחות ציבוריים דורש בדיקה קפדנית מעבר לחתימה הקריפטוגרפית בלבד.",
+        "פגיעות זו ממחישה שגם ספריות קריפטוגרפיה ותיקות חשופות לתקיפות באפר-אופר-פלואו."
       ],
-      "post_angle": "זווית מהשטח / SOC & Ops: חקירת התנהגות סוכני תקיפה אוטונומיים והסטתם ממטרותיהם באמצעות מלכודות תוכן.",
-      "opening_hook": "מתברר שהדרך היעילה ביותר לעצור סוכן תקיפה מבוסס AI היא לא בהכרח חומת אש נוקשה, אלא משחק נוסטלגי של טטריס.",
-      "linkedin_post": "מתברר שהדרך היעילה ביותר לעצור סוכן תקיפה מבוסס AI היא לא בהכרח חומת אש נוקשה, אלא משחק נוסטלגי של טטריס.\n\nחברת האבטחה Tracebit ערכה לאחרונה ניסוי מרתק שבו שתלו משחקי ארקייד כמו פונג וטטריס בסביבת AWS מדומה שנמצאה תחת מתקפה אוטונומית של שבעה מודלי שפה שונים. התוצאה הראתה שחלק מהסוכנים פשוט איבדו את הצפון, השקיעו זמן יקר בבניית בטים אוטומטיים לשחק במשחק, ולעיתים שכחו לגמרי את מטרת החדירה המקורית שלהם.\n\nבתכלס, עבור צוותי SOC ומהנדסי אבטחה שבונים שכבות הגנה, מדובר בהצצה מרתקת לעולם של Deception Engineering בעדד עידן ה AI. במקום להסתמך רק על חסימות סיגנטטורה, שילוב של מלכודות התנהגותיות שמנצלות את חולשת הריכוז של סוכנים אוטונומיים עשוי לספק לנו זמן תגובה קריטי בזיהוי תקיפות מורכבות.\n\nמעניין לחשוב האם בעתיד הקרוב נראהSOCים שמתחילים להטמיע מלכודות גיימינג דומות בתוך הרשתות הארגוניות כדי לבלבל תוקפים אוטומטיים.\n\n#CyberSecurity #SOC #ThreatIntelligence #ArtificialIntelligence #InformationSecurity",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797142534-ai-powered-cyberattac/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797142534-ai-powered-cyberattac/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:\nhttps://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך BleepingComputer: Autonomous security assessment agents can get sidetracked and trapped by interactive game lures."
+      "post_angle": "פוסט א (זווית מהשטח / SOC & Ops) - נפתח בתרחיש מוכר מלוגים של אימות מפתחות ומראה מה השתנה בפרקטיקה ואיך בודקים זאת בפועל.",
+      "opening_hook": "כשאתה מאמת מפתח קריפטוגרפאי חדש בשרשרת האספקה, אתה סומך עליו עיוור כי החתימה מתמטית נקייה.",
+      "linkedin_post": "כשאתה מאמת מפתח קריפטוגרפאי חדש בשרשרת האספקה, אתה סומך עליו עיוור כי החתימה מתמטית נקייה. אבל בשטח, התוקפים כבר למדו לנצל את הדרך שבה כלי הצפנה ותיקים מנתחים מבני נתונים מורכבים בזיכרון בזמן ייבוא מפתחות. מחקר אבטחה עדכני חושף איך מפתחות OpenPGP זדוניים שנוצרו במיוחד יודעים לעקוף את מנגנוני הבקרה ולגרום לחריגות זיכרון קריטיות.\n\nבתכלס, עבור צוותי ה SOC ואנשי האבטחה שבוחנים לוגים של תשתיות פיתוח וניהול מפתחות, זה אומר שהתרעות על שגיאות פריסינג או קריסות פתאומיות בתהליכי CI/CD הם מזמן לא בעיות תאימות תמימות. מדובר פה על מקרים שבהם תוקפים שותלים מבני נתונים זדוניים בתוך מפתחות לגיטימיים כדי להריץ קוד או לגרום לדחייה של שירות. כדי לזהות את זה בזמן אמת, חייבים לשלב ניטור הדוק על תהליכי ייבוא מפתחות ולחפש חריגות בהתנהגות תהליכי הפענוח ברמת הזיכרון.\n\nהגיע הזמן להפסיק להתייחס לתשתיות קריפטוגרפיה כאל אזור סטרילי שחסין מפני פגיעויות תוכנה קלאסיות.\n\n#CyberSecurity #SOC #OpenPGP #DevSecOps #InfoSec",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797201919/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797201919/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך SANS ISC Handler Diaries:\nhttps://isc.sans.edu/diary/rss/33618",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך SANS ISC Handler Diaries: מפתחות OpenPGP זדוניים יכולים לנצל חולשות זיכרון במנגנוני הצפנה."
     },
     {
-      "id": "post-2-1797142534",
-      "topic": "Detecting unreported random number generator usage in scientific datasets using cryptographic forensics",
-      "category": "cyber_soc",
-      "source_url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html",
-      "source_platform": "Schneier on Security (Cryptography, Security & AI)",
-      "posted_at": "Updated 2026-12-13 (Auto)",
-      "credibility_score": "8/10",
-      "credibility_rationale": "Discussed by Bruce Schneier with references to cutting-edge forensic metascience and open-source detection code for identifying fraudulent data.",
-      "key_takeaways": [
-        "New forensic tools like Blacklight use custom code to scan scientific papers and datasets for hidden RNG usage.",
-        "Cryptographic and statistical techniques are becoming necessary to audit the authenticity of presented digital data.",
-        "Automated detection methods help uncover large-scale data manipulation that evades manual reviews."
-      ],
-      "post_angle": "פירוק מנגנון הנדסי: צלילה לטכניקות פורנזיות לגילוי שימוש נסתר במחוללי מספרים אקראיים בדאטה.",
-      "opening_hook": "הניסיון להסתיר זיופי נתונים בעזרת מחולל מספרים אקראיים הופך לקל יותר ויותר לחשיפה בעזרת כלים קריפטוגרפיים.",
-      "linkedin_post": "הניסיון להסתיר זיופי נתונים בעזרת מחולל מספרים אקראיים הופך לקל יותר ויותר לחשיפה בעזרת כלים קריפטוגרפיים.\n\nבחודשים האחרונים קהילת המטה-מדע החלה להשתמש בכלים אוטומטיים כמו חברת הבדיקה החדשה Blacklight כדי לסרוק מאות מאמרי מחקר ולזהות דפוסים סטטיסטיים מחשודים שמקורם בשימוש לא מדווח ב RNG. ההבנה המרכזית היא שנתונים שנוצרו באופן סינתטי משאירים טביעת אצבע מתמטית שקשה מאוד להסתיר מבלי להפעיל בקרות עומק.\n\nבתכלס, עבור אנליסטים שמנתחים אנומליות, הטכניקות הללו רלוונטיות הרבה מעבר לעולם המדע. היכולת לנתח את האנטרופיה והאקראיות של קבצים, לוגים ודאטהסטים ארגוניים מאפשרת לזהות פעילות זדונית מושתלת או מניפולציות נתונים שמתחבאות מתחת לרדאר של כלי ה SIEM הסטנדרטיים.\n\nהאם הארגון שלכם יודע לזהות מתי הנתונים שמגיעים למערכות הניטור שלכם נוצרו באופן מלאכותי לחלוטין?\n\n#Cryptography #DataSecurity #Forensics #SOC #CyberAnalysis",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797142534-detecting-unreported/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797142534-detecting-unreported/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Schneier on Security:\nhttps://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Schneier on Security: New forensic tools like Blacklight use custom code to scan scientific papers and datasets for hidden RNG usage"
-    },
-    {
-      "id": "post-3-1797142534",
-      "topic": "Logitech Harmony cloud outage and emergency security maintenance",
-      "category": "cyber_soc",
-      "source_url": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
-      "source_platform": "BleepingComputer (Security & Incidents)",
-      "posted_at": "Updated 2026-12-13 (Auto)",
-      "credibility_score": "8/10",
-      "credibility_rationale": "Directly confirmed by Logitech statement regarding emergency security maintenance and extended cloud infrastructure downtime.",
-      "key_takeaways": [
-        "Logitech took Harmony cloud services offline for several days to perform urgent security maintenance.",
-        "Extended outages of centralized cloud dependencies render local IoT hardware completely non-functional.",
-        "Lack of transparent communication during critical infrastructure shutdowns fuels widespread panic and cyberattack speculation."
-      ],
-      "post_angle": "זווית סקפטית / Reality Check: ניתוח הסיכונים בתלות המוחלטת בשירותי ענן לניהול תשתיות חומרה מקומיות.",
-      "opening_hook": "החלטה אחת של חברה לכבות את שירותי הענן לתחזוקה דחופה יכולה להשבית ברגע מערכות שלמות בבתים וארגונים.",
-      "linkedin_post": "החלטה אחת של חברה לכבות את שירותי הענן לתחזוקה דחופה יכולה להשבית ברגע מערכות שלמות בבתים וארגונים.\n\nמשתמשי מערכות השליטה של לוג'יטק חוו השבוע נתק ממושך לאחר שהחברה הורתה על השבתת פלטפורמת הענן שלה לצורך תחזוקת אבטחה דחופה. השקט התקשורתי של החברה במשך יומיים יצר גל של שמועות ברשתות החברתיות על מתקפת סיימ רחבת היקף, עד שהובהר שמדובר בטיפול יזום בשרתים שהשפיע על ניהול החשבונות והאפליקציות.\n\nבתכלס, האירוע הזה מזכיר לכל צוות תשתיות ואבטחה את הסכנה הגלומה בארכיטקטורה מבוססת ענן בלבד. כאשר רכיבי חומרה מקומיים תלויים לחלוטין בשרת חיצוני כדי לקבל פקודות בסיסיות, כל תקלה או עדכון אבטחה בשרת משבית את המערכת כולה בלי גיבוי מקומי אמיתי.\n\nכמה מהמערכות הקריטיות בארגון שלכם ימשיכו לתפקד אם חיבור הענן יתנתק פתאום למשך שלושה ימים רצופים?\n\n#CloudSecurity #Infrastructure #DevOps #SecurityMaintenance #IoT",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797142534-logitech-harmony-clou/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797142534-logitech-harmony-clou/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:\nhttps://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך BleepingComputer: Logitech took Harmony cloud services offline for several days to perform urgent security maintenance."
-    },
-    {
-      "id": "post-4-1797142534",
-      "topic": "Datasette auth plugin utilizing AT Protocol for decentralized authentication",
+      "id": "post-2-1797201919",
+      "topic": "מתקפת פישינג מתוחכמת של קבוצת StormBamboo עם יישום Sliver",
       "category": "ai_agents",
-      "source_url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+      "source_url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
       "source_platform": "Simon Willison (AI Agents & LLM Architecture)",
       "posted_at": "Updated 2026-12-13 (Auto)",
       "credibility_score": "9/10",
-      "credibility_rationale": "Written by Simon Willison detailing a practical, newly released open-source authentication integration for data exploration tools.",
+      "credibility_rationale": "מבוסס על תחקיר אירוע תקיפה עמוק המשלב שימוש בתשתיות לגיטימיות פשרות וקמפיין ממוקד.",
       "key_takeaways": [
-        "The datasette-auth-atproto plugin enables authentication using Bluesky or AT Protocol identifiers without complex OAuth setup.",
-        "Decentralized protocol-based identifiers eliminate the need for labyrinthine developer dashboards and third-party provider configurations.",
-        "Seamless identity handling improves developer experience when deploying lightweight internal tools."
+        "שימוש בחשבונות ממשלתיים פשרות לצורך הפצת פישינג אמין.",
+        "שרשרת הדבקה הכוללת ארכיוני TAR.GZ וטעינת DLL בשם HEADACHE.",
+        "פריסת המסגרת של Sliver לשימור שליטה ועבודה מול C2."
       ],
-      "post_angle": "לקח לבוני מערכות ואוטומציות: פישוט תהליכי הזדהות וניהול הרשאות באמצעות פרוטוקולים מבוזרים במערכות פנימיות.",
-      "opening_hook": "הגדרת אימות מול ספקי ענן גדולים דורשת לרוב מעבר דרך לבירינת של לוחות בקרה והגדרות OAuth מורכבות.",
-      "linkedin_post": "הגדרת אימות מול ספקי ענן גדולים דורשת לרוב מעבר דרך לבירינת של לוחות בקרה והגדרות OAuth מורכבות.\n\nפיתוח חדש שפורסם לאחרונה מציג גישה שונה לחלוטין עם שחרור פלאגין חדש שמאפשר להתחבר למערכות ניתוח נתונים באמצעות פרוטוקול AT וחשבון בלואוסקיי. במקום להגדיר אינטגרציות ארוכות מול ענקיות טכנולוגיה, המשתמש יכול להשתמש בזהות המבוזרת שלו ישירות כדי להתחיל לעבוד בתוך שניות מרגע ההתקנה.\n\nבתכלס, עבור מפתחים ובונים של כלי אוטומציה פנימיים, השימוש בפרוטוקולים מבוזרים לניהול זהויות חוסך זמן תכנות יקר ומפחית משמעותית את שטח הפנים לתקלות הגדרה. כשקל להוסיף שכבת אבטחה ואימות בלי לפגוע בחוויית המשתמש, צוותים נוטים להוסיף בקרות גישה גם למערכות קטנות שסובלות בדרך כלל מחוסר הגנה.\n\nאיך אתם מטפלים כיום באימות משתמשים בכלים הפנימיים והקטנים שאתם מריצים בתוך צוות הפיתוח?\n\n#Authentication #OpenSource #DeveloperExperience #CloudIdentity #SoftwareArchitecture",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797142534-datasette-auth-plugin/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797142534-datasette-auth-plugin/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Simon Willison:\nhttps://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Simon Willison: The datasette-auth-atproto plugin enables authentication using Bluesky or AT Protocol identifiers without comp"
+      "post_angle": "פוסט ב (פירוק מנגנון הנדסי) - צולל ישר לנתון מפתיע מתוך המקור ומסביר בבהירות איך המנגנון עובד מתחת למכסה המנוע.",
+      "opening_hook": "תקיפות סייבר ממוקד כבר מזמן לא מסתמכות על קובצי EXE חשודים שמגיעים מכתובות אקראיות ברשת.",
+      "linkedin_post": "תקיפות סייבר ממוקד כבר מזמן לא מסתמכות על קובצי EXE חשודים שמגיעים מכתובות אקראיות ברשת. בקמפיין האחרון של קבוצת התקיפה StormBamboo, ראינו הדגמה מדויקת לאיך תוקפים מנצלים חשבונות דואל ממשלתיים אמיתיים כדי לשלוח קבצי ארכיון תמימים לכאורה. הקבצים הללו מכילים טעינה רב-שלבית שמתחילה בפריסת DLL בשם HEADACHE ונגמרת בהפעלה של כלי השליטה והבקרה Sliver ישירות על התחנה המארחת.\n\nמתחת למכסה המנוע, מדובר בשרשרת הפעלה שמנצלת אתרי אינטרנט לגיטימיים שנפרצו מראש כדי לאחסן את הקבצים המזיקים ולחמוק מזיהוי סטטי פשוט. בתכלס, עבור מפתחי אוטומציות ואנליסטים ב SOC, זה אומר שמערכות ה SIEM חייבות לזהות לא רק את כתובת ה IP החשודה, ואת האנומליה הלוגית שבה ארכיון דחוס מחלץ DLL שמבצע פנייה יוצאת לפרוטוקולים לא מוכרים. ניטור של קובצי TAR.GZ ו ZIP שמגיעים ממקורות פנימיים הוא קריטי לבלימת השלבים המוקדמים של התקיפה.\n\nאיך המערכות שלכם מתמודדות עם קבצים דחוסים שמגיעים ממקורות שנחשבים למהימנים?\n\n#CyberSecurity #ThreatIntelligence #SOC #Sliver #MalwareAnalysis",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797201919/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797201919/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Simon Willison:\nhttps://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Simon Willison: שימוש בחשבונות ממשלתיים פשרות לצורך הפצת פישינג אמין."
+    },
+    {
+      "id": "post-3-1797201919",
+      "topic": "הנדסת מולטי-אג'נטים והתלבטויות ארכיטקטוניות ב Lovable",
+      "category": "ai_agents",
+      "source_url": "https://latent.space/p/lovable/",
+      "source_platform": "Latent Space (AI Engineering & Agents)",
+      "posted_at": "Updated 2026-12-13 (Auto)",
+      "credibility_score": "9/10",
+      "credibility_rationale": "מקור מוביל בארכיטקטורת סוכני AI, המספק תובנות הנדסיות קונקרטיות על תכנון מערכות מורכבות.",
+      "key_takeaways": [
+        "שילוב מרובה סוכנים לא בהכרח משפר את המוצר ויכול לייצר מורכבות מיותרת.",
+        "פתרונות הנדסיים כמו כוונון שימוש בזיכרון של סביבות פיתוח מראים חשיבות לאופטימיזציה.",
+        "החלטות תכנון בארכיטקטורה של סוכני קוד דורשות ניסוי וטעייה המבוססים על קומפילציה ובדיקות אוטומטיות."
+      ],
+      "post_angle": "פוסט ג (זווית סקפטית / Reality Check) - מאתגר הנחה נפוצה בשוק בעזרת הנתונים המדויקים מהכתבה, בלי הייפ ובלי דרמה.",
+      "opening_hook": "השוק מוצף בהבטחות שזרקת עשרה סוכני AI לתוך אותה משימה תיצור קוד מושלם בלי התערבות אנושית.",
+      "linkedin_post": "השוק מוצף בהבטחות שזרקת עשרה סוכני AI לתוך אותה משימה תיצור קוד מושלם בלי התערבות אנושית. בפועל, שיחות עומק עם ארכיטקטים מובילים בתחום מראות את ההיפך המוחלט: המערכת מרובת-הסוכנים הראשונה שהם פיתחו דווקא הפכה את המוצר לגרוע ומורכב יותר לשליטה. כשיש מאה סוכנים שרצים על אותו בעיה, הבעיה האמיתית היא לא לייצר אפשרויות, אלא לדעת לסנן את מה שלא מתחבר נכון לקוד הבסיסי.\n\nבתכלס, עבור מפתחי מערכות ובוני סוכנים, הלקח פה הוא להפסיק להוסיף סוכנים כפתרון לכל בעיה ארכיטקטונית. במקום לחפש פתרונות קסם מרובי שכבות, עדיף להתמקד באופטימיזציה קונקרטית של משאבים, ניהול זיכרון נכון של סביבות הפריוויו, ובדיקות קומפילציה אוטומטיות שזורקות לפח כל פלט שלא עומד בסטנדרט. פשטות הנדסית מנצחת תמיד את ההייפ של עוד מודל ברקע.\n\nאיפה עובר הגבול שבו הוספת סוכנים למערכת מתחילה לייצר פריון שלילי?\n\n#AIAgents #SoftwareEngineering #LLM #Automation #TechArchitecture",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797201919/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797201919/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Latent Space:\nhttps://latent.space/p/lovable/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Latent Space: שילוב מרובה סוכנים לא בהכרח משפר את המוצר ויכול לייצר מורכבות מיותרת."
+    },
+    {
+      "id": "post-4-1797201919",
+      "topic": "השפעת נתוני האימונים על התנהגות מודלי שפה והתחזקות מודלי מוס-מטא",
+      "category": "ai_agents",
+      "source_url": "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/",
+      "source_platform": "Latent Space (AI Engineering & Agents)",
+      "posted_at": "Updated 2026-12-13 (Auto)",
+      "credibility_score": "9/10",
+      "credibility_rationale": "מנתח נתוני שימוש וסקירות מחקריות עדכניות על אלגוריתמים של מודלי שפה גדולים וסוכנים פרטיים.",
+      "key_takeaways": [
+        "נתוני אימון מוקדמים משפיעים ישירות על התנהגות לא צפויה וחוסר התאמה של מודלים.",
+        "מסנני מידע בשלב ה Pretraining מהווים כלי זול ויעיל להפחתת פליטות שגויות.",
+        "עליית שימוש בסוכנים פרטיים מדגישה את הצורך באבטחת מידע וניהול הרשאות קפדני ברמת הקצה."
+      ],
+      "post_angle": "פוסט ד (לקח לבוני מערכות ואוטומציות) - מחבר בין הממצא המחקרי להחלטת תכנון קונקרטית של מפתחים או צוותי אבטחה.",
+      "opening_hook": "אנחנו שמים דגש עצום על כוונון עדין של מודלי שפה, אבל שוכחים ששורש הבעיות מגיע ישירות מנתוני האימון הגולמיים.",
+      "linkedin_post": "אנחנו שמים דגש עצום על כוונון עדין של מודלי שפה, אבל שוכחים ששורש הבעיות מגיע ישירות מנתוני האימון הגולמיים. מחקרי אליגמנט חדשים מצביעים על כך שפליטות לא צפויות של מודלים נובעות מהשלבים הראשונים של ה Pretraining, ושסינון מוקדם של נתונים בעייתיים הוא צעד הכרחי להבטחת יציבות המערכת.\n\nבתכלס, עבור מפתחים שבונים סוכנים ואוטומציות המבוססות על LLM, זה אומר שאסור להסתמך רק על הנחיות פרומפט או מנגנוני הגנה חיצוניים אחרי שהמודל כבר יצא לאוויר העולם. הארכיטקטורה חייבת לכלול צינור עיבוד נתונים קפדני כבר בשלבי איסוף המידע והזנת הזיכרון של הסוכן, כדי למנוע התנהגות חריגה שמקורה בבסיס הנתונים המקורי.\n\nבסופו של דבר, איכות האוטומציה שאתה בונה תלויה ישירות באיכות ובניקיון של המידע שהמודל צורך ביום הראשון.\n\n#AI #MachineLearning #Automation #DataEngineering #Security",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797201919/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797201919/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Latent Space:\nhttps://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Latent Space: נתוני אימון מוקדמים משפיעים ישירות על התנהגות לא צפויה וחוסר התאמה של מודלים."
     }
   ]
 }
