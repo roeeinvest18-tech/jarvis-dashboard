@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T23:01:17.926661+00:00",
-  "date": "2026-12-12",
+  "generated_at": "2026-12-13T05:58:18.737804+00:00",
+  "date": "2026-12-13",
   "market": {
     "regime": "DEFENSIVE",
     "top3": [
@@ -56,13 +56,20 @@
     "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797116476-cloudflare-s-transiti/"
   },
   "painpoint": {
-    "title_en": "Humorous and Artistic Pet Portraits via Automated Vector AI",
-    "title_he": "דיוקנאות חיות מחמד הומוריסטיים ואמנותיים בעיצוב וקטורי אוטומטי",
+    "title_en": "Personalized Pet Memorial Gifts and Custom Merchandise",
+    "title_he": "מתנות זיכרון ומוצרים אישיים לחיות מחמד בהתאמה אישית מלאה",
     "validation_score": 90,
-    "weekend_mvp_verdict_en": "Open Etsy and Shopify stores, connect AI generator to Printify automation, and upload top 20 design variations.",
-    "mvp_live_url": ""
+    "weekend_mvp_verdict_en": "Connect Shopify to Printify, install AI preview app, set up 5 ad creatives, and launch targeted Meta ads within 14 days.",
+    "mvp_live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-personalized-pet-memorial-gifts-and-cus/"
   },
   "labs_builds": [
+    {
+      "slug": "ecom-personalized-pet-memorial-gifts-and-cus",
+      "kind": "ecom_kit",
+      "title": "Personalized Pet Memorial Gifts and Custom Merchandise",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-personalized-pet-memorial-gifts-and-cus/",
+      "status": "live"
+    },
     {
       "slug": "post-post-4-1797116476-datasette-agent-and-g",
       "kind": "content_pack",
@@ -82,13 +89,6 @@
       "kind": "content_pack",
       "title": "OpenAI GPT-6.3 Astra release and persistent reasoning",
       "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797116476-openai-gpt-6-3-astra/",
-      "status": "live"
-    },
-    {
-      "slug": "post-post-1-1797116476-cloudflare-s-transiti",
-      "kind": "content_pack",
-      "title": "Cloudflare's transition to Post-Quantum Cryptography",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797116476-cloudflare-s-transiti/",
       "status": "live"
     }
   ]

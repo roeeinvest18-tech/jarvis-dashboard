@@ -1,0 +1,33 @@
+{
+  "title": "Personalized Pet Memorial Gifts and Custom Merchandise",
+  "sandbox_only": true,
+  "no_external_shop_created": true,
+  "unit_economics": {
+    "retail_usd": 49,
+    "cogs_usd": 18,
+    "platform_fee_usd": 5,
+    "net_profit_usd": 26,
+    "gross_margin_pct": 63,
+    "max_cac_usd": 17,
+    "breakeven_roas": 1.88
+  },
+  "supplier_recommendation": "Printify or Printful via fully automated API fulfillment",
+  "target_platforms": "Shopify storefront backed by Meta and TikTok paid ads",
+  "ad_hooks_en": [
+    "Watch a raw memory turn into a custom Personalized Pet Memorial Gifts and Custom Merchandise in 15 seconds.",
+    "Why generic gifts get forgotten \u2014 and how custom Personalized Pet Memorial Gifts and Custom Merchandise stands out.",
+    "Preview your exact personalization live before it goes to print."
+  ],
+  "seo_keywords": [
+    "personalized pet blanket",
+    "custom made to order",
+    "personalized keepsake",
+    "instant preview gift"
+  ],
+  "supplier_setup_checklist": [
+    "Review prototype & unit economics manually (no store has been opened automatically).",
+    "Create draft SKU in Printify or Printful via fully automated API fulfillment and order 1 sample or verify print DPI.",
+    "Upload 4 lifestyle mockups + 15-sec live-preview screen recording.",
+    "Set retail price at $49 (Max profitable CAC: $17)."
+  ]
+}
