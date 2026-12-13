@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T05:58:18.737804+00:00",
+  "generated_at": "2026-12-13T06:15:36.397453+00:00",
   "date": "2026-12-13",
   "market": {
     "regime": "DEFENSIVE",
@@ -32,28 +32,28 @@
   },
   "jobs": [
     {
-      "id": "jobicy-168632",
-      "title": "Full Stack Developer - Java & React (f/m/d) (ecosio)",
-      "platform": "Jobicy (Live Cloud)",
-      "match_score": 89,
-      "has_poc": true,
-      "poc_live_url": ""
-    },
-    {
       "id": "hn-50856553",
       "title": "HN Contract: Location: Tallinn, Estonia Remote: Yes Willing to relocate: No Technologies: ",
       "platform": "HackerNews Freelance (Live)",
       "match_score": 85,
       "has_poc": true,
       "poc_live_url": ""
+    },
+    {
+      "id": "jobicy-168632",
+      "title": "Full Stack Developer - Java & React (f/m/d) (ecosio)",
+      "platform": "Jobicy (Live Cloud)",
+      "match_score": 75,
+      "has_poc": false,
+      "poc_live_url": ""
     }
   ],
   "content": {
-    "id": "post-1-1797116476",
-    "topic": "Cloudflare's transition to Post-Quantum Cryptography",
+    "id": "post-1-1797142534",
+    "topic": "AI-powered cyberattacks disrupted by video games and deception lures",
     "category": "cyber_soc",
-    "opening_hook": "אם אתם מנהלים תשתיות או אחראים על הצי המוני של תעודות ה TLS בארגון, הגיע הזמן להסתכל על היומן.",
-    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797116476-cloudflare-s-transiti/"
+    "opening_hook": "מתברר שהדרך היעילה ביותר לעצור סוכן תקיפה מבוסס AI היא לא בהכרח חומת אש נוקשה, אלא משחק נוסטלגי של טטריס.",
+    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797142534-ai-powered-cyberattac/"
   },
   "painpoint": {
     "title_en": "Personalized Pet Memorial Gifts and Custom Merchandise",
@@ -64,31 +64,31 @@
   },
   "labs_builds": [
     {
-      "slug": "ecom-personalized-pet-memorial-gifts-and-cus",
-      "kind": "ecom_kit",
-      "title": "Personalized Pet Memorial Gifts and Custom Merchandise",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-personalized-pet-memorial-gifts-and-cus/",
+      "slug": "post-post-4-1797142534-datasette-auth-plugin",
+      "kind": "content_pack",
+      "title": "Datasette auth plugin utilizing AT Protocol for decentralized authentication",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797142534-datasette-auth-plugin/",
       "status": "live"
     },
     {
-      "slug": "post-post-4-1797116476-datasette-agent-and-g",
+      "slug": "post-post-3-1797142534-logitech-harmony-clou",
       "kind": "content_pack",
-      "title": "Datasette Agent and GraphQL integration",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797116476-datasette-agent-and-g/",
+      "title": "Logitech Harmony cloud outage and emergency security maintenance",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797142534-logitech-harmony-clou/",
       "status": "live"
     },
     {
-      "slug": "post-post-3-1797116476-cryptomus-rebranding",
+      "slug": "post-post-2-1797142534-detecting-unreported",
       "kind": "content_pack",
-      "title": "Cryptomus rebranding and botnet-like infrastructure",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797116476-cryptomus-rebranding/",
+      "title": "Detecting unreported random number generator usage in scientific datasets using cryptograp",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797142534-detecting-unreported/",
       "status": "live"
     },
     {
-      "slug": "post-post-2-1797116476-openai-gpt-6-3-astra",
+      "slug": "post-post-1-1797142534-ai-powered-cyberattac",
       "kind": "content_pack",
-      "title": "OpenAI GPT-6.3 Astra release and persistent reasoning",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797116476-openai-gpt-6-3-astra/",
+      "title": "AI-powered cyberattacks disrupted by video games and deception lures",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797142534-ai-powered-cyberattac/",
       "status": "live"
     }
   ]

@@ -1,34 +1,34 @@
 {
-  "generated_at": "2026-12-12T22:59:47.135365+00:00",
+  "generated_at": "2026-12-13T06:14:12.211875+00:00",
   "stats": {
-    "total_scanned": 26,
+    "total_scanned": 23,
     "matched_count": 14,
-    "ai_count": 4,
-    "cyber_count": 1,
+    "ai_count": 3,
+    "cyber_count": 2,
     "scraping_count": 0,
     "web_count": 9
   },
   "jobs": [
     {
-      "id": "jobicy-168632",
-      "title": "Full Stack Developer - Java & React (f/m/d) (ecosio)",
-      "platform": "Jobicy (Live Cloud)",
+      "id": "remoteok-1138888",
+      "title": "Temporary Power BI Specialist (LSA HR)",
+      "platform": "RemoteOK (Live Cloud)",
       "track": "web_dashboards",
-      "url": "https://jobicy.com/jobs/168632-full-stack-developer-java-react-f-m-d-4",
+      "url": "https://remoteOK.com/remote-jobs/remote-temporary-power-bi-specialist-lsa-hr-1138888",
       "posted_at": "2026-12-12",
-      "budget": "Remote / Contract",
+      "budget": "Remote / Competitive",
       "budget_type": "remote",
       "budget_val": 0,
-      "match_score": 89,
+      "match_score": 87,
       "skills": [
-        "React",
-        "Full Stack",
-        "Web App"
+        "Power Bi",
+        "Dashboard",
+        "Data Visualization"
       ],
-      "first_seen_at": "2026-12-12T22:59:47.135365+00:00",
-      "poc_blueprint": "Architecture: React frontend connected to a Spring Boot backend handling secure B2B endpoints.\n3-Step MVP: 1. Set up React client UI. 2. Build Java REST controllers for data ingestion. 3. Integrate validation pipelines.\nFlow: Client UI -> Spring Boot API -> Database Storage.",
-      "client_problem": "The company needs a full stack engineer proficient in Java and React to build and maintain B2B integration and e-invoicing platforms.",
-      "proposal_draft": "I saw your opening for a Java and React developer to work on B2B integration tools. I have hands-on experience building full-stack applications using React and backend services. Are you using Spring Boot for the Java backend currently?"
+      "first_seen_at": "2026-12-13T06:14:12.211875+00:00",
+      "poc_blueprint": "Architecture: Power BI connected to a staging data model via Power Query.\n3-Step MVP: 1. Ingest and transform data sources. 2. Build core DAX measures and data relationships. 3. Design interactive dashboard visuals with drill-downs.\nFlow: Raw Data Source -> Power Query Transformation -> Interactive Power BI Dashboard",
+      "client_problem": "The client needs temporary, project-based support to build and enhance Microsoft Power BI and Fabric reporting solutions with interactive dashboards.",
+      "proposal_draft": "I build interactive Power BI dashboards and clean data models in Fabric for business reporting. We can connect your data sources and set up the visualization layers using Power Query and DAX. Are you pulling from a SQL warehouse or flat files for this setup?\nBest,\nRoee"
     },
     {
       "id": "hn-50856553",
@@ -49,12 +49,33 @@
         "Frontend"
       ],
       "first_seen_at": "2026-12-12T00:21:13.346284+00:00",
-      "poc_blueprint": "Architecture: Next.js frontend with TypeScript and Tailwind CSS deployed on Vercel.\n3-Step MVP: 1. Scaffold Next.js app with routing. 2. Implement core UI components. 3. Connect state management and API routes.\nFlow: User Interaction -> Next.js Page Component -> Backend API.",
-      "client_problem": "The client is seeking a frontend engineer experienced in React, Next.js, and TypeScript to build scalable web applications.",
-      "proposal_draft": "I saw your listing for a React and Next.js frontend engineer with TypeScript experience. I build performant interfaces using Next.js and Tailwind CSS. Are you managing state primarily with Zustand or Redux Toolkit for this project?"
+      "poc_blueprint": "Architecture: Next.js frontend with Tailwind CSS and Zustand state management.\n3-Step MVP: 1. Scaffold Next.js project structure with routing. 2. Build core responsive UI components and layout. 3. Integrate API data fetching and state handling.\nFlow: User Action -> Next.js Component -> API Data Layer -> Rendered UI",
+      "client_problem": "The client needs full-stack development expertise using React, Next.js, TypeScript, and modern frontend technologies.",
+      "proposal_draft": "I build performant web apps and interfaces using Next.js, React, and Tailwind CSS with TypeScript. I can set up your component architecture, state management with Zustand, and automated testing. Are you using a specific backend API or headless CMS for this project?\nBest,\nRoee"
     },
     {
-      "id": "wwr-953278512",
+      "id": "jobicy-168632",
+      "title": "Full Stack Developer - Java & React (f/m/d) (ecosio)",
+      "platform": "Jobicy (Live Cloud)",
+      "track": "web_dashboards",
+      "url": "https://jobicy.com/jobs/168632-full-stack-developer-java-react-f-m-d-4",
+      "posted_at": "2026-12-12",
+      "budget": "Remote / Contract",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 75,
+      "skills": [
+        "React",
+        "Full Stack",
+        "Web App"
+      ],
+      "first_seen_at": "2026-12-12T22:59:47.135365+00:00",
+      "poc_blueprint": "",
+      "client_problem": "The client needs a full stack developer experienced in Java and React to support electronic data interchange and B2B integration systems.",
+      "proposal_draft": "I develop full-stack applications using React and backend integration tools. I can help build out your interface components and connect them reliably to your data pipelines. What specific integration protocols or APIs are you prioritizing first?\nBest,\nRoee"
+    },
+    {
+      "id": "wwr-641096422",
       "title": "Anthropic: Product Designer, Growth",
       "platform": "WeWorkRemotely (Live Cloud)",
       "track": "ai_automation",
@@ -63,7 +84,7 @@
       "budget": "Remote / Contract",
       "budget_type": "remote",
       "budget_val": 0,
-      "match_score": 84,
+      "match_score": 70,
       "skills": [
         "Anthropic",
         "Ai",
@@ -71,8 +92,8 @@
       ],
       "first_seen_at": "2026-12-12T22:59:47.135365+00:00",
       "poc_blueprint": "",
-      "client_problem": "The organization requires a product designer to lead growth initiatives and user experience design for AI systems.",
-      "proposal_draft": "I build intuitive user interfaces and dashboards for complex software products. I can help streamline your growth flows and user onboarding experience in Figma. What core user metrics are you tracking for this growth phase?\nBest,\nRoee"
+      "client_problem": "The client needs a product designer to help shape growth initiatives and user experiences for AI systems.",
+      "proposal_draft": "I design user interfaces and growth flows for modern web applications using Figma and Tailwind. I focus on clear user journeys and conversion touchpoints. What key metrics are you trying to move with this growth design update?\nBest,\nRoee"
     },
     {
       "id": "jobicy-168696",
@@ -84,7 +105,7 @@
       "budget": "Remote / Contract",
       "budget_type": "remote",
       "budget_val": 0,
-      "match_score": 84,
+      "match_score": 70,
       "skills": [
         "Ai",
         "Zapier",
@@ -93,8 +114,8 @@
       ],
       "first_seen_at": "2026-12-12T22:59:47.135365+00:00",
       "poc_blueprint": "",
-      "client_problem": "The team needs an applied researcher to build infrastructure for sovereign AI models and open superintelligence stacks.",
-      "proposal_draft": "I build custom AI applications and automated workflows using Python and modern LLM tooling. I can help set up your model training pipelines and evaluation harnesses. What orchestration framework are you using for your training runs?\nBest,\nRoee"
+      "client_problem": "The client needs an applied researcher to build infrastructure and improve models within an open superintelligence stack.",
+      "proposal_draft": "I build custom AI workflows, Python pipelines, and integrate specialized models for production environments. I can help set up your experimentation infrastructure and data processing loops. What framework or model architecture are you currently testing?\nBest,\nRoee"
     },
     {
       "id": "arbeitnow-remote-detection-security-automation-engineer-bonn-67942",
@@ -106,7 +127,7 @@
       "budget": "Remote",
       "budget_type": "remote",
       "budget_val": 0,
-      "match_score": 84,
+      "match_score": 70,
       "skills": [
         "Detection",
         "Soc",
@@ -115,8 +136,8 @@
       ],
       "first_seen_at": "2026-12-12T22:59:47.135365+00:00",
       "poc_blueprint": "",
-      "client_problem": "The organization needs a detection and security automation engineer to build security workflows for public administration clients.",
-      "proposal_draft": "I work as a SOC Tier 1 analyst and build automation pipelines using Python and n8n. I can help you automate log parsing and alert triage workflows. Which SIEM tool are you currently using for log ingestion?\nBest,\nRoee"
+      "client_problem": "The client needs a detection and security automation engineer to support public administration cybersecurity initiatives.",
+      "proposal_draft": "I work with security automation, log analysis, and incident detection pipelines as a Tier 1 analyst. I can help script detection rules and streamline your alert triage workflows. Which SIEM or log management platform are you currently deploying?\nBest,\nRoee"
     },
     {
       "id": "jobicy-168616",
@@ -128,14 +149,33 @@
       "budget": "Remote / Contract",
       "budget_type": "remote",
       "budget_val": 0,
-      "match_score": 81,
+      "match_score": 67,
       "skills": [
         "Analytics"
       ],
       "first_seen_at": "2026-12-12T22:59:47.135365+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs a senior data engineer to design and scale data pipelines on AWS.",
-      "proposal_draft": "I build robust data pipelines and backend workflows using Python and cloud infrastructure. I can help optimize your AWS data processing jobs. Are you using Spark or native AWS services for your ETL pipelines?\nBest,\nRoee"
+      "client_problem": "The client needs a senior data engineer to design, build, and optimize data pipelines and architectures on AWS.",
+      "proposal_draft": "I build data pipelines and automation workflows using Python and cloud infrastructure. I can help structure your ingestion pipelines and optimize transformations. What AWS services are handling your primary data storage right now?\nBest,\nRoee"
+    },
+    {
+      "id": "remoteok-1138817",
+      "title": "Field Marketing Associate (Skydio)",
+      "platform": "RemoteOK (Live Cloud)",
+      "track": "cyber_soc",
+      "url": "https://remoteOK.com/remote-jobs/remote-field-marketing-associate-skydio-1138817",
+      "posted_at": "2026-12-09",
+      "budget": "Remote / Competitive",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 67,
+      "skills": [
+        "Infosec"
+      ],
+      "first_seen_at": "2026-12-13T06:14:12.211875+00:00",
+      "poc_blueprint": "",
+      "client_problem": "The client needs a field marketing associate to support autonomous drone solutions and marketing operations.",
+      "proposal_draft": "I build landing pages, campaign dashboards, and web interfaces using Next.js and Figma. I can help design and ship your digital marketing assets quickly. What core campaign deliverables do you need launched first?\nBest,\nRoee"
     },
     {
       "id": "jobicy-168619",
@@ -147,18 +187,18 @@
       "budget": "Remote / Contract",
       "budget_type": "remote",
       "budget_val": 0,
-      "match_score": 78,
+      "match_score": 64,
       "skills": [
         "Automation",
         "Workflow"
       ],
       "first_seen_at": "2026-12-12T22:59:47.135365+00:00",
       "poc_blueprint": "",
-      "client_problem": "The company requires a test automation engineer to build comprehensive testing suites.",
-      "proposal_draft": "I build automated test scripts and integration workflows to ensure software reliability. I can help set up your end-to-end testing pipelines. Which testing framework do you prefer for your regression suites?\nBest,\nRoee"
+      "client_problem": "The client needs a test automation engineer to develop comprehensive testing frameworks and quality assurance processes.",
+      "proposal_draft": "I build automated test scripts and CI validation workflows using Python and modern testing libraries. I can help set up your regression suites and execution pipelines. What testing framework are your developers currently using?\nBest,\nRoee"
     },
     {
-      "id": "wwr-408975718",
+      "id": "wwr-645687046",
       "title": "Affirm: Analytics Lead, Full Stack (Merchant Pricing)",
       "platform": "WeWorkRemotely (Live Cloud)",
       "track": "web_dashboards",
@@ -167,18 +207,18 @@
       "budget": "Remote / Contract",
       "budget_type": "remote",
       "budget_val": 0,
-      "match_score": 77,
+      "match_score": 63,
       "skills": [
         "Analytics",
         "Full Stack"
       ],
       "first_seen_at": "2026-12-12T22:59:47.135365+00:00",
       "poc_blueprint": "",
-      "client_problem": "The finance team needs an analytics lead with full-stack skills to support merchant pricing operations.",
-      "proposal_draft": "I build custom analytics dashboards and full-stack web applications for data-heavy workflows. I can help visualize your merchant pricing metrics. What database are you querying for your pricing data?\nBest,\nRoee"
+      "client_problem": "The client needs a full stack analytics lead to manage financial planning, pricing metrics, and merchant data platforms.",
+      "proposal_draft": "I build analytics dashboards and full-stack data tools using React, Python, and SQL. I can help wire up your pricing models into clean internal interfaces. Are you using Snowflake or a custom PostgreSQL database for pricing data?\nBest,\nRoee"
     },
     {
-      "id": "wwr-538312834",
+      "id": "wwr-509488824",
       "title": "Affirm: Analytics Lead, Full Stack (Merchant Pricing)",
       "platform": "WeWorkRemotely (Live Cloud)",
       "track": "web_dashboards",
@@ -187,15 +227,15 @@
       "budget": "Remote / Contract",
       "budget_type": "remote",
       "budget_val": 0,
-      "match_score": 77,
+      "match_score": 63,
       "skills": [
         "Analytics",
         "Full Stack"
       ],
       "first_seen_at": "2026-12-12T22:59:47.135365+00:00",
       "poc_blueprint": "",
-      "client_problem": "The finance team needs an analytics lead with full-stack capabilities to manage pricing systems.",
-      "proposal_draft": "I build interactive analytics dashboards and backend data workflows using Python and React. I can help build your merchant pricing tools. Are you rendering charts using Recharts or D3 in your frontend?\nBest,\nRoee"
+      "client_problem": "The client needs an analytics lead to manage financial planning, merchant pricing, and full-stack data workflows.",
+      "proposal_draft": "I build analytics dashboards and full-stack data tools using React, Python, and SQL. I can help wire up your pricing models into clean internal interfaces. Are you using Snowflake or a custom PostgreSQL database for pricing data?\nBest,\nRoee"
     },
     {
       "id": "jobicy-168704",
@@ -207,14 +247,14 @@
       "budget": "Remote / Contract",
       "budget_type": "remote",
       "budget_val": 0,
-      "match_score": 75,
+      "match_score": 61,
       "skills": [
         "Analytics"
       ],
       "first_seen_at": "2026-12-12T22:59:47.135365+00:00",
       "poc_blueprint": "",
-      "client_problem": "The team needs an applied researcher specializing in quantitative finance models.",
-      "proposal_draft": "I build custom Python workflows and data processing pipelines for financial and numerical applications. I can help build out your quantitative testing infrastructure. What data sources are you using for your quantitative models?\nBest,\nRoee"
+      "client_problem": "The client needs an applied researcher to develop quantitative finance models within an open AI infrastructure stack.",
+      "proposal_draft": "I build quantitative data processing pipelines and custom Python automation tools. I can help structure your data ingestion and model execution steps. What data formats are you working with for your financial models?\nBest,\nRoee"
     },
     {
       "id": "jobicy-168701",
@@ -226,14 +266,14 @@
       "budget": "Remote / Contract",
       "budget_type": "remote",
       "budget_val": 0,
-      "match_score": 75,
+      "match_score": 61,
       "skills": [
         "Analytics"
       ],
       "first_seen_at": "2026-12-12T22:59:47.135365+00:00",
       "poc_blueprint": "",
-      "client_problem": "The organization requires an applied researcher focused on robotics and AI integration.",
-      "proposal_draft": "I build custom AI applications and Python-based automation pipelines. I can help set up telemetry logging and control interfaces for your systems. What communication protocol are you using for your robotics hardware?\nBest,\nRoee"
+      "client_problem": "The client needs an applied researcher to develop robotics models and infrastructure on an open AI stack.",
+      "proposal_draft": "I build Python automation workflows and custom backend applications to process real-time data streams. I can help build out your testing and control scripts. What robotic simulation environment or hardware interface are you targeting?\nBest,\nRoee"
     },
     {
       "id": "jobicy-168642",
@@ -245,53 +285,14 @@
       "budget": "Remote / Contract",
       "budget_type": "remote",
       "budget_val": 0,
-      "match_score": 75,
+      "match_score": 61,
       "skills": [
         "Analytics"
       ],
       "first_seen_at": "2026-12-12T22:59:47.135365+00:00",
       "poc_blueprint": "",
-      "client_problem": "The company needs an applied scientist to build advanced AI models for a lending marketplace.",
-      "proposal_draft": "I build custom AI applications and machine learning workflows using Python. I can help integrate predictive models into your core lending platform. What machine learning library are you using for model training?\nBest,\nRoee"
-    },
-    {
-      "id": "arbeitnow-remote-founding-product-engineer-ai-full-stack-322115",
-      "title": "Founding Product Engineer, AI & Full-stack (Eleve Talent)",
-      "platform": "Arbeitnow Remote (Live Cloud)",
-      "track": "ai_automation",
-      "url": "https://www.arbeitnow.com/jobs/companies/eleve-talent/remote-founding-product-engineer-ai-full-stack-322115",
-      "posted_at": "Recent",
-      "budget": "Remote",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 75,
-      "skills": [
-        "Ai"
-      ],
-      "first_seen_at": "2026-12-12T22:59:47.135365+00:00",
-      "poc_blueprint": "",
-      "client_problem": "The startup needs a founding product engineer to build full-stack AI software solving hospital discharge coordination.",
-      "proposal_draft": "I build full-stack AI applications using Next.js, Python, and automated workflows. I can help develop your hospital operations platform from scratch. Are you using Next.js for the frontend interface on this project?\nBest,\nRoee"
-    },
-    {
-      "id": "wwr-230538581",
-      "title": "Tailscale: Product Designer, Docs & Learning",
-      "platform": "WeWorkRemotely (Live Cloud)",
-      "track": "web_dashboards",
-      "url": "https://weworkremotely.com/remote-jobs/tailscale-product-designer-docs-learning-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-      "posted_at": "Sun, 06 Dec 2026",
-      "budget": "Remote / Contract",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 67,
-      "skills": [
-        "Product Design",
-        "Internal Tool"
-      ],
-      "first_seen_at": "2026-12-10T06:05:27.972818+00:00",
-      "poc_blueprint": "",
-      "client_problem": "The company needs a product designer to create documentation and learning resources for their networking software.",
-      "proposal_draft": "I design clean user interfaces and technical dashboards with a strong focus on developer experience. I can help structure your technical documentation and user guides in Figma. What tool are you currently using to host your documentation?\nBest,\nRoee"
+      "client_problem": "The client needs an applied scientist to apply advanced AI and machine learning models to an online lending marketplace.",
+      "proposal_draft": "I build AI applications, Python automation workflows, and integrate predictive models into web apps. I can help deploy your scoring algorithms into a production API. Are you serving your current models via FastAPI or a cloud endpoint?\nBest,\nRoee"
     }
   ]
 }

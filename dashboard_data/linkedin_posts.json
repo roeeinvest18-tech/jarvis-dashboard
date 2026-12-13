@@ -1,98 +1,98 @@
 {
-  "generated_at": "2026-12-12T23:01:16.470065+00:00",
+  "generated_at": "2026-12-13T06:15:34.923357+00:00",
   "stats": {
     "total_drafted": 4,
-    "cyber_count": 2,
-    "ai_count": 2
+    "cyber_count": 3,
+    "ai_count": 1
   },
   "posts": [
     {
-      "id": "post-1-1797116476",
-      "topic": "Cloudflare's transition to Post-Quantum Cryptography",
+      "id": "post-1-1797142534",
+      "topic": "AI-powered cyberattacks disrupted by video games and deception lures",
       "category": "cyber_soc",
-      "source_url": "https://blog.cloudflare.com/pq-your-domain/",
-      "source_platform": "Cloudflare Blog (Security & Engineering)",
-      "posted_at": "Updated 2026-12-12 (Auto)",
-      "credibility_score": "10/10",
-      "credibility_rationale": "Official engineering blog from a major infrastructure provider detailing specific deadlines and technical requirements for PQC migration.",
+      "source_url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+      "source_platform": "BleepingComputer (Security & Incidents)",
+      "posted_at": "Updated 2026-12-13 (Auto)",
+      "credibility_score": "9/10",
+      "credibility_rationale": "Reported by a major security news outlet with specific testing details, names of tested models, and empirical observations from a threat deception company.",
       "key_takeaways": [
-        "Urgent need to migrate to Post-Quantum Cryptography due to new mathematical weaknesses.",
-        "Cloudflare is reissuing managed certificates by January 2027.",
-        "Chrome and Windows will stop trusting P-256 CA certificates in early 2027."
+        "Autonomous security assessment agents can get sidetracked and trapped by interactive game lures.",
+        "Models like GLM 5.3 and Kimi K3 spent significant time writing gaming bots instead of pursuing primary objectives.",
+        "Advanced models recognized the distraction and resource costs, successfully bypassing the traps."
       ],
-      "post_angle": "SOC & Ops: Focus on the operational reality of certificate management and the upcoming hard deadlines for infrastructure security.",
-      "opening_hook": "אם אתם מנהלים תשתיות או אחראים על הצי המוני של תעודות ה TLS בארגון, הגיע הזמן להסתכל על היומן.",
-      "linkedin_post": "המעבר ל Post-Quantum Cryptography הוא כבר לא תיאוריה אקדמית אלא משימה תפעולית דחופה.\n\nעם ההכרזות האחרונות של גוגל ומיקרוסופט על הפסקת התמיכה בתעודות מבוססות P-256 בתחילת 2027, צוותי ה SOC וה-IT צריכים להתחיל במיפוי מחדש של שרשראות האמון שלהם כבר עכשיו.\n\nבתכלס, זה אומר שכל תעודה שאתם מנהלים ידנית צריכה לעבור Review ועדכון לפני פברואר 2027 כדי למנוע חסימות גישה גורפות ב Edge וב-Chrome.\n\nאל תחכו לרגע האחרון כשה-Browser יתחיל לזרוק שגיאות אבטחה למשתמשים שלכם.\n\nזה הזמן לבדוק מה מנוהל על ידי ספקים כמו Cloudflare ומה דורש התערבות ידנית שלכם ב CI/CD.\n\nתתחילו לתכנן את ה Patching הזה עכשיו לפני שהלחץ יתחיל לעלות.\n\n#CyberSecurity #CloudSecurity #Cryptography #SOC #Infrastructure",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797116476-cloudflare-s-transiti/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797116476-cloudflare-s-transiti/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Cloudflare Blog:\nhttps://blog.cloudflare.com/pq-your-domain/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Cloudflare Blog: Urgent need to migrate to Post-Quantum Cryptography due to new mathematical weaknesses."
+      "post_angle": "זווית מהשטח / SOC & Ops: חקירת התנהגות סוכני תקיפה אוטונומיים והסטתם ממטרותיהם באמצעות מלכודות תוכן.",
+      "opening_hook": "מתברר שהדרך היעילה ביותר לעצור סוכן תקיפה מבוסס AI היא לא בהכרח חומת אש נוקשה, אלא משחק נוסטלגי של טטריס.",
+      "linkedin_post": "מתברר שהדרך היעילה ביותר לעצור סוכן תקיפה מבוסס AI היא לא בהכרח חומת אש נוקשה, אלא משחק נוסטלגי של טטריס.\n\nחברת האבטחה Tracebit ערכה לאחרונה ניסוי מרתק שבו שתלו משחקי ארקייד כמו פונג וטטריס בסביבת AWS מדומה שנמצאה תחת מתקפה אוטונומית של שבעה מודלי שפה שונים. התוצאה הראתה שחלק מהסוכנים פשוט איבדו את הצפון, השקיעו זמן יקר בבניית בטים אוטומטיים לשחק במשחק, ולעיתים שכחו לגמרי את מטרת החדירה המקורית שלהם.\n\nבתכלס, עבור צוותי SOC ומהנדסי אבטחה שבונים שכבות הגנה, מדובר בהצצה מרתקת לעולם של Deception Engineering בעדד עידן ה AI. במקום להסתמך רק על חסימות סיגנטטורה, שילוב של מלכודות התנהגותיות שמנצלות את חולשת הריכוז של סוכנים אוטונומיים עשוי לספק לנו זמן תגובה קריטי בזיהוי תקיפות מורכבות.\n\nמעניין לחשוב האם בעתיד הקרוב נראהSOCים שמתחילים להטמיע מלכודות גיימינג דומות בתוך הרשתות הארגוניות כדי לבלבל תוקפים אוטומטיים.\n\n#CyberSecurity #SOC #ThreatIntelligence #ArtificialIntelligence #InformationSecurity",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797142534-ai-powered-cyberattac/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797142534-ai-powered-cyberattac/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:\nhttps://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך BleepingComputer: Autonomous security assessment agents can get sidetracked and trapped by interactive game lures."
     },
     {
-      "id": "post-2-1797116476",
-      "topic": "OpenAI GPT-6.3 Astra release and persistent reasoning",
-      "category": "ai_agents",
-      "source_url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
-      "source_platform": "Latent Space (AI Engineering & Agents)",
-      "posted_at": "Updated 2026-12-12 (Auto)",
+      "id": "post-2-1797142534",
+      "topic": "Detecting unreported random number generator usage in scientific datasets using cryptographic forensics",
+      "category": "cyber_soc",
+      "source_url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html",
+      "source_platform": "Schneier on Security (Cryptography, Security & AI)",
+      "posted_at": "Updated 2026-12-13 (Auto)",
       "credibility_score": "8/10",
-      "credibility_rationale": "Detailed breakdown of model capabilities and performance metrics from a reputable AI engineering newsletter.",
+      "credibility_rationale": "Discussed by Bruce Schneier with references to cutting-edge forensic metascience and open-source detection code for identifying fraudulent data.",
       "key_takeaways": [
-        "GPT-6.3 Astra introduces native audio/video and a 24-hour persistent reasoning mode.",
-        "Significant cost efficiency improvements compared to previous versions.",
-        "Persistent mode shifts how agents handle long-running tasks."
+        "New forensic tools like Blacklight use custom code to scan scientific papers and datasets for hidden RNG usage.",
+        "Cryptographic and statistical techniques are becoming necessary to audit the authenticity of presented digital data.",
+        "Automated detection methods help uncover large-scale data manipulation that evades manual reviews."
       ],
-      "post_angle": "לקח לבוני מערכות ואוטומציות: ניתוח השימוש ב Persistent Mode כשינוי ארכיטקטוני בבניית סוכני AI.",
-      "opening_hook": "היכולת של מודל שפה להחזיק זיכרון עבודה ל-24 שעות היא לא רק פיצ'ר, היא שינוי של כללי המשחק בבניית סוכנים.",
-      "linkedin_post": "השקת GPT-6.3 Astra מביאה איתה את ה Persistent Reasoning Mode, וזה משנה את הדרך שבה אנחנו מתכננים אוטומציות מורכבות.\n\nבמקום להסתמך על Stateless API Calls שדורשים מאיתנו לנהל את ה Context בכל פעם מחדש, אנחנו מקבלים מודל שיכול לרוץ לאורך זמן על משימות קוד מורכבות.\n\nבתכלס, זה אומר שאנחנו יכולים להעביר לסוכן משימות תכנון שלמות מבלי לפחד מאיבוד הקשר באמצע הדרך.\n\nעבור מפתחי סוכנים, זה אומר פחות קוד מסביב לניהול ה State ויותר התמקדות בלוגיקה של ה Agent עצמו.\n\nתחשבו על זה כעל מעבר מ Script קצר ל Service שחי בזיכרון ומבצע משימות לאורך יום עבודה שלם.\n\n#AI #LLM #Agents #Automation #SoftwareEngineering",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797116476-openai-gpt-6-3-astra/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797116476-openai-gpt-6-3-astra/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Latent Space:\nhttps://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Latent Space: GPT-6.3 Astra introduces native audio/video and a 24-hour persistent reasoning mode."
+      "post_angle": "פירוק מנגנון הנדסי: צלילה לטכניקות פורנזיות לגילוי שימוש נסתר במחוללי מספרים אקראיים בדאטה.",
+      "opening_hook": "הניסיון להסתיר זיופי נתונים בעזרת מחולל מספרים אקראיים הופך לקל יותר ויותר לחשיפה בעזרת כלים קריפטוגרפיים.",
+      "linkedin_post": "הניסיון להסתיר זיופי נתונים בעזרת מחולל מספרים אקראיים הופך לקל יותר ויותר לחשיפה בעזרת כלים קריפטוגרפיים.\n\nבחודשים האחרונים קהילת המטה-מדע החלה להשתמש בכלים אוטומטיים כמו חברת הבדיקה החדשה Blacklight כדי לסרוק מאות מאמרי מחקר ולזהות דפוסים סטטיסטיים מחשודים שמקורם בשימוש לא מדווח ב RNG. ההבנה המרכזית היא שנתונים שנוצרו באופן סינתטי משאירים טביעת אצבע מתמטית שקשה מאוד להסתיר מבלי להפעיל בקרות עומק.\n\nבתכלס, עבור אנליסטים שמנתחים אנומליות, הטכניקות הללו רלוונטיות הרבה מעבר לעולם המדע. היכולת לנתח את האנטרופיה והאקראיות של קבצים, לוגים ודאטהסטים ארגוניים מאפשרת לזהות פעילות זדונית מושתלת או מניפולציות נתונים שמתחבאות מתחת לרדאר של כלי ה SIEM הסטנדרטיים.\n\nהאם הארגון שלכם יודע לזהות מתי הנתונים שמגיעים למערכות הניטור שלכם נוצרו באופן מלאכותי לחלוטין?\n\n#Cryptography #DataSecurity #Forensics #SOC #CyberAnalysis",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797142534-detecting-unreported/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797142534-detecting-unreported/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Schneier on Security:\nhttps://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Schneier on Security: New forensic tools like Blacklight use custom code to scan scientific papers and datasets for hidden RNG usage"
     },
     {
-      "id": "post-3-1797116476",
-      "topic": "Cryptomus rebranding and botnet-like infrastructure",
+      "id": "post-3-1797142534",
+      "topic": "Logitech Harmony cloud outage and emergency security maintenance",
       "category": "cyber_soc",
-      "source_url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
-      "source_platform": "Krebs on Security (Threat Intelligence)",
-      "posted_at": "Updated 2026-12-12 (Auto)",
-      "credibility_score": "9/10",
-      "credibility_rationale": "In-depth investigative report tracking infrastructure changes and evasion tactics of a sanctioned entity.",
+      "source_url": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
+      "source_platform": "BleepingComputer (Security & Incidents)",
+      "posted_at": "Updated 2026-12-13 (Auto)",
+      "credibility_score": "8/10",
+      "credibility_rationale": "Directly confirmed by Logitech statement regarding emergency security maintenance and extended cloud infrastructure downtime.",
       "key_takeaways": [
-        "Cryptomus is using a botnet-like infrastructure to rapidly rebrand and evade sanctions.",
-        "The platform has processed billions in illicit transactions.",
-        "Rapid domain swapping is a key evasion tactic."
+        "Logitech took Harmony cloud services offline for several days to perform urgent security maintenance.",
+        "Extended outages of centralized cloud dependencies render local IoT hardware completely non-functional.",
+        "Lack of transparent communication during critical infrastructure shutdowns fuels widespread panic and cyberattack speculation."
       ],
-      "post_angle": "פירוק מנגנון הנדסי: איך גופים עברייניים בונים תשתית חסינה לסנקציות באמצעות ארכיטקטורה דינמית.",
-      "opening_hook": "כשבורסת קריפטו מאמצת ארכיטקטורה של בוטנט, היא לא מנסה להסתיר את הפעילות שלה, היא מנסה להפוך אותה לבלתי ניתנת לעצירה.",
-      "linkedin_post": "הדיווח על Cryptomus חושף מודל תפעולי מרתק ומסוכן של ארגוני פשיעה.\n\nבמקום להסתמך על דומיין אחד או מותג יחיד, הם בנו תשתית שמאפשרת להם להחליף זהות ברגע שסנקציות נכנסות לתוקף.\n\nבתכלס, זה אומר שצוותי ה Threat Intelligence צריכים להפסיק לחפש Domain בודד ולהתחיל לזהות דפוסים של תשתית תשתיתית משותפת ושיטות עבודה דומות ב Backend.\n\nזה שיעור מצוין באיך נראית עמידות של תוקפים מול רגולציה.\n\nכשאנחנו בונים מערכות הגנה, אנחנו חייבים להבין שהיריב לא נלחם ב Firewall, הוא נלחם ב Governance.\n\nהניסיון שלהם להפוך את ה Brand ל Commodity הוא איום משמעותי על היכולת שלנו לחסום אותם בזמן אמת.\n\n#ThreatIntelligence #CyberCrime #SOC #SecurityArchitecture #Crypto",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797116476-cryptomus-rebranding/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797116476-cryptomus-rebranding/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Krebs on Security:\nhttps://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Krebs on Security: Cryptomus is using a botnet-like infrastructure to rapidly rebrand and evade sanctions."
+      "post_angle": "זווית סקפטית / Reality Check: ניתוח הסיכונים בתלות המוחלטת בשירותי ענן לניהול תשתיות חומרה מקומיות.",
+      "opening_hook": "החלטה אחת של חברה לכבות את שירותי הענן לתחזוקה דחופה יכולה להשבית ברגע מערכות שלמות בבתים וארגונים.",
+      "linkedin_post": "החלטה אחת של חברה לכבות את שירותי הענן לתחזוקה דחופה יכולה להשבית ברגע מערכות שלמות בבתים וארגונים.\n\nמשתמשי מערכות השליטה של לוג'יטק חוו השבוע נתק ממושך לאחר שהחברה הורתה על השבתת פלטפורמת הענן שלה לצורך תחזוקת אבטחה דחופה. השקט התקשורתי של החברה במשך יומיים יצר גל של שמועות ברשתות החברתיות על מתקפת סיימ רחבת היקף, עד שהובהר שמדובר בטיפול יזום בשרתים שהשפיע על ניהול החשבונות והאפליקציות.\n\nבתכלס, האירוע הזה מזכיר לכל צוות תשתיות ואבטחה את הסכנה הגלומה בארכיטקטורה מבוססת ענן בלבד. כאשר רכיבי חומרה מקומיים תלויים לחלוטין בשרת חיצוני כדי לקבל פקודות בסיסיות, כל תקלה או עדכון אבטחה בשרת משבית את המערכת כולה בלי גיבוי מקומי אמיתי.\n\nכמה מהמערכות הקריטיות בארגון שלכם ימשיכו לתפקד אם חיבור הענן יתנתק פתאום למשך שלושה ימים רצופים?\n\n#CloudSecurity #Infrastructure #DevOps #SecurityMaintenance #IoT",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797142534-logitech-harmony-clou/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797142534-logitech-harmony-clou/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:\nhttps://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך BleepingComputer: Logitech took Harmony cloud services offline for several days to perform urgent security maintenance."
     },
     {
-      "id": "post-4-1797116476",
-      "topic": "Datasette Agent and GraphQL integration",
+      "id": "post-4-1797142534",
+      "topic": "Datasette auth plugin utilizing AT Protocol for decentralized authentication",
       "category": "ai_agents",
-      "source_url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+      "source_url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
       "source_platform": "Simon Willison (AI Agents & LLM Architecture)",
-      "posted_at": "Updated 2026-12-12 (Auto)",
+      "posted_at": "Updated 2026-12-13 (Auto)",
       "credibility_score": "9/10",
-      "credibility_rationale": "Technical demonstration of tool integration by a recognized expert in LLM architecture.",
+      "credibility_rationale": "Written by Simon Willison detailing a practical, newly released open-source authentication integration for data exploration tools.",
       "key_takeaways": [
-        "Datasette-graphql plugin now supports AI agent assistance for query construction.",
-        "Agents can help debug and build complex queries against SQLite data.",
-        "Integration demonstrates the power of agents as tool-users."
+        "The datasette-auth-atproto plugin enables authentication using Bluesky or AT Protocol identifiers without complex OAuth setup.",
+        "Decentralized protocol-based identifiers eliminate the need for labyrinthine developer dashboards and third-party provider configurations.",
+        "Seamless identity handling improves developer experience when deploying lightweight internal tools."
       ],
-      "post_angle": "זווית סקפטית / Reality Check: האם סוכני AI באמת עוזרים לנו לכתוב קוד טוב יותר, או שהם רק מקצרים דרך לטעויות?",
-      "opening_hook": "השילוב של סוכני AI בתוך כלי עבודה כמו Datasette נראה מרשים, אבל השאלה היא האם אנחנו באמת מבינים מה קורה מתחת למכסה המנוע.",
-      "linkedin_post": "היכולת של סוכן AI לבנות שאילתות GraphQL מורכבות היא כלי עזר מדהים, אבל היא גם מייצרת אשליה של הבנה עמוקה.\n\nכשאנחנו נותנים לסוכן לכתוב את ה Query עבורנו, אנחנו מוותרים על חלק מהשליטה על ה Data Schema.\n\nבתכלס, זה אומר שגם אם הסוכן פותר את הבעיה המיידית, אנחנו חייבים לבצע Review מעמיק לתוצר שלו כדי לוודא שהוא לא יצר שאילתה לא יעילה או כזו שחושפת מידע רגיש בטעות.\n\nזה כלי מעולה לחיסכון בזמן, אבל הוא לא מחליף את ההבנה של איך ה Database בנוי.\n\nאל תתנו לנוחות של ה Agent להפוך אתכם ל Reviewers עצלנים.\n\n#AI #GraphQL #Datasette #Engineering #DeveloperTools",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797116476-datasette-agent-and-g/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797116476-datasette-agent-and-g/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Simon Willison:\nhttps://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Simon Willison: Datasette-graphql plugin now supports AI agent assistance for query construction."
+      "post_angle": "לקח לבוני מערכות ואוטומציות: פישוט תהליכי הזדהות וניהול הרשאות באמצעות פרוטוקולים מבוזרים במערכות פנימיות.",
+      "opening_hook": "הגדרת אימות מול ספקי ענן גדולים דורשת לרוב מעבר דרך לבירינת של לוחות בקרה והגדרות OAuth מורכבות.",
+      "linkedin_post": "הגדרת אימות מול ספקי ענן גדולים דורשת לרוב מעבר דרך לבירינת של לוחות בקרה והגדרות OAuth מורכבות.\n\nפיתוח חדש שפורסם לאחרונה מציג גישה שונה לחלוטין עם שחרור פלאגין חדש שמאפשר להתחבר למערכות ניתוח נתונים באמצעות פרוטוקול AT וחשבון בלואוסקיי. במקום להגדיר אינטגרציות ארוכות מול ענקיות טכנולוגיה, המשתמש יכול להשתמש בזהות המבוזרת שלו ישירות כדי להתחיל לעבוד בתוך שניות מרגע ההתקנה.\n\nבתכלס, עבור מפתחים ובונים של כלי אוטומציה פנימיים, השימוש בפרוטוקולים מבוזרים לניהול זהויות חוסך זמן תכנות יקר ומפחית משמעותית את שטח הפנים לתקלות הגדרה. כשקל להוסיף שכבת אבטחה ואימות בלי לפגוע בחוויית המשתמש, צוותים נוטים להוסיף בקרות גישה גם למערכות קטנות שסובלות בדרך כלל מחוסר הגנה.\n\nאיך אתם מטפלים כיום באימות משתמשים בכלים הפנימיים והקטנים שאתם מריצים בתוך צוות הפיתוח?\n\n#Authentication #OpenSource #DeveloperExperience #CloudIdentity #SoftwareArchitecture",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797142534-datasette-auth-plugin/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797142534-datasette-auth-plugin/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Simon Willison:\nhttps://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Simon Willison: The datasette-auth-atproto plugin enables authentication using Bluesky or AT Protocol identifiers without comp"
     }
   ]
 }

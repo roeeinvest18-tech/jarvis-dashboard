@@ -1,0 +1,8 @@
+{
+  "slug": "post-post-2-1797142534-detecting-unreported",
+  "kind": "content_pack",
+  "track": "cyber_soc",
+  "title": "Detecting unreported random number generator usage in scientific datasets using cryptographic forensics",
+  "source_id": "post-2-1797142534",
+  "human_gate_required": true
+}
