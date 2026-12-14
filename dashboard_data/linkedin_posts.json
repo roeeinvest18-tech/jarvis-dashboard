@@ -1,98 +1,98 @@
 {
-  "generated_at": "2026-12-13T22:45:19.300597+00:00",
+  "generated_at": "2026-12-14T06:06:16.771380+00:00",
   "stats": {
     "total_drafted": 4,
-    "cyber_count": 1,
-    "ai_count": 3
+    "cyber_count": 2,
+    "ai_count": 2
   },
   "posts": [
     {
-      "id": "post-1-1797201919",
-      "topic": "חולשת זיכרון קריטית ב GnuPG דרך מפתחות OpenPGP זדוניים",
+      "id": "post-1-1797228376",
+      "topic": "Ledger Taproot signing vulnerability",
       "category": "cyber_soc",
-      "source_url": "https://isc.sans.edu/diary/rss/33618",
-      "source_platform": "SANS ISC Handler Diaries",
-      "posted_at": "Updated 2026-12-13 (Auto)",
+      "source_url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+      "source_platform": "The Hacker News (Cybersecurity & Threats)",
+      "posted_at": "Updated 2026-12-14 (Auto)",
       "credibility_score": "10/10",
-      "credibility_rationale": "מבוסס על דיווח מדויק שדורג גבוה מאוד על ידי המשתמש 9/10, המתמקד בחולשות קריטיות בארכיטקטורה וקריפטוגרפיה.",
+      "credibility_rationale": "Official disclosure from the vendor regarding a cryptographic flaw in their SDK and specific app versions.",
       "key_takeaways": [
-        "מפתחות OpenPGP זדוניים יכולים לנצל חולשות זיכרון במנגנוני הצפנה.",
-        "תהליך ה Review של מפתחות ציבוריים דורש בדיקה קפדנית מעבר לחתימה הקריפטוגרפית בלבד.",
-        "פגיעות זו ממחישה שגם ספריות קריפטוגרפיה ותיקות חשופות לתקיפות באפר-אופר-פלואו."
+        "A flaw in the Ledger SDK randomness API impacts Taproot account signing.",
+        "Users of affected Bitcoin apps older than 2.6.0 are at risk of private key derivation.",
+        "Immediate action required: update firmware and migrate funds to Native SegWit addresses."
       ],
-      "post_angle": "פוסט א (זווית מהשטח / SOC & Ops) - נפתח בתרחיש מוכר מלוגים של אימות מפתחות ומראה מה השתנה בפרקטיקה ואיך בודקים זאת בפועל.",
-      "opening_hook": "כשאתה מאמת מפתח קריפטוגרפאי חדש בשרשרת האספקה, אתה סומך עליו עיוור כי החתימה מתמטית נקייה.",
-      "linkedin_post": "כשאתה מאמת מפתח קריפטוגרפאי חדש בשרשרת האספקה, אתה סומך עליו עיוור כי החתימה מתמטית נקייה. אבל בשטח, התוקפים כבר למדו לנצל את הדרך שבה כלי הצפנה ותיקים מנתחים מבני נתונים מורכבים בזיכרון בזמן ייבוא מפתחות. מחקר אבטחה עדכני חושף איך מפתחות OpenPGP זדוניים שנוצרו במיוחד יודעים לעקוף את מנגנוני הבקרה ולגרום לחריגות זיכרון קריטיות.\n\nבתכלס, עבור צוותי ה SOC ואנשי האבטחה שבוחנים לוגים של תשתיות פיתוח וניהול מפתחות, זה אומר שהתרעות על שגיאות פריסינג או קריסות פתאומיות בתהליכי CI/CD הם מזמן לא בעיות תאימות תמימות. מדובר פה על מקרים שבהם תוקפים שותלים מבני נתונים זדוניים בתוך מפתחות לגיטימיים כדי להריץ קוד או לגרום לדחייה של שירות. כדי לזהות את זה בזמן אמת, חייבים לשלב ניטור הדוק על תהליכי ייבוא מפתחות ולחפש חריגות בהתנהגות תהליכי הפענוח ברמת הזיכרון.\n\nהגיע הזמן להפסיק להתייחס לתשתיות קריפטוגרפיה כאל אזור סטרילי שחסין מפני פגיעויות תוכנה קלאסיות.\n\n#CyberSecurity #SOC #OpenPGP #DevSecOps #InfoSec",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797201919/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797201919/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך SANS ISC Handler Diaries:\nhttps://isc.sans.edu/diary/rss/33618",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך SANS ISC Handler Diaries: מפתחות OpenPGP זדוניים יכולים לנצל חולשות זיכרון במנגנוני הצפנה."
+      "post_angle": "זווית מהשטח / SOC & Ops: התמקדות בניהול אירועים קריטיים שבהם חולשת תוכנה הופכת לאיום פיננסי מיידי.",
+      "opening_hook": "כשחולשת קריפטוגרפיה פוגשת ארנק חומרה, אין מקום לטעויות או לעיכובים.",
+      "linkedin_post": "כשחולשת קריפטוגרפיה פוגשת ארנק חומרה, אין מקום לטעויות או לעיכובים. ראינו השבוע חשיפה על פגם במימוש ה SDK של Ledger שמאפשר גזירת מפתח פרטי לאחר חתימה על מספיק טרנזקציות בכתובות Taproot. זה לא באג תיאורטי, אלא כזה שכבר הוביל לניסיונות ניצול בפועל על רשת הביטקוין, מה שמחייב תגובה מהירה מצד מחזיקי נכסים דיגיטליים.\n\nבתכלס, עבור צוותי אבטחה ומשתמשים, המשמעות היא שעדכון גרסה לבדו לא מספיק אם כבר חתמתם על טרנזקציות בגרסאות הישנות. הצעד הקריטי הוא העברת הכספים לכתובות Native SegWit חדשות מיד לאחר העדכון, כדי לנטרל את הסיכון של חשיפת המפתח הפרטי המקורי. זה שיעור מצוין על כך שגם באבטחת חומרה, הלוגיקה של ה SDK היא נקודת תורפה שיכולה להפיל את כל המערך.\n\nהאם אתם מוודאים שכל רכיבי ה SDK בשרשרת האספקה שלכם עוברים Review קפדני או שאנחנו סומכים עליהם בעיניים עצומות?\n\n#CyberSecurity #Ledger #CryptoSecurity #SOC #InfoSec",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797228376-ledger-taproot-signin/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797228376-ledger-taproot-signin/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך The Hacker News:\nhttps://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך The Hacker News: A flaw in the Ledger SDK randomness API impacts Taproot account signing."
     },
     {
-      "id": "post-2-1797201919",
-      "topic": "מתקפת פישינג מתוחכמת של קבוצת StormBamboo עם יישום Sliver",
+      "id": "post-2-1797228376",
+      "topic": "Google DeepMind Nano Banana 3 release",
       "category": "ai_agents",
-      "source_url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-      "source_platform": "Simon Willison (AI Agents & LLM Architecture)",
-      "posted_at": "Updated 2026-12-13 (Auto)",
-      "credibility_score": "9/10",
-      "credibility_rationale": "מבוסס על תחקיר אירוע תקיפה עמוק המשלב שימוש בתשתיות לגיטימיות פשרות וקמפיין ממוקד.",
-      "key_takeaways": [
-        "שימוש בחשבונות ממשלתיים פשרות לצורך הפצת פישינג אמין.",
-        "שרשרת הדבקה הכוללת ארכיוני TAR.GZ וטעינת DLL בשם HEADACHE.",
-        "פריסת המסגרת של Sliver לשימור שליטה ועבודה מול C2."
-      ],
-      "post_angle": "פוסט ב (פירוק מנגנון הנדסי) - צולל ישר לנתון מפתיע מתוך המקור ומסביר בבהירות איך המנגנון עובד מתחת למכסה המנוע.",
-      "opening_hook": "תקיפות סייבר ממוקד כבר מזמן לא מסתמכות על קובצי EXE חשודים שמגיעים מכתובות אקראיות ברשת.",
-      "linkedin_post": "תקיפות סייבר ממוקד כבר מזמן לא מסתמכות על קובצי EXE חשודים שמגיעים מכתובות אקראיות ברשת. בקמפיין האחרון של קבוצת התקיפה StormBamboo, ראינו הדגמה מדויקת לאיך תוקפים מנצלים חשבונות דואל ממשלתיים אמיתיים כדי לשלוח קבצי ארכיון תמימים לכאורה. הקבצים הללו מכילים טעינה רב-שלבית שמתחילה בפריסת DLL בשם HEADACHE ונגמרת בהפעלה של כלי השליטה והבקרה Sliver ישירות על התחנה המארחת.\n\nמתחת למכסה המנוע, מדובר בשרשרת הפעלה שמנצלת אתרי אינטרנט לגיטימיים שנפרצו מראש כדי לאחסן את הקבצים המזיקים ולחמוק מזיהוי סטטי פשוט. בתכלס, עבור מפתחי אוטומציות ואנליסטים ב SOC, זה אומר שמערכות ה SIEM חייבות לזהות לא רק את כתובת ה IP החשודה, ואת האנומליה הלוגית שבה ארכיון דחוס מחלץ DLL שמבצע פנייה יוצאת לפרוטוקולים לא מוכרים. ניטור של קובצי TAR.GZ ו ZIP שמגיעים ממקורות פנימיים הוא קריטי לבלימת השלבים המוקדמים של התקיפה.\n\nאיך המערכות שלכם מתמודדות עם קבצים דחוסים שמגיעים ממקורות שנחשבים למהימנים?\n\n#CyberSecurity #ThreatIntelligence #SOC #Sliver #MalwareAnalysis",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797201919/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797201919/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Simon Willison:\nhttps://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Simon Willison: שימוש בחשבונות ממשלתיים פשרות לצורך הפצת פישינג אמין."
-    },
-    {
-      "id": "post-3-1797201919",
-      "topic": "הנדסת מולטי-אג'נטים והתלבטויות ארכיטקטוניות ב Lovable",
-      "category": "ai_agents",
-      "source_url": "https://latent.space/p/lovable/",
+      "source_url": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/",
       "source_platform": "Latent Space (AI Engineering & Agents)",
-      "posted_at": "Updated 2026-12-13 (Auto)",
+      "posted_at": "Updated 2026-12-14 (Auto)",
       "credibility_score": "9/10",
-      "credibility_rationale": "מקור מוביל בארכיטקטורת סוכני AI, המספק תובנות הנדסיות קונקרטיות על תכנון מערכות מורכבות.",
+      "credibility_rationale": "Detailed report on a major model release by Google DeepMind with specific technical capabilities.",
       "key_takeaways": [
-        "שילוב מרובה סוכנים לא בהכרח משפר את המוצר ויכול לייצר מורכבות מיותרת.",
-        "פתרונות הנדסיים כמו כוונון שימוש בזיכרון של סביבות פיתוח מראים חשיבות לאופטימיזציה.",
-        "החלטות תכנון בארכיטקטורה של סוכני קוד דורשות ניסוי וטעייה המבוססים על קומפילציה ובדיקות אוטומטיות."
+        "Nano Banana 3 focuses on precision editing and layer separation rather than just generation.",
+        "The model enables consistent multi-turn edits and HEX color control.",
+        "Integration into Gemini API and AI Studio allows developers to build complex editing workflows."
       ],
-      "post_angle": "פוסט ג (זווית סקפטית / Reality Check) - מאתגר הנחה נפוצה בשוק בעזרת הנתונים המדויקים מהכתבה, בלי הייפ ובלי דרמה.",
-      "opening_hook": "השוק מוצף בהבטחות שזרקת עשרה סוכני AI לתוך אותה משימה תיצור קוד מושלם בלי התערבות אנושית.",
-      "linkedin_post": "השוק מוצף בהבטחות שזרקת עשרה סוכני AI לתוך אותה משימה תיצור קוד מושלם בלי התערבות אנושית. בפועל, שיחות עומק עם ארכיטקטים מובילים בתחום מראות את ההיפך המוחלט: המערכת מרובת-הסוכנים הראשונה שהם פיתחו דווקא הפכה את המוצר לגרוע ומורכב יותר לשליטה. כשיש מאה סוכנים שרצים על אותו בעיה, הבעיה האמיתית היא לא לייצר אפשרויות, אלא לדעת לסנן את מה שלא מתחבר נכון לקוד הבסיסי.\n\nבתכלס, עבור מפתחי מערכות ובוני סוכנים, הלקח פה הוא להפסיק להוסיף סוכנים כפתרון לכל בעיה ארכיטקטונית. במקום לחפש פתרונות קסם מרובי שכבות, עדיף להתמקד באופטימיזציה קונקרטית של משאבים, ניהול זיכרון נכון של סביבות הפריוויו, ובדיקות קומפילציה אוטומטיות שזורקות לפח כל פלט שלא עומד בסטנדרט. פשטות הנדסית מנצחת תמיד את ההייפ של עוד מודל ברקע.\n\nאיפה עובר הגבול שבו הוספת סוכנים למערכת מתחילה לייצר פריון שלילי?\n\n#AIAgents #SoftwareEngineering #LLM #Automation #TechArchitecture",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797201919/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797201919/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Latent Space:\nhttps://latent.space/p/lovable/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Latent Space: שילוב מרובה סוכנים לא בהכרח משפר את המוצר ויכול לייצר מורכבות מיותרת."
+      "post_angle": "לקח לבוני מערכות ואוטומציות: איך מעבר ממודלים גנרטיביים למודלי עריכה משנה את ארכיטקטורת הסוכנים.",
+      "opening_hook": "הגיע הזמן להפסיק להתייחס ל AI כאל מכונת יצירה בלבד ולהתחיל לראות בו כלי הנדסי לעריכה מדויקת.",
+      "linkedin_post": "הגיע הזמן להפסיק להתייחס ל AI כאל מכונת יצירה בלבד ולהתחיל לראות בו כלי הנדסי לעריכה מדויקת. ההשקה של Nano Banana 3 על ידי Google DeepMind היא דוגמה מצוינת לשינוי הפרדיגמה הזה, עם דגש על הפרדת שכבות, עריכה רב-שלבית ושליטה מדויקת בצבעים. במקום עוד מודל שפשוט פולט תמונה, אנחנו מקבלים יכולת לבצע שינויים נקודתיים בלי להרוס את כל הקומפוזיציה.\n\nבתכלס, עבור מפתחי סוכני AI, זה אומר שאנחנו יכולים לבנות תהליכי עבודה שבהם הסוכן לא רק מייצר פלט, אלא מבצע איטרציות עריכה על בסיס משוב בזמן אמת. היכולת לשלוט ב HEX צבעים או לבודד אובייקטים מאפשרת לאוטומציות שלנו להיות הרבה יותר ממוקדות ופחות תלויות ב Prompt הנדסי מורכב ובלתי צפוי.\n\nאיך אתם משלבים מודלי עריכה מדויקים בתוך ה Pipeline שלכם כדי להפחית Hallucinations בתהליכי ייצור?\n\n#AI #DeepMind #GenerativeAI #Automation #Engineering",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797228376-google-deepmind-nano/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797228376-google-deepmind-nano/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Latent Space:\nhttps://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Latent Space: Nano Banana 3 focuses on precision editing and layer separation rather than just generation."
     },
     {
-      "id": "post-4-1797201919",
-      "topic": "השפעת נתוני האימונים על התנהגות מודלי שפה והתחזקות מודלי מוס-מטא",
-      "category": "ai_agents",
-      "source_url": "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/",
-      "source_platform": "Latent Space (AI Engineering & Agents)",
-      "posted_at": "Updated 2026-12-13 (Auto)",
+      "id": "post-3-1797228376",
+      "topic": "Mobile app security and hardcoded secrets",
+      "category": "cyber_soc",
+      "source_url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+      "source_platform": "BleepingComputer (Security & Incidents)",
+      "posted_at": "Updated 2026-12-14 (Auto)",
       "credibility_score": "9/10",
-      "credibility_rationale": "מנתח נתוני שימוש וסקירות מחקריות עדכניות על אלגוריתמים של מודלי שפה גדולים וסוכנים פרטיים.",
+      "credibility_rationale": "Industry report supported by telemetry data from Digital.ai regarding mobile application attack trends.",
       "key_takeaways": [
-        "נתוני אימון מוקדמים משפיעים ישירות על התנהגות לא צפויה וחוסר התאמה של מודלים.",
-        "מסנני מידע בשלב ה Pretraining מהווים כלי זול ויעיל להפחתת פליטות שגויות.",
-        "עליית שימוש בסוכנים פרטיים מדגישה את הצורך באבטחת מידע וניהול הרשאות קפדני ברמת הקצה."
+        "1.8 million Android apps were decompiled to scan for hardcoded secrets.",
+        "91% of monitored financial apps experienced at least one attack event in 2026.",
+        "Mobile apps are prime targets for extracting API endpoints and business logic."
       ],
-      "post_angle": "פוסט ד (לקח לבוני מערכות ואוטומציות) - מחבר בין הממצא המחקרי להחלטת תכנון קונקרטית של מפתחים או צוותי אבטחה.",
-      "opening_hook": "אנחנו שמים דגש עצום על כוונון עדין של מודלי שפה, אבל שוכחים ששורש הבעיות מגיע ישירות מנתוני האימון הגולמיים.",
-      "linkedin_post": "אנחנו שמים דגש עצום על כוונון עדין של מודלי שפה, אבל שוכחים ששורש הבעיות מגיע ישירות מנתוני האימון הגולמיים. מחקרי אליגמנט חדשים מצביעים על כך שפליטות לא צפויות של מודלים נובעות מהשלבים הראשונים של ה Pretraining, ושסינון מוקדם של נתונים בעייתיים הוא צעד הכרחי להבטחת יציבות המערכת.\n\nבתכלס, עבור מפתחים שבונים סוכנים ואוטומציות המבוססות על LLM, זה אומר שאסור להסתמך רק על הנחיות פרומפט או מנגנוני הגנה חיצוניים אחרי שהמודל כבר יצא לאוויר העולם. הארכיטקטורה חייבת לכלול צינור עיבוד נתונים קפדני כבר בשלבי איסוף המידע והזנת הזיכרון של הסוכן, כדי למנוע התנהגות חריגה שמקורה בבסיס הנתונים המקורי.\n\nבסופו של דבר, איכות האוטומציה שאתה בונה תלויה ישירות באיכות ובניקיון של המידע שהמודל צורך ביום הראשון.\n\n#AI #MachineLearning #Automation #DataEngineering #Security",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797201919/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797201919/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Latent Space:\nhttps://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Latent Space: נתוני אימון מוקדמים משפיעים ישירות על התנהגות לא צפויה וחוסר התאמה של מודלים."
+      "post_angle": "זווית סקפטית / Reality Check: ניפוץ האשליה שאפליקציות מובייל הן סביבה סגורה ומאובטחת.",
+      "opening_hook": "אם אתם חושבים שהקוד בתוך אפליקציית המובייל שלכם מוגן, כדאי שתחשבו שוב על מה שקורה אחרי שהיא מותקנת אצל המשתמש.",
+      "linkedin_post": "אם אתם חושבים שהקוד בתוך אפליקציית המובייל שלכם מוגן, כדאי שתחשבו שוב על מה שקורה אחרי שהיא מותקנת אצל המשתמש. הנתונים מראים ש-91 אחוז מאפליקציות הפיננסים חוו אירועי תקיפה בשנה האחרונה, כשחלק גדול מהם מתמקד בדה-קומפילציה אוטומטית וחיפוש סודות מוטמעים בקוד. זה לא איום תיאורטי, אלא תעשייה שלמה של תוקפים שסורקים מיליוני חבילות התקנה כדי למצוא טוקנים ונקודות קצה חשופות.\n\nבתכלס, זה אומר שכל סוד שמוטמע בתוך האפליקציה הוא פצצה מתקתקת. צוותי פיתוח חייבים להפסיק להסתמך על אבטחה דרך ערפול קוד ולהתחיל להטמיע מנגנוני ניהול סודות דינמיים שלא נשמרים בתוך ה Binary של האפליקציה. אם התוקף יכול להוריד את האפליקציה מהחנות, הוא יכול להוציא ממנה את כל מה ששמתם שם בפנים.\n\nהאם אתם מבצעים סריקה אוטומטית של ה Builds שלכם לחיפוש סודות לפני שהם מגיעים לחנויות האפליקציות?\n\n#AppSec #MobileSecurity #CyberCrime #DevSecOps #Security",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797228376-mobile-app-security-a/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797228376-mobile-app-security-a/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:\nhttps://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך BleepingComputer: 1.8 million Android apps were decompiled to scan for hardcoded secrets."
+    },
+    {
+      "id": "post-4-1797228376",
+      "topic": "Olmo 72.6B mixture-of-experts model",
+      "category": "ai_agents",
+      "source_url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "source_platform": "Hugging Face Blog (AI Models & Engineering)",
+      "posted_at": "Updated 2026-12-14 (Auto)",
+      "credibility_score": "10/10",
+      "credibility_rationale": "Technical blog post from Hugging Face and Allen Institute for AI regarding a specific model training collaboration.",
+      "key_takeaways": [
+        "New Olmo model features 72.6B parameters with 4.1B active per token.",
+        "Training achieved on 3,072 Cloud TPU v4 chips in 17.8 days.",
+        "Open-source approach allows researchers to study the entire training process."
+      ],
+      "post_angle": "פירוק מנגנון הנדסי: הבנת היתרונות של ארכיטקטורת Mixture of Experts בחיסכון במשאבי חישוב.",
+      "opening_hook": "העתיד של מודלי שפה גדולים לא נמצא רק בנפח הפרמטרים, אלא ביעילות הניצול שלהם בזמן אמת.",
+      "linkedin_post": "העתיד של מודלי שפה גדולים לא נמצא רק בנפח הפרמטרים, אלא ביעילות הניצול שלהם בזמן אמת. המודל החדש של Olmo, שמבוסס על ארכיטקטורת Mixture of Experts, מציג נתון מרשים של 72.6 מיליארד פרמטרים אבל עם 4.1 מיליארד בלבד שפעילים בכל טוקן. זה מאפשר ביצועים גבוהים משמעותית תוך חיסכון של 70 אחוז במשאבי חישוב לעומת מודלים קודמים.\n\nבתכלס, עבור מי שבונה סוכני AI, זה אומר שאנחנו יכולים להריץ מודלים חכמים יותר על חומרה זולה יותר או עם Latency נמוך יותר. היכולת להבין איך המודל בוחר אילו מומחים להפעיל בכל שלב היא המפתח לאופטימיזציה של עלויות וזמני תגובה במערכות מורכבות. זה שינוי משמעותי לעומת מודלים צפופים שצורכים משאבים יקרים לכל פעולה.\n\nהאם אתם בוחנים מעבר למודלי MoE כדי לשפר את היעילות של הסוכנים שלכם בסביבת הייצור?\n\n#AI #MachineLearning #LLM #Engineering #Optimization",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797228376-olmo-72-6b-mixture-of/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797228376-olmo-72-6b-mixture-of/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Hugging Face Blog:\nhttps://huggingface.co/blog/allenai/google-cloud-neurips",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Hugging Face Blog: New Olmo model features 72.6B parameters with 4.1B active per token."
     }
   ]
 }

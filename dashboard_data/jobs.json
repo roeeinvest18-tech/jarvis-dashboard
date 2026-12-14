@@ -1,34 +1,37 @@
 {
-  "generated_at": "2026-12-13T22:43:56.149868+00:00",
+  "generated_at": "2026-12-14T06:04:54.683990+00:00",
   "stats": {
-    "total_scanned": 15,
-    "matched_count": 11,
-    "ai_count": 3,
-    "cyber_count": 2,
+    "total_scanned": 13,
+    "matched_count": 9,
+    "ai_count": 2,
+    "cyber_count": 3,
     "scraping_count": 0,
-    "web_count": 6
+    "web_count": 4
   },
   "jobs": [
     {
-      "id": "arbeitnow-ux-ui-designer-e-commerce-cro-berlin-348584",
-      "title": "UX/UI Designer (m/w/d) – E-Commerce & CRO (Sectionheroes)",
-      "platform": "Arbeitnow Remote (Live Cloud)",
-      "track": "web_dashboards",
-      "url": "https://www.arbeitnow.com/jobs/companies/sectionheroes/ux-ui-designer-e-commerce-cro-berlin-348584",
-      "posted_at": "Recent",
-      "budget": "Remote",
+      "id": "wwr-815525726",
+      "title": "Dragos: Associate OT Security Analyst (AUS)",
+      "platform": "WeWorkRemotely (Live Cloud)",
+      "track": "cyber_soc",
+      "url": "https://weworkremotely.com/remote-jobs/dragos-associate-ot-security-analyst-aus?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "posted_at": "Mon, 14 Dec 2026",
+      "budget": "Remote / Contract",
       "budget_type": "remote",
       "budget_val": 0,
-      "match_score": 89,
+      "match_score": 93,
       "skills": [
-        "Ui Design",
-        "Web Design",
-        "Shopify"
+        "Security Analyst",
+        "Threat",
+        "Cybersecurity",
+        "Detection"
       ],
-      "first_seen_at": "2026-12-13T22:43:56.149868+00:00",
-      "poc_blueprint": "Architecture: Figma component library linked via automated webhooks to a headless staging environment for rapid deployment. 3-Step MVP: Design high-converting product page layout in Figma, export clean Tailwind components, and integrate into live shop for tracking. Flow: Figma Design Component -> Webhook Export -> Live A/B Test Variant.",
-      "client_problem": "The client needs a dedicated UX/UI designer to build high-converting e-commerce pages and run rapid A/B tests for revenue growth.",
-      "proposal_draft": "Hey, saw you are bringing on your first dedicated design hire to drive fast e-commerce CRO and live page updates. I design clean interfaces in Figma and build them out directly with clean code so they hit production quickly. Are you currently handling your A/B test variations primarily in Webflow or pushing straight into custom frontends?"
+      "first_seen_at": "2026-12-14T06:04:54.683990+00:00",
+      "poc_blueprint": "Architecture: Splunk or Graylog SIEM connected to passive OT network taps. Step 1: Ingest syslog and PCAP data streams into the log management node. Step 2: Configure Sigma detection rules for abnormal industrial protocol traffic. Step 3: Route high-severity alerts to the SOC analyst dashboard queue. Flow: Network Sensor -> SIEM Ingestion -> SOC Alert Queue",
+      "client_problem": "The client needs an associate OT security analyst to monitor and protect critical infrastructure systems from cyber threats.",
+      "proposal_draft": "Hey, I saw you are looking for an associate OT security analyst to help secure critical infrastructure systems. As a SOC Tier 1 analyst with hands-on experience in log analysis and threat triage, I can step in and help monitor alerts using your existing SIEM tooling. Are you currently using a specific SIEM platform for your OT network monitoring? Best,\nRoee\n\nI also put together a small working prototype for your setup so you can test the flow directly: https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/poc-wwr-815525726-dragos-associate-ot-sec/",
+      "poc_live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/poc-wwr-815525726-dragos-associate-ot-sec/",
+      "poc_verified": true
     },
     {
       "id": "hn-50856553",
@@ -49,48 +52,9 @@
         "Frontend"
       ],
       "first_seen_at": "2026-12-12T00:21:13.346284+00:00",
-      "poc_blueprint": "Architecture: Next.js App Router paired with TypeScript, Tailwind CSS, and Zustand for snappy state updates. 3-Step MVP: Set up base repository with CI/CD and linting, build core modular UI components, and integrate API data fetching. Flow: User Input -> Next.js Server Action -> Rendered Component.",
-      "client_problem": "The client needs an experienced frontend engineer proficient in React and Next.js to build and ship high-performance web applications.",
-      "proposal_draft": "Hey, saw you need a frontend engineer with strong Next.js and TypeScript experience for remote contract work. I build responsive web apps and dashboards using React, Tailwind CSS, and robust state management. Are your current builds heavily relying on server components or standard client-side routing?"
-    },
-    {
-      "id": "wwr-762379894",
-      "title": "Stripe: Product Designer, Terminal",
-      "platform": "WeWorkRemotely (Live Cloud)",
-      "track": "web_dashboards",
-      "url": "https://weworkremotely.com/remote-jobs/stripe-product-designer-terminal?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-      "posted_at": "Sun, 13 Dec 2026",
-      "budget": "Remote / Contract",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 78,
-      "skills": [
-        "Product Design"
-      ],
-      "first_seen_at": "2026-12-13T22:43:56.149868+00:00",
-      "poc_blueprint": "",
-      "client_problem": "Stripe needs a product designer to build financial infrastructure and payment experiences for global businesses.",
-      "proposal_draft": "Stripe needs a product designer to build financial infrastructure and payment experiences for global businesses."
-    },
-    {
-      "id": "arbeitnow-mediengestalter-webdesign-e-commerce-berlin-71787",
-      "title": "Mediengestalter (m/w/d) – Webdesign & E-Commerce (Sectionheroes)",
-      "platform": "Arbeitnow Remote (Live Cloud)",
-      "track": "web_dashboards",
-      "url": "https://www.arbeitnow.com/jobs/companies/sectionheroes/mediengestalter-webdesign-e-commerce-berlin-71787",
-      "posted_at": "Recent",
-      "budget": "Remote",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 78,
-      "skills": [
-        "Web Design",
-        "Shopify"
-      ],
-      "first_seen_at": "2026-12-13T22:43:56.149868+00:00",
-      "poc_blueprint": "",
-      "client_problem": "The client needs a web designer to create high-performing e-commerce product pages that boost conversion rates.",
-      "proposal_draft": "The client needs a web designer to create high-performing e-commerce product pages that boost conversion rates."
+      "poc_blueprint": "Architecture: Next.js App Router paired with Tailwind CSS and Zustand state management. Step 1: Scaffold the base layout and design system tokens in Tailwind. Step 2: Implement core page views with typed API fetching and error boundaries. Step 3: Add client-side state handling and performance optimizations. Flow: User Request -> Next.js Edge Server -> Typed Component Render",
+      "client_problem": "The client needs a frontend engineer to build web applications using React, Next.js, and TypeScript.",
+      "proposal_draft": "Hey, I saw you need a frontend developer experienced in React, Next.js, and TypeScript for your upcoming contract. I frequently build high-performance web interfaces and admin dashboards using Next.js, Tailwind, and TypeScript with clean component architecture. Are you building this interface on top of an existing backend API or starting from scratch? Best,\nRoee"
     },
     {
       "id": "remoteok-1138888",
@@ -110,11 +74,11 @@
       ],
       "first_seen_at": "2026-12-13T06:14:12.211875+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs a temporary Power BI specialist to build interactive business intelligence dashboards and transform data sources.",
-      "proposal_draft": "The client needs a temporary Power BI specialist to build interactive business intelligence dashboards and transform data sources."
+      "client_problem": "The Temp - Power BI Specialist is a part-time temporary independent contractor role that provides project-based support for the development and enhancement of business intelligence reporting solutions, with a primary foc",
+      "proposal_draft": "Hi,\n\nI read the brief for Temporary Power BI Specialist (LSA HR). I design and build custom dashboards, clean web interfaces, and Power Bi, Dashboard, Data Visualization systems, and can scope a clear first milestone from your existing setup. What is the main screen, workflow, or manual bottleneck you want shipped first?\n\nBest,\nRoee"
     },
     {
-      "id": "wwr-626053554",
+      "id": "wwr-552340617",
       "title": "Anthropic: Product Designer, Growth",
       "platform": "WeWorkRemotely (Live Cloud)",
       "track": "ai_automation",
@@ -131,8 +95,8 @@
       ],
       "first_seen_at": "2026-12-12T22:59:47.135365+00:00",
       "poc_blueprint": "",
-      "client_problem": "Anthropic needs a product designer to help scale growth and build user-facing AI interaction flows.",
-      "proposal_draft": "Anthropic needs a product designer to help scale growth and build user-facing AI interaction flows."
+      "client_problem": "Headquarters: New York City, NY; Remote-Friendly (Travel Required), United States; San Francisco, CA; Seattle, WA About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We wan",
+      "proposal_draft": "Hi,\n\nI read the brief for Anthropic: Product Designer, Growth. I design and build custom dashboards, clean web interfaces, and Anthropic, Ai, Claude systems, and can scope a clear first milestone from your existing setup. What is the main screen, workflow, or manual bottleneck you want shipped first?\n\nBest,\nRoee"
     },
     {
       "id": "remoteok-1138817",
@@ -150,8 +114,27 @@
       ],
       "first_seen_at": "2026-12-13T06:14:12.211875+00:00",
       "poc_blueprint": "",
-      "client_problem": "Skydio needs a field marketing associate to support autonomous drone operations and customer events.",
-      "proposal_draft": "Skydio needs a field marketing associate to support autonomous drone operations and customer events."
+      "client_problem": "Skydio is the leading US drone company and the world leader in autonomous flight, the key technology for the future of drones and aerial mobility. The Skydio team combines deep expertise in artificial intelligence, best-",
+      "proposal_draft": "Hi,\n\nI read the brief for Field Marketing Associate (Skydio). I design and build custom dashboards, clean web interfaces, and Infosec systems, and can scope a clear first milestone from your existing setup. What is the main screen, workflow, or manual bottleneck you want shipped first?\n\nBest,\nRoee"
+    },
+    {
+      "id": "wwr-968069933",
+      "title": "Stripe: Product Designer, Terminal",
+      "platform": "WeWorkRemotely (Live Cloud)",
+      "track": "web_dashboards",
+      "url": "https://weworkremotely.com/remote-jobs/stripe-product-designer-terminal?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+      "posted_at": "Sun, 13 Dec 2026",
+      "budget": "Remote / Contract",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 64,
+      "skills": [
+        "Product Design"
+      ],
+      "first_seen_at": "2026-12-13T22:43:56.149868+00:00",
+      "poc_blueprint": "",
+      "client_problem": "Headquarters: US Remote Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies, from the world’s largest enterprises to the most ambitious startups, use Stripe to accept",
+      "proposal_draft": "Hi,\n\nI read the brief for Stripe: Product Designer, Terminal. I design and build custom dashboards, clean web interfaces, and Product Design systems, and can scope a clear first milestone from your existing setup. What is the main screen, workflow, or manual bottleneck you want shipped first?\n\nBest,\nRoee"
     },
     {
       "id": "remoteok-1138848",
@@ -169,8 +152,8 @@
       ],
       "first_seen_at": "2026-12-13T22:43:56.149868+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs a business operations coordinator to manage administrative tasks across their hospitality businesses.",
-      "proposal_draft": "The client needs a business operations coordinator to manage administrative tasks across their hospitality businesses."
+      "client_problem": "Position : Business Operations & Admin CoordinatorÂ Salary : PHP 65,000 - PHP 75,000 Working Hours & Conditions: Observing AU business hours Holidays : Observing AU holidays ROLE OVERVIEW: Our Client is a well-establishe",
+      "proposal_draft": "Hi,\n\nI read the brief for Business Operations & Admin Coordinator (D2B). I design and build custom dashboards, clean web interfaces, and Shopify systems, and can scope a clear first milestone from your existing setup. What is the main screen, workflow, or manual bottleneck you want shipped first?\n\nBest,\nRoee"
     },
     {
       "id": "remoteok-1138810",
@@ -188,27 +171,8 @@
       ],
       "first_seen_at": "2026-12-13T22:43:56.149868+00:00",
       "poc_blueprint": "",
-      "client_problem": "Tether needs an AI research engineer to build multi-modal agent workflows for digital finance systems.",
-      "proposal_draft": "Tether needs an AI research engineer to build multi-modal agent workflows for digital finance systems."
-    },
-    {
-      "id": "remoteok-1138803",
-      "title": "Core Systems Automation Engineer (Intermedia)",
-      "platform": "RemoteOK (Live Cloud)",
-      "track": "ai_automation",
-      "url": "https://remoteOK.com/remote-jobs/remote-core-systems-automation-engineer-intermedia-1138803",
-      "posted_at": "2026-12-09",
-      "budget": "Remote / Competitive",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 61,
-      "skills": [
-        "Automation"
-      ],
-      "first_seen_at": "2026-12-13T22:43:56.149868+00:00",
-      "poc_blueprint": "",
-      "client_problem": "Intermedia needs an automation engineer to streamline internal cloud communications and core system workflows.",
-      "proposal_draft": "Intermedia needs an automation engineer to streamline internal cloud communications and core system workflows."
+      "client_problem": "Join Tether and Shape the Future of Digital Finance At Tether, weâre not just building products, weâre pioneering a global financial revolution. Our cutting-edge solutions empower businessesâfrom exchanges and wall",
+      "proposal_draft": "Hi,\n\nI read the brief for AI Research Engineer (Multi-Modal Agents) (Tether Operations Limited). I design and build custom dashboards, clean web interfaces, and Ai systems, and can scope a clear first milestone from your existing setup. What is the main screen, workflow, or manual bottleneck you want shipped first?\n\nBest,\nRoee"
     },
     {
       "id": "remoteok-1138820",
@@ -228,8 +192,8 @@
       ],
       "first_seen_at": "2026-12-13T22:43:56.149868+00:00",
       "poc_blueprint": "",
-      "client_problem": "Graylog needs a senior detection engineer to build threat detection rules for their AI-powered SIEM platform.",
-      "proposal_draft": "Graylog needs a senior detection engineer to build threat detection rules for their AI-powered SIEM platform."
+      "client_problem": "Graylog builds the AI-powered SIEM and log management platform that security and IT teams rely on to quickly catch threats, investigate with clarity, and control data costs â all without trade-offs. Our platform brings",
+      "proposal_draft": "Hi,\n\nI read the brief for Senior Detection Engineer (Graylog). I design and build custom dashboards, clean web interfaces, and Detection, Siem, Threat systems, and can scope a clear first milestone from your existing setup. What is the main screen, workflow, or manual bottleneck you want shipped first?\n\nBest,\nRoee"
     }
   ]
 }

@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; connect-src 'self' https://*.workers.dev https://*.up.railway.app; object-src 'none'; base-uri 'self'; frame-ancestors 'none'">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Open-sourcing Infire: Lessons from building an inference engine in Rust — Publish Pack</title>
+  <title>Google DeepMind Nano Banana 3 release — Publish Pack</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -22,20 +22,20 @@
 
       <section class="card" dir="rtl">
         <h2 style="margin:0 0 8px; font-size:1rem;">2. פוסט מוכן + תגובה ראשונה</h2>
-        <pre id="post-body">כשאתה בונה מנוע הסקה מותאם אישית בשפת רוסט, אתה מגלה כמה שליטה על הזיכרון חסרה לך במערכות סטנדרטיות. הצורך לייעל את ניצולת כוח החישוב וה-GPU דוחף צוותי פיתוח לרדת לרמת הקוד הנמוכה ביותר, לנהל את זיכרון ה KV בצורה ידנית ולבנות קרנלים מותאמים אישית שיודעים להריץ מודלים בכמות משאבים מינימלית.
+        <pre id="post-body">הגיע הזמן להפסיק להתייחס ל AI כאל מכונת יצירה בלבד ולהתחיל לראות בו כלי הנדסי לעריכה מדויקת. ההשקה של Nano Banana 3 על ידי Google DeepMind היא דוגמה מצוינת לשינוי הפרדיגמה הזה, עם דגש על הפרדת שכבות, עריכה רב-שלבית ושליטה מדויקת בצבעים. במקום עוד מודל שפשוט פולט תמונה, אנחנו מקבלים יכולת לבצע שינויים נקודתיים בלי להרוס את כל הקומפוזיציה.
 
-בתכלס, ההחלטה הנדסית הזו מוכיחה שמי שרוצה ביצועים אמיתי במערכות AI חייב לגעת בקרביים של ניהול הזיכרון. השימוש בשפות בטוחות מבחינת זיכרון מונע באגים קריטיים שמתגלים בדרך כלל רק תחת עומס ייצור כבד, ומאפשר לארכיטקטים לשלוט בביצועים מקצה לקצה בלי הפתעות.
+בתכלס, עבור מפתחי סוכני AI, זה אומר שאנחנו יכולים לבנות תהליכי עבודה שבהם הסוכן לא רק מייצר פלט, אלא מבצע איטרציות עריכה על בסיס משוב בזמן אמת. היכולת לשלוט ב HEX צבעים או לבודד אובייקטים מאפשרת לאוטומציות שלנו להיות הרבה יותר ממוקדות ופחות תלויות ב Prompt הנדסי מורכב ובלתי צפוי.
 
-האם הארכיטקטורה שלכם בנויה לעמוד בעומסי זיכרון קיצוניים של סוכני AI מורכבים?
+איך אתם משלבים מודלי עריכה מדויקים בתוך ה Pipeline שלכם כדי להפחית Hallucinations בתהליכי ייצור?
 
-#SoftwareEngineering #Rust #Cloudflare #Infrastructure #AI</pre>
+#AI #DeepMind #GenerativeAI #Automation #Engineering</pre>
         <div class="btns" dir="ltr">
           <button type="button" id="btn-copy-post">Copy Post Text</button>
           <button type="button" class="ghost" id="btn-copy-comment">Copy 1st Comment Link</button>
         </div>
         <p style="font-size:12px; color:var(--ink2); margin:14px 0 4px;">תגובה ראשונה (לשמירה על חשיפה אורגנית):</p>
-        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך Cloudflare Blog:
-https://blog.cloudflare.com/open-sourcing-infire/</pre>
+        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך Latent Space:
+https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/</pre>
         <div id="pack-status" dir="ltr" style="font-size:13px; color:#5ec28f; min-height:20px; margin-top:8px;"></div>
       </section>
     </div>

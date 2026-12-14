@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T05:37:11.278916+00:00",
+  "generated_at": "2026-12-14T06:06:19.665579+00:00",
   "date": "2026-12-14",
   "market": {
     "regime": "DEFENSIVE",
@@ -32,12 +32,12 @@
   },
   "jobs": [
     {
-      "id": "arbeitnow-ux-ui-designer-e-commerce-cro-berlin-348584",
-      "title": "UX/UI Designer (m/w/d) – E-Commerce & CRO (Sectionheroes)",
-      "platform": "Arbeitnow Remote (Live Cloud)",
-      "match_score": 89,
+      "id": "wwr-815525726",
+      "title": "Dragos: Associate OT Security Analyst (AUS)",
+      "platform": "WeWorkRemotely (Live Cloud)",
+      "match_score": 93,
       "has_poc": true,
-      "poc_live_url": ""
+      "poc_live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/poc-wwr-815525726-dragos-associate-ot-sec/"
     },
     {
       "id": "hn-50856553",
@@ -49,11 +49,11 @@
     }
   ],
   "content": {
-    "id": "post-1-1797201919",
-    "topic": "חולשת זיכרון קריטית ב GnuPG דרך מפתחות OpenPGP זדוניים",
+    "id": "post-1-1797228376",
+    "topic": "Ledger Taproot signing vulnerability",
     "category": "cyber_soc",
-    "opening_hook": "כשאתה מאמת מפתח קריפטוגרפאי חדש בשרשרת האספקה, אתה סומך עליו עיוור כי החתימה מתמטית נקייה.",
-    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797201919/"
+    "opening_hook": "כשחולשת קריפטוגרפיה פוגשת ארנק חומרה, אין מקום לטעויות או לעיכובים.",
+    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797228376-ledger-taproot-signin/"
   },
   "painpoint": {
     "title_en": "Exec-Summary Security Alert Triage Dashboard for Small IT Teams",
@@ -64,31 +64,31 @@
   },
   "labs_builds": [
     {
-      "slug": "ecom-custom-neon-signs-with-instant-ai-previ",
-      "kind": "ecom_kit",
-      "title": "Custom Neon Signs with Instant AI Preview",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-custom-neon-signs-with-instant-ai-previ/",
-      "status": "live"
-    },
-    {
-      "slug": "mvp-exec-summary-security-alert-triage-dashb",
-      "kind": "saas_mvp",
-      "title": "Exec-Summary Security Alert Triage Dashboard for Small IT Teams",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/mvp-exec-summary-security-alert-triage-dashb/",
-      "status": "live"
-    },
-    {
-      "slug": "post-post-4-1797201919",
+      "slug": "post-post-4-1797228376-olmo-72-6b-mixture-of",
       "kind": "content_pack",
-      "title": "השפעת נתוני האימונים על התנהגות מודלי שפה והתחזקות מודלי מוס-מטא",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797201919/",
+      "title": "Olmo 72.6B mixture-of-experts model",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797228376-olmo-72-6b-mixture-of/",
       "status": "live"
     },
     {
-      "slug": "post-post-3-1797201919",
+      "slug": "post-post-3-1797228376-mobile-app-security-a",
       "kind": "content_pack",
-      "title": "הנדסת מולטי-אג'נטים והתלבטויות ארכיטקטוניות ב Lovable",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797201919/",
+      "title": "Mobile app security and hardcoded secrets",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797228376-mobile-app-security-a/",
+      "status": "live"
+    },
+    {
+      "slug": "post-post-2-1797228376-google-deepmind-nano",
+      "kind": "content_pack",
+      "title": "Google DeepMind Nano Banana 3 release",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797228376-google-deepmind-nano/",
+      "status": "live"
+    },
+    {
+      "slug": "post-post-1-1797228376-ledger-taproot-signin",
+      "kind": "content_pack",
+      "title": "Ledger Taproot signing vulnerability",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797228376-ledger-taproot-signin/",
       "status": "live"
     }
   ]
