@@ -1,13 +1,45 @@
 {
-  "generated_at": "2026-12-13T22:45:20.341672+00:00",
+  "generated_at": "2026-12-14T05:37:11.062129+00:00",
   "stats": {
     "total_live": 21,
-    "saas_mvp": 0,
-    "ecom_kit": 2,
+    "saas_mvp": 1,
+    "ecom_kit": 3,
     "job_poc": 0,
-    "content_pack": 19
+    "content_pack": 17
   },
   "builds": [
+    {
+      "id": "ecom-custom-neon-signs-with-instant-ai-previ",
+      "slug": "ecom-custom-neon-signs-with-instant-ai-previ",
+      "kind": "ecom_kit",
+      "track": "ecommerce",
+      "title": "Custom Neon Signs with Instant AI Preview",
+      "summary": "Retail $200 · 70% margin · Max CAC $77",
+      "score": 81,
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-custom-neon-signs-with-instant-ai-previ/",
+      "source_id": "pp-ecom-custom-neon-signs-with-instant-ai-pr",
+      "status": "live",
+      "human_gate_required": true,
+      "files_count": 6,
+      "created_at": "2026-12-14T05:37:11.050296+00:00",
+      "updated_at": "2026-12-14T05:37:11.050296+00:00"
+    },
+    {
+      "id": "mvp-exec-summary-security-alert-triage-dashb",
+      "slug": "mvp-exec-summary-security-alert-triage-dashb",
+      "kind": "saas_mvp",
+      "track": "saas",
+      "title": "Exec-Summary Security Alert Triage Dashboard for Small IT Teams",
+      "summary": "An AI aggregation tool that ingests telemetry logs and security alerts, strips away noise, and generates a clean daily executive summary with prioritized action items.",
+      "score": 87,
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/mvp-exec-summary-security-alert-triage-dashb/",
+      "source_id": "pp-saas-exec-summary-security-alert-triage-d",
+      "status": "live",
+      "human_gate_required": true,
+      "files_count": 5,
+      "created_at": "2026-12-14T05:37:11.011901+00:00",
+      "updated_at": "2026-12-14T05:37:11.011901+00:00"
+    },
     {
       "id": "post-post-4-1797201919",
       "slug": "post-post-4-1797201919",
@@ -311,38 +343,6 @@
       "files_count": 5,
       "created_at": "2026-12-12T00:22:35.563094+00:00",
       "updated_at": "2026-12-12T00:22:35.563094+00:00"
-    },
-    {
-      "id": "post-post-3-1797034952-datasette-llama-serve",
-      "slug": "post-post-3-1797034952-datasette-llama-serve",
-      "kind": "content_pack",
-      "track": "ai_agents",
-      "title": "datasette-llama-server 0.1a0",
-      "summary": "היכולת להריץ מודלי שפה מקומיים כמודול בתוך כלי ניהול נתונים פותחת מחדש את הארכיטקטורה של סוכני AI.",
-      "score": 90,
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797034952-datasette-llama-serve/",
-      "source_id": "post-3-1797034952",
-      "status": "live",
-      "human_gate_required": true,
-      "files_count": 5,
-      "created_at": "2026-12-12T00:22:35.532841+00:00",
-      "updated_at": "2026-12-12T00:22:35.532841+00:00"
-    },
-    {
-      "id": "post-post-2-1797034952-ai-s-cryptography-bre",
-      "slug": "post-post-2-1797034952-ai-s-cryptography-bre",
-      "kind": "content_pack",
-      "track": "cyber_soc",
-      "title": "AI's Cryptography Breakthroughs Present a Danger and an Opportunity",
-      "summary": "השבוע שוב שמענו על פריצת דרך מטרידה שבה מערכות AI הצליחו לערער על מתמטיקה קלאסית של הצפנה.",
-      "score": 90,
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797034952-ai-s-cryptography-bre/",
-      "source_id": "post-2-1797034952",
-      "status": "live",
-      "human_gate_required": true,
-      "files_count": 5,
-      "created_at": "2026-12-12T00:22:35.503038+00:00",
-      "updated_at": "2026-12-12T00:22:35.503038+00:00"
     }
   ]
 }

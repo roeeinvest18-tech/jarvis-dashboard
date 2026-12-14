@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T22:45:20.507360+00:00",
-  "date": "2026-12-13",
+  "generated_at": "2026-12-14T05:37:11.278916+00:00",
+  "date": "2026-12-14",
   "market": {
     "regime": "DEFENSIVE",
     "top3": [
@@ -56,13 +56,27 @@
     "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797201919/"
   },
   "painpoint": {
-    "title_en": "Digital Planners and Advanced Productivity Templates for Tablets",
-    "title_he": "מתכננים דיגיטליים ותבניות פרודוקטיביות לטאבלטים",
-    "validation_score": 96,
-    "weekend_mvp_verdict_en": "Days 1-2: Set up Gumroad store and build 3 planner variants. Days 3-6: Record tablet demo shorts. Days 7-10: Launch low-budget TikTok ads. Days 11-14: Analyze conversions and secure first 10 buyers.",
-    "mvp_live_url": ""
+    "title_en": "Exec-Summary Security Alert Triage Dashboard for Small IT Teams",
+    "title_he": "דשבורד התראות אבטחה ממוקד ומופחת עומס למנהלי מערכות קטנים",
+    "validation_score": 87,
+    "weekend_mvp_verdict_en": "Build it. Extremely strong B2B market with high willingness to pay for peace of mind.",
+    "mvp_live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/mvp-exec-summary-security-alert-triage-dashb/"
   },
   "labs_builds": [
+    {
+      "slug": "ecom-custom-neon-signs-with-instant-ai-previ",
+      "kind": "ecom_kit",
+      "title": "Custom Neon Signs with Instant AI Preview",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-custom-neon-signs-with-instant-ai-previ/",
+      "status": "live"
+    },
+    {
+      "slug": "mvp-exec-summary-security-alert-triage-dashb",
+      "kind": "saas_mvp",
+      "title": "Exec-Summary Security Alert Triage Dashboard for Small IT Teams",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/mvp-exec-summary-security-alert-triage-dashb/",
+      "status": "live"
+    },
     {
       "slug": "post-post-4-1797201919",
       "kind": "content_pack",
@@ -75,20 +89,6 @@
       "kind": "content_pack",
       "title": "הנדסת מולטי-אג'נטים והתלבטויות ארכיטקטוניות ב Lovable",
       "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797201919/",
-      "status": "live"
-    },
-    {
-      "slug": "post-post-2-1797201919",
-      "kind": "content_pack",
-      "title": "מתקפת פישינג מתוחכמת של קבוצת StormBamboo עם יישום Sliver",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797201919/",
-      "status": "live"
-    },
-    {
-      "slug": "post-post-1-1797201919",
-      "kind": "content_pack",
-      "title": "חולשת זיכרון קריטית ב GnuPG דרך מפתחות OpenPGP זדוניים",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797201919/",
       "status": "live"
     }
   ]
