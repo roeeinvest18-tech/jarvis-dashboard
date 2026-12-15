@@ -1,38 +1,14 @@
 {
-  "generated_at": "2026-12-14T06:04:54.683990+00:00",
+  "generated_at": "2026-12-15T03:25:37.721506+00:00",
   "stats": {
-    "total_scanned": 13,
-    "matched_count": 9,
-    "ai_count": 2,
-    "cyber_count": 3,
+    "total_scanned": 16,
+    "matched_count": 12,
+    "ai_count": 3,
+    "cyber_count": 4,
     "scraping_count": 0,
-    "web_count": 4
+    "web_count": 5
   },
   "jobs": [
-    {
-      "id": "wwr-815525726",
-      "title": "Dragos: Associate OT Security Analyst (AUS)",
-      "platform": "WeWorkRemotely (Live Cloud)",
-      "track": "cyber_soc",
-      "url": "https://weworkremotely.com/remote-jobs/dragos-associate-ot-security-analyst-aus?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "posted_at": "Mon, 14 Dec 2026",
-      "budget": "Remote / Contract",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 93,
-      "skills": [
-        "Security Analyst",
-        "Threat",
-        "Cybersecurity",
-        "Detection"
-      ],
-      "first_seen_at": "2026-12-14T06:04:54.683990+00:00",
-      "poc_blueprint": "Architecture: Splunk or Graylog SIEM connected to passive OT network taps. Step 1: Ingest syslog and PCAP data streams into the log management node. Step 2: Configure Sigma detection rules for abnormal industrial protocol traffic. Step 3: Route high-severity alerts to the SOC analyst dashboard queue. Flow: Network Sensor -> SIEM Ingestion -> SOC Alert Queue",
-      "client_problem": "The client needs an associate OT security analyst to monitor and protect critical infrastructure systems from cyber threats.",
-      "proposal_draft": "Hey, I saw you are looking for an associate OT security analyst to help secure critical infrastructure systems. As a SOC Tier 1 analyst with hands-on experience in log analysis and threat triage, I can step in and help monitor alerts using your existing SIEM tooling. Are you currently using a specific SIEM platform for your OT network monitoring? Best,\nRoee\n\nI also put together a small working prototype for your setup so you can test the flow directly: https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/poc-wwr-815525726-dragos-associate-ot-sec/",
-      "poc_live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/poc-wwr-815525726-dragos-associate-ot-sec/",
-      "poc_verified": true
-    },
     {
       "id": "hn-50856553",
       "title": "HN Contract: Location: Tallinn, Estonia Remote: Yes Willing to relocate: No Technologies: React, Next",
@@ -52,51 +28,113 @@
         "Frontend"
       ],
       "first_seen_at": "2026-12-12T00:21:13.346284+00:00",
-      "poc_blueprint": "Architecture: Next.js App Router paired with Tailwind CSS and Zustand state management. Step 1: Scaffold the base layout and design system tokens in Tailwind. Step 2: Implement core page views with typed API fetching and error boundaries. Step 3: Add client-side state handling and performance optimizations. Flow: User Request -> Next.js Edge Server -> Typed Component Render",
-      "client_problem": "The client needs a frontend engineer to build web applications using React, Next.js, and TypeScript.",
-      "proposal_draft": "Hey, I saw you need a frontend developer experienced in React, Next.js, and TypeScript for your upcoming contract. I frequently build high-performance web interfaces and admin dashboards using Next.js, Tailwind, and TypeScript with clean component architecture. Are you building this interface on top of an existing backend API or starting from scratch? Best,\nRoee"
+      "poc_blueprint": "Architecture: Next.js App Router paired with TypeScript and Tailwind CSS for modular UI components.\n3-Step MVP: 1. Scaffold Next.js project structure with state management via Zustand. 2. Implement core dashboard views and reusable components. 3. Configure Vitest and CI/CD pipelines for automated testing.\nFlow: User Request -> Next.js Edge Routing -> Component Rendering -> State Update",
+      "client_problem": "The client needs a frontend engineer experienced in React, Next.js, and TypeScript to build scalable web applications.",
+      "proposal_draft": "Saw your post for a React and Next.js engineer and wanted to drop a line. I build custom interfaces using Next.js, Tailwind CSS, and TypeScript with clean state management. Are you setting up the initial architecture from scratch or migrating an existing codebase?\n\nBest,\nRoee"
     },
     {
-      "id": "remoteok-1138888",
-      "title": "Temporary Power BI Specialist (LSA HR)",
-      "platform": "RemoteOK (Live Cloud)",
+      "id": "jobicy-169047",
+      "title": "Frontend Software Engineer (Newsweek)",
+      "platform": "Jobicy (Live Cloud)",
       "track": "web_dashboards",
-      "url": "https://remoteOK.com/remote-jobs/remote-temporary-power-bi-specialist-lsa-hr-1138888",
-      "posted_at": "2026-12-12",
-      "budget": "Remote / Competitive",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 73,
-      "skills": [
-        "Power Bi",
-        "Dashboard",
-        "Data Visualization"
-      ],
-      "first_seen_at": "2026-12-13T06:14:12.211875+00:00",
-      "poc_blueprint": "",
-      "client_problem": "The Temp - Power BI Specialist is a part-time temporary independent contractor role that provides project-based support for the development and enhancement of business intelligence reporting solutions, with a primary foc",
-      "proposal_draft": "Hi,\n\nI read the brief for Temporary Power BI Specialist (LSA HR). I design and build custom dashboards, clean web interfaces, and Power Bi, Dashboard, Data Visualization systems, and can scope a clear first milestone from your existing setup. What is the main screen, workflow, or manual bottleneck you want shipped first?\n\nBest,\nRoee"
-    },
-    {
-      "id": "wwr-552340617",
-      "title": "Anthropic: Product Designer, Growth",
-      "platform": "WeWorkRemotely (Live Cloud)",
-      "track": "ai_automation",
-      "url": "https://weworkremotely.com/remote-jobs/anthropic-product-designer-growth?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-      "posted_at": "Sat, 12 Dec 2026",
+      "url": "https://jobicy.com/jobs/169047-frontend-software-engineer-3",
+      "posted_at": "2026-12-14",
       "budget": "Remote / Contract",
       "budget_type": "remote",
       "budget_val": 0,
-      "match_score": 70,
+      "match_score": 84,
       "skills": [
-        "Anthropic",
-        "Ai",
-        "Claude"
+        "Frontend",
+        "Next.Js",
+        "React",
+        "Web App",
+        "Responsive"
       ],
-      "first_seen_at": "2026-12-12T22:59:47.135365+00:00",
+      "first_seen_at": "2026-12-15T03:25:37.721506+00:00",
       "poc_blueprint": "",
-      "client_problem": "Headquarters: New York City, NY; Remote-Friendly (Travel Required), United States; San Francisco, CA; Seattle, WA About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We wan",
-      "proposal_draft": "Hi,\n\nI read the brief for Anthropic: Product Designer, Growth. I design and build custom dashboards, clean web interfaces, and Anthropic, Ai, Claude systems, and can scope a clear first milestone from your existing setup. What is the main screen, workflow, or manual bottleneck you want shipped first?\n\nBest,\nRoee"
+      "client_problem": "The client requires a frontend software engineer proficient in React and Next.js to deliver high-traffic digital media publishing platforms.",
+      "proposal_draft": "Read over your opening for a React and Next.js engineer and wanted to connect. I build fast, responsive web interfaces using Next.js and Tailwind CSS with a heavy focus on clean component design. Are you using server-side rendering or static generation for the main publishing views?\n\nBest,\nRoee"
+    },
+    {
+      "id": "wwr-824108074",
+      "title": "Dragos: Associate OT Security Analyst (AUS)",
+      "platform": "WeWorkRemotely (Live Cloud)",
+      "track": "cyber_soc",
+      "url": "https://weworkremotely.com/remote-jobs/dragos-associate-ot-security-analyst-aus?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "posted_at": "Mon, 14 Dec 2026",
+      "budget": "Remote / Contract",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 79,
+      "skills": [
+        "Security Analyst",
+        "Threat",
+        "Cybersecurity",
+        "Detection"
+      ],
+      "first_seen_at": "2026-12-14T06:04:54.683990+00:00",
+      "poc_blueprint": "",
+      "client_problem": "The client needs an associate OT security analyst to protect critical infrastructure systems from cyber threats.",
+      "proposal_draft": "Saw your opening for an OT Security Analyst and wanted to reach out. I work as a SOC Tier 1 Analyst focusing on threat detection, log analysis, and incident triage. Have you standardized your log ingestion pipeline using a specific SIEM tool yet?\n\nBest,\nRoee"
+    },
+    {
+      "id": "jobicy-169025",
+      "title": "Security Engineer, Application Security & Penetration Testing (APAC Remote) (Binance)",
+      "platform": "Jobicy (Live Cloud)",
+      "track": "cyber_soc",
+      "url": "https://jobicy.com/jobs/169025-security-engineer-application-security-penetration-testing-apac-remote",
+      "posted_at": "2026-12-14",
+      "budget": "Remote / Contract",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 78,
+      "skills": [
+        "Cybersecurity",
+        "Threat"
+      ],
+      "first_seen_at": "2026-12-15T03:25:37.721506+00:00",
+      "poc_blueprint": "",
+      "client_problem": "The client seeks a security engineer to handle application security and penetration testing across remote APAC regions.",
+      "proposal_draft": "Came across your application security role and wanted to drop a quick note. I handle threat analysis and security monitoring with a strong background in web application architecture. What testing frameworks are you currently integrating into your deployment pipeline?\n\nBest,\nRoee"
+    },
+    {
+      "id": "jobicy-169043",
+      "title": "Stardex - Full Stack Engineer (Silver.dev)",
+      "platform": "Jobicy (Live Cloud)",
+      "track": "web_dashboards",
+      "url": "https://jobicy.com/jobs/169043-stardex-full-stack-engineer",
+      "posted_at": "2026-12-14",
+      "budget": "Remote / Contract",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 78,
+      "skills": [
+        "Full Stack",
+        "React"
+      ],
+      "first_seen_at": "2026-12-15T03:25:37.721506+00:00",
+      "poc_blueprint": "",
+      "client_problem": "The client is looking for a full stack engineer to build AI-native applicant tracking and CRM tools in React.",
+      "proposal_draft": "Saw your post for a full stack engineer at Stardex and wanted to connect. I build custom React applications and integrate them with backend AI workflows and APIs. Are you using a specific LLM provider for the recruiting copilot features?\n\nBest,\nRoee"
+    },
+    {
+      "id": "remoteok-1138911",
+      "title": "AI Software Engineer (Ensono)",
+      "platform": "RemoteOK (Live Cloud)",
+      "track": "ai_automation",
+      "url": "https://remoteOK.com/remote-jobs/remote-ai-software-engineer-ensono-1138911",
+      "posted_at": "2026-12-14",
+      "budget": "Remote / Competitive",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 75,
+      "skills": [
+        "Ai"
+      ],
+      "first_seen_at": "2026-12-15T03:25:37.721506+00:00",
+      "poc_blueprint": "",
+      "client_problem": "The client needs an AI software engineer to develop and integrate impactful machine learning solutions.",
+      "proposal_draft": "Read your post for an AI Software Engineer and wanted to say hello. I build custom AI apps and Python workflows connecting LLMs to external APIs and databases. Are you deploying your models via custom serverless functions or containerized services?\n\nBest,\nRoee"
     },
     {
       "id": "remoteok-1138817",
@@ -114,11 +152,11 @@
       ],
       "first_seen_at": "2026-12-13T06:14:12.211875+00:00",
       "poc_blueprint": "",
-      "client_problem": "Skydio is the leading US drone company and the world leader in autonomous flight, the key technology for the future of drones and aerial mobility. The Skydio team combines deep expertise in artificial intelligence, best-",
-      "proposal_draft": "Hi,\n\nI read the brief for Field Marketing Associate (Skydio). I design and build custom dashboards, clean web interfaces, and Infosec systems, and can scope a clear first milestone from your existing setup. What is the main screen, workflow, or manual bottleneck you want shipped first?\n\nBest,\nRoee"
+      "client_problem": "The client requires a field marketing associate to support autonomous drone operations and customer engagement.",
+      "proposal_draft": "Saw your listing for a Field Marketing Associate and wanted to reach out. I have experience collaborating with technical teams and communicating complex software products clearly. Are you focusing your outreach primarily on utility inspectors or first responders?\n\nBest,\nRoee"
     },
     {
-      "id": "wwr-968069933",
+      "id": "wwr-269862826",
       "title": "Stripe: Product Designer, Terminal",
       "platform": "WeWorkRemotely (Live Cloud)",
       "track": "web_dashboards",
@@ -133,8 +171,8 @@
       ],
       "first_seen_at": "2026-12-13T22:43:56.149868+00:00",
       "poc_blueprint": "",
-      "client_problem": "Headquarters: US Remote Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies, from the world’s largest enterprises to the most ambitious startups, use Stripe to accept",
-      "proposal_draft": "Hi,\n\nI read the brief for Stripe: Product Designer, Terminal. I design and build custom dashboards, clean web interfaces, and Product Design systems, and can scope a clear first milestone from your existing setup. What is the main screen, workflow, or manual bottleneck you want shipped first?\n\nBest,\nRoee"
+      "client_problem": "The client needs a product designer to shape financial infrastructure and terminal payment experiences.",
+      "proposal_draft": "Came across your Product Designer role for Stripe Terminal and wanted to connect. I design custom web dashboards, admin panels, and user interfaces with a strong focus on usability and clean layouts. Are you designing primarily for physical hardware touchpoints or software dashboards?\n\nBest,\nRoee"
     },
     {
       "id": "remoteok-1138848",
@@ -152,8 +190,8 @@
       ],
       "first_seen_at": "2026-12-13T22:43:56.149868+00:00",
       "poc_blueprint": "",
-      "client_problem": "Position : Business Operations & Admin CoordinatorÂ Salary : PHP 65,000 - PHP 75,000 Working Hours & Conditions: Observing AU business hours Holidays : Observing AU holidays ROLE OVERVIEW: Our Client is a well-establishe",
-      "proposal_draft": "Hi,\n\nI read the brief for Business Operations & Admin Coordinator (D2B). I design and build custom dashboards, clean web interfaces, and Shopify systems, and can scope a clear first milestone from your existing setup. What is the main screen, workflow, or manual bottleneck you want shipped first?\n\nBest,\nRoee"
+      "client_problem": "The client is looking for an operations and admin coordinator to manage day-to-day hospitality and production workflows.",
+      "proposal_draft": "Saw your opening for an Operations and Admin Coordinator and wanted to drop a line. I build custom internal dashboards and admin panels that streamline operational workflows and data entry. Are you currently tracking operations using spreadsheets or dedicated software?\n\nBest,\nRoee"
     },
     {
       "id": "remoteok-1138810",
@@ -171,8 +209,27 @@
       ],
       "first_seen_at": "2026-12-13T22:43:56.149868+00:00",
       "poc_blueprint": "",
-      "client_problem": "Join Tether and Shape the Future of Digital Finance At Tether, weâre not just building products, weâre pioneering a global financial revolution. Our cutting-edge solutions empower businessesâfrom exchanges and wall",
-      "proposal_draft": "Hi,\n\nI read the brief for AI Research Engineer (Multi-Modal Agents) (Tether Operations Limited). I design and build custom dashboards, clean web interfaces, and Ai systems, and can scope a clear first milestone from your existing setup. What is the main screen, workflow, or manual bottleneck you want shipped first?\n\nBest,\nRoee"
+      "client_problem": "The client needs an AI research engineer to build multi-modal agents for digital finance applications.",
+      "proposal_draft": "Read your post for an AI Research Engineer and wanted to connect. I build multi-modal AI agents and automated workflows using Python and custom LLM integrations. Are you focusing your agent architecture on LangChain or custom API orchestration?\n\nBest,\nRoee"
+    },
+    {
+      "id": "remoteok-1138803",
+      "title": "Core Systems Automation Engineer (Intermedia)",
+      "platform": "RemoteOK (Live Cloud)",
+      "track": "ai_automation",
+      "url": "https://remoteOK.com/remote-jobs/remote-core-systems-automation-engineer-intermedia-1138803",
+      "posted_at": "2026-12-09",
+      "budget": "Remote / Competitive",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 61,
+      "skills": [
+        "Automation"
+      ],
+      "first_seen_at": "2026-12-15T03:25:37.721506+00:00",
+      "poc_blueprint": "",
+      "client_problem": "The client requires a core systems automation engineer based in Georgia to build cloud communication workflows.",
+      "proposal_draft": "Saw your automation engineering role and wanted to reach out. I build robust Python and n8n workflows that connect cloud systems and eliminate manual operational tasks. Are you primarily working with REST APIs or webhook-driven event triggers?\n\nBest,\nRoee"
     },
     {
       "id": "remoteok-1138820",
@@ -192,8 +249,8 @@
       ],
       "first_seen_at": "2026-12-13T22:43:56.149868+00:00",
       "poc_blueprint": "",
-      "client_problem": "Graylog builds the AI-powered SIEM and log management platform that security and IT teams rely on to quickly catch threats, investigate with clarity, and control data costs â all without trade-offs. Our platform brings",
-      "proposal_draft": "Hi,\n\nI read the brief for Senior Detection Engineer (Graylog). I design and build custom dashboards, clean web interfaces, and Detection, Siem, Threat systems, and can scope a clear first milestone from your existing setup. What is the main screen, workflow, or manual bottleneck you want shipped first?\n\nBest,\nRoee"
+      "client_problem": "The client needs a senior detection engineer to build AI-powered SIEM rules and log management solutions.",
+      "proposal_draft": "Came across your Senior Detection Engineer opening and wanted to connect. I work as a SOC Tier 1 Analyst writing detection rules and analyzing security logs for real-time threat hunting. Are you tuning your detection models around specific MITRE ATT&CK tactics?\n\nBest,\nRoee"
     }
   ]
 }

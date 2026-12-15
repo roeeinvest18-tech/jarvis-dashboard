@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T01:08:18.836446+00:00",
+  "generated_at": "2026-12-15T03:26:11.079245+00:00",
   "date": "2026-12-15",
   "market": {
     "regime": "DEFENSIVE",
@@ -32,28 +32,28 @@
   },
   "jobs": [
     {
-      "id": "wwr-815525726",
-      "title": "Dragos: Associate OT Security Analyst (AUS)",
-      "platform": "WeWorkRemotely (Live Cloud)",
-      "match_score": 93,
-      "has_poc": true,
-      "poc_live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/poc-wwr-815525726-dragos-associate-ot-sec/"
-    },
-    {
       "id": "hn-50856553",
       "title": "HN Contract: Location: Tallinn, Estonia Remote: Yes Willing to relocate: No Technologies: ",
       "platform": "HackerNews Freelance (Live)",
       "match_score": 85,
       "has_poc": true,
       "poc_live_url": ""
+    },
+    {
+      "id": "jobicy-169047",
+      "title": "Frontend Software Engineer (Newsweek)",
+      "platform": "Jobicy (Live Cloud)",
+      "match_score": 84,
+      "has_poc": false,
+      "poc_live_url": ""
     }
   ],
   "content": {
-    "id": "post-1-1797228376",
-    "topic": "Ledger Taproot signing vulnerability",
+    "id": "post-1-1797305170",
+    "topic": "Critical Path Traversal vulnerability in Python fastcore library",
     "category": "cyber_soc",
-    "opening_hook": "כשחולשת קריפטוגרפיה פוגשת ארנק חומרה, אין מקום לטעויות או לעיכובים.",
-    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797228376-ledger-taproot-signin/"
+    "opening_hook": "לפעמים הבעיה הכי גדולה ב SOC היא לא מה שאתם מנטרים, אלא מה שאתם מריצים בלי לדעת.",
+    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797305170-critical-path-travers/"
   },
   "painpoint": {
     "title_en": "Personalized Pet and Memorial Keepsake Blankets",
@@ -64,31 +64,31 @@
   },
   "labs_builds": [
     {
-      "slug": "ecom-personalized-pet-and-memorial-keepsake",
-      "kind": "ecom_kit",
-      "title": "Personalized Pet and Memorial Keepsake Blankets",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-personalized-pet-and-memorial-keepsake/",
+      "slug": "post-post-4-1797305170-programmable-flow-pro",
+      "kind": "content_pack",
+      "title": "Programmable Flow Protection PFP for DDoS mitigation",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797305170-programmable-flow-pro/",
       "status": "live"
     },
     {
-      "slug": "post-post-4-1797228376-olmo-72-6b-mixture-of",
+      "slug": "post-post-3-1797305170-phishing-lure-hidden",
       "kind": "content_pack",
-      "title": "Olmo 72.6B mixture-of-experts model",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797228376-olmo-72-6b-mixture-of/",
+      "title": "Phishing lure hidden in HTML div tags",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797305170-phishing-lure-hidden/",
       "status": "live"
     },
     {
-      "slug": "post-post-3-1797228376-mobile-app-security-a",
+      "slug": "post-post-2-1797305170-programmatic-inferenc",
       "kind": "content_pack",
-      "title": "Mobile app security and hardcoded secrets",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797228376-mobile-app-security-a/",
+      "title": "Programmatic Inference for LLMs using IBM Granite",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797305170-programmatic-inferenc/",
       "status": "live"
     },
     {
-      "slug": "post-post-2-1797228376-google-deepmind-nano",
+      "slug": "post-post-1-1797305170-critical-path-travers",
       "kind": "content_pack",
-      "title": "Google DeepMind Nano Banana 3 release",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797228376-google-deepmind-nano/",
+      "title": "Critical Path Traversal vulnerability in Python fastcore library",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797305170-critical-path-travers/",
       "status": "live"
     }
   ]

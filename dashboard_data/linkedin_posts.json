@@ -1,98 +1,98 @@
 {
-  "generated_at": "2026-12-14T06:06:16.771380+00:00",
+  "generated_at": "2026-12-15T03:26:10.107003+00:00",
   "stats": {
     "total_drafted": 4,
-    "cyber_count": 2,
-    "ai_count": 2
+    "cyber_count": 3,
+    "ai_count": 1
   },
   "posts": [
     {
-      "id": "post-1-1797228376",
-      "topic": "Ledger Taproot signing vulnerability",
+      "id": "post-1-1797305170",
+      "topic": "Critical Path Traversal vulnerability in Python fastcore library",
       "category": "cyber_soc",
-      "source_url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
-      "source_platform": "The Hacker News (Cybersecurity & Threats)",
-      "posted_at": "Updated 2026-12-14 (Auto)",
-      "credibility_score": "10/10",
-      "credibility_rationale": "Official disclosure from the vendor regarding a cryptographic flaw in their SDK and specific app versions.",
-      "key_takeaways": [
-        "A flaw in the Ledger SDK randomness API impacts Taproot account signing.",
-        "Users of affected Bitcoin apps older than 2.6.0 are at risk of private key derivation.",
-        "Immediate action required: update firmware and migrate funds to Native SegWit addresses."
-      ],
-      "post_angle": "זווית מהשטח / SOC & Ops: התמקדות בניהול אירועים קריטיים שבהם חולשת תוכנה הופכת לאיום פיננסי מיידי.",
-      "opening_hook": "כשחולשת קריפטוגרפיה פוגשת ארנק חומרה, אין מקום לטעויות או לעיכובים.",
-      "linkedin_post": "כשחולשת קריפטוגרפיה פוגשת ארנק חומרה, אין מקום לטעויות או לעיכובים. ראינו השבוע חשיפה על פגם במימוש ה SDK של Ledger שמאפשר גזירת מפתח פרטי לאחר חתימה על מספיק טרנזקציות בכתובות Taproot. זה לא באג תיאורטי, אלא כזה שכבר הוביל לניסיונות ניצול בפועל על רשת הביטקוין, מה שמחייב תגובה מהירה מצד מחזיקי נכסים דיגיטליים.\n\nבתכלס, עבור צוותי אבטחה ומשתמשים, המשמעות היא שעדכון גרסה לבדו לא מספיק אם כבר חתמתם על טרנזקציות בגרסאות הישנות. הצעד הקריטי הוא העברת הכספים לכתובות Native SegWit חדשות מיד לאחר העדכון, כדי לנטרל את הסיכון של חשיפת המפתח הפרטי המקורי. זה שיעור מצוין על כך שגם באבטחת חומרה, הלוגיקה של ה SDK היא נקודת תורפה שיכולה להפיל את כל המערך.\n\nהאם אתם מוודאים שכל רכיבי ה SDK בשרשרת האספקה שלכם עוברים Review קפדני או שאנחנו סומכים עליהם בעיניים עצומות?\n\n#CyberSecurity #Ledger #CryptoSecurity #SOC #InfoSec",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797228376-ledger-taproot-signin/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797228376-ledger-taproot-signin/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך The Hacker News:\nhttps://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך The Hacker News: A flaw in the Ledger SDK randomness API impacts Taproot account signing."
-    },
-    {
-      "id": "post-2-1797228376",
-      "topic": "Google DeepMind Nano Banana 3 release",
-      "category": "ai_agents",
-      "source_url": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/",
-      "source_platform": "Latent Space (AI Engineering & Agents)",
-      "posted_at": "Updated 2026-12-14 (Auto)",
-      "credibility_score": "9/10",
-      "credibility_rationale": "Detailed report on a major model release by Google DeepMind with specific technical capabilities.",
-      "key_takeaways": [
-        "Nano Banana 3 focuses on precision editing and layer separation rather than just generation.",
-        "The model enables consistent multi-turn edits and HEX color control.",
-        "Integration into Gemini API and AI Studio allows developers to build complex editing workflows."
-      ],
-      "post_angle": "לקח לבוני מערכות ואוטומציות: איך מעבר ממודלים גנרטיביים למודלי עריכה משנה את ארכיטקטורת הסוכנים.",
-      "opening_hook": "הגיע הזמן להפסיק להתייחס ל AI כאל מכונת יצירה בלבד ולהתחיל לראות בו כלי הנדסי לעריכה מדויקת.",
-      "linkedin_post": "הגיע הזמן להפסיק להתייחס ל AI כאל מכונת יצירה בלבד ולהתחיל לראות בו כלי הנדסי לעריכה מדויקת. ההשקה של Nano Banana 3 על ידי Google DeepMind היא דוגמה מצוינת לשינוי הפרדיגמה הזה, עם דגש על הפרדת שכבות, עריכה רב-שלבית ושליטה מדויקת בצבעים. במקום עוד מודל שפשוט פולט תמונה, אנחנו מקבלים יכולת לבצע שינויים נקודתיים בלי להרוס את כל הקומפוזיציה.\n\nבתכלס, עבור מפתחי סוכני AI, זה אומר שאנחנו יכולים לבנות תהליכי עבודה שבהם הסוכן לא רק מייצר פלט, אלא מבצע איטרציות עריכה על בסיס משוב בזמן אמת. היכולת לשלוט ב HEX צבעים או לבודד אובייקטים מאפשרת לאוטומציות שלנו להיות הרבה יותר ממוקדות ופחות תלויות ב Prompt הנדסי מורכב ובלתי צפוי.\n\nאיך אתם משלבים מודלי עריכה מדויקים בתוך ה Pipeline שלכם כדי להפחית Hallucinations בתהליכי ייצור?\n\n#AI #DeepMind #GenerativeAI #Automation #Engineering",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797228376-google-deepmind-nano/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797228376-google-deepmind-nano/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Latent Space:\nhttps://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Latent Space: Nano Banana 3 focuses on precision editing and layer separation rather than just generation."
-    },
-    {
-      "id": "post-3-1797228376",
-      "topic": "Mobile app security and hardcoded secrets",
-      "category": "cyber_soc",
-      "source_url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+      "source_url": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
       "source_platform": "BleepingComputer (Security & Incidents)",
-      "posted_at": "Updated 2026-12-14 (Auto)",
+      "posted_at": "Updated 2026-12-15 (Auto)",
       "credibility_score": "9/10",
-      "credibility_rationale": "Industry report supported by telemetry data from Digital.ai regarding mobile application attack trends.",
+      "credibility_rationale": "The source is a reputable security news outlet detailing a specific CVE CVE-2026-65320 with technical details and researcher confirmation.",
       "key_takeaways": [
-        "1.8 million Android apps were decompiled to scan for hardcoded secrets.",
-        "91% of monitored financial apps experienced at least one attack event in 2026.",
-        "Mobile apps are prime targets for extracting API endpoints and business logic."
+        "CVE-2026-65320 allows arbitrary file writes via crafted TAR archives.",
+        "The vulnerability remains unpatched in the latest version 2.3.20.",
+        "Impacts major projects like Google Colab and Kaggle."
       ],
-      "post_angle": "זווית סקפטית / Reality Check: ניפוץ האשליה שאפליקציות מובייל הן סביבה סגורה ומאובטחת.",
-      "opening_hook": "אם אתם חושבים שהקוד בתוך אפליקציית המובייל שלכם מוגן, כדאי שתחשבו שוב על מה שקורה אחרי שהיא מותקנת אצל המשתמש.",
-      "linkedin_post": "אם אתם חושבים שהקוד בתוך אפליקציית המובייל שלכם מוגן, כדאי שתחשבו שוב על מה שקורה אחרי שהיא מותקנת אצל המשתמש. הנתונים מראים ש-91 אחוז מאפליקציות הפיננסים חוו אירועי תקיפה בשנה האחרונה, כשחלק גדול מהם מתמקד בדה-קומפילציה אוטומטית וחיפוש סודות מוטמעים בקוד. זה לא איום תיאורטי, אלא תעשייה שלמה של תוקפים שסורקים מיליוני חבילות התקנה כדי למצוא טוקנים ונקודות קצה חשופות.\n\nבתכלס, זה אומר שכל סוד שמוטמע בתוך האפליקציה הוא פצצה מתקתקת. צוותי פיתוח חייבים להפסיק להסתמך על אבטחה דרך ערפול קוד ולהתחיל להטמיע מנגנוני ניהול סודות דינמיים שלא נשמרים בתוך ה Binary של האפליקציה. אם התוקף יכול להוריד את האפליקציה מהחנות, הוא יכול להוציא ממנה את כל מה ששמתם שם בפנים.\n\nהאם אתם מבצעים סריקה אוטומטית של ה Builds שלכם לחיפוש סודות לפני שהם מגיעים לחנויות האפליקציות?\n\n#AppSec #MobileSecurity #CyberCrime #DevSecOps #Security",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797228376-mobile-app-security-a/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797228376-mobile-app-security-a/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:\nhttps://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך BleepingComputer: 1.8 million Android apps were decompiled to scan for hardcoded secrets."
+      "post_angle": "SOC & Ops: Focus on the reality of unpatched dependencies in the supply chain and how to detect anomalous file operations.",
+      "opening_hook": "לפעמים הבעיה הכי גדולה ב SOC היא לא מה שאתם מנטרים, אלא מה שאתם מריצים בלי לדעת.",
+      "linkedin_post": "לפעמים הבעיה הכי גדולה ב SOC היא לא מה שאתם מנטרים, אלא מה שאתם מריצים בלי לדעת. חמישה חודשים אחרי החשיפה של CVE-2026-65320, ספריית fastcore הפופולרית עדיין פגיעה ל Path Traversal שמאפשר כתיבת קבצים שרירותית דרך ארכיוני TAR זדוניים. זה לא באג תיאורטי במעבדה, אלא חולשה שקיימת בגרסה הכי עדכנית של ספרייה שיושבת בבסיס של כלים כמו Google Colab ו Kaggle.\n\nבתכלס, עבור צוותי האבטחה והפיתוח, זה אומר שסריקות ה Vulnerability Management שלכם חייבות להסתכל מעבר לגרסאות ה Package ולחפש התנהגות חריגה של תהליכים שפורקים ארכיונים. אם האפליקציה שלכם משתמשת ב fastcore לעיבוד נתונים, אתם צריכים להניח שהיא נקודת תורפה ולבודד את תהליך החילוץ ב Container עם הרשאות מינימליות וגישת Read Only למערכת הקבצים.\n\nהאם אתם באמת יודעים מה רץ בתוך ה Pipeline שלכם ברגע זה?\n\n#CyberSecurity #SOC #SupplyChainSecurity #Python #DevSecOps",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797305170-critical-path-travers/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797305170-critical-path-travers/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:\nhttps://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך BleepingComputer: CVE-2026-65320 allows arbitrary file writes via crafted TAR archives."
     },
     {
-      "id": "post-4-1797228376",
-      "topic": "Olmo 72.6B mixture-of-experts model",
+      "id": "post-2-1797305170",
+      "topic": "Programmatic Inference for LLMs using IBM Granite",
       "category": "ai_agents",
-      "source_url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "source_url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
       "source_platform": "Hugging Face Blog (AI Models & Engineering)",
-      "posted_at": "Updated 2026-12-14 (Auto)",
+      "posted_at": "Updated 2026-12-15 (Auto)",
       "credibility_score": "10/10",
-      "credibility_rationale": "Technical blog post from Hugging Face and Allen Institute for AI regarding a specific model training collaboration.",
+      "credibility_rationale": "Direct research publication from IBM on their own technology, providing clear methodology and benchmarks.",
       "key_takeaways": [
-        "New Olmo model features 72.6B parameters with 4.1B active per token.",
-        "Training achieved on 3,072 Cloud TPU v4 chips in 17.8 days.",
-        "Open-source approach allows researchers to study the entire training process."
+        "ProgInf uses a generator to write Python code that verifies LLM output.",
+        "The executor runs the generated code to validate or retry model calls.",
+        "3B models with ProgInf outperform direct 8B models on instruction following."
       ],
-      "post_angle": "פירוק מנגנון הנדסי: הבנת היתרונות של ארכיטקטורת Mixture of Experts בחיסכון במשאבי חישוב.",
-      "opening_hook": "העתיד של מודלי שפה גדולים לא נמצא רק בנפח הפרמטרים, אלא ביעילות הניצול שלהם בזמן אמת.",
-      "linkedin_post": "העתיד של מודלי שפה גדולים לא נמצא רק בנפח הפרמטרים, אלא ביעילות הניצול שלהם בזמן אמת. המודל החדש של Olmo, שמבוסס על ארכיטקטורת Mixture of Experts, מציג נתון מרשים של 72.6 מיליארד פרמטרים אבל עם 4.1 מיליארד בלבד שפעילים בכל טוקן. זה מאפשר ביצועים גבוהים משמעותית תוך חיסכון של 70 אחוז במשאבי חישוב לעומת מודלים קודמים.\n\nבתכלס, עבור מי שבונה סוכני AI, זה אומר שאנחנו יכולים להריץ מודלים חכמים יותר על חומרה זולה יותר או עם Latency נמוך יותר. היכולת להבין איך המודל בוחר אילו מומחים להפעיל בכל שלב היא המפתח לאופטימיזציה של עלויות וזמני תגובה במערכות מורכבות. זה שינוי משמעותי לעומת מודלים צפופים שצורכים משאבים יקרים לכל פעולה.\n\nהאם אתם בוחנים מעבר למודלי MoE כדי לשפר את היעילות של הסוכנים שלכם בסביבת הייצור?\n\n#AI #MachineLearning #LLM #Engineering #Optimization",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797228376-olmo-72-6b-mixture-of/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797228376-olmo-72-6b-mixture-of/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Hugging Face Blog:\nhttps://huggingface.co/blog/allenai/google-cloud-neurips",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Hugging Face Blog: New Olmo model features 72.6B parameters with 4.1B active per token."
+      "post_angle": "לקח לבוני מערכות ואוטומציות: מעבר מ LLM שפשוט פולט טקסט ל LLM שכותב קוד אימות לעצמו.",
+      "opening_hook": "הגיע הזמן להפסיק לסמוך על ה Prompt הראשון שהמודל מוציא.",
+      "linkedin_post": "הגיע הזמן להפסיק לסמוך על ה Prompt הראשון שהמודל מוציא. הגישה החדשה של IBM עם ProgInf מראה שהעתיד של סוכני AI הוא לא עוד שכבת Fine Tuning, אלא בניית מנגנון שבו המודל כותב לעצמו קוד Python שמוודא שהתשובה שלו עומדת בדרישות. במקום לקוות שהמודל יצליח בפעם הראשונה, המערכת מייצרת תוכנית בדיקה שרצה בלופ ומבצעת תיקונים בזמן אמת.\n\nבתכלס, למפתחי סוכני AI זה אומר שאתם צריכים להפסיק לבנות Prompt Chains ארוכים ומורכבים ולהתחיל לבנות Executor שמריץ קוד אימות חיצוני. זה הופך את המודל הקטן של 3B למדויק יותר ממודל 8B סטנדרטי, כי הוא לא רק מנחש את התשובה אלא מבצע ולידציה לוגית לכל פלט.\n\nאיך אתם מוודאים שהסוכנים שלכם לא ממציאים עובדות בתוך תהליכי אוטומציה קריטיים?\n\n#AI #LLM #Agents #IBM #Engineering",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797305170-programmatic-inferenc/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797305170-programmatic-inferenc/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Hugging Face Blog:\nhttps://huggingface.co/blog/ibm-research/programmatic-inference",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Hugging Face Blog: ProgInf uses a generator to write Python code that verifies LLM output."
+    },
+    {
+      "id": "post-3-1797305170",
+      "topic": "Phishing lure hidden in HTML div tags",
+      "category": "cyber_soc",
+      "source_url": "https://isc.sans.edu/diary/rss/33622",
+      "source_platform": "SANS ISC Handler Diaries",
+      "posted_at": "Updated 2026-12-15 (Auto)",
+      "credibility_score": "10/10",
+      "credibility_rationale": "SANS ISC is a highly trusted source for real-world threat analysis and incident reporting.",
+      "key_takeaways": [
+        "Phishing kits use hidden divs to clone legitimate sites and bypass scanners.",
+        "The kit uses multi-stage loading with obfuscated JS.",
+        "Credentials are exfiltrated to Telegram bots."
+      ],
+      "post_angle": "זווית מהשטח: ניתוח של טכניקת התחמקות מתוחכמת בפישינג שמשתמשת ב HTML כדי להטעות מנועי סריקה.",
+      "opening_hook": "אם אתם סומכים על סורקי הלינקים שלכם שיזהו פישינג, כדאי שתראו את הטריק הבא.",
+      "linkedin_post": "אם אתם סומכים על סורקי הלינקים שלכם שיזהו פישינג, כדאי שתראו את הטריק הבא. תוקפים משתמשים בטכניקה פשוטה של החבאת אתר לגיטימי בתוך תגית div עם display none כדי להטעות מנועי סריקה. הסורק רואה אתר לגיטימי עם תוכן עשיר, בעוד הקורבן רואה רק את דף הפישינג האמיתי שנטען בשלב השני דרך סקריפט מעורפל.\n\nבתכלס, ב SOC זה אומר שחתימות מבוססות תוכן או ניתוח סטטי של דפי נחיתה הם כבר לא מספיקים. אתם צריכים להסתכל על התנהגות ה DOM בזמן ריצה ולחפש בקשות לשרתים חיצוניים כמו Telegram API שמגיעות מתוך דפי HTML תמימים לכאורה. אם הניתוח שלכם לא מגיע לרמת ה Javascript המעורפל, אתם מפספסים את ה Payload האמיתי.\n\nאיך הצוות שלכם מתמודד עם פישינג שמשנה את פניו מול הסורק לעומת המשתמש?\n\n#CyberSecurity #SOC #Phishing #ThreatIntelligence #BlueTeam",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797305170-phishing-lure-hidden/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797305170-phishing-lure-hidden/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך SANS ISC Handler Diaries:\nhttps://isc.sans.edu/diary/rss/33622",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך SANS ISC Handler Diaries: Phishing kits use hidden divs to clone legitimate sites and bypass scanners."
+    },
+    {
+      "id": "post-4-1797305170",
+      "topic": "Programmable Flow Protection PFP for DDoS mitigation",
+      "category": "cyber_soc",
+      "source_url": "https://blog.cloudflare.com/programmable-flow-protection-ga/",
+      "source_platform": "Cloudflare Blog (Security & Engineering)",
+      "posted_at": "Updated 2026-12-15 (Auto)",
+      "credibility_score": "10/10",
+      "credibility_rationale": "Official engineering blog post from Cloudflare detailing a new product feature.",
+      "key_takeaways": [
+        "PFP allows customers to run custom C code on the edge for UDP traffic.",
+        "Enables protocol-specific DDoS mitigation beyond standard rate limiting.",
+        "Uses eBPF for packet-level filtering on the global network."
+      ],
+      "post_angle": "פירוק מנגנון הנדסי: איך העברת לוגיקת הגנה ל Edge משנה את חוקי המשחק ב DDoS.",
+      "opening_hook": "ההגנה הקלאסית מ DDoS כבר לא מספיקה כשמדובר בפרוטוקולים מותאמים אישית.",
+      "linkedin_post": "ההגנה הקלאסית מ DDoS כבר לא מספיקה כשמדובר בפרוטוקולים מותאמים אישית. הגישה החדשה של Cloudflare עם Programmable Flow Protection מאפשרת להריץ קוד C מותאם אישית ישירות על ה Edge, מה שמאפשר לסנן חבילות UDP על בסיס לוגיקה ספציפית לאפליקציה במקום להסתמך על Rate Limiting גס שפוגע גם במשתמשים לגיטימיים.\n\nבתכלס, זה אומר שצוותי הנדסה יכולים עכשיו להגדיר מה נחשב לחבילה תקינה ברמת הפרוטוקול ולחסום התקפות לפני שהן בכלל מגיעות לשרתים שלכם. השימוש ב eBPF מאפשר לבצע את הסינון הזה במהירות עצומה בלי להוסיף Latency משמעותי, וזה משנה את כל הדינמיקה של הגנה על שירותי גיימינג או סטרימינג.\n\nהאם אתם עדיין מסתמכים על חסימות IP גנריות או שאתם בונים הגנה מותאמת אישית?\n\n#Cloudflare #DDoS #CyberSecurity #eBPF #Networking",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797305170-programmable-flow-pro/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797305170-programmable-flow-pro/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Cloudflare Blog:\nhttps://blog.cloudflare.com/programmable-flow-protection-ga/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Cloudflare Blog: PFP allows customers to run custom C code on the edge for UDP traffic."
     }
   ]
 }

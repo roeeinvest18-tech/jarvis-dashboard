@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; connect-src 'self' https://*.workers.dev https://*.up.railway.app; object-src 'none'; base-uri 'self'; frame-ancestors 'none'">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Datasette Agent and GraphQL integration — Publish Pack</title>
+  <title>Phishing lure hidden in HTML div tags — Publish Pack</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -22,24 +22,20 @@
 
       <section class="card" dir="rtl">
         <h2 style="margin:0 0 8px; font-size:1rem;">2. פוסט מוכן + תגובה ראשונה</h2>
-        <pre id="post-body">היכולת של סוכן AI לבנות שאילתות GraphQL מורכבות היא כלי עזר מדהים, אבל היא גם מייצרת אשליה של הבנה עמוקה.
+        <pre id="post-body">אם אתם סומכים על סורקי הלינקים שלכם שיזהו פישינג, כדאי שתראו את הטריק הבא. תוקפים משתמשים בטכניקה פשוטה של החבאת אתר לגיטימי בתוך תגית div עם display none כדי להטעות מנועי סריקה. הסורק רואה אתר לגיטימי עם תוכן עשיר, בעוד הקורבן רואה רק את דף הפישינג האמיתי שנטען בשלב השני דרך סקריפט מעורפל.
 
-כשאנחנו נותנים לסוכן לכתוב את ה Query עבורנו, אנחנו מוותרים על חלק מהשליטה על ה Data Schema.
+בתכלס, ב SOC זה אומר שחתימות מבוססות תוכן או ניתוח סטטי של דפי נחיתה הם כבר לא מספיקים. אתם צריכים להסתכל על התנהגות ה DOM בזמן ריצה ולחפש בקשות לשרתים חיצוניים כמו Telegram API שמגיעות מתוך דפי HTML תמימים לכאורה. אם הניתוח שלכם לא מגיע לרמת ה Javascript המעורפל, אתם מפספסים את ה Payload האמיתי.
 
-בתכלס, זה אומר שגם אם הסוכן פותר את הבעיה המיידית, אנחנו חייבים לבצע Review מעמיק לתוצר שלו כדי לוודא שהוא לא יצר שאילתה לא יעילה או כזו שחושפת מידע רגיש בטעות.
+איך הצוות שלכם מתמודד עם פישינג שמשנה את פניו מול הסורק לעומת המשתמש?
 
-זה כלי מעולה לחיסכון בזמן, אבל הוא לא מחליף את ההבנה של איך ה Database בנוי.
-
-אל תתנו לנוחות של ה Agent להפוך אתכם ל Reviewers עצלנים.
-
-#AI #GraphQL #Datasette #Engineering #DeveloperTools</pre>
+#CyberSecurity #SOC #Phishing #ThreatIntelligence #BlueTeam</pre>
         <div class="btns" dir="ltr">
           <button type="button" id="btn-copy-post">Copy Post Text</button>
           <button type="button" class="ghost" id="btn-copy-comment">Copy 1st Comment Link</button>
         </div>
         <p style="font-size:12px; color:var(--ink2); margin:14px 0 4px;">תגובה ראשונה (לשמירה על חשיפה אורגנית):</p>
-        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך Simon Willison:
-https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/</pre>
+        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך SANS ISC Handler Diaries:
+https://isc.sans.edu/diary/rss/33622</pre>
         <div id="pack-status" dir="ltr" style="font-size:13px; color:#5ec28f; min-height:20px; margin-top:8px;"></div>
       </section>
     </div>

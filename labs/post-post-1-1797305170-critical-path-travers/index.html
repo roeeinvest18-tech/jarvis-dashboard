@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; connect-src 'self' https://*.workers.dev https://*.up.railway.app; object-src 'none'; base-uri 'self'; frame-ancestors 'none'">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Cloudflare&#x27;s transition to Post-Quantum Cryptography — Publish Pack</title>
+  <title>Critical Path Traversal vulnerability in Python fastcore library — Publish Pack</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -22,26 +22,20 @@
 
       <section class="card" dir="rtl">
         <h2 style="margin:0 0 8px; font-size:1rem;">2. פוסט מוכן + תגובה ראשונה</h2>
-        <pre id="post-body">המעבר ל Post-Quantum Cryptography הוא כבר לא תיאוריה אקדמית אלא משימה תפעולית דחופה.
+        <pre id="post-body">לפעמים הבעיה הכי גדולה ב SOC היא לא מה שאתם מנטרים, אלא מה שאתם מריצים בלי לדעת. חמישה חודשים אחרי החשיפה של CVE-2026-65320, ספריית fastcore הפופולרית עדיין פגיעה ל Path Traversal שמאפשר כתיבת קבצים שרירותית דרך ארכיוני TAR זדוניים. זה לא באג תיאורטי במעבדה, אלא חולשה שקיימת בגרסה הכי עדכנית של ספרייה שיושבת בבסיס של כלים כמו Google Colab ו Kaggle.
 
-עם ההכרזות האחרונות של גוגל ומיקרוסופט על הפסקת התמיכה בתעודות מבוססות P-256 בתחילת 2027, צוותי ה SOC וה-IT צריכים להתחיל במיפוי מחדש של שרשראות האמון שלהם כבר עכשיו.
+בתכלס, עבור צוותי האבטחה והפיתוח, זה אומר שסריקות ה Vulnerability Management שלכם חייבות להסתכל מעבר לגרסאות ה Package ולחפש התנהגות חריגה של תהליכים שפורקים ארכיונים. אם האפליקציה שלכם משתמשת ב fastcore לעיבוד נתונים, אתם צריכים להניח שהיא נקודת תורפה ולבודד את תהליך החילוץ ב Container עם הרשאות מינימליות וגישת Read Only למערכת הקבצים.
 
-בתכלס, זה אומר שכל תעודה שאתם מנהלים ידנית צריכה לעבור Review ועדכון לפני פברואר 2027 כדי למנוע חסימות גישה גורפות ב Edge וב-Chrome.
+האם אתם באמת יודעים מה רץ בתוך ה Pipeline שלכם ברגע זה?
 
-אל תחכו לרגע האחרון כשה-Browser יתחיל לזרוק שגיאות אבטחה למשתמשים שלכם.
-
-זה הזמן לבדוק מה מנוהל על ידי ספקים כמו Cloudflare ומה דורש התערבות ידנית שלכם ב CI/CD.
-
-תתחילו לתכנן את ה Patching הזה עכשיו לפני שהלחץ יתחיל לעלות.
-
-#CyberSecurity #CloudSecurity #Cryptography #SOC #Infrastructure</pre>
+#CyberSecurity #SOC #SupplyChainSecurity #Python #DevSecOps</pre>
         <div class="btns" dir="ltr">
           <button type="button" id="btn-copy-post">Copy Post Text</button>
           <button type="button" class="ghost" id="btn-copy-comment">Copy 1st Comment Link</button>
         </div>
         <p style="font-size:12px; color:var(--ink2); margin:14px 0 4px;">תגובה ראשונה (לשמירה על חשיפה אורגנית):</p>
-        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך Cloudflare Blog:
-https://blog.cloudflare.com/pq-your-domain/</pre>
+        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:
+https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/</pre>
         <div id="pack-status" dir="ltr" style="font-size:13px; color:#5ec28f; min-height:20px; margin-top:8px;"></div>
       </section>
     </div>

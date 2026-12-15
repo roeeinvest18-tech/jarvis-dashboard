@@ -1,0 +1,8 @@
+{
+  "slug": "post-post-1-1797305170-critical-path-travers",
+  "kind": "content_pack",
+  "track": "cyber_soc",
+  "title": "Critical Path Traversal vulnerability in Python fastcore library",
+  "source_id": "post-1-1797305170",
+  "human_gate_required": true
+}
