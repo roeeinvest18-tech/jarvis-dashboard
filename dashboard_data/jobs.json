@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-15T03:25:37.721506+00:00",
+  "generated_at": "2026-12-15T12:28:05.460855+00:00",
   "stats": {
-    "total_scanned": 16,
+    "total_scanned": 15,
     "matched_count": 12,
     "ai_count": 3,
     "cyber_count": 4,
@@ -28,35 +28,31 @@
         "Frontend"
       ],
       "first_seen_at": "2026-12-12T00:21:13.346284+00:00",
-      "poc_blueprint": "Architecture: Next.js App Router paired with TypeScript and Tailwind CSS for modular UI components.\n3-Step MVP: 1. Scaffold Next.js project structure with state management via Zustand. 2. Implement core dashboard views and reusable components. 3. Configure Vitest and CI/CD pipelines for automated testing.\nFlow: User Request -> Next.js Edge Routing -> Component Rendering -> State Update",
-      "client_problem": "The client needs a frontend engineer experienced in React, Next.js, and TypeScript to build scalable web applications.",
-      "proposal_draft": "Saw your post for a React and Next.js engineer and wanted to drop a line. I build custom interfaces using Next.js, Tailwind CSS, and TypeScript with clean state management. Are you setting up the initial architecture from scratch or migrating an existing codebase?\n\nBest,\nRoee"
+      "poc_blueprint": "Architecture: Next.js frontend with TypeScript and Zustand connected to a modular component library.\n3-Step MVP: Setup base Next.js layout, implement core dashboard views with Tailwind, and integrate state management.\nFlow: User Request -> Next.js Edge Routing -> Hydrated Client Component",
+      "client_problem": "The client needs a frontend engineer proficient in React, Next.js, and TypeScript to build scalable web applications.",
+      "proposal_draft": "I saw you are looking for a React and Next.js developer to jump into your frontend stack. I usually build responsive interfaces using Next.js and Tailwind, hooking them up with robust state management like Zustand. Are you currently handling your component styling through Tailwind or sticking with modular SCSS?"
     },
     {
-      "id": "jobicy-169047",
-      "title": "Frontend Software Engineer (Newsweek)",
+      "id": "jobicy-169128",
+      "title": "Azure Data Architect - freelance (Lingaro)",
       "platform": "Jobicy (Live Cloud)",
       "track": "web_dashboards",
-      "url": "https://jobicy.com/jobs/169047-frontend-software-engineer-3",
-      "posted_at": "2026-12-14",
+      "url": "https://jobicy.com/jobs/169128-azure-data-architect-freelance",
+      "posted_at": "2026-12-15",
       "budget": "Remote / Contract",
       "budget_type": "remote",
       "budget_val": 0,
-      "match_score": 84,
+      "match_score": 81,
       "skills": [
-        "Frontend",
-        "Next.Js",
-        "React",
-        "Web App",
-        "Responsive"
+        "Analytics"
       ],
-      "first_seen_at": "2026-12-15T03:25:37.721506+00:00",
+      "first_seen_at": "2026-12-15T12:28:05.460855+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client requires a frontend software engineer proficient in React and Next.js to deliver high-traffic digital media publishing platforms.",
-      "proposal_draft": "Read over your opening for a React and Next.js engineer and wanted to connect. I build fast, responsive web interfaces using Next.js and Tailwind CSS with a heavy focus on clean component design. Are you using server-side rendering or static generation for the main publishing views?\n\nBest,\nRoee"
+      "client_problem": "The client needs an experienced Azure Data Architect on a freelance basis to design cloud data platforms.",
+      "proposal_draft": "Your opening mentions needing a freelance Azure data specialist to streamline enterprise data flows. I have hands-on experience structuring cloud data pipelines and managing scalable backend workflows using Python and Node. What specific data warehouse architecture are you currently deploying on Azure?"
     },
     {
-      "id": "wwr-824108074",
+      "id": "wwr-602316806",
       "title": "Dragos: Associate OT Security Analyst (AUS)",
       "platform": "WeWorkRemotely (Live Cloud)",
       "track": "cyber_soc",
@@ -74,67 +70,66 @@
       ],
       "first_seen_at": "2026-12-14T06:04:54.683990+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs an associate OT security analyst to protect critical infrastructure systems from cyber threats.",
-      "proposal_draft": "Saw your opening for an OT Security Analyst and wanted to reach out. I work as a SOC Tier 1 Analyst focusing on threat detection, log analysis, and incident triage. Have you standardized your log ingestion pipeline using a specific SIEM tool yet?\n\nBest,\nRoee"
+      "client_problem": "The client needs an Associate OT Security Analyst to monitor and protect critical infrastructure from cyber threats.",
+      "proposal_draft": "I saw your role open for an OT Security Analyst to safeguard critical infrastructure systems against ongoing attacks. As a Tier 1 SOC analyst, I am comfortable triaging alerts and reviewing log data to catch threats early. How are you currently handling your log aggregation for industrial control systems?"
     },
     {
-      "id": "jobicy-169025",
-      "title": "Security Engineer, Application Security & Penetration Testing (APAC Remote) (Binance)",
+      "id": "jobicy-169120",
+      "title": "SecOps Engineer (New Zealand/Australia/Japan) (Supabase)",
       "platform": "Jobicy (Live Cloud)",
       "track": "cyber_soc",
-      "url": "https://jobicy.com/jobs/169025-security-engineer-application-security-penetration-testing-apac-remote",
-      "posted_at": "2026-12-14",
+      "url": "https://jobicy.com/jobs/169120-secops-engineer-new-zealand-australia-japan",
+      "posted_at": "2026-12-15",
       "budget": "Remote / Contract",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 78,
-      "skills": [
-        "Cybersecurity",
-        "Threat"
-      ],
-      "first_seen_at": "2026-12-15T03:25:37.721506+00:00",
-      "poc_blueprint": "",
-      "client_problem": "The client seeks a security engineer to handle application security and penetration testing across remote APAC regions.",
-      "proposal_draft": "Came across your application security role and wanted to drop a quick note. I handle threat analysis and security monitoring with a strong background in web application architecture. What testing frameworks are you currently integrating into your deployment pipeline?\n\nBest,\nRoee"
-    },
-    {
-      "id": "jobicy-169043",
-      "title": "Stardex - Full Stack Engineer (Silver.dev)",
-      "platform": "Jobicy (Live Cloud)",
-      "track": "web_dashboards",
-      "url": "https://jobicy.com/jobs/169043-stardex-full-stack-engineer",
-      "posted_at": "2026-12-14",
-      "budget": "Remote / Contract",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 78,
-      "skills": [
-        "Full Stack",
-        "React"
-      ],
-      "first_seen_at": "2026-12-15T03:25:37.721506+00:00",
-      "poc_blueprint": "",
-      "client_problem": "The client is looking for a full stack engineer to build AI-native applicant tracking and CRM tools in React.",
-      "proposal_draft": "Saw your post for a full stack engineer at Stardex and wanted to connect. I build custom React applications and integrate them with backend AI workflows and APIs. Are you using a specific LLM provider for the recruiting copilot features?\n\nBest,\nRoee"
-    },
-    {
-      "id": "remoteok-1138911",
-      "title": "AI Software Engineer (Ensono)",
-      "platform": "RemoteOK (Live Cloud)",
-      "track": "ai_automation",
-      "url": "https://remoteOK.com/remote-jobs/remote-ai-software-engineer-ensono-1138911",
-      "posted_at": "2026-12-14",
-      "budget": "Remote / Competitive",
       "budget_type": "remote",
       "budget_val": 0,
       "match_score": 75,
       "skills": [
-        "Ai"
+        "Cybersecurity"
       ],
-      "first_seen_at": "2026-12-15T03:25:37.721506+00:00",
+      "first_seen_at": "2026-12-15T12:28:05.460855+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs an AI software engineer to develop and integrate impactful machine learning solutions.",
-      "proposal_draft": "Read your post for an AI Software Engineer and wanted to say hello. I build custom AI apps and Python workflows connecting LLMs to external APIs and databases. Are you deploying your models via custom serverless functions or containerized services?\n\nBest,\nRoee"
+      "client_problem": "The client needs a SecOps Engineer to secure infrastructure and manage security operations around an open-source Postgres platform.",
+      "proposal_draft": "Your team is looking for a SecOps engineer to help secure backend database and edge infrastructure. My security background covers threat analysis, log monitoring, and hardening deployment pipelines. Are you primarily using automated SIEM tools for alert triage in this environment?"
+    },
+    {
+      "id": "jobicy-169123",
+      "title": "Ontologist [gn] | Actian Ontology Lab (Actian)",
+      "platform": "Jobicy (Live Cloud)",
+      "track": "web_dashboards",
+      "url": "https://jobicy.com/jobs/169123-ontologist-gn-actian-ontology-lab",
+      "posted_at": "2026-12-15",
+      "budget": "Remote / Contract",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 75,
+      "skills": [
+        "Analytics"
+      ],
+      "first_seen_at": "2026-12-15T12:28:05.460855+00:00",
+      "poc_blueprint": "",
+      "client_problem": "The client needs an ontologist to engineer formal knowledge models that give AI agents context for enterprise data.",
+      "proposal_draft": "I noticed you are building out an Ontology Lab to give AI agents proper context for enterprise data models. I frequently build custom Python workflows and structured pipelines that feed accurate context into AI apps. What format are you using to structure your enterprise knowledge graphs?"
+    },
+    {
+      "id": "jobicy-161941",
+      "title": "Senior IBM Business Automation Workflow (BAW) Developer (Oowlish Technology)",
+      "platform": "Jobicy (Live Cloud)",
+      "track": "ai_automation",
+      "url": "https://jobicy.com/jobs/161941-senior-ibm-business-automation-workflow-baw-developer",
+      "posted_at": "2026-12-15",
+      "budget": "Remote / Contract",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 74,
+      "skills": [
+        "Automation",
+        "Workflow"
+      ],
+      "first_seen_at": "2026-12-15T12:28:05.460855+00:00",
+      "poc_blueprint": "",
+      "client_problem": "The client needs a Senior IBM Business Automation Workflow Developer to create digital business solutions.",
+      "proposal_draft": "Your team is expanding its digital solutions capacity with a senior workflow automation developer. I build custom backend processes and automated pipelines using Python and n8n to streamline complex tasks. Are these existing workflows migrating from an on-premise BAW setup to cloud infrastructure?"
     },
     {
       "id": "remoteok-1138817",
@@ -152,11 +147,11 @@
       ],
       "first_seen_at": "2026-12-13T06:14:12.211875+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client requires a field marketing associate to support autonomous drone operations and customer engagement.",
-      "proposal_draft": "Saw your listing for a Field Marketing Associate and wanted to reach out. I have experience collaborating with technical teams and communicating complex software products clearly. Are you focusing your outreach primarily on utility inspectors or first responders?\n\nBest,\nRoee"
+      "client_problem": "The client needs a Field Marketing Associate with expertise in autonomous drone technology and flight operations.",
+      "proposal_draft": "I saw your opening for a Field Marketing Associate to support autonomous drone flight operations and customer programs. My background combines technical development with clear communication for complex tech products. What primary customer segments are you targeting for this rollout?"
     },
     {
-      "id": "wwr-269862826",
+      "id": "wwr-563799112",
       "title": "Stripe: Product Designer, Terminal",
       "platform": "WeWorkRemotely (Live Cloud)",
       "track": "web_dashboards",
@@ -171,8 +166,27 @@
       ],
       "first_seen_at": "2026-12-13T22:43:56.149868+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs a product designer to shape financial infrastructure and terminal payment experiences.",
-      "proposal_draft": "Came across your Product Designer role for Stripe Terminal and wanted to connect. I design custom web dashboards, admin panels, and user interfaces with a strong focus on usability and clean layouts. Are you designing primarily for physical hardware touchpoints or software dashboards?\n\nBest,\nRoee"
+      "client_problem": "The client needs a Product Designer for their Terminal financial infrastructure platform.",
+      "proposal_draft": "Your team is looking for a product designer to shape the user experience for Stripe Terminal financial tools. I design clean UI/UX dashboards and admin interfaces with a strong focus on developer workflows. Are you designing these new terminal interfaces directly in Figma using a design system?"
+    },
+    {
+      "id": "remoteok-1138911",
+      "title": "AI Software Engineer (Ensono)",
+      "platform": "RemoteOK (Live Cloud)",
+      "track": "ai_automation",
+      "url": "https://remoteOK.com/remote-jobs/remote-ai-software-engineer-ensono-1138911",
+      "posted_at": "2026-12-14",
+      "budget": "Remote / Competitive",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 61,
+      "skills": [
+        "Ai"
+      ],
+      "first_seen_at": "2026-12-15T03:25:37.721506+00:00",
+      "poc_blueprint": "",
+      "client_problem": "The client needs an AI Software Engineer to build and scale impactful artificial intelligence solutions.",
+      "proposal_draft": "I noticed you are hiring an AI software engineer to build scalable intelligent applications for enterprise clients. I build custom AI apps and automated pipelines integrating LLMs via Python. Which LLM providers or local models are you primarily deploying in your stack?"
     },
     {
       "id": "remoteok-1138848",
@@ -190,8 +204,8 @@
       ],
       "first_seen_at": "2026-12-13T22:43:56.149868+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client is looking for an operations and admin coordinator to manage day-to-day hospitality and production workflows.",
-      "proposal_draft": "Saw your opening for an Operations and Admin Coordinator and wanted to drop a line. I build custom internal dashboards and admin panels that streamline operational workflows and data entry. Are you currently tracking operations using spreadsheets or dedicated software?\n\nBest,\nRoee"
+      "client_problem": "The client needs a Business Operations and Admin Coordinator to manage scheduling and daily workflows.",
+      "proposal_draft": "Your team is seeking a coordinator to manage business operations and daily administrative workflows. I rely on structured automation tools and clean dashboards to keep administrative tasks organized. Which tools do you currently use for your scheduling and task tracking?"
     },
     {
       "id": "remoteok-1138810",
@@ -209,27 +223,8 @@
       ],
       "first_seen_at": "2026-12-13T22:43:56.149868+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs an AI research engineer to build multi-modal agents for digital finance applications.",
-      "proposal_draft": "Read your post for an AI Research Engineer and wanted to connect. I build multi-modal AI agents and automated workflows using Python and custom LLM integrations. Are you focusing your agent architecture on LangChain or custom API orchestration?\n\nBest,\nRoee"
-    },
-    {
-      "id": "remoteok-1138803",
-      "title": "Core Systems Automation Engineer (Intermedia)",
-      "platform": "RemoteOK (Live Cloud)",
-      "track": "ai_automation",
-      "url": "https://remoteOK.com/remote-jobs/remote-core-systems-automation-engineer-intermedia-1138803",
-      "posted_at": "2026-12-09",
-      "budget": "Remote / Competitive",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 61,
-      "skills": [
-        "Automation"
-      ],
-      "first_seen_at": "2026-12-15T03:25:37.721506+00:00",
-      "poc_blueprint": "",
-      "client_problem": "The client requires a core systems automation engineer based in Georgia to build cloud communication workflows.",
-      "proposal_draft": "Saw your automation engineering role and wanted to reach out. I build robust Python and n8n workflows that connect cloud systems and eliminate manual operational tasks. Are you primarily working with REST APIs or webhook-driven event triggers?\n\nBest,\nRoee"
+      "client_problem": "The client needs an AI Research Engineer to develop multi-modal agents for digital finance products.",
+      "proposal_draft": "I saw your opening for an AI research engineer specializing in multi-modal agents for blockchain and finance platforms. I build custom agentic workflows and integrations using Python and modern LLM frameworks. Are you focusing your multi-modal agent research primarily on document parsing or transaction analysis?"
     },
     {
       "id": "remoteok-1138820",
@@ -249,8 +244,8 @@
       ],
       "first_seen_at": "2026-12-13T22:43:56.149868+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs a senior detection engineer to build AI-powered SIEM rules and log management solutions.",
-      "proposal_draft": "Came across your Senior Detection Engineer opening and wanted to connect. I work as a SOC Tier 1 Analyst writing detection rules and analyzing security logs for real-time threat hunting. Are you tuning your detection models around specific MITRE ATT&CK tactics?\n\nBest,\nRoee"
+      "client_problem": "The client needs a Senior Detection Engineer to build detection rules and improve log management platforms.",
+      "proposal_draft": "Your team is looking for a senior detection engineer to write and refine threat detection rules for an AI-powered SIEM. As a SOC analyst, I am familiar with writing log queries and spotting behavioral anomalies. What log format standards are you parsing most frequently in your ingestion pipeline?"
     }
   ]
 }

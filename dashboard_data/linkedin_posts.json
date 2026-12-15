@@ -1,98 +1,98 @@
 {
-  "generated_at": "2026-12-15T03:26:10.107003+00:00",
+  "generated_at": "2026-12-15T12:29:25.435986+00:00",
   "stats": {
     "total_drafted": 4,
-    "cyber_count": 3,
-    "ai_count": 1
+    "cyber_count": 2,
+    "ai_count": 2
   },
   "posts": [
     {
-      "id": "post-1-1797305170",
-      "topic": "Critical Path Traversal vulnerability in Python fastcore library",
+      "id": "post-1-1797337765",
+      "topic": "NemesIIS Autohunt Worm Exploiting CVE-2026-142748",
       "category": "cyber_soc",
-      "source_url": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
+      "source_url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
       "source_platform": "BleepingComputer (Security & Incidents)",
       "posted_at": "Updated 2026-12-15 (Auto)",
       "credibility_score": "9/10",
-      "credibility_rationale": "The source is a reputable security news outlet detailing a specific CVE CVE-2026-65320 with technical details and researcher confirmation.",
+      "credibility_rationale": "High credibility reporting from BleepingComputer detailing active threat intelligence from ESET regarding a CVSS 9.8 vulnerability exploited in the wild.",
       "key_takeaways": [
-        "CVE-2026-65320 allows arbitrary file writes via crafted TAR archives.",
-        "The vulnerability remains unpatched in the latest version 2.3.20.",
-        "Impacts major projects like Google Colab and Kaggle."
+        "Self-spreading malware called NemesIIS Autohunt scans for unpatched Microsoft IIS servers.",
+        "The worm targets ports 80 and 443 using 512 concurrent threads with country-specific IP ranges via Ipdeny.",
+        "Rapid patching of CVE-2026-142748 is critical to prevent remote code execution and web shell deployment."
       ],
-      "post_angle": "SOC & Ops: Focus on the reality of unpatched dependencies in the supply chain and how to detect anomalous file operations.",
-      "opening_hook": "לפעמים הבעיה הכי גדולה ב SOC היא לא מה שאתם מנטרים, אלא מה שאתם מריצים בלי לדעת.",
-      "linkedin_post": "לפעמים הבעיה הכי גדולה ב SOC היא לא מה שאתם מנטרים, אלא מה שאתם מריצים בלי לדעת. חמישה חודשים אחרי החשיפה של CVE-2026-65320, ספריית fastcore הפופולרית עדיין פגיעה ל Path Traversal שמאפשר כתיבת קבצים שרירותית דרך ארכיוני TAR זדוניים. זה לא באג תיאורטי במעבדה, אלא חולשה שקיימת בגרסה הכי עדכנית של ספרייה שיושבת בבסיס של כלים כמו Google Colab ו Kaggle.\n\nבתכלס, עבור צוותי האבטחה והפיתוח, זה אומר שסריקות ה Vulnerability Management שלכם חייבות להסתכל מעבר לגרסאות ה Package ולחפש התנהגות חריגה של תהליכים שפורקים ארכיונים. אם האפליקציה שלכם משתמשת ב fastcore לעיבוד נתונים, אתם צריכים להניח שהיא נקודת תורפה ולבודד את תהליך החילוץ ב Container עם הרשאות מינימליות וגישת Read Only למערכת הקבצים.\n\nהאם אתם באמת יודעים מה רץ בתוך ה Pipeline שלכם ברגע זה?\n\n#CyberSecurity #SOC #SupplyChainSecurity #Python #DevSecOps",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797305170-critical-path-travers/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797305170-critical-path-travers/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:\nhttps://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך BleepingComputer: CVE-2026-65320 allows arbitrary file writes via crafted TAR archives."
+      "post_angle": "SOC & Ops",
+      "opening_hook": "כשחולשה ברמת חומרה 9 point 8 פוגשת תולעת אוטומטית שמסורקת ברשת בקצבים של מאות תהליכים במקביל, זמן התגובה של ה SOC נמדד בדקות ולא בימים.",
+      "linkedin_post": "כשחולשה ברמת חומרה 9 point 8 פוגשת תולעת אוטומטית שמסורקת ברשת בקצבים של מאות תהליכים במקביל, זמן התגובה של ה SOC נמדד בדקות ולא בימים.\n\nמאמצי הסריקה של כלי כמו NemesIIS Autohunt מראים כמה מהר תוקפים הופכים חשיפה של CVE חדש בתוך תשתיות Microsoft IIS למנגנון הפצה עצמי.\n\nברגע ששרתים רצים עם קוד פגיע של ASP point NET נסרקים ברשת בעזרת טווחים ממוקדים, כל עיכוב בהתקנת ה Patch משאיר פתח רחב לטעינת קוד זדוני.\n\nבפועל, מה שזה אומר לצוותי ה SOC ביום־יום הוא שחייבים לבנות התרעות SIEM ממוקדות על דפוסי תעבורה חשודים בפורטים 80 ו 443 עוד לפני שהסריקות הופכות לפגיעה מלאה.\n\nאם מערכות הניטור שלכם לא מזהות חריגות ברוחב פס ובחיבורים במקביל סביב רכיבי אינטרנט מרכזיים, התוקפים כבר יהיו צעד אחד קדימה בתוך הרשת הארגונית שלכם.\n\nאיך צוות הניטור אצלכם מזהה סריקות רוחביות שמכוונות ישירות לשרתי ווב פגיעים?\n\nvulnerability, incident_response, cyber_soc, threat_intel, infosec",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797337765-nemesiis-autohunt-wor/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797337765-nemesiis-autohunt-wor/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:\nhttps://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך BleepingComputer: Self-spreading malware called NemesIIS Autohunt scans for unpatched Microsoft IIS servers."
     },
     {
-      "id": "post-2-1797305170",
-      "topic": "Programmatic Inference for LLMs using IBM Granite",
+      "id": "post-2-1797337765",
+      "topic": "OpenAI Skydive Realtime Computer Use on Mac",
       "category": "ai_agents",
-      "source_url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
-      "source_platform": "Hugging Face Blog (AI Models & Engineering)",
+      "source_url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
+      "source_platform": "Latent Space (AI Engineering & Agents)",
       "posted_at": "Updated 2026-12-15 (Auto)",
-      "credibility_score": "10/10",
-      "credibility_rationale": "Direct research publication from IBM on their own technology, providing clear methodology and benchmarks.",
+      "credibility_score": "9/10",
+      "credibility_rationale": "Sourced from Latent Space, aggregating technical announcements and benchmarks regarding real-time multimodal model interactions.",
       "key_takeaways": [
-        "ProgInf uses a generator to write Python code that verifies LLM output.",
-        "The executor runs the generated code to validate or retry model calls.",
-        "3B models with ProgInf outperform direct 8B models on instruction following."
+        "OpenAI released Skydive for real-time voice-driven computer use on Mac.",
+        "The architecture streams the desktop as live video and processes audio tokens instantly without waiting for screenshot loops.",
+        "Task execution speeds improved by 10x to 26x compared to older agent loops."
       ],
-      "post_angle": "לקח לבוני מערכות ואוטומציות: מעבר מ LLM שפשוט פולט טקסט ל LLM שכותב קוד אימות לעצמו.",
-      "opening_hook": "הגיע הזמן להפסיק לסמוך על ה Prompt הראשון שהמודל מוציא.",
-      "linkedin_post": "הגיע הזמן להפסיק לסמוך על ה Prompt הראשון שהמודל מוציא. הגישה החדשה של IBM עם ProgInf מראה שהעתיד של סוכני AI הוא לא עוד שכבת Fine Tuning, אלא בניית מנגנון שבו המודל כותב לעצמו קוד Python שמוודא שהתשובה שלו עומדת בדרישות. במקום לקוות שהמודל יצליח בפעם הראשונה, המערכת מייצרת תוכנית בדיקה שרצה בלופ ומבצעת תיקונים בזמן אמת.\n\nבתכלס, למפתחי סוכני AI זה אומר שאתם צריכים להפסיק לבנות Prompt Chains ארוכים ומורכבים ולהתחיל לבנות Executor שמריץ קוד אימות חיצוני. זה הופך את המודל הקטן של 3B למדויק יותר ממודל 8B סטנדרטי, כי הוא לא רק מנחש את התשובה אלא מבצע ולידציה לוגית לכל פלט.\n\nאיך אתם מוודאים שהסוכנים שלכם לא ממציאים עובדות בתוך תהליכי אוטומציה קריטיים?\n\n#AI #LLM #Agents #IBM #Engineering",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797305170-programmatic-inferenc/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797305170-programmatic-inferenc/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Hugging Face Blog:\nhttps://huggingface.co/blog/ibm-research/programmatic-inference",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Hugging Face Blog: ProgInf uses a generator to write Python code that verifies LLM output."
+      "post_angle": "פירוק מנגנון הנדסי",
+      "opening_hook": "הלולאה הישנה של סוכני AI שבה המערכת צריכה לבקש צילום מסך, להמתין למודל ולשלוח פקודה אחת בכל פעם הגיעה לסיומה המוחלט.",
+      "linkedin_post": "הלולאה הישנה של סוכני AI שבה המערכת צריכה לבקש צילום מסך, להמתין למודל ולשלוח פקודה אחת בכל פעם הגיעה לסיומה המוחלט.\n\nההשקה של Skydive מאפשרת הזרמה של שולחן העבודה כווידאו חי בזמן שפקודות קוליות נכנסות ישירות כטוקנים של אואדיו אל תוך מודל השפה.\n\nבמקום לחכות לסבבי קריאה איטיים, המודל צופה במסך תוך כדי שהוא מבצע פעולות ומגיב לשינויים בקצבים שמגיעים עד פי 26 מהיר יותר מבעבר.\n\nבפועל, מה שזה אומר למפתחי סוכנים ביום־יום הוא שארכיטקטורת המערכת צריכה לעבור מעבודה בדידים לממשקי סטרימינג אמיתיים שמטפלים בקלט מרובה ערוצים במקביל.\n\nמפתחים שבונים כלי אוטומציה יצטרכו לתכנן מחדש את חוויית המשתמש כך שתאפשר התערבות תוך כדי תנועה בלי לאבד את הקונטקסט המבצעי.\n\nאיזה אתגר ארכיטקטוני הכי מעכב אתכם כשאתם מנסים להאיץ תהליכי אוטומציה מבוססי מודלים בארגון?\n\nai_agents, llm_architecture, developer_tools, machine_learning, automation",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797337765-openai-skydive-realti/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797337765-openai-skydive-realti/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Latent Space:\nhttps://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Latent Space: OpenAI released Skydive for real-time voice-driven computer use on Mac."
     },
     {
-      "id": "post-3-1797305170",
-      "topic": "Phishing lure hidden in HTML div tags",
+      "id": "post-3-1797337765",
+      "topic": "AI Solves J.O. Mauborgone 1915 Historical Cipher",
       "category": "cyber_soc",
-      "source_url": "https://isc.sans.edu/diary/rss/33622",
-      "source_platform": "SANS ISC Handler Diaries",
+      "source_url": "https://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html",
+      "source_platform": "Schneier on Security (Cryptography, Security & AI)",
       "posted_at": "Updated 2026-12-15 (Auto)",
-      "credibility_score": "10/10",
-      "credibility_rationale": "SANS ISC is a highly trusted source for real-world threat analysis and incident reporting.",
+      "credibility_score": "9/10",
+      "credibility_rationale": "Reported on Schneier on Security, documenting empirical cryptographic experiments verified through independent decoders.",
       "key_takeaways": [
-        "Phishing kits use hidden divs to clone legitimate sites and bypass scanners.",
-        "The kit uses multi-stage loading with obfuscated JS.",
-        "Credentials are exfiltrated to Telegram bots."
+        "Claude Fable 5.2 successfully deciphered a historical 1915 cryptographic challenge using only ciphertext.",
+        "The cipher utilized a running key with odd shifts mapped from historical field manuals.",
+        "AI demonstrates unique capabilities in processing massive datasets and cross-referencing disparate historical sources."
       ],
-      "post_angle": "זווית מהשטח: ניתוח של טכניקת התחמקות מתוחכמת בפישינג שמשתמשת ב HTML כדי להטעות מנועי סריקה.",
-      "opening_hook": "אם אתם סומכים על סורקי הלינקים שלכם שיזהו פישינג, כדאי שתראו את הטריק הבא.",
-      "linkedin_post": "אם אתם סומכים על סורקי הלינקים שלכם שיזהו פישינג, כדאי שתראו את הטריק הבא. תוקפים משתמשים בטכניקה פשוטה של החבאת אתר לגיטימי בתוך תגית div עם display none כדי להטעות מנועי סריקה. הסורק רואה אתר לגיטימי עם תוכן עשיר, בעוד הקורבן רואה רק את דף הפישינג האמיתי שנטען בשלב השני דרך סקריפט מעורפל.\n\nבתכלס, ב SOC זה אומר שחתימות מבוססות תוכן או ניתוח סטטי של דפי נחיתה הם כבר לא מספיקים. אתם צריכים להסתכל על התנהגות ה DOM בזמן ריצה ולחפש בקשות לשרתים חיצוניים כמו Telegram API שמגיעות מתוך דפי HTML תמימים לכאורה. אם הניתוח שלכם לא מגיע לרמת ה Javascript המעורפל, אתם מפספסים את ה Payload האמיתי.\n\nאיך הצוות שלכם מתמודד עם פישינג שמשנה את פניו מול הסורק לעומת המשתמש?\n\n#CyberSecurity #SOC #Phishing #ThreatIntelligence #BlueTeam",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797305170-phishing-lure-hidden/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797305170-phishing-lure-hidden/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך SANS ISC Handler Diaries:\nhttps://isc.sans.edu/diary/rss/33622",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך SANS ISC Handler Diaries: Phishing kits use hidden divs to clone legitimate sites and bypass scanners."
+      "post_angle": "זווית סקפטית Reality Check",
+      "opening_hook": "לפעמים ההוכחה ליכולת של מודלי שפה לנתח מערכות מורכבות לא מגיעה מתחום הסייבר המודרני אלא מפענוח של צופן צבאי בן למעלה ממאה שנה.",
+      "linkedin_post": "לפעמים ההוכחה ליכולת של מודלי שפה לנתח מערכות מורכבות לא מגיעה מתחום הסייבר המודרני אלא מפענוח של צופן צבאי בן למעלה ממאה שנה.\n\nבעזרת ניתוח טקסטואלי ממוקד על ידי Claude Fable 5 point 2, הצופן בן 499 האותיות שנשלח ממןילה בשנת 1915 פוענח בהצלחה ללא מפתח גלוי מראש.\n\nהמודל הצליח להצליב מקורות מידע היסטוריים ולזהות את החוקיות המתמטית שמאחורי ההזזות האי-זוגיות של האלפבית באופן שדורש לרוב מומחי קריפטוגרפיה אנושיים שעות ארוכות.\n\nבפועל, מה שזה אומר לאנשי אבטחה ביום־יום הוא שהיכולת של מודלים לאתר דפוסים נסתרים בתוך כמויות ענק של נתונים הופכת לכלי רב עוצמה בניתוח חקירות שטח ואירועי אבטחה מורכבים.\n\nעם זאת, צריך לזכור שזה עדיין דורש הכוונה ידנית ואימות כפול מול פענוחים חיצוניים כדי לוודא שאין פערים בלוגיקה של המערכת.\n\nהאם אתם סומכים על כלי ניתוח מבוססי מודלים בפענוח לוגים סבוכים בחקירות איncident, או שאתה מעדיפים תמיד בדיקה ידנית?\n\ncryptography, ai_security, security_research, analytics, infosec",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797337765-ai-solves-j-o-mauborg/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797337765-ai-solves-j-o-mauborg/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Schneier on Security:\nhttps://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Schneier on Security: Claude Fable 5.2 successfully deciphered a historical 1915 cryptographic challenge using only ciphertext."
     },
     {
-      "id": "post-4-1797305170",
-      "topic": "Programmable Flow Protection PFP for DDoS mitigation",
-      "category": "cyber_soc",
-      "source_url": "https://blog.cloudflare.com/programmable-flow-protection-ga/",
-      "source_platform": "Cloudflare Blog (Security & Engineering)",
+      "id": "post-4-1797337765",
+      "topic": "AI-Assisted Privacy Vulnerability Discovery at Meta",
+      "category": "ai_agents",
+      "source_url": "https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/",
+      "source_platform": "Engineering at Meta (AI & Systems)",
       "posted_at": "Updated 2026-12-15 (Auto)",
-      "credibility_score": "10/10",
-      "credibility_rationale": "Official engineering blog post from Cloudflare detailing a new product feature.",
+      "credibility_score": "9/10",
+      "credibility_rationale": "Direct engineering blog post from Meta detailing architectural security and privacy pipelines implemented in production.",
       "key_takeaways": [
-        "PFP allows customers to run custom C code on the edge for UDP traffic.",
-        "Enables protocol-specific DDoS mitigation beyond standard rate limiting.",
-        "Uses eBPF for packet-level filtering on the global network."
+        "Meta is experimenting with an AI-assisted pipeline to test codebases directly against privacy requirements.",
+        "Privacy vulnerabilities like skipped data deletion or broken access controls often do not look like traditional exploits.",
+        "Combining LLM code comprehension with precise requirement inputs catches risks early in the software development lifecycle."
       ],
-      "post_angle": "פירוק מנגנון הנדסי: איך העברת לוגיקת הגנה ל Edge משנה את חוקי המשחק ב DDoS.",
-      "opening_hook": "ההגנה הקלאסית מ DDoS כבר לא מספיקה כשמדובר בפרוטוקולים מותאמים אישית.",
-      "linkedin_post": "ההגנה הקלאסית מ DDoS כבר לא מספיקה כשמדובר בפרוטוקולים מותאמים אישית. הגישה החדשה של Cloudflare עם Programmable Flow Protection מאפשרת להריץ קוד C מותאם אישית ישירות על ה Edge, מה שמאפשר לסנן חבילות UDP על בסיס לוגיקה ספציפית לאפליקציה במקום להסתמך על Rate Limiting גס שפוגע גם במשתמשים לגיטימיים.\n\nבתכלס, זה אומר שצוותי הנדסה יכולים עכשיו להגדיר מה נחשב לחבילה תקינה ברמת הפרוטוקול ולחסום התקפות לפני שהן בכלל מגיעות לשרתים שלכם. השימוש ב eBPF מאפשר לבצע את הסינון הזה במהירות עצומה בלי להוסיף Latency משמעותי, וזה משנה את כל הדינמיקה של הגנה על שירותי גיימינג או סטרימינג.\n\nהאם אתם עדיין מסתמכים על חסימות IP גנריות או שאתם בונים הגנה מותאמת אישית?\n\n#Cloudflare #DDoS #CyberSecurity #eBPF #Networking",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797305170-programmable-flow-pro/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797305170-programmable-flow-pro/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Cloudflare Blog:\nhttps://blog.cloudflare.com/programmable-flow-protection-ga/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Cloudflare Blog: PFP allows customers to run custom C code on the edge for UDP traffic."
+      "post_angle": "לקח לבוני מערכות ואוטומציות",
+      "opening_hook": "בעיות פרטיות אמיתיות בקוד לא תמיד נראות כמו פריצות סייבר קלאסיות שמשאירות מאחוריהן לוגים רועשים של התקפה.",
+      "linkedin_post": "בעיות פרטיות אמיתיות בקוד לא תמיד נראות כמו פריצות סייבר קלאסיות שמשאירות מאחוריהן לוגים רועשים של התקפה.\n\nמפתחים ב Meta משתפים בתהליך שבו הם מריצים צינור אוטומטי המשלב מודלי שפה כדי לבדוק את הקוד ישירות מול דרישות הפרטיות שהוגדרו לו מראש.\n\nבניגוד לפגיעויות אבטחה רגילות שמנצלות קוד פגום, בעיית פרטיות יכולה להיות משימת מחיקת נתונים שדולגת בשקט על בסיס נתונים מסוים בלי לתת לתוקף גישה ישירה.\n\nבפועל, מה שזה אומר לצוותי פיתוח ואבטחה ביום־יום הוא שחייבים להגדיר מפרטי דרישות קשיחים שסוכני AI יכולים להריץ כחלק מתהליך ה CI point CD עוד לפני שהקוד מגיע ל Production.\n\nאם המערכות שלכם לא בודקות את כוונת המפתח מול ההתנהגות בפועל של הקוד, אתם עלולים לפספס פגמים שקטים שפוגעים בפרטיות המשתמשים.\n\nאיך צוות הפיתוח שלכם מוודא היום שחוקי הפרטיות נאכפים באופן אוטומטי בכל Pull Request?\n\nprivacy, secure_coding, cicd, appsec, software_engineering",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797337765-ai-assisted-privacy-v/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797337765-ai-assisted-privacy-v/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Engineering at Meta:\nhttps://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Engineering at Meta: Meta is experimenting with an AI-assisted pipeline to test codebases directly against privacy requirements."
     }
   ]
 }

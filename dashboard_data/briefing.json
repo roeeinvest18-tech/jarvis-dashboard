@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T12:00:42.347352+00:00",
+  "generated_at": "2026-12-15T12:29:26.893205+00:00",
   "date": "2026-12-15",
   "market": {
     "regime": "DEFENSIVE",
@@ -40,20 +40,20 @@
       "poc_live_url": ""
     },
     {
-      "id": "jobicy-169047",
-      "title": "Frontend Software Engineer (Newsweek)",
+      "id": "jobicy-169128",
+      "title": "Azure Data Architect - freelance (Lingaro)",
       "platform": "Jobicy (Live Cloud)",
-      "match_score": 84,
+      "match_score": 81,
       "has_poc": false,
       "poc_live_url": ""
     }
   ],
   "content": {
-    "id": "post-1-1797305170",
-    "topic": "Critical Path Traversal vulnerability in Python fastcore library",
+    "id": "post-1-1797337765",
+    "topic": "NemesIIS Autohunt Worm Exploiting CVE-2026-142748",
     "category": "cyber_soc",
-    "opening_hook": "לפעמים הבעיה הכי גדולה ב SOC היא לא מה שאתם מנטרים, אלא מה שאתם מריצים בלי לדעת.",
-    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797305170-critical-path-travers/"
+    "opening_hook": "כשחולשה ברמת חומרה 9 point 8 פוגשת תולעת אוטומטית שמסורקת ברשת בקצבים של מאות תהליכים במקביל, זמן התגובה של ה SOC נמדד בדקות ולא בימים.",
+    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797337765-nemesiis-autohunt-wor/"
   },
   "painpoint": {
     "title_en": "Advanced Digital Planners and Tablet Templates",
@@ -64,31 +64,31 @@
   },
   "labs_builds": [
     {
-      "slug": "post-post-4-1797305170-programmable-flow-pro",
+      "slug": "post-post-4-1797337765-ai-assisted-privacy-v",
       "kind": "content_pack",
-      "title": "Programmable Flow Protection PFP for DDoS mitigation",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797305170-programmable-flow-pro/",
+      "title": "AI-Assisted Privacy Vulnerability Discovery at Meta",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797337765-ai-assisted-privacy-v/",
       "status": "live"
     },
     {
-      "slug": "post-post-3-1797305170-phishing-lure-hidden",
+      "slug": "post-post-3-1797337765-ai-solves-j-o-mauborg",
       "kind": "content_pack",
-      "title": "Phishing lure hidden in HTML div tags",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797305170-phishing-lure-hidden/",
+      "title": "AI Solves J.O. Mauborgone 1915 Historical Cipher",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797337765-ai-solves-j-o-mauborg/",
       "status": "live"
     },
     {
-      "slug": "post-post-2-1797305170-programmatic-inferenc",
+      "slug": "post-post-2-1797337765-openai-skydive-realti",
       "kind": "content_pack",
-      "title": "Programmatic Inference for LLMs using IBM Granite",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797305170-programmatic-inferenc/",
+      "title": "OpenAI Skydive Realtime Computer Use on Mac",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797337765-openai-skydive-realti/",
       "status": "live"
     },
     {
-      "slug": "post-post-1-1797305170-critical-path-travers",
+      "slug": "post-post-1-1797337765-nemesiis-autohunt-wor",
       "kind": "content_pack",
-      "title": "Critical Path Traversal vulnerability in Python fastcore library",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797305170-critical-path-travers/",
+      "title": "NemesIIS Autohunt Worm Exploiting CVE-2026-142748",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797337765-nemesiis-autohunt-wor/",
       "status": "live"
     }
   ]
