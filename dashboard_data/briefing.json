@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T03:26:11.079245+00:00",
+  "generated_at": "2026-12-15T12:00:42.347352+00:00",
   "date": "2026-12-15",
   "market": {
     "regime": "DEFENSIVE",
@@ -56,11 +56,11 @@
     "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797305170-critical-path-travers/"
   },
   "painpoint": {
-    "title_en": "Personalized Pet and Memorial Keepsake Blankets",
-    "title_he": "שמיכות זיכרון והנצחה אישיות לחיות מחמד וקרובי משפחה",
-    "validation_score": 87,
-    "weekend_mvp_verdict_en": "Days 1-3: Open Etsy shop and connect to Printify API. Days 4-7: Create stunning design templates and automated background removal. Days 8-11: Launch Etsy SEO listings and emotional Meta ad campaign. Days 12-14: Analyze conversions and secure first 10 sales.",
-    "mvp_live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-personalized-pet-and-memorial-keepsake/"
+    "title_en": "Advanced Digital Planners and Tablet Templates",
+    "title_he": "תבניות תכנון דיגיטליות מתקדמות לטאבלטים",
+    "validation_score": 94,
+    "weekend_mvp_verdict_en": "Set up Shopify store on day 1, connect digital delivery automation on day 3, produce UGC videos on day 7, and launch paid campaigns on day 14.",
+    "mvp_live_url": ""
   },
   "labs_builds": [
     {
