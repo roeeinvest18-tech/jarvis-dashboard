@@ -1,13 +1,29 @@
 {
-  "generated_at": "2026-12-14T06:06:19.476278+00:00",
+  "generated_at": "2026-12-15T01:08:18.667084+00:00",
   "stats": {
     "total_live": 21,
     "saas_mvp": 1,
-    "ecom_kit": 2,
+    "ecom_kit": 3,
     "job_poc": 1,
-    "content_pack": 17
+    "content_pack": 16
   },
   "builds": [
+    {
+      "id": "ecom-personalized-pet-and-memorial-keepsake",
+      "slug": "ecom-personalized-pet-and-memorial-keepsake",
+      "kind": "ecom_kit",
+      "track": "ecommerce",
+      "title": "Personalized Pet and Memorial Keepsake Blankets",
+      "summary": "Retail $59 · 64% margin · Max CAC $21",
+      "score": 87,
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-personalized-pet-and-memorial-keepsake/",
+      "source_id": "pp-ecom-personalized-pet-and-memorial-keepsa",
+      "status": "live",
+      "human_gate_required": true,
+      "files_count": 6,
+      "created_at": "2026-12-15T01:08:18.643100+00:00",
+      "updated_at": "2026-12-15T01:08:18.643100+00:00"
+    },
     {
       "id": "post-post-4-1797228376-olmo-72-6b-mixture-of",
       "slug": "post-post-4-1797228376-olmo-72-6b-mixture-of",
@@ -327,22 +343,6 @@
       "files_count": 5,
       "created_at": "2026-12-12T23:01:17.589115+00:00",
       "updated_at": "2026-12-12T23:01:17.589115+00:00"
-    },
-    {
-      "id": "post-post-4-1797062596-gpt-6-3-astra-persist",
-      "slug": "post-post-4-1797062596-gpt-6-3-astra-persist",
-      "kind": "content_pack",
-      "track": "ai_agents",
-      "title": "GPT-6.3 Astra Persistent Reasoning and Client-Side Video Tools",
-      "summary": "המעבר של מודלי שפה מהמתנה סינכרונית לתשובה בודדת אל עבר תהליכי חשיבה ארוכים משנה את כל האופן שבו מתכננים סוכני אוטומציה.",
-      "score": 90,
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797062596-gpt-6-3-astra-persist/",
-      "source_id": "post-4-1797062596",
-      "status": "live",
-      "human_gate_required": true,
-      "files_count": 5,
-      "created_at": "2026-12-12T08:03:17.689757+00:00",
-      "updated_at": "2026-12-12T08:03:17.689757+00:00"
     }
   ]
 }
