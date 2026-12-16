@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T02:09:55.045820+00:00",
+  "generated_at": "2026-12-16T02:54:12.287094+00:00",
   "date": "2026-12-16",
   "market": {
     "regime": "DEFENSIVE",
@@ -40,20 +40,20 @@
       "poc_live_url": ""
     },
     {
-      "id": "jobicy-169128",
-      "title": "Azure Data Architect - freelance (Lingaro)",
-      "platform": "Jobicy (Live Cloud)",
-      "match_score": 81,
+      "id": "wwr-868194994",
+      "title": "Thomson Reuters: AI Implementation Manager",
+      "platform": "WeWorkRemotely (Live Cloud)",
+      "match_score": 84,
       "has_poc": false,
       "poc_live_url": ""
     }
   ],
   "content": {
-    "id": "post-1-1797337765",
-    "topic": "NemesIIS Autohunt Worm Exploiting CVE-2026-142748",
-    "category": "cyber_soc",
-    "opening_hook": "כשחולשה ברמת חומרה 9 point 8 פוגשת תולעת אוטומטית שמסורקת ברשת בקצבים של מאות תהליכים במקביל, זמן התגובה של ה SOC נמדד בדקות ולא בימים.",
-    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797337765-nemesiis-autohunt-wor/"
+    "id": "post-1-1797389651",
+    "topic": "Dynamic Weird Machine Programming in vulnerability exploitation",
+    "category": "ai_agents",
+    "opening_hook": "הימים שבהם כתיבת אקספלויט דרשה שבועות של עבודה ידנית כדי להתאים אותו לכל קונפיגורציה בנפרד הולכים ונעלמים.",
+    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797389651-dynamic-weird-machine/"
   },
   "painpoint": {
     "title_en": "Procurement Data Cleansing and Harmonization for AI Agents",
@@ -64,31 +64,31 @@
   },
   "labs_builds": [
     {
-      "slug": "post-post-4-1797337765-ai-assisted-privacy-v",
+      "slug": "post-post-4-1797389651-sandboxed-code-execut",
       "kind": "content_pack",
-      "title": "AI-Assisted Privacy Vulnerability Discovery at Meta",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797337765-ai-assisted-privacy-v/",
+      "title": "Sandboxed code execution for AI agents using Fly Sprites",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797389651-sandboxed-code-execut/",
       "status": "live"
     },
     {
-      "slug": "post-post-3-1797337765-ai-solves-j-o-mauborg",
+      "slug": "post-post-3-1797389651-ai-agent-exploitation",
       "kind": "content_pack",
-      "title": "AI Solves J.O. Mauborgone 1915 Historical Cipher",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797337765-ai-solves-j-o-mauborg/",
+      "title": "AI agent exploitation of Citrix NetScaler",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797389651-ai-agent-exploitation/",
       "status": "live"
     },
     {
-      "slug": "post-post-2-1797337765-openai-skydive-realti",
+      "slug": "post-post-2-1797389651-decision-rights-for-s",
       "kind": "content_pack",
-      "title": "OpenAI Skydive Realtime Computer Use on Mac",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797337765-openai-skydive-realti/",
+      "title": "Decision rights for SOC analysts during holidays",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797389651-decision-rights-for-s/",
       "status": "live"
     },
     {
-      "slug": "post-post-1-1797337765-nemesiis-autohunt-wor",
+      "slug": "post-post-1-1797389651-dynamic-weird-machine",
       "kind": "content_pack",
-      "title": "NemesIIS Autohunt Worm Exploiting CVE-2026-142748",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797337765-nemesiis-autohunt-wor/",
+      "title": "Dynamic Weird Machine Programming in vulnerability exploitation",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797389651-dynamic-weird-machine/",
       "status": "live"
     }
   ]

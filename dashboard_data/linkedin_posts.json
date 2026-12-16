@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T12:29:25.435986+00:00",
+  "generated_at": "2026-12-16T02:54:11.044804+00:00",
   "stats": {
     "total_drafted": 4,
     "cyber_count": 2,
@@ -7,92 +7,92 @@
   },
   "posts": [
     {
-      "id": "post-1-1797337765",
-      "topic": "NemesIIS Autohunt Worm Exploiting CVE-2026-142748",
-      "category": "cyber_soc",
-      "source_url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
-      "source_platform": "BleepingComputer (Security & Incidents)",
-      "posted_at": "Updated 2026-12-15 (Auto)",
-      "credibility_score": "9/10",
-      "credibility_rationale": "High credibility reporting from BleepingComputer detailing active threat intelligence from ESET regarding a CVSS 9.8 vulnerability exploited in the wild.",
-      "key_takeaways": [
-        "Self-spreading malware called NemesIIS Autohunt scans for unpatched Microsoft IIS servers.",
-        "The worm targets ports 80 and 443 using 512 concurrent threads with country-specific IP ranges via Ipdeny.",
-        "Rapid patching of CVE-2026-142748 is critical to prevent remote code execution and web shell deployment."
-      ],
-      "post_angle": "SOC & Ops",
-      "opening_hook": "כשחולשה ברמת חומרה 9 point 8 פוגשת תולעת אוטומטית שמסורקת ברשת בקצבים של מאות תהליכים במקביל, זמן התגובה של ה SOC נמדד בדקות ולא בימים.",
-      "linkedin_post": "כשחולשה ברמת חומרה 9 point 8 פוגשת תולעת אוטומטית שמסורקת ברשת בקצבים של מאות תהליכים במקביל, זמן התגובה של ה SOC נמדד בדקות ולא בימים.\n\nמאמצי הסריקה של כלי כמו NemesIIS Autohunt מראים כמה מהר תוקפים הופכים חשיפה של CVE חדש בתוך תשתיות Microsoft IIS למנגנון הפצה עצמי.\n\nברגע ששרתים רצים עם קוד פגיע של ASP point NET נסרקים ברשת בעזרת טווחים ממוקדים, כל עיכוב בהתקנת ה Patch משאיר פתח רחב לטעינת קוד זדוני.\n\nבפועל, מה שזה אומר לצוותי ה SOC ביום־יום הוא שחייבים לבנות התרעות SIEM ממוקדות על דפוסי תעבורה חשודים בפורטים 80 ו 443 עוד לפני שהסריקות הופכות לפגיעה מלאה.\n\nאם מערכות הניטור שלכם לא מזהות חריגות ברוחב פס ובחיבורים במקביל סביב רכיבי אינטרנט מרכזיים, התוקפים כבר יהיו צעד אחד קדימה בתוך הרשת הארגונית שלכם.\n\nאיך צוות הניטור אצלכם מזהה סריקות רוחביות שמכוונות ישירות לשרתי ווב פגיעים?\n\nvulnerability, incident_response, cyber_soc, threat_intel, infosec",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797337765-nemesiis-autohunt-wor/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797337765-nemesiis-autohunt-wor/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:\nhttps://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך BleepingComputer: Self-spreading malware called NemesIIS Autohunt scans for unpatched Microsoft IIS servers."
-    },
-    {
-      "id": "post-2-1797337765",
-      "topic": "OpenAI Skydive Realtime Computer Use on Mac",
+      "id": "post-1-1797389651",
+      "topic": "Dynamic Weird Machine Programming in vulnerability exploitation",
       "category": "ai_agents",
-      "source_url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
-      "source_platform": "Latent Space (AI Engineering & Agents)",
-      "posted_at": "Updated 2026-12-15 (Auto)",
+      "source_url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "source_platform": "OpenAI (AI Releases & Research)",
+      "posted_at": "Updated 2026-12-16 (Auto)",
       "credibility_score": "9/10",
-      "credibility_rationale": "Sourced from Latent Space, aggregating technical announcements and benchmarks regarding real-time multimodal model interactions.",
+      "credibility_rationale": "Direct research publication from OpenAI detailing a new exploitation technique using reasoning models.",
       "key_takeaways": [
-        "OpenAI released Skydive for real-time voice-driven computer use on Mac.",
-        "The architecture streams the desktop as live video and processes audio tokens instantly without waiting for screenshot loops.",
-        "Task execution speeds improved by 10x to 26x compared to older agent loops."
+        "AI models can now dynamically customize payloads based on live target state.",
+        "Traditional exploits that failed due to environment complexity are now becoming reliable.",
+        "Defenders must incorporate AI-assisted testing into vulnerability triage."
       ],
-      "post_angle": "פירוק מנגנון הנדסי",
-      "opening_hook": "הלולאה הישנה של סוכני AI שבה המערכת צריכה לבקש צילום מסך, להמתין למודל ולשלוח פקודה אחת בכל פעם הגיעה לסיומה המוחלט.",
-      "linkedin_post": "הלולאה הישנה של סוכני AI שבה המערכת צריכה לבקש צילום מסך, להמתין למודל ולשלוח פקודה אחת בכל פעם הגיעה לסיומה המוחלט.\n\nההשקה של Skydive מאפשרת הזרמה של שולחן העבודה כווידאו חי בזמן שפקודות קוליות נכנסות ישירות כטוקנים של אואדיו אל תוך מודל השפה.\n\nבמקום לחכות לסבבי קריאה איטיים, המודל צופה במסך תוך כדי שהוא מבצע פעולות ומגיב לשינויים בקצבים שמגיעים עד פי 26 מהיר יותר מבעבר.\n\nבפועל, מה שזה אומר למפתחי סוכנים ביום־יום הוא שארכיטקטורת המערכת צריכה לעבור מעבודה בדידים לממשקי סטרימינג אמיתיים שמטפלים בקלט מרובה ערוצים במקביל.\n\nמפתחים שבונים כלי אוטומציה יצטרכו לתכנן מחדש את חוויית המשתמש כך שתאפשר התערבות תוך כדי תנועה בלי לאבד את הקונטקסט המבצעי.\n\nאיזה אתגר ארכיטקטוני הכי מעכב אתכם כשאתם מנסים להאיץ תהליכי אוטומציה מבוססי מודלים בארגון?\n\nai_agents, llm_architecture, developer_tools, machine_learning, automation",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797337765-openai-skydive-realti/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797337765-openai-skydive-realti/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Latent Space:\nhttps://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Latent Space: OpenAI released Skydive for real-time voice-driven computer use on Mac."
+      "post_angle": "פירוק מנגנון הנדסי: הסבר על טכניקת ה Dynamic Weird Machine Programming שמאפשרת למודלים להתאים אקספלויטים בזמן אמת.",
+      "opening_hook": "הימים שבהם כתיבת אקספלויט דרשה שבועות של עבודה ידנית כדי להתאים אותו לכל קונפיגורציה בנפרד הולכים ונעלמים.",
+      "linkedin_post": "הטכניקה החדשה שנקראת Dynamic Weird Machine Programming משנה את כללי המשחק. במקום לנסות לנחש את מצב הזיכרון של המטרה מראש, מודל AI רץ בלופ ומבצע התאמות דינמיות לפיילוד על בסיס נתונים שהוא שואב מהיעד בזמן אמת. זה אומר שפגיעויות שפעם נחשבו ללא יציבות או קשות מדי לניצול, הופכות פתאום לנגישות וניתנות למימוש באופן עקבי.\n\nבתכלס, זה אומר שצוותי אבטחה צריכים להפסיק להסתמך על הערכות CVSS קלאסיות בלבד. אם מודל יכול לבצע אדפטציה לשינויים ב Heap או לגרסאות שונות של אפליקציה תוך כדי תנועה, רמת הסיכון של פגיעות מסוימת מזנקת משמעותית. הגיע הזמן להכניס בדיקות מבוססות AI לתוך תהליך ה Triage שלנו כדי להבין מה באמת ניתן לניצול ולא רק מה נראה תיאורטית מסוכן.\n\nאיך אתם מתכננים לעדכן את מודל תעדוף הפגיעויות שלכם לאור היכולות החדשות האלו?\n\n#CyberSecurity #AI #VulnerabilityResearch #InfoSec #RedTeaming",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797389651-dynamic-weird-machine/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797389651-dynamic-weird-machine/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך OpenAI:\nhttps://openai.com/index/dynamic-weird-machine-programming",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך OpenAI: AI models can now dynamically customize payloads based on live target state."
     },
     {
-      "id": "post-3-1797337765",
-      "topic": "AI Solves J.O. Mauborgone 1915 Historical Cipher",
+      "id": "post-2-1797389651",
+      "topic": "Decision rights for SOC analysts during holidays",
       "category": "cyber_soc",
-      "source_url": "https://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html",
-      "source_platform": "Schneier on Security (Cryptography, Security & AI)",
-      "posted_at": "Updated 2026-12-15 (Auto)",
-      "credibility_score": "9/10",
-      "credibility_rationale": "Reported on Schneier on Security, documenting empirical cryptographic experiments verified through independent decoders.",
+      "source_url": "https://isc.sans.edu/diary/rss/33628",
+      "source_platform": "SANS ISC Handler Diaries",
+      "posted_at": "Updated 2026-12-16 (Auto)",
+      "credibility_score": "10/10",
+      "credibility_rationale": "Practical operational advice from SANS ISC, a highly reputable source for SOC professionals.",
       "key_takeaways": [
-        "Claude Fable 5.2 successfully deciphered a historical 1915 cryptographic challenge using only ciphertext.",
-        "The cipher utilized a running key with odd shifts mapped from historical field manuals.",
-        "AI demonstrates unique capabilities in processing massive datasets and cross-referencing disparate historical sources."
+        "Technical response is often fine, but decision-making authority is the bottleneck.",
+        "Define clear thresholds for when an analyst can act without management approval.",
+        "Document these rights and communicate them to business stakeholders before the holiday break."
       ],
-      "post_angle": "זווית סקפטית Reality Check",
-      "opening_hook": "לפעמים ההוכחה ליכולת של מודלי שפה לנתח מערכות מורכבות לא מגיעה מתחום הסייבר המודרני אלא מפענוח של צופן צבאי בן למעלה ממאה שנה.",
-      "linkedin_post": "לפעמים ההוכחה ליכולת של מודלי שפה לנתח מערכות מורכבות לא מגיעה מתחום הסייבר המודרני אלא מפענוח של צופן צבאי בן למעלה ממאה שנה.\n\nבעזרת ניתוח טקסטואלי ממוקד על ידי Claude Fable 5 point 2, הצופן בן 499 האותיות שנשלח ממןילה בשנת 1915 פוענח בהצלחה ללא מפתח גלוי מראש.\n\nהמודל הצליח להצליב מקורות מידע היסטוריים ולזהות את החוקיות המתמטית שמאחורי ההזזות האי-זוגיות של האלפבית באופן שדורש לרוב מומחי קריפטוגרפיה אנושיים שעות ארוכות.\n\nבפועל, מה שזה אומר לאנשי אבטחה ביום־יום הוא שהיכולת של מודלים לאתר דפוסים נסתרים בתוך כמויות ענק של נתונים הופכת לכלי רב עוצמה בניתוח חקירות שטח ואירועי אבטחה מורכבים.\n\nעם זאת, צריך לזכור שזה עדיין דורש הכוונה ידנית ואימות כפול מול פענוחים חיצוניים כדי לוודא שאין פערים בלוגיקה של המערכת.\n\nהאם אתם סומכים על כלי ניתוח מבוססי מודלים בפענוח לוגים סבוכים בחקירות איncident, או שאתה מעדיפים תמיד בדיקה ידנית?\n\ncryptography, ai_security, security_research, analytics, infosec",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797337765-ai-solves-j-o-mauborg/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797337765-ai-solves-j-o-mauborg/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Schneier on Security:\nhttps://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Schneier on Security: Claude Fable 5.2 successfully deciphered a historical 1915 cryptographic challenge using only ciphertext."
+      "post_angle": "זווית מהשטח / SOC & Ops: התמקדות בפער הניהולי של קבלת החלטות קריטיות בזמן שהמנהלים בחופשה.",
+      "opening_hook": "הטכנולוגיה שלכם כנראה מוכנה לכל תרחיש, אבל האם האנליסט שלכם יודע מה לעשות ב-2 בלילה בערב חג כשהוא מזהה Ransomware?",
+      "linkedin_post": "הבעיה ב SOC היא כמעט אף פעם לא טכנית. האנליסטים שלכם יודעים לבודד הוסט או לחסום גישה לרשת, אבל הם לא תמיד יודעים אם מותר להם להוריד מערכת הכנסה קריטית מהאוויר בלי אישור. בזמן שאתם בחופשה, דקות של המתנה לאישור הופכות לשעות של הצפנה שמתפשטת בתוך הארגון.\n\nבתכלס, אתם חייבים להגדיר מראש את סמכויות ההחלטה. זה אומר לכתוב דף אחד פשוט עם תשובות לשאלות כמו מהו הסף המדויק לפעולה עצמאית, מי הגיבוי המוגדר בשם ולא בתפקיד, ומי מוסמך לדבר עם רגולטורים או חברות ביטוח. תעברו על זה עם בעלי המערכות העסקיות עוד השבוע, לפני שהם עוזבים את המשרד.\n\nהאם האנליסטים שלכם יקבלו את אותה החלטה בחדר כשהמנהל לא נמצא, כמו כשהוא שם?\n\n#SOC #IncidentResponse #CyberOps #Management #CyberSecurity",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797389651-decision-rights-for-s/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797389651-decision-rights-for-s/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך SANS ISC Handler Diaries:\nhttps://isc.sans.edu/diary/rss/33628",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך SANS ISC Handler Diaries: Technical response is often fine, but decision-making authority is the bottleneck."
     },
     {
-      "id": "post-4-1797337765",
-      "topic": "AI-Assisted Privacy Vulnerability Discovery at Meta",
-      "category": "ai_agents",
-      "source_url": "https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/",
-      "source_platform": "Engineering at Meta (AI & Systems)",
-      "posted_at": "Updated 2026-12-15 (Auto)",
-      "credibility_score": "9/10",
-      "credibility_rationale": "Direct engineering blog post from Meta detailing architectural security and privacy pipelines implemented in production.",
+      "id": "post-3-1797389651",
+      "topic": "AI agent exploitation of Citrix NetScaler",
+      "category": "cyber_soc",
+      "source_url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+      "source_platform": "The Hacker News (Cybersecurity & Threats)",
+      "posted_at": "Updated 2026-12-16 (Auto)",
+      "credibility_score": "8/10",
+      "credibility_rationale": "Reported by Defused Cyber regarding specific CVE activity with AI-driven automation.",
       "key_takeaways": [
-        "Meta is experimenting with an AI-assisted pipeline to test codebases directly against privacy requirements.",
-        "Privacy vulnerabilities like skipped data deletion or broken access controls often do not look like traditional exploits.",
-        "Combining LLM code comprehension with precise requirement inputs catches risks early in the software development lifecycle."
+        "AI agents are now being used to perform end-to-end exploitation cycles.",
+        "The attack included recon, config theft, and persistence in a six-hour window.",
+        "Rotating IPs were used to evade detection during the automated attack."
       ],
-      "post_angle": "לקח לבוני מערכות ואוטומציות",
-      "opening_hook": "בעיות פרטיות אמיתיות בקוד לא תמיד נראות כמו פריצות סייבר קלאסיות שמשאירות מאחוריהן לוגים רועשים של התקפה.",
-      "linkedin_post": "בעיות פרטיות אמיתיות בקוד לא תמיד נראות כמו פריצות סייבר קלאסיות שמשאירות מאחוריהן לוגים רועשים של התקפה.\n\nמפתחים ב Meta משתפים בתהליך שבו הם מריצים צינור אוטומטי המשלב מודלי שפה כדי לבדוק את הקוד ישירות מול דרישות הפרטיות שהוגדרו לו מראש.\n\nבניגוד לפגיעויות אבטחה רגילות שמנצלות קוד פגום, בעיית פרטיות יכולה להיות משימת מחיקת נתונים שדולגת בשקט על בסיס נתונים מסוים בלי לתת לתוקף גישה ישירה.\n\nבפועל, מה שזה אומר לצוותי פיתוח ואבטחה ביום־יום הוא שחייבים להגדיר מפרטי דרישות קשיחים שסוכני AI יכולים להריץ כחלק מתהליך ה CI point CD עוד לפני שהקוד מגיע ל Production.\n\nאם המערכות שלכם לא בודקות את כוונת המפתח מול ההתנהגות בפועל של הקוד, אתם עלולים לפספס פגמים שקטים שפוגעים בפרטיות המשתמשים.\n\nאיך צוות הפיתוח שלכם מוודא היום שחוקי הפרטיות נאכפים באופן אוטומטי בכל Pull Request?\n\nprivacy, secure_coding, cicd, appsec, software_engineering",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797337765-ai-assisted-privacy-v/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797337765-ai-assisted-privacy-v/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Engineering at Meta:\nhttps://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Engineering at Meta: Meta is experimenting with an AI-assisted pipeline to test codebases directly against privacy requirements."
+      "post_angle": "זווית סקפטית / Reality Check: ניתוח של תקיפה אוטומטית מבוססת סוכן והמשמעות שלה על מהירות התגובה הנדרשת ב SOC.",
+      "opening_hook": "שש שעות זה כל מה שהיה צריך לסוכן AI כדי לבצע Recon, לגנוב קונפיגורציות ולהתקין Bind Shell על מערכת Citrix NetScaler.",
+      "linkedin_post": "אנחנו מדברים הרבה על התיאוריה של תקיפות מבוססות AI, אבל הדיווחים מהשטח מראים שזה כבר כאן. תוקף השתמש בסוכן אוטונומי שרץ על פני כתובות IP מתחלפות כדי לנצל פגיעות קריטית ב SVM, וכל התהליך היה מהיר וממוקד הרבה יותר ממה שאנחנו רגילים לראות בתקיפות ידניות. עוד סקריפט, זו יכולת קבלת החלטות אוטונומית בתוך סביבת היעד.\n\nבתכלס, זה אומר שהזמן שלכם לזיהוי ותגובה חייב להשתנות. אם הסוכן סיים את כל שלבי התקיפה בתוך שש שעות, ה SLA של ה SOC שלכם צריך להתאים לקצב הזה. אנחנו כבר לא נלחמים רק ב Payloads סטטיים, אלא בישות שמבצעת אופטימיזציה לעצמה בזמן שהיא בתוך הרשת שלכם.\n\nהאם הכלים שלכם יודעים להבדיל בין התנהגות של סוכן אוטונומי לבין פעילות לגיטימית של מנהל מערכת?\n\n#AI #CyberAttack #SOC #ThreatHunting #Citrix",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797389651-ai-agent-exploitation/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797389651-ai-agent-exploitation/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך The Hacker News:\nhttps://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך The Hacker News: AI agents are now being used to perform end-to-end exploitation cycles."
+    },
+    {
+      "id": "post-4-1797389651",
+      "topic": "Sandboxed code execution for AI agents using Fly Sprites",
+      "category": "ai_agents",
+      "source_url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+      "source_platform": "Simon Willison (AI Agents & LLM Architecture)",
+      "posted_at": "Updated 2026-12-16 (Auto)",
+      "credibility_score": "9/10",
+      "credibility_rationale": "Technical implementation details from a respected expert in the LLM/Agent space.",
+      "key_takeaways": [
+        "Sandboxing is essential for agents performing arbitrary data cleanup or imports.",
+        "Fly Sprites 2.0 provides a lightweight, isolated environment for code execution.",
+        "Architecting agents with clear sandbox abstractions is a best practice for security."
+      ],
+      "post_angle": "לקח לבוני מערכות ואוטומציות: החשיבות של בידוד סביבות הרצה עבור סוכני AI שצריכים לבצע משימות קוד מורכבות.",
+      "opening_hook": "לתת לסוכן AI להריץ קוד על הדאטה שלכם זה רעיון מצוין, בתנאי שאתם לא נותנים לו מפתחות לממלכה.",
+      "linkedin_post": "האתגר הכי גדול בבניית סוכני AI הוא לא רק היכולת שלהם להסיק מסקנות, אלא היכולת שלהם לבצע פעולות בטוחות בסביבת הייצור. השימוש ב Fly Sprites 2.0 כסביבת הרצה מבודדת עבור סוכנים הוא דוגמה מצוינת לאיך אפשר לאפשר לסוכן לבצע ניקוי נתונים או הרצת שאילתות מורכבות בלי לחשוף את המערכת המרכזית לסיכונים מיותרים.\n\nבתכלס, מפתחי סוכנים חייבים להטמיע שכבת בידוד כחלק מהארכיטקטורה של המערכת. אל תתנו לסוכן גישה ישירה ל Database או ל Filesystem שלכם. תבנו אבסטרקט של Sandbox שבו הסוכן יכול להריץ קוד, לבחון תוצאות, ורק אז להחליט אם לבצע את הפעולה הסופית בסביבה המוגנת.\n\nאיך אתם מוודאים שהסוכנים שלכם לא חורגים מההרשאות שלהם בזמן שהם מבצעים משימות אוטומטיות?\n\n#AI #Agents #SoftwareEngineering #SecurityByDesign #LLM",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797389651-sandboxed-code-execut/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797389651-sandboxed-code-execut/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Simon Willison:\nhttps://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Simon Willison: Sandboxing is essential for agents performing arbitrary data cleanup or imports."
     }
   ]
 }

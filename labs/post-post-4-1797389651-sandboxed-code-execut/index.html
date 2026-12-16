@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; connect-src 'self' https://*.workers.dev https://*.up.railway.app; object-src 'none'; base-uri 'self'; frame-ancestors 'none'">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>השפעת נתוני האימונים על התנהגות מודלי שפה והתחזקות מודלי מוס-מטא — Publish Pack</title>
+  <title>Sandboxed code execution for AI agents using Fly Sprites — Publish Pack</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -22,20 +22,20 @@
 
       <section class="card" dir="rtl">
         <h2 style="margin:0 0 8px; font-size:1rem;">2. פוסט מוכן + תגובה ראשונה</h2>
-        <pre id="post-body">אנחנו שמים דגש עצום על כוונון עדין של מודלי שפה, אבל שוכחים ששורש הבעיות מגיע ישירות מנתוני האימון הגולמיים. מחקרי אליגמנט חדשים מצביעים על כך שפליטות לא צפויות של מודלים נובעות מהשלבים הראשונים של ה Pretraining, ושסינון מוקדם של נתונים בעייתיים הוא צעד הכרחי להבטחת יציבות המערכת.
+        <pre id="post-body">האתגר הכי גדול בבניית סוכני AI הוא לא רק היכולת שלהם להסיק מסקנות, אלא היכולת שלהם לבצע פעולות בטוחות בסביבת הייצור. השימוש ב Fly Sprites 2.0 כסביבת הרצה מבודדת עבור סוכנים הוא דוגמה מצוינת לאיך אפשר לאפשר לסוכן לבצע ניקוי נתונים או הרצת שאילתות מורכבות בלי לחשוף את המערכת המרכזית לסיכונים מיותרים.
 
-בתכלס, עבור מפתחים שבונים סוכנים ואוטומציות המבוססות על LLM, זה אומר שאסור להסתמך רק על הנחיות פרומפט או מנגנוני הגנה חיצוניים אחרי שהמודל כבר יצא לאוויר העולם. הארכיטקטורה חייבת לכלול צינור עיבוד נתונים קפדני כבר בשלבי איסוף המידע והזנת הזיכרון של הסוכן, כדי למנוע התנהגות חריגה שמקורה בבסיס הנתונים המקורי.
+בתכלס, מפתחי סוכנים חייבים להטמיע שכבת בידוד כחלק מהארכיטקטורה של המערכת. אל תתנו לסוכן גישה ישירה ל Database או ל Filesystem שלכם. תבנו אבסטרקט של Sandbox שבו הסוכן יכול להריץ קוד, לבחון תוצאות, ורק אז להחליט אם לבצע את הפעולה הסופית בסביבה המוגנת.
 
-בסופו של דבר, איכות האוטומציה שאתה בונה תלויה ישירות באיכות ובניקיון של המידע שהמודל צורך ביום הראשון.
+איך אתם מוודאים שהסוכנים שלכם לא חורגים מההרשאות שלהם בזמן שהם מבצעים משימות אוטומטיות?
 
-#AI #MachineLearning #Automation #DataEngineering #Security</pre>
+#AI #Agents #SoftwareEngineering #SecurityByDesign #LLM</pre>
         <div class="btns" dir="ltr">
           <button type="button" id="btn-copy-post">Copy Post Text</button>
           <button type="button" class="ghost" id="btn-copy-comment">Copy 1st Comment Link</button>
         </div>
         <p style="font-size:12px; color:var(--ink2); margin:14px 0 4px;">תגובה ראשונה (לשמירה על חשיפה אורגנית):</p>
-        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך Latent Space:
-https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/</pre>
+        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך Simon Willison:
+https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/</pre>
         <div id="pack-status" dir="ltr" style="font-size:13px; color:#5ec28f; min-height:20px; margin-top:8px;"></div>
       </section>
     </div>
