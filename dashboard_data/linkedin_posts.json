@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T17:53:39.706371+00:00",
+  "generated_at": "2026-12-16T22:54:08.707949+00:00",
   "stats": {
     "total_drafted": 4,
     "cyber_count": 2,
@@ -7,92 +7,92 @@
   },
   "posts": [
     {
-      "id": "post-1-1797443619",
-      "topic": "OIDC token bindings in Cloudflare Workers to prevent credential leaks",
+      "id": "post-1-1797461648",
+      "topic": "Redundant crawler requests and network efficiency",
       "category": "cyber_soc",
-      "source_url": "https://blog.cloudflare.com/oidc-workers-bindings/",
+      "source_url": "https://blog.cloudflare.com/crawler-waste-freshness/",
       "source_platform": "Cloudflare Blog (Security & Engineering)",
+      "posted_at": "Updated 2026-12-16 (Auto)",
+      "credibility_score": "9/10",
+      "credibility_rationale": "Data-driven analysis from Cloudflare's network telemetry, providing concrete metrics on crawler behavior.",
+      "key_takeaways": [
+        "32% of crawler requests are redundant.",
+        "14% of requests are loops occurring within a single minute.",
+        "Redundant crawling wastes origin resources and risks IP blocking."
+      ],
+      "post_angle": "SOC & Ops: Analyzing traffic patterns to identify inefficiencies and potential misconfigurations in automated scrapers.",
+      "opening_hook": "אם אתם מנהלים ניטור תעבורה ב SOC, כדאי שתסתכלו רגע על הלוגים של הבוטים שלכם.",
+      "linkedin_post": "אם אתם מנהלים ניטור תעבורה ב SOC, כדאי שתסתכלו רגע על הלוגים של הבוטים שלכם.\n\nמסתבר ששליש מהבקשות שמגיעות מצד סורקים הן מיותרות לחלוטין, כשחלקן הגדול הן פשוט לופים שחוזרים על עצמם בטווח של פחות מדקה.\n\nבפועל, זה אומר שצוותי התשתית והאבטחה מבזבזים משאבי שרת יקרים על בקשות שחוזרות על מידע שכבר קיים אצל הסורק, מה שמעלה את הסיכון לחסימות מיותרות של כתובות IP לגיטימיות.\n\nבתכלס, הגיע הזמן להטמיע מנגנוני זיהוי חכמים יותר שיודעים להבדיל בין רענון תוכן אמיתי לבין סריקה רובוטית עיוורת שרק מעמיסה על המערכת.\n\nבמקום לחסום גורף, אפשר לייעל את הגישה למידע ולחסוך המון רעש ב SIEM שלכם.\n\nמה הנתון הכי מפתיע שראיתם בטראפיק של הבוטים אצלכם לאחרונה?\n\n#CyberSecurity #SOC #NetworkMonitoring #Cloudflare #Automation",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797461648-redundant-crawler-req/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797461648-redundant-crawler-req/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Cloudflare Blog:\nhttps://blog.cloudflare.com/crawler-waste-freshness/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Cloudflare Blog: 32% of crawler requests are redundant."
+    },
+    {
+      "id": "post-2-1797461648",
+      "topic": "NVIDIA Kumo-Labs Tabular Language Prediction",
+      "category": "ai_agents",
+      "source_url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "source_platform": "Hugging Face Blog (AI Models & Engineering)",
+      "posted_at": "Updated 2026-12-16 (Auto)",
+      "credibility_score": "9/10",
+      "credibility_rationale": "Technical documentation from NVIDIA and Hugging Face regarding a specific research model for tabular data.",
+      "key_takeaways": [
+        "LLMs struggle to reason over large tables due to context window limits.",
+        "Tabular Language Prediction TLP uses foundation model encoders to guide predictions.",
+        "Reduces the need for manual feature engineering."
+      ],
+      "post_angle": "פירוק מנגנון הנדסי: איך המודל החדש של NVIDIA פותר את בעיית הטיפול בנתונים טבלאיים בתוך LLM.",
+      "opening_hook": "כולנו יודעים ש LLM הם מפלצות בעיבוד טקסט, אבל ברגע שזורקים עליהם טבלאות גדולות, הביצועים צונחים.",
+      "linkedin_post": "כולנו יודעים ש LLM הם מפלצות בעיבוד טקסט, אבל ברגע שזורקים עליהם טבלאות גדולות, הביצועים צונחים.\n\nהבעיה היא שהמרת טבלאות לטקסט רציף לא רק מאבדת את המבנה הארגוני, ושורפת את ה context window במהירות שיא.\n\nהמודל החדש של NVIDIA, ה TLP, מנסה לשנות את זה על ידי שילוב של Tabular Foundation Model שמנחה את ה LLM בביצוע תחזיות על בסיס נתונים טבלאיים.\n\nבפועל, זה אומר שצוותי דאטה ואבטחה יכולים להפסיק להשקיע שעות בפיצ'ר אינג'ינירינג ידני ולתת למודל להבין את ההקשר של העמודות והתוכן בצורה חכמה.\n\nבתכלס, זה כלי משנה משחק למי שבונה סוכני AI שמנתחים לוגים או רשומות פיננסיות בזמן אמת.\n\nאיך אתם מתמודדים היום עם הזרקת דאטה טבלאי למודלים שלכם?\n\n#AI #LLM #NVIDIA #DataScience #MachineLearning",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797461648-nvidia-kumo-labs-tabu/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797461648-nvidia-kumo-labs-tabu/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Hugging Face Blog:\nhttps://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Hugging Face Blog: LLMs struggle to reason over large tables due to context window limits."
+    },
+    {
+      "id": "post-3-1797461648",
+      "topic": "Apple December 2026 security patches",
+      "category": "cyber_soc",
+      "source_url": "https://isc.sans.edu/diary/rss/33626",
+      "source_platform": "SANS ISC Handler Diaries",
       "posted_at": "Updated 2026-12-16 (Auto)",
       "credibility_score": "10/10",
-      "credibility_rationale": "High-tier engineering blog directly from Cloudflare addressing core identity and runtime isolation challenges.",
+      "credibility_rationale": "Direct reporting from SANS ISC on official CVE releases and patch statistics.",
       "key_takeaways": [
-        "Static tokens and raw OIDC credentials stored in memory create major blast radiuses when workers are compromised.",
-        "New capability bindings like federated_credentials and oidc_tokens eliminate the need for application code to ever handle secrets directly.",
-        "Runtime-enforced authentication boundaries shift the security burden away from developers forgetting to scrub logs or memory."
+        "331 vulnerabilities patched in the December 2026 update.",
+        "Multiple sandbox escape issues addressed.",
+        "CVE-2026-112411 allows kernel memory disclosure."
       ],
-      "post_angle": "זווית מהשטח / SOC and Ops",
-      "opening_hook": "כל אנליסט SOC מכיר את הרגע הזה שבו טוקן סטטי או אישור OIDC דולף בלוגים ומשאיר חלון פריצה רחב עד שמישהו שם לב.",
-      "linkedin_post": "כל אנליסט SOC מכיר את הרגע הזה שבו טוקן סטטי או אישור OIDC דולף בלוגים ומשאיר חלון פריצה רחב עד שמישהו שם לב.\n\nהבעיה האמיתית היא שאפליקציות וקוד סתרים תמיד מחזיקים את המפתחות האלה בזיכרון, ואם יש חולשה או חילוץ מידע, התוקף חוגג.\n\nבגלל זה העדכון האחרון בבדיקות של Cloudflare Workers מציג גישה שונה לחלוטין עם capability bindings שמונעים מהקוד לראות בכלל את הטוקן.\n\nבמקום שהוורקר יחזיק מפתחות, ה runtime מנהל את ה fetch מול ספקי ענן ואינטגרציות חיצוניות ברמת התשתית.\n\nבפועל, מה זה אומר לצוותי האבטחה ביום יום?\nזה אומר שגם אם קוד צד ג או סוכן AI נפרצים לחלוטין, אין שם מפתחות שליפה שאפשר לגנוב כי הם מעולם לא הגיעו לזיכרון של האפליקציה.\n\nזה מעבר מהסתמכות על משמעת פיתוח ל אכיפה מובנית בארכיטקטורה.\n\nאיך צוות ה DevOps אצלכם מטפל היום במניעת זליגת טוקנים ברמת הרימון של הסביבות המבוזרות?\n\nCloudflare Workers OIDC Security SOC Architecture Identity Management",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797443619-oidc-token-bindings-i/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797443619-oidc-token-bindings-i/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Cloudflare Blog:\nhttps://blog.cloudflare.com/oidc-workers-bindings/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Cloudflare Blog: Static tokens and raw OIDC credentials stored in memory create major blast radiuses when workers are compromis"
+      "post_angle": "זווית סקפטית: בחינת קצב העדכונים של אפל מול ספקיות אחרות והמשמעות של sandbox escape.",
+      "opening_hook": "331 חולשות אבטחה בסט עדכונים אחד של אפל זה מספר שקשה להתעלם ממנו.",
+      "linkedin_post": "331 חולשות אבטחה בסט עדכונים אחד של אפל זה מספר שקשה להתעלם ממנו.\n\nלמרות שהמספר הזה נראה גבוה, כשמסתכלים על הגרפים של השנים האחרונות, אפל עדיין שומרת על קצב תיקונים מתון יחסית לענקיות תוכנה אחרות כמו מיקרוסופט.\n\nהאם זה אומר שהקוד שלהם בטוח יותר או שהם פשוט מתקנים פחות?\n\nהתשובה כנראה מורכבת יותר, במיוחד כשרואים חולשות כמו CVE-2026-112411 שמאפשרות חשיפת זיכרון קרנל.\n\nבפועל, זה אומר שצוותי ה SOC צריכים להמשיך להניח שכל sandbox הוא פגיע ושיש לתעדף את העדכונים האלו מיד בארגונים שבהם המכשירים האלו הם חלק מהציוד המשרדי.\n\nבתכלס, אל תסתנוורו מהשקט התקשורתי, תמיד תבדקו את ה Patch Notes של ה OS שרצים אצלכם בארגון.\n\nמה האסטרטגיה שלכם לניהול עדכוני קצה בארגון?\n\n#CyberSecurity #Apple #PatchManagement #SOC #VulnerabilityManagement",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797461648-apple-december-2026-s/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797461648-apple-december-2026-s/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך SANS ISC Handler Diaries:\nhttps://isc.sans.edu/diary/rss/33626",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך SANS ISC Handler Diaries: 331 vulnerabilities patched in the December 2026 update."
     },
     {
-      "id": "post-2-1797443619",
-      "topic": "Datasette agent sandbox with Fly Sprites 2.0",
+      "id": "post-4-1797461648",
+      "topic": "Deutsche Telekom Magenta AI Assistant",
       "category": "ai_agents",
-      "source_url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
-      "source_platform": "Simon Willison (AI Agents & LLM Architecture)",
-      "posted_at": "Updated 2026-12-16 (Auto)",
-      "credibility_score": "9/10",
-      "credibility_rationale": "Authored by a leading authority in LLM application architecture, detailing practical sandbox isolation for agentic workflows.",
-      "key_takeaways": [
-        "Running autonomous agent code requires robust isolation layers to prevent host compromise.",
-        "Fly's Sprites 2.0 provides a lightweight virtualization primitive specifically suited for agent code execution plugins like Datasette.",
-        "Separating the core agent abstraction from the sandbox environment allows modular security hardening."
-      ],
-      "post_angle": "פירוק מנגנון הנדסי",
-      "opening_hook": "כשאנחנו נותנים לסוכני AI הרשאה להריץ קוד בסביבת הייצור, אנחנו בעצם פותחים פתח לכל תרחיש סיכון אפשרי.",
-      "linkedin_post": "כשאנחנו נותנים לסוכני AI הרשאה להריץ קוד בסביבת הייצור, אנחנו בעצם פותחים פתח לכל תרחיש סיכון אפשרי.\n\nההתמודדות עם הפעלה של סביבות בידוד דינמיות נבחנת עכשיו לעומק עם הפלאגין החדש של Datasette שמריץ סוכנים בתוך סביבת Sprites 2.0 של פליי.\n\nמתחת לכובע הטכני, הפלאגין הזה מפרק את המעטפת ומאפשר לסוכן להריץ קוד בתוך סביבה מבודדת לגמרי בלי לסכן את השרת המארח.\n\nבתכלס, עבור מפתחי מערכות ובוני סוכנים, זה אומר שאפשר לבנות תהליכי עבודה אוטונומיים שמריצים סקריפטים ומנתחים נתונים בלי לפחד שפקודת זדון תצליח לצאת מהקונטיינר.\n\nההפרדה בין שכבת קבלת ההחלטות של המודל לבין שכבת הביצוע הפיזי היא הדרך היחידה למנוע הרצת קוד בלתי מורשית.\n\nהאם הארכיטקטורה של הסוכנים שלכם כוללת בידוד קשיח ברמת המעבד והזיכרון?\n\nAI Agents Sandbox Flyio Python Architecture Security",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797443619-datasette-agent-sandb/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797443619-datasette-agent-sandb/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Simon Willison:\nhttps://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Simon Willison: Running autonomous agent code requires robust isolation layers to prevent host compromise."
-    },
-    {
-      "id": "post-3-1797443619",
-      "topic": "Cloudflare Radar Year in Review 2026 bot traffic dominance",
-      "category": "cyber_soc",
-      "source_url": "https://blog.cloudflare.com/radar-2026-year-in-review/",
-      "source_platform": "Cloudflare Blog (Security & Engineering)",
-      "posted_at": "Updated 2026-12-16 (Auto)",
-      "credibility_score": "9/10",
-      "credibility_rationale": "Massive global scale dataset analyzing Internet traffic, bot behavior, and threat shifts over an entire year.",
-      "key_takeaways": [
-        "Bots officially outnumber human traffic across global web requests, changing baseline network monitoring assumptions.",
-        "AI training crawlers and autonomous agents like Claude represent a massive share of verified automated traffic.",
-        "Traditional SIEM and WAF rules built for sporadic attacks must adapt to continuous, high-volume agent scanning."
-      ],
-      "post_angle": "זווית סקפטית / Reality Check",
-      "opening_hook": "שוק הסייבר ממשיך לדבר על מתקפות ממוקדות, אבל הנתונים מראים שהאינטרנט הפך מזמן לזירה שבה בוטים שולטים לחלוטין בתנועה.",
-      "linkedin_post": "שוק הסייבר ממשיך לדבר על מתקפות ממוקדות, אבל הנתונים מראים שהאינטרנט הפך מזמן לזירה שבה בוטים שולטים לחלוטין בתנועה.\n\nדוח הסיכום השנתי של קלאודפלייר לשנת 2026 מוכיח שבערך שלושה מתוך חמישה בקשות HTML ברשת הגיעו מבוטים ולא מבני אדם.\n\nמה שמפתיע הוא שסורקי חיפוש וסוכני AI כמו Claude מהווים כמעט חמישייה מהתנועה המאומתת, כשאנתרופיק עקפה את שאר המודלים מבחינת נפח הבקשות בסוף השנה.\n\nבתכלס, אנליסטי SOC שמסתכלים על ה SIEM צריכים להבין שהרעש הסטנדרטי בלוגים כבר כולל סטים עצומים של זחילה אוטומטית שאינם בהכרח זדוניים אך משנים את כל חוקיות הזיהוי.\n\nהאם מערכות הגנת האפליקציות שלכם יודעות להבדיל היום בין סוכן AI לגיטימי לבין סורק חולשות מתחזה?\n\nהנחות היסוד של ניטור תעבורה דורשות חישוב מסלול מחדש.\n\nCloudflare BotTraffic SOC SIEM ThreatIntelligence",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797443619-cloudflare-radar-year/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797443619-cloudflare-radar-year/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Cloudflare Blog:\nhttps://blog.cloudflare.com/radar-2026-year-in-review/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Cloudflare Blog: Bots officially outnumber human traffic across global web requests, changing baseline network monitoring assum"
-    },
-    {
-      "id": "post-4-1797443619",
-      "topic": "GPT-6.3 Astra shredder challenge test and reconstruction",
-      "category": "ai_agents",
-      "source_url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
-      "source_platform": "Latent Space (AI Engineering & Agents)",
+      "source_url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "source_platform": "OpenAI (AI Releases & Research)",
       "posted_at": "Updated 2026-12-16 (Auto)",
       "credibility_score": "8/10",
-      "credibility_rationale": "Explores multimodal AI capabilities on complex physical reconstruction tasks, highlighting new vectors of data recovery.",
+      "credibility_rationale": "Official customer story from OpenAI detailing the integration of their models in telecommunications.",
       "key_takeaways": [
-        "Multimodal models can reconstruct shredded documents like W-9 forms and ID cards from overhead scans in minutes.",
-        "Tasks that historically required hundreds of human hours in DARPA challenges are now handled natively by visual LLMs.",
-        "Organizations relying on physical shredding for sensitive documents must account for AI-powered reconstruction capabilities."
+        "Live translation integrated directly into the network.",
+        "No additional app or special phone hardware required.",
+        "Development cycle accelerated by working alongside model evolution."
       ],
-      "post_angle": "לקח לבוני מערכות ואוטומציות",
-      "opening_hook": "כשאנחנו חושבים על אבטחת מידע פיזית, אנחנו בדרך כלל סומכים על גרוס פתיתים שמשמיד מסמכים סודיים לבלי טראנס.",
-      "linkedin_post": "כשאנחנו חושבים על אבטחת מידע פיזית, אנחנו בדרך כלל סומכים על גרוס פתיתים שמשמיד מסמכים סודיים לבלי טראנס.\n\nניסוי מעניין שבוחן מודלי שפה מולטי-מודליים מראה שסביבת GPT-6.3 Astra הצליחה להרכיב מחדש מסמכי W-9 ותעודות זהות גרוסים בתוך עשרים דקות בלבד מתמונה עילית.\n\nהנתון המרכזי כאן הוא שהמודל עשה זאת בלי לדעת מראש כמה עמודים היו או מה תוכן המסמך, תוך שימוש בהבנה ויזואלית והסקה מרחבית.\n\nבתכלס, מפתחים וצוותי אבטחה שבונים אוטומציות צריכים לקחת בחשבון שיכולות מודרניות הופכות כל פיסת מידע ממוסמך לנגישה בקלות אם היא לא הושמדה באופן קריפטוגרפי או תרמי אמיתי.\n\nההנחה הישנה שגרוס נייר פותר את בעיית ההדלפה מתיישנת מול יכולות ניתוח תמונה מתקדמות.\n\nאיך הארגון שלכם מוודא שמידע רגיש לא מודפס ונזרק לפח האשכנזי?\n\nAI Multimodal Security DataProtection Automation LLM",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797443619-gpt-6-3-astra-shredde/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797443619-gpt-6-3-astra-shredde/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Latent Space:\nhttps://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Latent Space: Multimodal models can reconstruct shredded documents like W-9 forms and ID cards from overhead scans in minute"
+      "post_angle": "לקח לבוני מערכות: איך לבנות מוצר AI שמשתלב בתשתית קיימת במקום לדרוש מהמשתמש להוריד אפליקציה חדשה.",
+      "opening_hook": "הדרך הכי טובה להטמיע AI במוצר היא לגרום לו להרגיש כמו חלק מהתשתית, לא כמו תוסף חיצוני.",
+      "linkedin_post": "הדרך הכי טובה להטמיע AI במוצר היא לגרום לו להרגיש כמו חלק מהתשתית, לא כמו תוסף חיצוני.\n\nדויטשה טלקום עשו מהלך מרשים עם ה Magenta AI Assistant, שבו הם הטמיעו יכולות תרגום בזמן אמת ישירות ברמת הרשת, בלי שהמשתמש יצטרך להתקין שום אפליקציה או להחליף מכשיר.\n\nבפועל, זה אומר שהמפתחים שלהם עבדו בצמוד לאבולוציה של המודלים של OpenAI במקום לחכות לטכנולוגיה בשלה, מה שקיצר משמעותית את זמני הפיתוח.\n\nבתכלס, עבור מי שבונה סוכני AI, הלקח הוא ברור: אל תבנו עוד אפליקציה, תבנו אינטגרציה שקופה שפותרת בעיה אמיתית בתוך זרימת העבודה הקיימת של המשתמש.\n\nאיפה אתם רואים את הפוטנציאל הגדול ביותר להטמעת AI שקופה בארגונים?\n\n#AI #Agents #OpenAI #ProductDevelopment #Innovation",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797461648-deutsche-telekom-mage/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797461648-deutsche-telekom-mage/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך OpenAI:\nhttps://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך OpenAI: Live translation integrated directly into the network."
     }
   ]
 }

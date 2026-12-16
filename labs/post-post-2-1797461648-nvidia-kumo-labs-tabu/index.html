@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; connect-src 'self' https://*.workers.dev https://*.up.railway.app; object-src 'none'; base-uri 'self'; frame-ancestors 'none'">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Programmatic Inference for LLMs using IBM Granite — Publish Pack</title>
+  <title>NVIDIA Kumo-Labs Tabular Language Prediction — Publish Pack</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -22,20 +22,26 @@
 
       <section class="card" dir="rtl">
         <h2 style="margin:0 0 8px; font-size:1rem;">2. פוסט מוכן + תגובה ראשונה</h2>
-        <pre id="post-body">הגיע הזמן להפסיק לסמוך על ה Prompt הראשון שהמודל מוציא. הגישה החדשה של IBM עם ProgInf מראה שהעתיד של סוכני AI הוא לא עוד שכבת Fine Tuning, אלא בניית מנגנון שבו המודל כותב לעצמו קוד Python שמוודא שהתשובה שלו עומדת בדרישות. במקום לקוות שהמודל יצליח בפעם הראשונה, המערכת מייצרת תוכנית בדיקה שרצה בלופ ומבצעת תיקונים בזמן אמת.
+        <pre id="post-body">כולנו יודעים ש LLM הם מפלצות בעיבוד טקסט, אבל ברגע שזורקים עליהם טבלאות גדולות, הביצועים צונחים.
 
-בתכלס, למפתחי סוכני AI זה אומר שאתם צריכים להפסיק לבנות Prompt Chains ארוכים ומורכבים ולהתחיל לבנות Executor שמריץ קוד אימות חיצוני. זה הופך את המודל הקטן של 3B למדויק יותר ממודל 8B סטנדרטי, כי הוא לא רק מנחש את התשובה אלא מבצע ולידציה לוגית לכל פלט.
+הבעיה היא שהמרת טבלאות לטקסט רציף לא רק מאבדת את המבנה הארגוני, ושורפת את ה context window במהירות שיא.
 
-איך אתם מוודאים שהסוכנים שלכם לא ממציאים עובדות בתוך תהליכי אוטומציה קריטיים?
+המודל החדש של NVIDIA, ה TLP, מנסה לשנות את זה על ידי שילוב של Tabular Foundation Model שמנחה את ה LLM בביצוע תחזיות על בסיס נתונים טבלאיים.
 
-#AI #LLM #Agents #IBM #Engineering</pre>
+בפועל, זה אומר שצוותי דאטה ואבטחה יכולים להפסיק להשקיע שעות בפיצ&#x27;ר אינג&#x27;ינירינג ידני ולתת למודל להבין את ההקשר של העמודות והתוכן בצורה חכמה.
+
+בתכלס, זה כלי משנה משחק למי שבונה סוכני AI שמנתחים לוגים או רשומות פיננסיות בזמן אמת.
+
+איך אתם מתמודדים היום עם הזרקת דאטה טבלאי למודלים שלכם?
+
+#AI #LLM #NVIDIA #DataScience #MachineLearning</pre>
         <div class="btns" dir="ltr">
           <button type="button" id="btn-copy-post">Copy Post Text</button>
           <button type="button" class="ghost" id="btn-copy-comment">Copy 1st Comment Link</button>
         </div>
         <p style="font-size:12px; color:var(--ink2); margin:14px 0 4px;">תגובה ראשונה (לשמירה על חשיפה אורגנית):</p>
         <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך Hugging Face Blog:
-https://huggingface.co/blog/ibm-research/programmatic-inference</pre>
+https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model</pre>
         <div id="pack-status" dir="ltr" style="font-size:13px; color:#5ec28f; min-height:20px; margin-top:8px;"></div>
       </section>
     </div>

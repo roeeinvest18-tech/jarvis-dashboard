@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-16T17:52:03.828270+00:00",
+  "generated_at": "2026-12-16T22:53:33.226874+00:00",
   "stats": {
-    "total_scanned": 14,
-    "matched_count": 11,
-    "ai_count": 4,
+    "total_scanned": 13,
+    "matched_count": 10,
+    "ai_count": 3,
     "cyber_count": 2,
     "scraping_count": 0,
     "web_count": 5
@@ -28,33 +28,12 @@
         "Frontend"
       ],
       "first_seen_at": "2026-12-12T00:21:13.346284+00:00",
-      "poc_blueprint": "Architecture: Next.js App Router with Tailwind CSS and Zustand for state management. 3-Step MVP: Setup project structure, implement core dashboard layout, and integrate API data fetching. Flow: User Request -> Next.js Server Components -> Rendered UI.",
-      "client_problem": "The client needs a frontend engineer to build or maintain high-performance web interfaces using React and Next.js.",
-      "proposal_draft": "I have extensive experience building scalable dashboards with Next.js and TypeScript. I can jump into your existing codebase or start a new project to handle your UI requirements. Do you have a specific design system or component library already in place for this project? Best,\nRoee"
+      "poc_blueprint": "Architecture: Next.js App Router with TypeScript, Tailwind CSS for styling, and Zustand for state management.\n3-Step MVP: 1. Scaffold base layout and route structure. 2. Implement core interactive components with mock data. 3. Connect client-side state and set up Vitest test suites.\nFlow: User Request -> Next.js Edge Routing -> Component Hydration -> Rendered UI View",
+      "client_problem": "The client needs a frontend engineer proficient in React, Next.js, and TypeScript to build scalable web applications.",
+      "proposal_draft": "I saw your note looking for a React and Next.js engineer and wanted to drop a quick line. I spend my days building high-performance UIs with TypeScript, Tailwind, and state management tools like Zustand. We can set up clean CI/CD pipelines and component testing using Vitest to keep things solid. Are you currently using a specific UI library or starting from scratch with Tailwind? Best,\nRoee"
     },
     {
-      "id": "remotive-2069746",
-      "title": "Tech Lead Full-Stack Rails Engineer (Mitre Media)",
-      "platform": "Remotive (Live Cloud)",
-      "track": "web_dashboards",
-      "url": "https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746",
-      "posted_at": "2026-12-14",
-      "budget": "$170k - $200k",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 81,
-      "skills": [
-        "React",
-        "Web App",
-        "Fullstack"
-      ],
-      "first_seen_at": "2026-12-16T17:52:03.828270+00:00",
-      "poc_blueprint": "",
-      "client_problem": "The client needs a full-stack engineer to develop AI-driven financial tools and data-rich user interfaces.",
-      "proposal_draft": "I build custom AI-integrated apps and dashboards that turn complex data into clear user experiences. I am comfortable working across the full stack to ensure your financial tools are both performant and intuitive. Are you currently using a specific LLM provider for your data insight features? Best,\nRoee"
-    },
-    {
-      "id": "wwr-210756623",
+      "id": "wwr-370256032",
       "title": "Dragos: Associate OT Security Analyst (AUS)",
       "platform": "WeWorkRemotely (Live Cloud)",
       "track": "cyber_soc",
@@ -72,68 +51,11 @@
       ],
       "first_seen_at": "2026-12-14T06:04:54.683990+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs an analyst to monitor and secure critical infrastructure systems against cyber threats.",
-      "proposal_draft": "My background as a SOC Tier 1 Analyst allows me to quickly identify and respond to security incidents in complex environments. I am familiar with the operational technology landscape and the importance of protecting critical infrastructure. What is your primary SIEM or monitoring tool currently in use? Best,\nRoee"
+      "client_problem": "The client needs an Associate OT Security Analyst to help protect critical infrastructure systems from cyber threats.",
+      "proposal_draft": "I saw your opening for an OT security analyst and wanted to connect. Having worked as a SOC Tier 1 analyst, I understand how to triage alerts and monitor critical systems effectively. We can streamline your log ingestion workflows using Python to catch anomalies faster. What SIEM platform are you currently using for your daily log monitoring? Best,\nRoee"
     },
     {
-      "id": "wwr-830512790",
-      "title": "Paynada: AI Data Analyst - Merchant Acquisition",
-      "platform": "WeWorkRemotely (Live Cloud)",
-      "track": "ai_automation",
-      "url": "https://weworkremotely.com/remote-jobs/paynada-ai-data-analyst-merchant-acquisition?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "posted_at": "Wed, 16 Dec 2026",
-      "budget": "Remote / Contract",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 78,
-      "skills": [
-        "Ai"
-      ],
-      "first_seen_at": "2026-12-16T17:52:03.828270+00:00",
-      "poc_blueprint": "",
-      "client_problem": "The client needs an AI data analyst to automate processes related to merchant acquisition and sales.",
-      "proposal_draft": "I specialize in building AI agents and n8n workflows that automate data analysis and lead processing tasks. I can help streamline your merchant acquisition pipeline by automating the evaluation of incoming data. What is the current format of the merchant data you need to process? Best,\nRoee"
-    },
-    {
-      "id": "jobicy-169475",
-      "title": "Full-Stack Engineer (Frontend Leaning) - ElevenAI (Elevenlabs)",
-      "platform": "Jobicy (Live Cloud)",
-      "track": "web_dashboards",
-      "url": "https://jobicy.com/jobs/169475-full-stack-engineer-frontend-leaning-elevenai",
-      "posted_at": "2026-12-16",
-      "budget": "Remote / Contract",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 75,
-      "skills": [
-        "Frontend"
-      ],
-      "first_seen_at": "2026-12-16T17:52:03.828270+00:00",
-      "poc_blueprint": "",
-      "client_problem": "The client needs a frontend-leaning engineer to build scalable web applications for a high-traffic AI platform.",
-      "proposal_draft": "I have deep experience with React and Next.js, focusing on creating fast and responsive interfaces for AI-driven products. I can help scale your frontend architecture to support your growing user base. How do you currently manage state across your complex AI-driven features? Best,\nRoee"
-    },
-    {
-      "id": "jobicy-169448",
-      "title": "Ontologist [gn] | Actian Ontology Lab APAG (Actian)",
-      "platform": "Jobicy (Live Cloud)",
-      "track": "web_dashboards",
-      "url": "https://jobicy.com/jobs/169448-ontologist-gn-actian-ontology-lab-apag",
-      "posted_at": "2026-12-16",
-      "budget": "Remote / Contract",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 75,
-      "skills": [
-        "Analytics"
-      ],
-      "first_seen_at": "2026-12-16T17:52:03.828270+00:00",
-      "poc_blueprint": "",
-      "client_problem": "The client needs an ontologist to model enterprise data so AI agents can effectively understand business context.",
-      "proposal_draft": "I have experience working with data structures and AI workflows, and I understand the need for formal knowledge modeling in enterprise environments. I can help bridge the gap between your raw data and the context needed for your AI agents. What specific domain or business vertical are you focusing your ontology on? Best,\nRoee"
-    },
-    {
-      "id": "wwr-424502552",
+      "id": "wwr-736351637",
       "title": "Thomson Reuters: AI Implementation Manager",
       "platform": "WeWorkRemotely (Live Cloud)",
       "track": "ai_automation",
@@ -150,8 +72,8 @@
       ],
       "first_seen_at": "2026-12-16T02:52:40.590145+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs an AI implementation manager to oversee the deployment and adoption of legal AI solutions.",
-      "proposal_draft": "I combine technical implementation skills with a focus on user adoption for AI-driven legal tools. I can manage the end-to-end process from technical discovery to final deployment. What is the primary technical hurdle your clients face during the onboarding phase? Best,\nRoee"
+      "client_problem": "The client needs an AI Implementation Manager to handle end-to-end adoption of legal AI solutions for law firms.",
+      "proposal_draft": "I saw your role open for managing AI implementations and wanted to reach out. I build custom AI apps and automated workflows daily, so I understand the friction points during client onboarding. We can set up automated tracking for pilot metrics using Python scripts. How are you currently measuring successful adoption milestones during initial client pilots? Best,\nRoee"
     },
     {
       "id": "remoteok-1138965",
@@ -173,11 +95,51 @@
       ],
       "first_seen_at": "2026-12-16T02:52:40.590145+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs a SOAR engineer to automate security operations and incident response workflows.",
-      "proposal_draft": "I have experience in SOC operations and can help automate your incident response playbooks using SOAR platforms. I focus on building efficient workflows that reduce manual overhead for security teams. Which SOAR platform are you currently deploying or using? Best,\nRoee"
+      "client_problem": "The client needs a Splunk SOAR Engineer II to build security-as-code platforms and automate security operations.",
+      "proposal_draft": "I noticed your opening for a Splunk SOAR engineer and wanted to connect. As a SOC Tier 1 analyst, I build custom Python automation scripts to reduce alert fatigue and speed up incident response. We can wrap your playbooks into clean API-driven workflows. What specific threat intelligence feeds are you integrating into your playbooks right now? Best,\nRoee"
     },
     {
-      "id": "wwr-101692380",
+      "id": "remotive-2069746",
+      "title": "Tech Lead Full-Stack Rails Engineer (Mitre Media)",
+      "platform": "Remotive (Live Cloud)",
+      "track": "web_dashboards",
+      "url": "https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746",
+      "posted_at": "2026-12-14",
+      "budget": "$170k - $200k",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 67,
+      "skills": [
+        "React",
+        "Web App",
+        "Fullstack"
+      ],
+      "first_seen_at": "2026-12-16T17:52:03.828270+00:00",
+      "poc_blueprint": "",
+      "client_problem": "The client needs a Tech Lead Full-Stack Rails Engineer to build AI-driven FinTech tools and rich user interfaces.",
+      "proposal_draft": "I saw your opening for a Rails engineer working on AI-driven financial tools and wanted to drop a note. I build full-stack web applications and integrate LLMs into interactive user interfaces using Next.js and Python. We can streamline your data ingestion pipelines to feed those AI insights smoothly. Are you currently hosting your LLM microservices on AWS or a custom setup? Best,\nRoee"
+    },
+    {
+      "id": "wwr-919955373",
+      "title": "Paynada: AI Data Analyst - Merchant Acquisition",
+      "platform": "WeWorkRemotely (Live Cloud)",
+      "track": "ai_automation",
+      "url": "https://weworkremotely.com/remote-jobs/paynada-ai-data-analyst-merchant-acquisition?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "posted_at": "Wed, 16 Dec 2026",
+      "budget": "Remote / Contract",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 64,
+      "skills": [
+        "Ai"
+      ],
+      "first_seen_at": "2026-12-16T17:52:03.828270+00:00",
+      "poc_blueprint": "",
+      "client_problem": "The client needs an AI Data Analyst to analyze merchant acquisition data and sales workflows.",
+      "proposal_draft": "I saw your opening for an AI Data Analyst focused on merchant acquisition and wanted to connect. I build custom analytics dashboards and data processing workflows using Python and n8n. We can automate your data gathering to spot merchant switching trends faster. What database are you storing your current merchant interaction logs in? Best,\nRoee"
+    },
+    {
+      "id": "wwr-136696289",
       "title": "Stripe: Product Designer, Terminal",
       "platform": "WeWorkRemotely (Live Cloud)",
       "track": "web_dashboards",
@@ -192,27 +154,46 @@
       ],
       "first_seen_at": "2026-12-13T22:43:56.149868+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs a product designer to create interfaces for payment terminal infrastructure.",
-      "proposal_draft": "I design clean, functional dashboards and interfaces that prioritize user experience in complex financial systems. I am comfortable working with Figma and translating designs into high-quality code. Do you have an existing design system for your terminal products? Best,\nRoee"
+      "client_problem": "The client needs a Product Designer for Stripe Terminal to design financial infrastructure payment experiences.",
+      "proposal_draft": "I saw your opening for a Product Designer on Stripe Terminal and wanted to drop a quick line. I design interactive dashboards and user flows in Figma with a strong focus on clean developer ergonomics. We can prototype physical-to-digital payment states rapidly to test out new hardware touchpoints. Are you using tokenized design systems in Figma for your hardware interfaces? Best,\nRoee"
     },
     {
-      "id": "remoteok-1138974",
-      "title": "Engineering - Internal AI Transformation (ElevenLabs)",
-      "platform": "RemoteOK (Live Cloud)",
-      "track": "ai_automation",
-      "url": "https://remoteOK.com/remote-jobs/remote-engineering-internal-ai-transformation-elevenlabs-1138974",
-      "posted_at": "2026-12-15",
-      "budget": "Remote / Competitive",
+      "id": "jobicy-169475",
+      "title": "Full-Stack Engineer (Frontend Leaning) - ElevenAI (Elevenlabs)",
+      "platform": "Jobicy (Live Cloud)",
+      "track": "web_dashboards",
+      "url": "https://jobicy.com/jobs/169475-full-stack-engineer-frontend-leaning-elevenai",
+      "posted_at": "2026-12-16",
+      "budget": "Remote / Contract",
       "budget_type": "remote",
       "budget_val": 0,
       "match_score": 61,
       "skills": [
-        "Ai"
+        "Frontend"
       ],
-      "first_seen_at": "2026-12-16T07:37:14.658600+00:00",
+      "first_seen_at": "2026-12-16T17:52:03.828270+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs an engineer to drive internal AI transformation through automation and custom app development.",
-      "proposal_draft": "I build custom AI agents and automation workflows that can help streamline your internal operations. I am comfortable integrating LLMs into existing business processes to improve efficiency. What is the biggest bottleneck in your current internal workflows? Best,\nRoee"
+      "client_problem": "The client needs a Full-Stack Engineer with frontend focus to build interfaces for AI voice models at ElevenLabs.",
+      "proposal_draft": "I saw your frontend-leaning full-stack role at ElevenLabs and wanted to connect. I build responsive web apps and interactive dashboards using React, Next.js, and Tailwind CSS. We can wire up low-latency audio streaming components to test voice models directly in the browser. Are you using WebSockets for handling real-time audio chunk streaming in the UI? Best,\nRoee"
+    },
+    {
+      "id": "jobicy-169448",
+      "title": "Ontologist [gn] | Actian Ontology Lab APAG (Actian)",
+      "platform": "Jobicy (Live Cloud)",
+      "track": "web_dashboards",
+      "url": "https://jobicy.com/jobs/169448-ontologist-gn-actian-ontology-lab-apag",
+      "posted_at": "2026-12-16",
+      "budget": "Remote / Contract",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 61,
+      "skills": [
+        "Analytics"
+      ],
+      "first_seen_at": "2026-12-16T17:52:03.828270+00:00",
+      "poc_blueprint": "",
+      "client_problem": "The client needs an Ontologist to model formal knowledge and give AI agents context for enterprise data.",
+      "proposal_draft": "I saw your opening for an Ontologist in the Actian Ontology Lab and wanted to reach out. I build AI agents and custom workflows that rely heavily on structured context to process enterprise data correctly. We can set up automated knowledge graph validation using custom Python pipelines. What graph database format are you using to store the domain ontologies? Best,\nRoee"
     },
     {
       "id": "remoteok-1138911",
@@ -230,8 +211,8 @@
       ],
       "first_seen_at": "2026-12-15T03:25:37.721506+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs an AI software engineer to develop and deploy impactful AI solutions for enterprise clients.",
-      "proposal_draft": "I develop AI-powered applications and automation workflows that solve real business problems for enterprise clients. I am comfortable working across the full stack to deliver end-to-end AI solutions. What is your preferred tech stack for deploying these AI models? Best,\nRoee"
+      "client_problem": "The client needs an AI Software Engineer to develop impactful AI and managed service solutions.",
+      "proposal_draft": "I noticed your AI Software Engineer opening and wanted to drop a note. I build custom AI apps, LLM integrations, and backend automation workflows using Python and n8n. We can prototype your next client automation tool from scratch in a few days. Are you deploying your AI services via serverless functions or containerized Docker instances? Best,\nRoee"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T22:37:52.002477+00:00",
+  "generated_at": "2026-12-16T22:54:09.622992+00:00",
   "date": "2026-12-16",
   "market": {
     "regime": "DEFENSIVE",
@@ -40,20 +40,20 @@
       "poc_live_url": ""
     },
     {
-      "id": "remotive-2069746",
-      "title": "Tech Lead Full-Stack Rails Engineer (Mitre Media)",
-      "platform": "Remotive (Live Cloud)",
-      "match_score": 81,
+      "id": "wwr-370256032",
+      "title": "Dragos: Associate OT Security Analyst (AUS)",
+      "platform": "WeWorkRemotely (Live Cloud)",
+      "match_score": 79,
       "has_poc": false,
       "poc_live_url": ""
     }
   ],
   "content": {
-    "id": "post-1-1797443619",
-    "topic": "OIDC token bindings in Cloudflare Workers to prevent credential leaks",
+    "id": "post-1-1797461648",
+    "topic": "Redundant crawler requests and network efficiency",
     "category": "cyber_soc",
-    "opening_hook": "כל אנליסט SOC מכיר את הרגע הזה שבו טוקן סטטי או אישור OIDC דולף בלוגים ומשאיר חלון פריצה רחב עד שמישהו שם לב.",
-    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797443619-oidc-token-bindings-i/"
+    "opening_hook": "אם אתם מנהלים ניטור תעבורה ב SOC, כדאי שתסתכלו רגע על הלוגים של הבוטים שלכם.",
+    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797461648-redundant-crawler-req/"
   },
   "painpoint": {
     "title_en": "AI-Generated Pet Portrait Merchandise",
@@ -64,31 +64,31 @@
   },
   "labs_builds": [
     {
-      "slug": "post-post-4-1797443619-gpt-6-3-astra-shredde",
+      "slug": "post-post-4-1797461648-deutsche-telekom-mage",
       "kind": "content_pack",
-      "title": "GPT-6.3 Astra shredder challenge test and reconstruction",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797443619-gpt-6-3-astra-shredde/",
+      "title": "Deutsche Telekom Magenta AI Assistant",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797461648-deutsche-telekom-mage/",
       "status": "live"
     },
     {
-      "slug": "post-post-3-1797443619-cloudflare-radar-year",
+      "slug": "post-post-3-1797461648-apple-december-2026-s",
       "kind": "content_pack",
-      "title": "Cloudflare Radar Year in Review 2026 bot traffic dominance",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797443619-cloudflare-radar-year/",
+      "title": "Apple December 2026 security patches",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797461648-apple-december-2026-s/",
       "status": "live"
     },
     {
-      "slug": "post-post-2-1797443619-datasette-agent-sandb",
+      "slug": "post-post-2-1797461648-nvidia-kumo-labs-tabu",
       "kind": "content_pack",
-      "title": "Datasette agent sandbox with Fly Sprites 2.0",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797443619-datasette-agent-sandb/",
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797461648-nvidia-kumo-labs-tabu/",
       "status": "live"
     },
     {
-      "slug": "post-post-1-1797443619-oidc-token-bindings-i",
+      "slug": "post-post-1-1797461648-redundant-crawler-req",
       "kind": "content_pack",
-      "title": "OIDC token bindings in Cloudflare Workers to prevent credential leaks",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797443619-oidc-token-bindings-i/",
+      "title": "Redundant crawler requests and network efficiency",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797461648-redundant-crawler-req/",
       "status": "live"
     }
   ]
