@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; connect-src 'self' https://*.workers.dev https://*.up.railway.app; object-src 'none'; base-uri 'self'; frame-ancestors 'none'">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Ledger Taproot signing vulnerability — Publish Pack</title>
+  <title>AI Attack Tools and Tech Debt — Publish Pack</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -22,20 +22,28 @@
 
       <section class="card" dir="rtl">
         <h2 style="margin:0 0 8px; font-size:1rem;">2. פוסט מוכן + תגובה ראשונה</h2>
-        <pre id="post-body">כשחולשת קריפטוגרפיה פוגשת ארנק חומרה, אין מקום לטעויות או לעיכובים. ראינו השבוע חשיפה על פגם במימוש ה SDK של Ledger שמאפשר גזירת מפתח פרטי לאחר חתימה על מספיק טרנזקציות בכתובות Taproot. זה לא באג תיאורטי, אלא כזה שכבר הוביל לניסיונות ניצול בפועל על רשת הביטקוין, מה שמחייב תגובה מהירה מצד מחזיקי נכסים דיגיטליים.
+        <pre id="post-body">השקט שלפני הסערה ב SOC הוא כבר לא מה שהיה פעם, במיוחד כשהתוקפים עוברים לאוטומציה מלאה.
 
-בתכלס, עבור צוותי אבטחה ומשתמשים, המשמעות היא שעדכון גרסה לבדו לא מספיק אם כבר חתמתם על טרנזקציות בגרסאות הישנות. הצעד הקריטי הוא העברת הכספים לכתובות Native SegWit חדשות מיד לאחר העדכון, כדי לנטרל את הסיכון של חשיפת המפתח הפרטי המקורי. זה שיעור מצוין על כך שגם באבטחת חומרה, הלוגיקה של ה SDK היא נקודת תורפה שיכולה להפיל את כל המערך.
+אנחנו רואים כלים כמו ARTEX שסורקים את הארגון לא בחיפוש אחרי Zero Day מתוחכם, אלא פשוט מחברים יחד עשרות הגדרות שגויות וסיסמאות חשופות שמצאו בדרך.
 
-האם אתם מוודאים שכל רכיבי ה SDK בשרשרת האספקה שלכם עוברים Review קפדני או שאנחנו סומכים עליהם בעיניים עצומות?
+התוקפים היום לא צריכים להיות מתוחכמים, הם רק צריכים להיות מהירים יותר מהצוות שמנסה לסגור את החוב הטכני.
 
-#CyberSecurity #Ledger #CryptoSecurity #SOC #InfoSec</pre>
+בפועל, זה אומר שכל מערכת פריפריאלית ששכחנו לעדכן או חשפנו בטעות ב GitHub הופכת למטרה מיידית.
+
+צוותי ה SOC צריכים להפסיק להסתכל רק על הליבה ולהתחיל לנטר את הרעש הסטטי של סריקות אוטומטיות על נכסים משניים.
+
+אם הארגון שלכם לא מנהל את החוב הטכני שלו כאילו הוא פצצה מתקתקת, כנראה שסוכן AI כבר מצא את הדרך פנימה.
+
+מה האסטרטגיה שלכם לזיהוי תנועה רוחבית של סוכנים אוטונומיים ברשת הארגונית?
+
+#CyberSecurity #SOC #ThreatIntelligence #AI #InfoSec</pre>
         <div class="btns" dir="ltr">
           <button type="button" id="btn-copy-post">Copy Post Text</button>
           <button type="button" class="ghost" id="btn-copy-comment">Copy 1st Comment Link</button>
         </div>
         <p style="font-size:12px; color:var(--ink2); margin:14px 0 4px;">תגובה ראשונה (לשמירה על חשיפה אורגנית):</p>
-        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך The Hacker News:
-https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html</pre>
+        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך Krebs on Security:
+https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/</pre>
         <div id="pack-status" dir="ltr" style="font-size:13px; color:#5ec28f; min-height:20px; margin-top:8px;"></div>
       </section>
     </div>

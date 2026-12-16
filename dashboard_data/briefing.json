@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T07:26:42.094995+00:00",
+  "generated_at": "2026-12-16T07:39:04.978096+00:00",
   "date": "2026-12-16",
   "market": {
     "regime": "DEFENSIVE",
@@ -40,20 +40,20 @@
       "poc_live_url": ""
     },
     {
-      "id": "wwr-868194994",
-      "title": "Thomson Reuters: AI Implementation Manager",
+      "id": "wwr-999316380",
+      "title": "Dragos: Associate OT Security Analyst (AUS)",
       "platform": "WeWorkRemotely (Live Cloud)",
-      "match_score": 84,
+      "match_score": 79,
       "has_poc": false,
       "poc_live_url": ""
     }
   ],
   "content": {
-    "id": "post-1-1797389651",
-    "topic": "Dynamic Weird Machine Programming in vulnerability exploitation",
-    "category": "ai_agents",
-    "opening_hook": "הימים שבהם כתיבת אקספלויט דרשה שבועות של עבודה ידנית כדי להתאים אותו לכל קונפיגורציה בנפרד הולכים ונעלמים.",
-    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797389651-dynamic-weird-machine/"
+    "id": "post-1-1797406741",
+    "topic": "AI Attack Tools and Tech Debt",
+    "category": "cyber_soc",
+    "opening_hook": "השקט שלפני הסערה ב SOC הוא כבר לא מה שהיה פעם, במיוחד כשהתוקפים עוברים לאוטומציה מלאה.",
+    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797406741-ai-attack-tools-and-t/"
   },
   "painpoint": {
     "title_en": "Personalized Pet Memorials and Gifts with Automated AI Portraits",
@@ -64,31 +64,31 @@
   },
   "labs_builds": [
     {
-      "slug": "ecom-personalized-pet-memorials-and-gifts-wi",
-      "kind": "ecom_kit",
-      "title": "Personalized Pet Memorials and Gifts with Automated AI Portraits",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-personalized-pet-memorials-and-gifts-wi/",
+      "slug": "post-post-4-1797406741-side-channel-attacks",
+      "kind": "content_pack",
+      "title": "Side-Channel Attacks and AI",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797406741-side-channel-attacks/",
       "status": "live"
     },
     {
-      "slug": "post-post-4-1797389651-sandboxed-code-execut",
+      "slug": "post-post-3-1797406741-the-reality-of-ai-age",
       "kind": "content_pack",
-      "title": "Sandboxed code execution for AI agents using Fly Sprites",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797389651-sandboxed-code-execut/",
+      "title": "The Reality of AI Agent Adoption",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797406741-the-reality-of-ai-age/",
       "status": "live"
     },
     {
-      "slug": "post-post-3-1797389651-ai-agent-exploitation",
+      "slug": "post-post-2-1797406741-standardizing-ai-agen",
       "kind": "content_pack",
-      "title": "AI agent exploitation of Citrix NetScaler",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797389651-ai-agent-exploitation/",
+      "title": "Standardizing AI Agent Evals with Harbor",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797406741-standardizing-ai-agen/",
       "status": "live"
     },
     {
-      "slug": "post-post-2-1797389651-decision-rights-for-s",
+      "slug": "post-post-1-1797406741-ai-attack-tools-and-t",
       "kind": "content_pack",
-      "title": "Decision rights for SOC analysts during holidays",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797389651-decision-rights-for-s/",
+      "title": "AI Attack Tools and Tech Debt",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797406741-ai-attack-tools-and-t/",
       "status": "live"
     }
   ]

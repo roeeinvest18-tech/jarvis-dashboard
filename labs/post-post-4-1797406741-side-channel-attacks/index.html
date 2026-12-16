@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="he">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; connect-src 'self' https://*.workers.dev https://*.up.railway.app; object-src 'none'; base-uri 'self'; frame-ancestors 'none'">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Side-Channel Attacks and AI — Publish Pack</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="wrap">
+    <div class="note" dir="ltr">MANUAL PUBLISH PACK · Never auto-posted to LinkedIn without your click.</div>
+    <div class="grid">
+      <section class="card" dir="ltr">
+        <h2 style="margin:0 0 10px; font-size:1rem;">1. Visual Card (1080x1080)</h2>
+        <img id="card-preview" src="card.svg" alt="Technical Insight Card">
+        <div class="btns">
+          <button type="button" id="btn-dl-png">Download PNG</button>
+          <a class="btn ghost" href="https://www.linkedin.com/feed/" target="_blank" rel="noopener noreferrer">Open LinkedIn Composer</a>
+        </div>
+      </section>
+
+      <section class="card" dir="rtl">
+        <h2 style="margin:0 0 8px; font-size:1rem;">2. פוסט מוכן + תגובה ראשונה</h2>
+        <pre id="post-body">היכולת לשחזר הקלדה מתוך אודיו היא כבר לא תרגיל אקדמי, היא הפכה לכלי נגיש לכל אחד.
+
+מודלים כמו GPT Astra 6.3 מדגימים איך רעש רקע הופך למידע רגיש ברגע שהמודל יודע לנקות את האות ולזהות תבניות.
+
+זה לא קסם, זו פשוט היכולת של מודלים מודרניים לעבד כמויות אדירות של נתונים ולזהות דפוסים שפעם היו דורשים מומחיות ספציפית.
+
+בפועל, זה אומר שכל פגישת זום או הקלטה שבה מישהו מקליד סיסמה או מידע רגיש היא וקטור תקיפה פוטנציאלי.
+
+צוותי אבטחה צריכים להבין שהנחת העבודה שלנו לגבי מה נחשב למידע חשוף חייבת להשתנות.
+
+אם אתם בונים מערכות אבטחה, אולי הגיע הזמן לחשוב על הגנה מפני Side-Channel Attacks לא רק ברמת הרשת, וברמת הסביבה הפיזית של המשתמש.
+
+האם אנחנו צריכים להתחיל להתייחס לאודיו כאל ערוץ תקשורת לא מאובטח בסטנדרט גבוה?
+
+#CyberSecurity #Cryptography #AI #Privacy #SecurityResearch</pre>
+        <div class="btns" dir="ltr">
+          <button type="button" id="btn-copy-post">Copy Post Text</button>
+          <button type="button" class="ghost" id="btn-copy-comment">Copy 1st Comment Link</button>
+        </div>
+        <p style="font-size:12px; color:var(--ink2); margin:14px 0 4px;">תגובה ראשונה (לשמירה על חשיפה אורגנית):</p>
+        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך Schneier on Security:
+https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html</pre>
+        <div id="pack-status" dir="ltr" style="font-size:13px; color:#5ec28f; min-height:20px; margin-top:8px;"></div>
+      </section>
+    </div>
+  </main>
+  <script src="app.js" defer></script>
+</body>
+</html>

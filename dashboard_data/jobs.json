@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-16T02:52:40.590145+00:00",
+  "generated_at": "2026-12-16T07:37:14.658600+00:00",
   "stats": {
-    "total_scanned": 13,
-    "matched_count": 10,
+    "total_scanned": 12,
+    "matched_count": 9,
     "ai_count": 3,
     "cyber_count": 2,
     "scraping_count": 0,
-    "web_count": 5
+    "web_count": 4
   },
   "jobs": [
     {
@@ -28,77 +28,12 @@
         "Frontend"
       ],
       "first_seen_at": "2026-12-12T00:21:13.346284+00:00",
-      "poc_blueprint": "Architecture: Next.js App Router paired with Tailwind CSS and Zustand for global state management. \n3-Step MVP: 1. Setup repository with Next.js and TypeScript, 2. Build core UI components using Tailwind, 3. Integrate state management and API data fetching. \nFlow: User Browser -> Next.js Edge Server -> API Backend -> Hydrated UI Components",
-      "client_problem": "The client needs a frontend engineer proficient in React, Next.js, and TypeScript to build scalable web interfaces.",
-      "proposal_draft": "Saw you need a React and Next.js developer to jump into existing frontend codebases. I build high-performance Next.js apps with Tailwind and TypeScript, focusing on clean component architecture and smooth state management. Are you using Zustand or Redux for state in this project?\n\nBest,\nRoee"
+      "poc_blueprint": "Architecture: Next.js App Router paired with Tailwind CSS and Zustand for scalable client-state management. Step 1: Initialize the Next.js TypeScript repository with absolute imports and Tailwind setup. Step 2: Build modular reusable UI components for the core dashboard views. Step 3: Connect API data fetching with typed interfaces and Vitest component testing. Flow: User Input -> Next.js Client Component -> TypeScript API Handler -> Rendered UI.",
+      "client_problem": "The client needs a frontend engineer proficient in React, Next.js, and TypeScript to build scalable web applications and dashboards.",
+      "proposal_draft": "Hey, I saw you are looking for a React and Next.js engineer with strong TypeScript experience. I build custom web interfaces and dashboards using Tailwind and state management libraries like Zustand. Are you planning to migrate an existing monolithic codebase or build this frontend interface from scratch?\nBest,\nRoee"
     },
     {
-      "id": "wwr-868194994",
-      "title": "Thomson Reuters: AI Implementation Manager",
-      "platform": "WeWorkRemotely (Live Cloud)",
-      "track": "ai_automation",
-      "url": "https://weworkremotely.com/remote-jobs/thomson-reuters-ai-implementation-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "posted_at": "Tue, 15 Dec 2026",
-      "budget": "Remote / Contract",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 84,
-      "skills": [
-        "Ai",
-        "Ai Tool",
-        "Workflow"
-      ],
-      "first_seen_at": "2026-12-16T02:52:40.590145+00:00",
-      "poc_blueprint": "",
-      "client_problem": "The client requires an AI Implementation Manager to drive the adoption and technical onboarding of legal AI solutions for law firms.",
-      "proposal_draft": "Saw you are scaling legal AI implementation and need technical onboarding support. I build custom AI workflows and automation agents that integrate directly into client systems. How are you currently handling technical discovery during initial customer onboarding?\n\nBest,\nRoee"
-    },
-    {
-      "id": "remoteok-1138965",
-      "title": "Splunk SOAR Engineer II (UV Cyber)",
-      "platform": "RemoteOK (Live Cloud)",
-      "track": "cyber_soc",
-      "url": "https://remoteOK.com/remote-jobs/remote-splunk-soar-engineer-ii-uv-cyber-1138965",
-      "posted_at": "2026-12-15",
-      "budget": "$110,000-$120,000/yr",
-      "budget_type": "remote",
-      "budget_val": 120000,
-      "match_score": 84,
-      "skills": [
-        "Splunk",
-        "Threat",
-        "Cybersecurity",
-        "Blue Team",
-        "Detection"
-      ],
-      "first_seen_at": "2026-12-16T02:52:40.590145+00:00",
-      "poc_blueprint": "",
-      "client_problem": "The client is seeking a Splunk SOAR Engineer to automate security workflows and enhance threat response operations.",
-      "proposal_draft": "Saw your opening for a Splunk SOAR engineer to streamline security operations. As a SOC Tier 1 analyst and automation builder, I write custom Python workflows to automate alert triage and incident response. What is your primary ticketing system for parsing incoming alerts right now?\n\nBest,\nRoee"
-    },
-    {
-      "id": "jobicy-169229",
-      "title": "Fuse - AI Engineer, People Operations (Silver.dev)",
-      "platform": "Jobicy (Live Cloud)",
-      "track": "ai_automation",
-      "url": "https://jobicy.com/jobs/169229-fuse-ai-engineer-people-operations",
-      "posted_at": "2026-12-15",
-      "budget": "Remote / Contract",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 81,
-      "skills": [
-        "Ai",
-        "Ai Agent",
-        "Automation"
-      ],
-      "first_seen_at": "2026-12-16T02:52:40.590145+00:00",
-      "poc_blueprint": "",
-      "client_problem": "The client needs an AI engineer to help build an AI-native Loan Origination System for automated lending workflows.",
-      "proposal_draft": "Saw you are building an AI-native loan origination platform with automated workflows. I build custom AI agents and n8n pipelines that connect financial systems to large language models securely. Are you using Python or Node.js for your primary backend services?\n\nBest,\nRoee"
-    },
-    {
-      "id": "wwr-490214834",
+      "id": "wwr-999316380",
       "title": "Dragos: Associate OT Security Analyst (AUS)",
       "platform": "WeWorkRemotely (Live Cloud)",
       "track": "cyber_soc",
@@ -116,50 +51,94 @@
       ],
       "first_seen_at": "2026-12-14T06:04:54.683990+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client is looking for an Associate OT Security Analyst to monitor and protect critical infrastructure from cyber adversaries.",
-      "proposal_draft": "Saw you need an OT security analyst to protect critical infrastructure systems from cyber threats. With my background as a SOC Tier 1 analyst, I am comfortable investigating telemetry and monitoring alerts. What SIEM platform are you using for operational technology monitoring?\n\nBest,\nRoee"
+      "client_problem": "The client needs an OT security analyst to monitor critical infrastructure and protect industrial control systems against active threats.",
+      "proposal_draft": "Hey, I saw your opening for an OT security analyst to protect critical infrastructure systems. As a SOC Tier 1 analyst, I work daily with alert triage, log investigation, and threat detection workflows. Are you currently running Splunk or a custom SIEM stack for your telemetry ingestion?\nBest,\nRoee"
     },
     {
-      "id": "remoteok-1138958",
-      "title": "Full-Stack Engineer (Frontend Leaning) - ElevenAI (ElevenLabs)",
+      "id": "remoteok-1138974",
+      "title": "Engineering - Internal AI Transformation (ElevenLabs)",
       "platform": "RemoteOK (Live Cloud)",
-      "track": "web_dashboards",
-      "url": "https://remoteOK.com/remote-jobs/remote-full-stack-engineer-frontend-leaning-elevenai-elevenlabs-1138958",
-      "posted_at": "2026-12-14",
+      "track": "ai_automation",
+      "url": "https://remoteOK.com/remote-jobs/remote-engineering-internal-ai-transformation-elevenlabs-1138974",
+      "posted_at": "2026-12-15",
       "budget": "Remote / Competitive",
       "budget_type": "remote",
       "budget_val": 0,
       "match_score": 75,
       "skills": [
-        "Frontend"
+        "Ai"
       ],
-      "first_seen_at": "2026-12-16T02:52:40.590145+00:00",
+      "first_seen_at": "2026-12-16T07:37:14.658600+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs a full-stack engineer with frontend experience to help scale AI-driven voice applications.",
-      "proposal_draft": "Saw you are looking for a frontend-leaning full-stack engineer to scale AI products. I build interactive Next.js dashboards and integrate complex API backends with clean UI components. Are you using Tailwind for styling your web applications?\n\nBest,\nRoee"
+      "client_problem": "The client needs an internal AI transformation engineer to integrate advanced AI models and voice technology into enterprise workflows.",
+      "proposal_draft": "Hey, I saw you are expanding your internal AI transformation engineering capabilities. I build custom AI apps, automation agents, and Python workflows connecting LLMs to business tools. Are you primarily using Python or TypeScript for your internal tool integrations?\nBest,\nRoee"
     },
     {
-      "id": "jobicy-169202",
-      "title": "Senior Fullstack Data Analyst (Commercial Analytics) (Pleo)",
+      "id": "jobicy-162431",
+      "title": "Senior Software Engineer (Full Stack | Node.js & React | AI Focus) (Oowlish Technology)",
       "platform": "Jobicy (Live Cloud)",
       "track": "web_dashboards",
-      "url": "https://jobicy.com/jobs/169202-senior-fullstack-data-analyst-commercial-analytics-2",
-      "posted_at": "2026-12-15",
+      "url": "https://jobicy.com/jobs/162431-senior-software-engineer-full-stack-node-js-react-ai-focus-2",
+      "posted_at": "2026-12-16",
       "budget": "Remote / Contract",
       "budget_type": "remote",
       "budget_val": 0,
       "match_score": 74,
       "skills": [
-        "Analytics",
-        "Fullstack"
+        "React",
+        "Full Stack"
+      ],
+      "first_seen_at": "2026-12-16T07:37:14.658600+00:00",
+      "poc_blueprint": "",
+      "client_problem": "The client needs a senior full-stack software engineer with strong Node.js, React, and AI experience to build modern digital solutions.",
+      "proposal_draft": "Hey, I saw you are looking for a senior full-stack engineer with React, Node.js, and AI development expertise. I build full-stack web applications and custom AI workflows combining React frontends with Express backends. Do you prefer using Next.js API routes or a decoupled Node.js service for the backend?\nBest,\nRoee"
+    },
+    {
+      "id": "wwr-927007257",
+      "title": "Thomson Reuters: AI Implementation Manager",
+      "platform": "WeWorkRemotely (Live Cloud)",
+      "track": "ai_automation",
+      "url": "https://weworkremotely.com/remote-jobs/thomson-reuters-ai-implementation-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "posted_at": "Tue, 15 Dec 2026",
+      "budget": "Remote / Contract",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 70,
+      "skills": [
+        "Ai",
+        "Ai Tool",
+        "Workflow"
       ],
       "first_seen_at": "2026-12-16T02:52:40.590145+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client is seeking a senior full-stack data analyst to build commercial analytics and streamline spend management insights.",
-      "proposal_draft": "Saw you need a senior data analyst to build commercial analytics and streamline spend management data. I build interactive analytics dashboards using Next.js and Python to visualize complex financial metrics. What database are you currently querying for commercial analytics?\n\nBest,\nRoee"
+      "client_problem": "The client needs an AI implementation manager to oversee technical discovery, customer onboarding, and legal AI solution adoption.",
+      "proposal_draft": "Hey, I saw you are looking for someone to manage the end-to-end implementation and adoption of legal AI solutions. I design and deploy custom AI workflows and user interfaces that streamline technical onboarding for clients. How do you currently handle customer technical readiness assessments during onboarding?\nBest,\nRoee"
     },
     {
-      "id": "wwr-780999537",
+      "id": "remoteok-1138965",
+      "title": "Splunk SOAR Engineer II (UV Cyber)",
+      "platform": "RemoteOK (Live Cloud)",
+      "track": "cyber_soc",
+      "url": "https://remoteOK.com/remote-jobs/remote-splunk-soar-engineer-ii-uv-cyber-1138965",
+      "posted_at": "2026-12-15",
+      "budget": "$110,000-$120,000/yr",
+      "budget_type": "remote",
+      "budget_val": 120000,
+      "match_score": 70,
+      "skills": [
+        "Splunk",
+        "Threat",
+        "Cybersecurity",
+        "Blue Team",
+        "Detection"
+      ],
+      "first_seen_at": "2026-12-16T02:52:40.590145+00:00",
+      "poc_blueprint": "",
+      "client_problem": "The client needs a Splunk SOAR engineer to build automated security operations workflows and real-time threat response playbooks.",
+      "proposal_draft": "Hey, I saw your opening for a Splunk SOAR engineer to scale automated security operations. I build security automation scripts and Python-based alert handling workflows for incident response. Are your current response playbooks written primarily in Python or visual designer flows?\nBest,\nRoee"
+    },
+    {
+      "id": "wwr-705140337",
       "title": "Stripe: Product Designer, Terminal",
       "platform": "WeWorkRemotely (Live Cloud)",
       "track": "web_dashboards",
@@ -174,8 +153,27 @@
       ],
       "first_seen_at": "2026-12-13T22:43:56.149868+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs a Product Designer to design financial infrastructure and payment terminal experiences.",
-      "proposal_draft": "Saw you are hiring a Product Designer for Stripe Terminal hardware and software experiences. I design clean UI/UX interfaces and dashboards using Figma, translating complex financial flows into intuitive user journeys. What design system framework are you currently using?\n\nBest,\nRoee"
+      "client_problem": "The client needs a product designer to design intuitive payment and financial terminal experiences.",
+      "proposal_draft": "Hey, I saw you are looking for a product designer to work on Stripe Terminal experiences. I design user interfaces and interactive dashboards focusing on clean user experience and developer ergonomics in Figma. Do you have an established component library or are we building the design system from scratch?\nBest,\nRoee"
+    },
+    {
+      "id": "remoteok-1138958",
+      "title": "Full-Stack Engineer (Frontend Leaning) - ElevenAI (ElevenLabs)",
+      "platform": "RemoteOK (Live Cloud)",
+      "track": "web_dashboards",
+      "url": "https://remoteOK.com/remote-jobs/remote-full-stack-engineer-frontend-leaning-elevenai-elevenlabs-1138958",
+      "posted_at": "2026-12-14",
+      "budget": "Remote / Competitive",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 61,
+      "skills": [
+        "Frontend"
+      ],
+      "first_seen_at": "2026-12-16T02:52:40.590145+00:00",
+      "poc_blueprint": "",
+      "client_problem": "The client needs a frontend-leaning full-stack engineer to build voice-enabled AI web applications.",
+      "proposal_draft": "Hey, I saw your opening for a full-stack engineer with a strong frontend focus for ElevenAI. I build responsive web interfaces and interactive dashboards using React, TypeScript, and Tailwind CSS. Are you using WebSockets for real-time audio streaming interactions on the frontend?\nBest,\nRoee"
     },
     {
       "id": "remoteok-1138911",
@@ -193,27 +191,8 @@
       ],
       "first_seen_at": "2026-12-15T03:25:37.721506+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client is looking for an AI Software Engineer to develop impactful AI-driven solutions and managed services.",
-      "proposal_draft": "Saw you are hiring an AI software engineer to build innovative client solutions. I develop custom AI apps and Python automation workflows tailored to enterprise needs. What vector database or LLM providers are you standardizing on?\n\nBest,\nRoee"
-    },
-    {
-      "id": "remoteok-1138848",
-      "title": "Business Operations & Admin Coordinator (D2B)",
-      "platform": "RemoteOK (Live Cloud)",
-      "track": "web_dashboards",
-      "url": "https://remoteOK.com/remote-jobs/remote-business-operations-admin-coordinator-d2b-1138848",
-      "posted_at": "2026-12-10",
-      "budget": "Remote / Competitive",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 61,
-      "skills": [
-        "Shopify"
-      ],
-      "first_seen_at": "2026-12-13T22:43:56.149868+00:00",
-      "poc_blueprint": "",
-      "client_problem": "The client needs a Business Operations and Admin Coordinator to manage scheduling and daily administrative workflows.",
-      "proposal_draft": "Saw you need a business operations and admin coordinator to support hospitality and food production workflows. I build internal admin panels and n8n automation workflows that eliminate repetitive operational busywork. What tools are you currently using for internal task tracking?\n\nBest,\nRoee"
+      "client_problem": "The client needs an AI software engineer to build impactful AI-driven solutions and managed enterprise services.",
+      "proposal_draft": "Hey, I saw your team is looking for an AI software engineer to build scalable enterprise solutions. I build custom AI agents, Python automation scripts, and integrated web applications. Are you deploying these AI workloads on AWS or Azure environments?\nBest,\nRoee"
     }
   ]
 }
