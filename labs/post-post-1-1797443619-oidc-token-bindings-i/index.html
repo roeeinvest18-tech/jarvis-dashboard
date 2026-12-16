@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; connect-src 'self' https://*.workers.dev https://*.up.railway.app; object-src 'none'; base-uri 'self'; frame-ancestors 'none'">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Mobile app security and hardcoded secrets — Publish Pack</title>
+  <title>OIDC token bindings in Cloudflare Workers to prevent credential leaks — Publish Pack</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -22,20 +22,29 @@
 
       <section class="card" dir="rtl">
         <h2 style="margin:0 0 8px; font-size:1rem;">2. פוסט מוכן + תגובה ראשונה</h2>
-        <pre id="post-body">אם אתם חושבים שהקוד בתוך אפליקציית המובייל שלכם מוגן, כדאי שתחשבו שוב על מה שקורה אחרי שהיא מותקנת אצל המשתמש. הנתונים מראים ש-91 אחוז מאפליקציות הפיננסים חוו אירועי תקיפה בשנה האחרונה, כשחלק גדול מהם מתמקד בדה-קומפילציה אוטומטית וחיפוש סודות מוטמעים בקוד. זה לא איום תיאורטי, אלא תעשייה שלמה של תוקפים שסורקים מיליוני חבילות התקנה כדי למצוא טוקנים ונקודות קצה חשופות.
+        <pre id="post-body">כל אנליסט SOC מכיר את הרגע הזה שבו טוקן סטטי או אישור OIDC דולף בלוגים ומשאיר חלון פריצה רחב עד שמישהו שם לב.
 
-בתכלס, זה אומר שכל סוד שמוטמע בתוך האפליקציה הוא פצצה מתקתקת. צוותי פיתוח חייבים להפסיק להסתמך על אבטחה דרך ערפול קוד ולהתחיל להטמיע מנגנוני ניהול סודות דינמיים שלא נשמרים בתוך ה Binary של האפליקציה. אם התוקף יכול להוריד את האפליקציה מהחנות, הוא יכול להוציא ממנה את כל מה ששמתם שם בפנים.
+הבעיה האמיתית היא שאפליקציות וקוד סתרים תמיד מחזיקים את המפתחות האלה בזיכרון, ואם יש חולשה או חילוץ מידע, התוקף חוגג.
 
-האם אתם מבצעים סריקה אוטומטית של ה Builds שלכם לחיפוש סודות לפני שהם מגיעים לחנויות האפליקציות?
+בגלל זה העדכון האחרון בבדיקות של Cloudflare Workers מציג גישה שונה לחלוטין עם capability bindings שמונעים מהקוד לראות בכלל את הטוקן.
 
-#AppSec #MobileSecurity #CyberCrime #DevSecOps #Security</pre>
+במקום שהוורקר יחזיק מפתחות, ה runtime מנהל את ה fetch מול ספקי ענן ואינטגרציות חיצוניות ברמת התשתית.
+
+בפועל, מה זה אומר לצוותי האבטחה ביום יום?
+זה אומר שגם אם קוד צד ג או סוכן AI נפרצים לחלוטין, אין שם מפתחות שליפה שאפשר לגנוב כי הם מעולם לא הגיעו לזיכרון של האפליקציה.
+
+זה מעבר מהסתמכות על משמעת פיתוח ל אכיפה מובנית בארכיטקטורה.
+
+איך צוות ה DevOps אצלכם מטפל היום במניעת זליגת טוקנים ברמת הרימון של הסביבות המבוזרות?
+
+Cloudflare Workers OIDC Security SOC Architecture Identity Management</pre>
         <div class="btns" dir="ltr">
           <button type="button" id="btn-copy-post">Copy Post Text</button>
           <button type="button" class="ghost" id="btn-copy-comment">Copy 1st Comment Link</button>
         </div>
         <p style="font-size:12px; color:var(--ink2); margin:14px 0 4px;">תגובה ראשונה (לשמירה על חשיפה אורגנית):</p>
-        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:
-https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/</pre>
+        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך Cloudflare Blog:
+https://blog.cloudflare.com/oidc-workers-bindings/</pre>
         <div id="pack-status" dir="ltr" style="font-size:13px; color:#5ec28f; min-height:20px; margin-top:8px;"></div>
       </section>
     </div>

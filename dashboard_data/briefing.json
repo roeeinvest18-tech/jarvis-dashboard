@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T16:58:48.957957+00:00",
+  "generated_at": "2026-12-16T17:53:41.191409+00:00",
   "date": "2026-12-16",
   "market": {
     "regime": "DEFENSIVE",
@@ -40,20 +40,20 @@
       "poc_live_url": ""
     },
     {
-      "id": "wwr-999316380",
-      "title": "Dragos: Associate OT Security Analyst (AUS)",
-      "platform": "WeWorkRemotely (Live Cloud)",
-      "match_score": 79,
+      "id": "remotive-2069746",
+      "title": "Tech Lead Full-Stack Rails Engineer (Mitre Media)",
+      "platform": "Remotive (Live Cloud)",
+      "match_score": 81,
       "has_poc": false,
       "poc_live_url": ""
     }
   ],
   "content": {
-    "id": "post-1-1797406741",
-    "topic": "AI Attack Tools and Tech Debt",
+    "id": "post-1-1797443619",
+    "topic": "OIDC token bindings in Cloudflare Workers to prevent credential leaks",
     "category": "cyber_soc",
-    "opening_hook": "השקט שלפני הסערה ב SOC הוא כבר לא מה שהיה פעם, במיוחד כשהתוקפים עוברים לאוטומציה מלאה.",
-    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797406741-ai-attack-tools-and-t/"
+    "opening_hook": "כל אנליסט SOC מכיר את הרגע הזה שבו טוקן סטטי או אישור OIDC דולף בלוגים ומשאיר חלון פריצה רחב עד שמישהו שם לב.",
+    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797443619-oidc-token-bindings-i/"
   },
   "painpoint": {
     "title_en": "Shift Coverage and Sick-Call Management",
@@ -64,31 +64,31 @@
   },
   "labs_builds": [
     {
-      "slug": "post-post-4-1797406741-side-channel-attacks",
+      "slug": "post-post-4-1797443619-gpt-6-3-astra-shredde",
       "kind": "content_pack",
-      "title": "Side-Channel Attacks and AI",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797406741-side-channel-attacks/",
+      "title": "GPT-6.3 Astra shredder challenge test and reconstruction",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797443619-gpt-6-3-astra-shredde/",
       "status": "live"
     },
     {
-      "slug": "post-post-3-1797406741-the-reality-of-ai-age",
+      "slug": "post-post-3-1797443619-cloudflare-radar-year",
       "kind": "content_pack",
-      "title": "The Reality of AI Agent Adoption",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797406741-the-reality-of-ai-age/",
+      "title": "Cloudflare Radar Year in Review 2026 bot traffic dominance",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797443619-cloudflare-radar-year/",
       "status": "live"
     },
     {
-      "slug": "post-post-2-1797406741-standardizing-ai-agen",
+      "slug": "post-post-2-1797443619-datasette-agent-sandb",
       "kind": "content_pack",
-      "title": "Standardizing AI Agent Evals with Harbor",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797406741-standardizing-ai-agen/",
+      "title": "Datasette agent sandbox with Fly Sprites 2.0",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797443619-datasette-agent-sandb/",
       "status": "live"
     },
     {
-      "slug": "post-post-1-1797406741-ai-attack-tools-and-t",
+      "slug": "post-post-1-1797443619-oidc-token-bindings-i",
       "kind": "content_pack",
-      "title": "AI Attack Tools and Tech Debt",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797406741-ai-attack-tools-and-t/",
+      "title": "OIDC token bindings in Cloudflare Workers to prevent credential leaks",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797443619-oidc-token-bindings-i/",
       "status": "live"
     }
   ]

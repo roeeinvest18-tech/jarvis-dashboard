@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; connect-src 'self' https://*.workers.dev https://*.up.railway.app; object-src 'none'; base-uri 'self'; frame-ancestors 'none'">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Olmo 72.6B mixture-of-experts model — Publish Pack</title>
+  <title>Datasette agent sandbox with Fly Sprites 2.0 — Publish Pack</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -22,20 +22,26 @@
 
       <section class="card" dir="rtl">
         <h2 style="margin:0 0 8px; font-size:1rem;">2. פוסט מוכן + תגובה ראשונה</h2>
-        <pre id="post-body">העתיד של מודלי שפה גדולים לא נמצא רק בנפח הפרמטרים, אלא ביעילות הניצול שלהם בזמן אמת. המודל החדש של Olmo, שמבוסס על ארכיטקטורת Mixture of Experts, מציג נתון מרשים של 72.6 מיליארד פרמטרים אבל עם 4.1 מיליארד בלבד שפעילים בכל טוקן. זה מאפשר ביצועים גבוהים משמעותית תוך חיסכון של 70 אחוז במשאבי חישוב לעומת מודלים קודמים.
+        <pre id="post-body">כשאנחנו נותנים לסוכני AI הרשאה להריץ קוד בסביבת הייצור, אנחנו בעצם פותחים פתח לכל תרחיש סיכון אפשרי.
 
-בתכלס, עבור מי שבונה סוכני AI, זה אומר שאנחנו יכולים להריץ מודלים חכמים יותר על חומרה זולה יותר או עם Latency נמוך יותר. היכולת להבין איך המודל בוחר אילו מומחים להפעיל בכל שלב היא המפתח לאופטימיזציה של עלויות וזמני תגובה במערכות מורכבות. זה שינוי משמעותי לעומת מודלים צפופים שצורכים משאבים יקרים לכל פעולה.
+ההתמודדות עם הפעלה של סביבות בידוד דינמיות נבחנת עכשיו לעומק עם הפלאגין החדש של Datasette שמריץ סוכנים בתוך סביבת Sprites 2.0 של פליי.
 
-האם אתם בוחנים מעבר למודלי MoE כדי לשפר את היעילות של הסוכנים שלכם בסביבת הייצור?
+מתחת לכובע הטכני, הפלאגין הזה מפרק את המעטפת ומאפשר לסוכן להריץ קוד בתוך סביבה מבודדת לגמרי בלי לסכן את השרת המארח.
 
-#AI #MachineLearning #LLM #Engineering #Optimization</pre>
+בתכלס, עבור מפתחי מערכות ובוני סוכנים, זה אומר שאפשר לבנות תהליכי עבודה אוטונומיים שמריצים סקריפטים ומנתחים נתונים בלי לפחד שפקודת זדון תצליח לצאת מהקונטיינר.
+
+ההפרדה בין שכבת קבלת ההחלטות של המודל לבין שכבת הביצוע הפיזי היא הדרך היחידה למנוע הרצת קוד בלתי מורשית.
+
+האם הארכיטקטורה של הסוכנים שלכם כוללת בידוד קשיח ברמת המעבד והזיכרון?
+
+AI Agents Sandbox Flyio Python Architecture Security</pre>
         <div class="btns" dir="ltr">
           <button type="button" id="btn-copy-post">Copy Post Text</button>
           <button type="button" class="ghost" id="btn-copy-comment">Copy 1st Comment Link</button>
         </div>
         <p style="font-size:12px; color:var(--ink2); margin:14px 0 4px;">תגובה ראשונה (לשמירה על חשיפה אורגנית):</p>
-        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך Hugging Face Blog:
-https://huggingface.co/blog/allenai/google-cloud-neurips</pre>
+        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך Simon Willison:
+https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/</pre>
         <div id="pack-status" dir="ltr" style="font-size:13px; color:#5ec28f; min-height:20px; margin-top:8px;"></div>
       </section>
     </div>
