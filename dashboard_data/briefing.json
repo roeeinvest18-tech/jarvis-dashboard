@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T15:45:14.733774+00:00",
-  "date": "2026-12-15",
+  "generated_at": "2026-12-16T02:09:55.045820+00:00",
+  "date": "2026-12-16",
   "market": {
     "regime": "DEFENSIVE",
     "top3": [
@@ -56,10 +56,10 @@
     "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797337765-nemesiis-autohunt-wor/"
   },
   "painpoint": {
-    "title_en": "Advanced Digital Planners and Tablet Templates",
-    "title_he": "תבניות תכנון דיגיטליות מתקדמות לטאבלטים",
-    "validation_score": 94,
-    "weekend_mvp_verdict_en": "Set up Shopify store on day 1, connect digital delivery automation on day 3, produce UGC videos on day 7, and launch paid campaigns on day 14.",
+    "title_en": "Procurement Data Cleansing and Harmonization for AI Agents",
+    "title_he": "ניתוח ואיחוד נתוני רכש מפוזרים לאנליסטים ולסוכני AI",
+    "validation_score": 92,
+    "weekend_mvp_verdict_en": "Build immediately. High-end enterprise pain point with strong willingness to pay.",
     "mvp_live_url": ""
   },
   "labs_builds": [
