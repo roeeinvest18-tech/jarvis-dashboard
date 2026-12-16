@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T02:54:12.287094+00:00",
+  "generated_at": "2026-12-16T07:26:42.094995+00:00",
   "date": "2026-12-16",
   "market": {
     "regime": "DEFENSIVE",
@@ -56,13 +56,20 @@
     "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797389651-dynamic-weird-machine/"
   },
   "painpoint": {
-    "title_en": "Procurement Data Cleansing and Harmonization for AI Agents",
-    "title_he": "ניתוח ואיחוד נתוני רכש מפוזרים לאנליסטים ולסוכני AI",
+    "title_en": "Personalized Pet Memorials and Gifts with Automated AI Portraits",
+    "title_he": "מוצרי הנצחה ומתנות אישיות לחיות מחמד בעיצוב אוטומטי",
     "validation_score": 92,
-    "weekend_mvp_verdict_en": "Build immediately. High-end enterprise pain point with strong willingness to pay.",
-    "mvp_live_url": ""
+    "weekend_mvp_verdict_en": "Days 1-3: Setup Shopify store and connect Printify; Days 4-7: Install instant AI preview app; Days 8-10: Produce UGC creatives and launch Meta ads; Days 11-14: Optimize conversion funnel and fulfill first orders.",
+    "mvp_live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-personalized-pet-memorials-and-gifts-wi/"
   },
   "labs_builds": [
+    {
+      "slug": "ecom-personalized-pet-memorials-and-gifts-wi",
+      "kind": "ecom_kit",
+      "title": "Personalized Pet Memorials and Gifts with Automated AI Portraits",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-personalized-pet-memorials-and-gifts-wi/",
+      "status": "live"
+    },
     {
       "slug": "post-post-4-1797389651-sandboxed-code-execut",
       "kind": "content_pack",
@@ -82,13 +89,6 @@
       "kind": "content_pack",
       "title": "Decision rights for SOC analysts during holidays",
       "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797389651-decision-rights-for-s/",
-      "status": "live"
-    },
-    {
-      "slug": "post-post-1-1797389651-dynamic-weird-machine",
-      "kind": "content_pack",
-      "title": "Dynamic Weird Machine Programming in vulnerability exploitation",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797389651-dynamic-weird-machine/",
       "status": "live"
     }
   ]
