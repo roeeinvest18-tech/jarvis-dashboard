@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T17:53:41.191409+00:00",
+  "generated_at": "2026-12-16T22:37:52.002477+00:00",
   "date": "2026-12-16",
   "market": {
     "regime": "DEFENSIVE",
@@ -56,10 +56,10 @@
     "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797443619-oidc-token-bindings-i/"
   },
   "painpoint": {
-    "title_en": "Shift Coverage and Sick-Call Management",
-    "title_he": "מערכת ניהול משמרות וכיסוי היעדרויות",
-    "validation_score": 90,
-    "weekend_mvp_verdict_en": "Go - A painful daily problem that is technically simple to solve.",
+    "title_en": "AI-Generated Pet Portrait Merchandise",
+    "title_he": "פורטרטים אמנותיים מותאמים אישית לחיות מחמד",
+    "validation_score": 88,
+    "weekend_mvp_verdict_en": "Days 1-3: Connect Printify to Shopify. Days 4-7: Integrate AI style-transfer tool. Days 8-14: Launch TikTok ad campaign.",
     "mvp_live_url": ""
   },
   "labs_builds": [
