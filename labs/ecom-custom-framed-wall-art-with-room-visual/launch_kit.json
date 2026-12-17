@@ -1,0 +1,33 @@
+{
+  "title": "Custom Framed Wall Art with Room Visualizer",
+  "sandbox_only": true,
+  "no_external_shop_created": true,
+  "unit_economics": {
+    "retail_usd": 99,
+    "cogs_usd": 25,
+    "platform_fee_usd": 11,
+    "net_profit_usd": 63,
+    "gross_margin_pct": 75,
+    "max_cac_usd": 41,
+    "breakeven_roas": 1.57
+  },
+  "supplier_recommendation": "Gelato or Prodigi",
+  "target_platforms": "Shopify, Etsy, and Paid Meta/TikTok Ads",
+  "ad_hooks_en": [
+    "Watch a raw memory turn into a custom Custom Framed Wall Art with Room Visualizer in 15 seconds.",
+    "Why generic gifts get forgotten \u2014 and how custom Custom Framed Wall Art with Room Visualizer stands out.",
+    "Preview your exact personalization live before it goes to print."
+  ],
+  "seo_keywords": [
+    "custom wall art framed",
+    "custom made to order",
+    "personalized keepsake",
+    "instant preview gift"
+  ],
+  "supplier_setup_checklist": [
+    "Review prototype & unit economics manually (no store has been opened automatically).",
+    "Create draft SKU in Gelato or Prodigi and order 1 sample or verify print DPI.",
+    "Upload 4 lifestyle mockups + 15-sec live-preview screen recording.",
+    "Set retail price at $99 (Max profitable CAC: $41)."
+  ]
+}

@@ -1,13 +1,45 @@
 {
-  "generated_at": "2026-12-16T22:54:09.504819+00:00",
+  "generated_at": "2026-12-17T12:43:25.703800+00:00",
   "stats": {
     "total_live": 21,
-    "saas_mvp": 0,
-    "ecom_kit": 2,
+    "saas_mvp": 1,
+    "ecom_kit": 3,
     "job_poc": 0,
-    "content_pack": 19
+    "content_pack": 17
   },
   "builds": [
+    {
+      "id": "ecom-custom-framed-wall-art-with-room-visual",
+      "slug": "ecom-custom-framed-wall-art-with-room-visual",
+      "kind": "ecom_kit",
+      "track": "ecommerce",
+      "title": "Custom Framed Wall Art with Room Visualizer",
+      "summary": "Retail $99 · 75% margin · Max CAC $41",
+      "score": 94,
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-custom-framed-wall-art-with-room-visual/",
+      "source_id": "pp-ecom-custom-framed-wall-art-with-room-vis",
+      "status": "live",
+      "human_gate_required": true,
+      "files_count": 6,
+      "created_at": "2026-12-17T12:43:25.689726+00:00",
+      "updated_at": "2026-12-17T12:43:25.689726+00:00"
+    },
+    {
+      "id": "mvp-security-alert-synthesis-for-small-it",
+      "slug": "mvp-security-alert-synthesis-for-small-it",
+      "kind": "saas_mvp",
+      "track": "saas",
+      "title": "Security Alert Synthesis for Small IT",
+      "summary": "An AI layer that analyzes logs and alerts to produce a plain-English weekly risk posture report.",
+      "score": 85,
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/mvp-security-alert-synthesis-for-small-it/",
+      "source_id": "pp-saas-security-alert-synthesis-for-small-i",
+      "status": "live",
+      "human_gate_required": true,
+      "files_count": 5,
+      "created_at": "2026-12-17T12:43:25.642413+00:00",
+      "updated_at": "2026-12-17T12:43:25.642413+00:00"
+    },
     {
       "id": "post-post-4-1797461648-deutsche-telekom-mage",
       "slug": "post-post-4-1797461648-deutsche-telekom-mage",
@@ -295,38 +327,6 @@
       "files_count": 5,
       "created_at": "2026-12-15T12:29:26.723041+00:00",
       "updated_at": "2026-12-15T12:29:26.723041+00:00"
-    },
-    {
-      "id": "post-post-3-1797337765-ai-solves-j-o-mauborg",
-      "slug": "post-post-3-1797337765-ai-solves-j-o-mauborg",
-      "kind": "content_pack",
-      "track": "cyber_soc",
-      "title": "AI Solves J.O. Mauborgone 1915 Historical Cipher",
-      "summary": "לפעמים ההוכחה ליכולת של מודלי שפה לנתח מערכות מורכבות לא מגיעה מתחום הסייבר המודרני אלא מפענוח של צופן צבאי בן למעלה ממאה שנה.",
-      "score": 90,
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797337765-ai-solves-j-o-mauborg/",
-      "source_id": "post-3-1797337765",
-      "status": "live",
-      "human_gate_required": true,
-      "files_count": 5,
-      "created_at": "2026-12-15T12:29:26.692023+00:00",
-      "updated_at": "2026-12-15T12:29:26.692023+00:00"
-    },
-    {
-      "id": "post-post-2-1797337765-openai-skydive-realti",
-      "slug": "post-post-2-1797337765-openai-skydive-realti",
-      "kind": "content_pack",
-      "track": "ai_agents",
-      "title": "OpenAI Skydive Realtime Computer Use on Mac",
-      "summary": "הלולאה הישנה של סוכני AI שבה המערכת צריכה לבקש צילום מסך, להמתין למודל ולשלוח פקודה אחת בכל פעם הגיעה לסיומה המוחלט.",
-      "score": 90,
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797337765-openai-skydive-realti/",
-      "source_id": "post-2-1797337765",
-      "status": "live",
-      "human_gate_required": true,
-      "files_count": 5,
-      "created_at": "2026-12-15T12:29:26.658450+00:00",
-      "updated_at": "2026-12-15T12:29:26.658450+00:00"
     },
     {
       "id": "ecom-custom-wall-art-with-ai-room-visualizer",

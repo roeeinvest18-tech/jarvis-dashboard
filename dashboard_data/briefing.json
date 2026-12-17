@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T02:05:03.385408+00:00",
+  "generated_at": "2026-12-17T12:43:25.936824+00:00",
   "date": "2026-12-17",
   "market": {
     "regime": "DEFENSIVE",
@@ -56,13 +56,27 @@
     "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797461648-redundant-crawler-req/"
   },
   "painpoint": {
-    "title_en": "AI-Generated Pet Portrait Merchandise",
-    "title_he": "פורטרטים אמנותיים מותאמים אישית לחיות מחמד",
-    "validation_score": 88,
-    "weekend_mvp_verdict_en": "Days 1-3: Connect Printify to Shopify. Days 4-7: Integrate AI style-transfer tool. Days 8-14: Launch TikTok ad campaign.",
-    "mvp_live_url": ""
+    "title_en": "Custom Framed Wall Art with Room Visualizer",
+    "title_he": "הדפסי קיר אמנותיים בעיצוב אישי עם ויזואליזטור חדרים",
+    "validation_score": 94,
+    "weekend_mvp_verdict_en": "Build Shopify store in 3 days, connect Gelato API, integrate wall visualizer widget, and launch Meta ads by day 10.",
+    "mvp_live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-custom-framed-wall-art-with-room-visual/"
   },
   "labs_builds": [
+    {
+      "slug": "ecom-custom-framed-wall-art-with-room-visual",
+      "kind": "ecom_kit",
+      "title": "Custom Framed Wall Art with Room Visualizer",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-custom-framed-wall-art-with-room-visual/",
+      "status": "live"
+    },
+    {
+      "slug": "mvp-security-alert-synthesis-for-small-it",
+      "kind": "saas_mvp",
+      "title": "Security Alert Synthesis for Small IT",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/mvp-security-alert-synthesis-for-small-it/",
+      "status": "live"
+    },
     {
       "slug": "post-post-4-1797461648-deutsche-telekom-mage",
       "kind": "content_pack",
@@ -75,20 +89,6 @@
       "kind": "content_pack",
       "title": "Apple December 2026 security patches",
       "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797461648-apple-december-2026-s/",
-      "status": "live"
-    },
-    {
-      "slug": "post-post-2-1797461648-nvidia-kumo-labs-tabu",
-      "kind": "content_pack",
-      "title": "NVIDIA Kumo-Labs Tabular Language Prediction",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797461648-nvidia-kumo-labs-tabu/",
-      "status": "live"
-    },
-    {
-      "slug": "post-post-1-1797461648-redundant-crawler-req",
-      "kind": "content_pack",
-      "title": "Redundant crawler requests and network efficiency",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797461648-redundant-crawler-req/",
       "status": "live"
     }
   ]
