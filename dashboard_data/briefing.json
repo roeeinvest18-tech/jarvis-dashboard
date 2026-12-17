@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T19:45:18.954820+00:00",
+  "generated_at": "2026-12-17T20:18:17.353922+00:00",
   "date": "2026-12-17",
   "market": {
     "regime": "DEFENSIVE",
@@ -32,12 +32,12 @@
   },
   "jobs": [
     {
-      "id": "jobicy-169559",
-      "title": "Revenue Strategy Associate - AI Solutions Consulting (Mercury)",
+      "id": "jobicy-169670",
+      "title": "Website Developer and Designer (Foundry for Good)",
       "platform": "Jobicy (Live Cloud)",
-      "match_score": 90,
+      "match_score": 86,
       "has_poc": true,
-      "poc_live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/poc-jobicy-169559-revenue-strategy-associa/"
+      "poc_live_url": ""
     },
     {
       "id": "hn-50856553",
@@ -49,11 +49,11 @@
     }
   ],
   "content": {
-    "id": "post-1-1797516444",
-    "topic": "Exploitation of IIS2Bleed vulnerability in Windows HTTP.sys",
+    "id": "post-1-1797538696",
+    "topic": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
     "category": "cyber_soc",
-    "opening_hook": "העדכון האחרון של מיקרוסופט על IIS2Bleed הוא תזכורת כואבת למהירות שבה פגיעות הופכת לאיום פעיל.",
-    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797516444-exploitation-of-iis2b/"
+    "opening_hook": "כשאנליסט SOC רואה ניסיון התקנה חוזר בלוגים, הוא בדרך כלל מחפש סקריפט זדוני מוכר, אבל מה קורה כשהסוכן האוטונומי בעצמו מחליט להוריד חבילה שננטשה?",
+    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797538696-ai-agents-at-fortune/"
   },
   "painpoint": {
     "title_en": "Interactive Digital Planners for Tablets and iPads",
@@ -64,31 +64,31 @@
   },
   "labs_builds": [
     {
-      "slug": "post-post-4-1797516444-cryptanalytic-results",
+      "slug": "post-post-4-1797538696-datasette-enrichments",
       "kind": "content_pack",
-      "title": "Cryptanalytic results against ECC",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797516444-cryptanalytic-results/",
+      "title": "Datasette Enrichments Datasette Advent Day 16",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797538696-datasette-enrichments/",
       "status": "live"
     },
     {
-      "slug": "post-post-3-1797516444-scanning-for-model-co",
+      "slug": "post-post-3-1797538696-building-for-the-next",
       "kind": "content_pack",
-      "title": "Scanning for Model Context Protocol MCP servers",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797516444-scanning-for-model-co/",
+      "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreeme",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797538696-building-for-the-next/",
       "status": "live"
     },
     {
-      "slug": "post-post-2-1797516444-gemini-titanium-perfo",
+      "slug": "post-post-2-1797538696-top-5-ai-software-dev",
       "kind": "content_pack",
-      "title": "Gemini Titanium performance in vulnerability discovery and patching",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797516444-gemini-titanium-perfo/",
+      "title": "Top 5 AI Software Development Trends of 2026",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797538696-top-5-ai-software-dev/",
       "status": "live"
     },
     {
-      "slug": "post-post-1-1797516444-exploitation-of-iis2b",
+      "slug": "post-post-1-1797538696-ai-agents-at-fortune",
       "kind": "content_pack",
-      "title": "Exploitation of IIS2Bleed vulnerability in Windows HTTP.sys",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797516444-exploitation-of-iis2b/",
+      "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experi",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797538696-ai-agents-at-fortune/",
       "status": "live"
     }
   ]

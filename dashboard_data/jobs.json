@@ -1,37 +1,33 @@
 {
-  "generated_at": "2026-12-17T14:06:29.573240+00:00",
+  "generated_at": "2026-12-17T20:16:46.104431+00:00",
   "stats": {
     "total_scanned": 12,
     "matched_count": 9,
-    "ai_count": 4,
+    "ai_count": 2,
     "cyber_count": 1,
     "scraping_count": 0,
-    "web_count": 4
+    "web_count": 6
   },
   "jobs": [
     {
-      "id": "jobicy-169559",
-      "title": "Revenue Strategy Associate - AI Solutions Consulting (Mercury)",
+      "id": "jobicy-169670",
+      "title": "Website Developer and Designer (Foundry for Good)",
       "platform": "Jobicy (Live Cloud)",
-      "track": "ai_automation",
-      "url": "https://jobicy.com/jobs/169559-revenue-strategy-associate-ai-solutions-consulting",
+      "track": "web_dashboards",
+      "url": "https://jobicy.com/jobs/169670-website-developer-and-designer",
       "posted_at": "2026-12-17",
       "budget": "Remote / Contract",
       "budget_type": "remote",
       "budget_val": 0,
-      "match_score": 90,
+      "match_score": 86,
       "skills": [
-        "Ai",
-        "Ai Tool",
-        "Workflow",
-        "Mcp"
+        "Ux Design",
+        "Website"
       ],
-      "first_seen_at": "2026-12-17T14:06:29.573240+00:00",
-      "poc_blueprint": "Architecture: n8n workflow connected to OpenAI API and Mercury Sandbox API. 3-Step MVP: Build a mock invoice processing agent, connect it to a React dashboard, and deploy as a demo tool. Flow: User uploads document -> n8n extracts data and categorizes -> Dashboard displays automated reconciliation status.",
-      "client_problem": "Mercury needs a consultant to demonstrate how AI and their financial stack can automate finance workflows for startup customers.",
-      "proposal_draft": "I can help build the automation prototypes and interactive demos you need to show customers how Mercury handles their finance operations. I have experience building custom AI agents and n8n workflows that integrate directly into financial data stacks. Are you looking to build these demos as standalone web apps or as embedded features within the existing Mercury dashboard? Best,\nRoee\n\nI also put together a small working prototype for your setup so you can test the flow directly: https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/poc-jobicy-169559-revenue-strategy-associa/",
-      "poc_live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/poc-jobicy-169559-revenue-strategy-associa/",
-      "poc_verified": true
+      "first_seen_at": "2026-12-17T20:16:46.104431+00:00",
+      "poc_blueprint": "Architecture: Next.js frontend with Tailwind CSS and a headless CMS backend.\n3-Step MVP: 1. Setup Tailwind and typography tokens in Figma. 2. Build responsive landing components in Next.js. 3. Integrate CMS content fetching.\nFlow: User browser -> Next.js Edge Routing -> Headless CMS API -> Rendered Page",
+      "client_problem": "The client needs a mission-driven website developed and designed for non-profit and association support.",
+      "proposal_draft": "Hey, saw you are building out web platforms for mission-driven brands. I regularly build modern interfaces using Next.js and Tailwind, focusing on clean layout and solid component structures. Are you handling the backend logic separately or connecting to a headless CMS right now?\n\nBest,\nRoee"
     },
     {
       "id": "hn-50856553",
@@ -52,37 +48,16 @@
         "Frontend"
       ],
       "first_seen_at": "2026-12-12T00:21:13.346284+00:00",
-      "poc_blueprint": "Architecture: Next.js 14 with App Router and Tailwind CSS. 3-Step MVP: Setup project structure with TypeScript, implement a reusable UI component library, and build a core dashboard view. Flow: API request -> Zustand state management -> Rendered UI components.",
-      "client_problem": "The client is seeking a frontend engineer experienced in React and Next.js to join their team for contract work.",
-      "proposal_draft": "I have extensive experience building complex interfaces with Next.js and Tailwind CSS and can jump into your existing codebase immediately. I focus on clean component architecture and performance-first development for data-heavy dashboards. What is the current state of your design system and component library? Best,\nRoee"
+      "poc_blueprint": "Architecture: Next.js App Router with TypeScript and Zustand for client state management.\n3-Step MVP: 1. Configure TypeScript types and base layout. 2. Implement core UI views using React components. 3. Hook up state management and API routes.\nFlow: User Event -> Zustand Store -> Component Re-render -> DOM Update",
+      "client_problem": "The client requires a remote frontend engineer proficient in React, Next.js, and TypeScript.",
+      "proposal_draft": "Hey, saw you are looking for a remote frontend engineer with deep React and Next.js experience. I build interactive web applications and dashboards using TypeScript and Tailwind for clean, responsive interfaces. Are you leaning toward Next.js App Router for this specific codebase?\n\nBest,\nRoee"
     },
     {
-      "id": "jobicy-169562",
-      "title": "Automation Engineer (Kasada)",
-      "platform": "Jobicy (Live Cloud)",
-      "track": "ai_automation",
-      "url": "https://jobicy.com/jobs/169562-automation-engineer-2",
-      "posted_at": "2026-12-17",
-      "budget": "Remote / Contract",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 81,
-      "skills": [
-        "Automation",
-        "Ai",
-        "Workflow"
-      ],
-      "first_seen_at": "2026-12-17T14:06:29.573240+00:00",
-      "poc_blueprint": "",
-      "client_problem": "Kasada needs an engineer to help automate bot detection and mitigate automated threats to their clients' infrastructure.",
-      "proposal_draft": "I have experience building automated security workflows and can help you scale your bot mitigation processes. I am comfortable working with Python to build the logic that handles threat detection and response. How are you currently managing your bot detection logs and triggering automated responses? Best,\nRoee"
-    },
-    {
-      "id": "jobicy-169541",
-      "title": "Data Science Manager - GTM (Mercury)",
+      "id": "jobicy-169667",
+      "title": "CX Insights Analyst (Instructure)",
       "platform": "Jobicy (Live Cloud)",
       "track": "web_dashboards",
-      "url": "https://jobicy.com/jobs/169541-data-science-manager-gtm",
+      "url": "https://jobicy.com/jobs/169667-cx-insights-analyst",
       "posted_at": "2026-12-17",
       "budget": "Remote / Contract",
       "budget_type": "remote",
@@ -91,10 +66,29 @@
       "skills": [
         "Analytics"
       ],
-      "first_seen_at": "2026-12-17T14:06:29.573240+00:00",
+      "first_seen_at": "2026-12-17T20:16:46.104431+00:00",
       "poc_blueprint": "",
-      "client_problem": "Mercury needs a GTM engine to track attribution and measure the impact of various marketing and sales outreach channels.",
-      "proposal_draft": "I can help build the data visualization layer for your GTM engine to make sense of your marketing attribution data. I specialize in creating interactive dashboards that connect disparate data sources into a single view. What is your primary data source for tracking these multi-channel outreach efforts? Best,\nRoee"
+      "client_problem": "The client needs a CX insights analyst to simplify learning products and customer data.",
+      "proposal_draft": "Hey, saw your opening for a CX insights analyst to support learning platforms. I design analytics dashboards and data workflows that make complex metrics readable. What tools are you currently using to aggregate customer experience data?\n\nBest,\nRoee"
+    },
+    {
+      "id": "jobicy-169638",
+      "title": "Data Engineer (Elevenlabs)",
+      "platform": "Jobicy (Live Cloud)",
+      "track": "web_dashboards",
+      "url": "https://jobicy.com/jobs/169638-data-engineer-8",
+      "posted_at": "2026-12-17",
+      "budget": "Remote / Contract",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 75,
+      "skills": [
+        "Analytics"
+      ],
+      "first_seen_at": "2026-12-17T20:16:46.104431+00:00",
+      "poc_blueprint": "",
+      "client_problem": "The client needs a data engineer to support AI voice research and product scaling.",
+      "proposal_draft": "Hey, saw you are scaling data infrastructure at ElevenLabs. I build Python workflows and data pipelines that handle structured processing efficiently. Are you working primarily with custom Python scripts or orchestrating pipelines via Airflow?\n\nBest,\nRoee"
     },
     {
       "id": "remoteok-1138965",
@@ -116,8 +110,8 @@
       ],
       "first_seen_at": "2026-12-16T02:52:40.590145+00:00",
       "poc_blueprint": "",
-      "client_problem": "UltraViolet Cyber requires a Splunk SOAR engineer to help automate security operations and incident response.",
-      "proposal_draft": "I have a background as a SOC Tier 1 Analyst and understand the automation requirements needed to streamline incident response. I can help build and maintain the playbooks that reduce manual overhead in your security operations. Which specific security tools are you currently integrating into your SOAR environment? Best,\nRoee"
+      "client_problem": "The client needs a Splunk SOAR engineer to manage security operations and automation platforms.",
+      "proposal_draft": "Hey, saw you need a Splunk SOAR engineer for your security operations platform. As a SOC Tier 1 analyst, I build automation playbooks and incident triage workflows to reduce alert fatigue. Are you currently using Python for custom SOAR app integrations?\n\nBest,\nRoee"
     },
     {
       "id": "remotive-2069746",
@@ -137,11 +131,11 @@
       ],
       "first_seen_at": "2026-12-16T17:52:03.828270+00:00",
       "poc_blueprint": "",
-      "client_problem": "Mitre Media needs a full-stack engineer to build AI-driven financial tools and data-rich user experiences.",
-      "proposal_draft": "I have experience building AI-powered apps and can help you integrate LLMs into your financial data tools. I am proficient in Rails and frontend frameworks, making me a good fit for your full-stack needs. How are you currently handling the latency between your LLM calls and the UI updates? Best,\nRoee"
+      "client_problem": "The client needs a full-stack Ruby on Rails tech lead to build AI-driven financial data tools.",
+      "proposal_draft": "Hey, saw you are scaling AI tools and data insights for financial platforms. I build backend integrations and custom interfaces that connect LLMs with structured databases. Are you managing LLM context windows directly in Rails or offloading to Python microservices?\n\nBest,\nRoee"
     },
     {
-      "id": "wwr-608263890",
+      "id": "wwr-586938470",
       "title": "Paynada: AI Data Analyst - Merchant Acquisition",
       "platform": "WeWorkRemotely (Live Cloud)",
       "track": "ai_automation",
@@ -156,11 +150,11 @@
       ],
       "first_seen_at": "2026-12-16T17:52:03.828270+00:00",
       "poc_blueprint": "",
-      "client_problem": "Paynada needs an AI data analyst to analyze merchant acquisition data and improve their sales process.",
-      "proposal_draft": "I can build the automated analysis workflows you need to better understand merchant objections and acquisition trends. I have experience using Python to process sales data and visualize it in actionable dashboards. What format is your current merchant acquisition data stored in? Best,\nRoee"
+      "client_problem": "The client needs an AI data analyst to optimize merchant acquisition processes.",
+      "proposal_draft": "Hey, saw you are looking for an AI data analyst to help with merchant acquisition workflows. I build Python and n8n pipelines that automate lead scoring and CRM data enrichment. Are you currently pulling merchant data via a specific payment gateway API?\n\nBest,\nRoee"
     },
     {
-      "id": "wwr-366920182",
+      "id": "wwr-665443620",
       "title": "Stripe: Product Designer, Terminal",
       "platform": "WeWorkRemotely (Live Cloud)",
       "track": "web_dashboards",
@@ -175,8 +169,8 @@
       ],
       "first_seen_at": "2026-12-13T22:43:56.149868+00:00",
       "poc_blueprint": "",
-      "client_problem": "Stripe needs a product designer to work on their Terminal financial infrastructure platform.",
-      "proposal_draft": "I have a strong background in UI/UX design and can help you build intuitive interfaces for your financial infrastructure products. I focus on creating clean, functional designs that improve user workflows in complex dashboards. Do you have an existing design system in Figma that I would be working within? Best,\nRoee"
+      "client_problem": "The client needs a product designer to work on Stripe Terminal payment infrastructure.",
+      "proposal_draft": "Hey, saw you are hiring a product designer for Stripe Terminal hardware and software experiences. I design user interfaces and interactive dashboards focusing on clear user flows in Figma. Are you designing primarily for embedded mobile SDKs or standalone merchant dashboards?\n\nBest,\nRoee"
     },
     {
       "id": "remoteok-1138911",
@@ -194,8 +188,8 @@
       ],
       "first_seen_at": "2026-12-15T03:25:37.721506+00:00",
       "poc_blueprint": "",
-      "client_problem": "Ensono needs an AI software engineer to develop impactful AI solutions for their clients.",
-      "proposal_draft": "I can help you build and deploy custom AI agents and automation workflows that solve specific business problems for your clients. I have experience with Python and n8n and can help you move from prototype to production quickly. What is the primary use case you are currently prioritizing for your AI solutions? Best,\nRoee"
+      "client_problem": "The client needs an AI software engineer to build innovative managed service solutions.",
+      "proposal_draft": "Hey, saw you are expanding your AI engineering team for managed services. I build custom AI apps, chatbots, and Python automation workflows tailored to enterprise tech stacks. Are you deploying these models on AWS or utilizing managed API endpoints?\n\nBest,\nRoee"
     }
   ]
 }

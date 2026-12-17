@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; connect-src 'self' https://*.workers.dev https://*.up.railway.app; object-src 'none'; base-uri 'self'; frame-ancestors 'none'">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>AI Attack Tools and Tech Debt — Publish Pack</title>
+  <title>Datasette Enrichments Datasette Advent Day 16 — Publish Pack</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -22,28 +22,24 @@
 
       <section class="card" dir="rtl">
         <h2 style="margin:0 0 8px; font-size:1rem;">2. פוסט מוכן + תגובה ראשונה</h2>
-        <pre id="post-body">השקט שלפני הסערה ב SOC הוא כבר לא מה שהיה פעם, במיוחד כשהתוקפים עוברים לאוטומציה מלאה.
+        <pre id="post-body">במקום לכתוב שאילתות מורכבות ידנית, העדכון החדש של Datasette מאפשר לסוכן AI להציע ולקבוע בעצמו את תהליכי העשרת הנתונים בבסיס הנתונים.
 
-אנחנו רואים כלים כמו ARTEX שסורקים את הארגון לא בחיפוש אחרי Zero Day מתוחכם, אלא פשוט מחברים יחד עשרות הגדרות שגויות וסיסמאות חשופות שמצאו בדרך.
+המנגנון החדש משלב את Datasette Agent כך שהוא מנתח את הטבלאות ומריץ טרנספורמציות שורה אחרי שורה, בין אם מדובר בגיאוקודינג או במיצוי טקסט בעזרת Regular Expressions.
 
-התוקפים היום לא צריכים להיות מתוחכמים, הם רק צריכים להיות מהירים יותר מהצוות שמנסה לסגור את החוב הטכני.
+מתחת למכסה המנוע, מדובר במעבר מעבודה פסיבית של מודל שפה לעבודה אקטיבית שבה הסוכן מבין את סכמת הנתונים ומכין את תהליכי ה ETL באופן עצמאי.
 
-בפועל, זה אומר שכל מערכת פריפריאלית ששכחנו לעדכן או חשפנו בטעות ב GitHub הופכת למטרה מיידית.
+בפועל, מה שזה אומר למפתחים הוא שהאינטגרציה בין כלי AI לבסיסי נתונים מתקדמת לשלב שבו הסוכן מתפקד כארכיטקט נתונים לכל דבר ועניין.
 
-צוותי ה SOC צריכים להפסיק להסתכל רק על הליבה ולהתחיל לנטר את הרעש הסטטי של סריקות אוטומטיות על נכסים משניים.
+איך אתם משלבים כיום סוכנים בתוך צינורות עיבוד הנתונים שלכם בייצור?
 
-אם הארגון שלכם לא מנהל את החוב הטכני שלו כאילו הוא פצצה מתקתקת, כנראה שסוכן AI כבר מצא את הדרך פנימה.
-
-מה האסטרטגיה שלכם לזיהוי תנועה רוחבית של סוכנים אוטונומיים ברשת הארגונית?
-
-#CyberSecurity #SOC #ThreatIntelligence #AI #InfoSec</pre>
+#DataEngineering #AIAgents #Databases #Python #SoftwareArchitecture</pre>
         <div class="btns" dir="ltr">
           <button type="button" id="btn-copy-post">Copy Post Text</button>
           <button type="button" class="ghost" id="btn-copy-comment">Copy 1st Comment Link</button>
         </div>
         <p style="font-size:12px; color:var(--ink2); margin:14px 0 4px;">תגובה ראשונה (לשמירה על חשיפה אורגנית):</p>
-        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך Krebs on Security:
-https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/</pre>
+        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך Simon Willison:
+https://simonwillison.net/2026/Dec/16/datasette-enrichments/</pre>
         <div id="pack-status" dir="ltr" style="font-size:13px; color:#5ec28f; min-height:20px; margin-top:8px;"></div>
       </section>
     </div>

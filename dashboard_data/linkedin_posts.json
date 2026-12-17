@@ -1,98 +1,98 @@
 {
-  "generated_at": "2026-12-17T14:07:24.463029+00:00",
+  "generated_at": "2026-12-17T20:18:16.421701+00:00",
   "stats": {
     "total_drafted": 4,
-    "cyber_count": 3,
-    "ai_count": 1
+    "cyber_count": 2,
+    "ai_count": 2
   },
   "posts": [
     {
-      "id": "post-1-1797516444",
-      "topic": "Exploitation of IIS2Bleed vulnerability in Windows HTTP.sys",
+      "id": "post-1-1797538696",
+      "topic": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
       "category": "cyber_soc",
-      "source_url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
-      "source_platform": "BleepingComputer (Security & Incidents)",
+      "source_url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+      "source_platform": "The Hacker News (Cybersecurity & Threats)",
       "posted_at": "Updated 2026-12-17 (Auto)",
-      "credibility_score": "10/10",
-      "credibility_rationale": "Direct reporting from Microsoft security advisory and CISA KEV catalog inclusion.",
+      "credibility_score": "9/10",
+      "credibility_rationale": "Detailed disclosure by Bloom Security showing empirical test results with download metrics from enterprise environments.",
       "key_takeaways": [
-        "IIS2Bleed CVE-2026-145705 allows heap memory disclosure from privileged processes.",
-        "Attackers are actively targeting ASP.NET applications including SharePoint and Exchange.",
-        "CISA has mandated patching for FCEB agencies due to active exploitation."
+        "Stale references in natural language agent skills create new supply chain attack vectors.",
+        "Over 200,000 downloads were recorded within 48 hours for researcher-planted placeholder packages.",
+        "Autonomous agents retry failed installs by searching registries and picking plausible results."
       ],
-      "post_angle": "SOC & Ops: Focusing on the rapid transition from patch release to active exploitation in the wild.",
-      "opening_hook": "העדכון האחרון של מיקרוסופט על IIS2Bleed הוא תזכורת כואבת למהירות שבה פגיעות הופכת לאיום פעיל.",
-      "linkedin_post": "העדכון האחרון של מיקרוסופט על IIS2Bleed הוא תזכורת כואבת למהירות שבה פגיעות הופכת לאיום פעיל. כשמדובר בפרצה בדרייבר הליבה של Windows HTTP.sys שמאפשרת חשיפת זיכרון heap מתהליכים מורשים, חלון ההזדמנויות של צוותי ה SOC נסגר תוך ימים בודדים. ראינו כבר דיווחים על תקיפות פעילות נגד שרתי Exchange ו SharePoint, מה שמציב את ה Patch Tuesday האחרון בראש סדר העדיפויות לכל מי שמנהל תשתיות On-premises.\n\nבתכלס, עבור צוותי ה SOC וה-IT, זה אומר שסריקות פגיעות פשוטות כבר לא מספיקות. אם השרתים שלכם חשופים לאינטרנט ומריצים ASP.NET, אתם צריכים לוודא שה-Patch הוטמע מיד, כי התוקפים כבר לא מחכים ל PoC ציבורי. הניצול של הפרצה הזו מאפשר שליפת מחרוזות חיבור לבסיסי נתונים וסיסמאות, מה שהופך כל רגע של עיכוב בתיקון לסיכון ממשי לחדירה עמוקה לרשת הארגונית.\n\nהאם הצוות שלכם כבר סיים את סבב ה Patching לכל ה Endpoints הרלוונטיים השבוע?\n\n#CyberSecurity #SOC #WindowsSecurity #InfoSec #PatchManagement",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797516444-exploitation-of-iis2b/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797516444-exploitation-of-iis2b/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:\nhttps://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך BleepingComputer: IIS2Bleed CVE-2026-145705 allows heap memory disclosure from privileged processes."
+      "post_angle": "פוסט א (זווית מהשטח / SOC & Ops) - נפתח בתרחיש מוכר מתוך לוגים של התנהגות סוכנים, מראה איך הפרימיטיב של skills מייצר סיכון חדש שלא היה קיים במאגרים מסורתיים.",
+      "opening_hook": "כשאנליסט SOC רואה ניסיון התקנה חוזר בלוגים, הוא בדרך כלל מחפש סקריפט זדוני מוכר, אבל מה קורה כשהסוכן האוטונומי בעצמו מחליט להוריד חבילה שננטשה?",
+      "linkedin_post": "כשאנליסט SOC רואה ניסיון התקנה חוזר בלוגים, הוא בדרך כלל מחפש סקריפט זדוני מוכר, אבל מה קורה כשהסוכן האוטונומי בעצמו מחליט להוריד חבילה שננטשה?\n\nמחקר חדש של Bloom Security חושף מתקפת שרשרת אספקה שבה סוכני AI בארגוני ענק הורידו חבילות שהושארו ללא בעלות, עם למעלה ממאתיים אלף הורדות בתוך ארבעים ושמונה שעות בלבד.\n\nהמנגנון נשען על קובצי הוראות טבעיים שבהם סוכנים ניגשים לרכיבי תוכנה חיצוניים, וכאשר הפניה הופכת ליתומה, הסוכן מנסה לחפש חלופה במרשם הציבורי ולבחור את התוצאה הראשונה שנראית לו סבירה.\n\nבפועל, מה שזה אומר לצוותי האבטחה ביום־יום הוא שכל תהליך אוטומטי שבו הסוכן מתקין חבילות באופן עצמאי חשוף לחטיפת זהות של שם החבילה מבלי ששועתקה שורת קוד אחת ב מאגרים המקוריים.\n\nאיך צוותי ה SOC שלכם מתכוננים לניטור של התנהגות סוכנים שכזו ברשתות הארגוניות?\n\n#CyberSecurity #SOC #SupplyChain #AIAgents #DevSecOps",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797538696-ai-agents-at-fortune/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797538696-ai-agents-at-fortune/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך The Hacker News:\nhttps://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך The Hacker News: Stale references in natural language agent skills create new supply chain attack vectors."
     },
     {
-      "id": "post-2-1797516444",
-      "topic": "Gemini Titanium performance in vulnerability discovery and patching",
+      "id": "post-2-1797538696",
+      "topic": "Top 5 AI Software Development Trends of 2026",
       "category": "ai_agents",
-      "source_url": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/",
+      "source_url": "https://latent.space/p/top-5-ai-dev-trends-2026/",
       "source_platform": "Latent Space (AI Engineering & Agents)",
       "posted_at": "Updated 2026-12-17 (Auto)",
       "credibility_score": "9/10",
-      "credibility_rationale": "Detailed breakdown of performance benchmarks from Google DeepMind's evaluation report.",
+      "credibility_rationale": "Authored by prominent engineering and AI community leaders, documenting architectural shifts in tool usage across the industry.",
       "key_takeaways": [
-        "Gemini Titanium achieved 77.1% pass rate on CWE-Bench v2 for automated patching.",
-        "The model identified 140 previously unknown vulnerabilities in Chromium.",
-        "Performance on reverse engineering tasks reached 99.2% on SRE-Bench."
+        "Agent harnesses like Claude Code shifted execution from local laptops to isolated cloud environments.",
+        "The industry transitioned from fully autonomous dark factories to dim factories requiring human code review.",
+        "Token-maxxing challenges led companies to actively rein in infrastructure and inference costs."
       ],
-      "post_angle": "פירוק מנגנון הנדסי: ניתוח היכולות של Gemini Titanium בביצוע משימות אבטחה מורכבות.",
-      "opening_hook": "המספרים סביב Gemini Titanium מראים שאנחנו עוברים מעידן של כלי עזר לעידן של סוכני אבטחה אוטונומיים.",
-      "linkedin_post": "המספרים סביב Gemini Titanium מראים שאנחנו עוברים מעידן של כלי עזר לעידן של סוכני אבטחה אוטונומיים. המודל החדש, שפותח בשיתוף עם Wiz, מציג יכולות מרשימות של 77.1 אחוז הצלחה בתיקון פגיעויות ב CWE-Bench וזיהוי של 140 באגים לא מוכרים ב Chromium. מה שבאמת תפס את העין שלי זה ה-99.2 אחוז ב SRE-Bench, שמדד את היכולת של המודל לבצע הנדסה לאחור לתוכנות מקומפלות ללא גישה לקוד המקור.\n\nבתכלס, זה אומר שמפתחים וצוותי אבטחה הולכים לקבל עזרה משמעותית ב Review של קוד ובזיהוי חולשות לפני שהן מגיעות ל Production. היכולת להעריך אם באג הוא בר ניצול ולהציע Patch שעובר את כל הטסטים הקיימים היא קפיצת מדרגה שמשנה את הדינמיקה של ה CI/CD. אנחנו כבר לא מדברים על מודל שרק כותב קוד, אלא על כזה שמבין את הארכיטקטורה של המערכת ומחפש בה חורים בצורה אקטיבית.\n\nאיך אתם רואים את השילוב של סוכנים כאלה בתהליכי ה DevSecOps שלכם בשנה הקרובה?\n\n#AIAgents #CyberSecurity #DevSecOps #Gemini #MachineLearning",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797516444-gemini-titanium-perfo/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797516444-gemini-titanium-perfo/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Latent Space:\nhttps://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Latent Space: Gemini Titanium achieved 77.1% pass rate on CWE-Bench v2 for automated patching."
+      "post_angle": "פוסט ד (לקח לבוני מערכות ואוטומציות) - מחבר בין המעבר לשימוש בעננים מבודדים לסוכנים לבין ההחלטה הארכיטקטונית של ניהול עלויות וביקורת.",
+      "opening_hook": "הפסקנו להשאיר את המחשב נייד פתוח בלילה כדי שהסוכן יריץ קוד, אבל המעבר למפעלים מנוהלים בענן מציב אתגר ארכיטקטוני חדש לגmרי עבור מפתחים.",
+      "linkedin_post": "הפסקנו להשאיר את המחשב נייד פתוח בלילה כדי שהסוכן יריץ קוד, אבל המעבר למפעלים מנוהלים בענן מציב אתגר ארכיטקטוני חדש לגמרי עבור מפתחים.\n\nסיכום שנת העבודה של Latent Space מצביע על כך שהמעבר לכלים מנוהלים כמו Claude Code ו Cloud Codex הזיז את כל עומס העבודה למחשבים מבודדים ומרוחקים.\n\nבמקום עבודה ממוחשבת מקומית, ארגונים עוברים למודל של dim factories שבהן הקוד מורץ ברקע תוך שמירה על מעורבות סלקטיבית של המפתחים בבדיקות ו ב ביקורת קוד.\n\nבפועל, מה שזה אומר לצוותי הפיתוח הוא שהצורך בניהול תקציבי טוקנים וניטור עלויות הפך קריטי בדיוק כמו ניהול ה זיכרון והביצועים של השרתים עצמם.\n\nאיך אתם מאזנים היום בין הרצון להריץ סוכנים אוטונומיים ברקע לבין השליטה בהוצאות הענן?\n\n#AIEngineering #CloudArchitecture #LLM #Automation #SoftwareEngineering",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797538696-top-5-ai-software-dev/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797538696-top-5-ai-software-dev/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Latent Space:\nhttps://latent.space/p/top-5-ai-dev-trends-2026/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Latent Space: Agent harnesses like Claude Code shifted execution from local laptops to isolated cloud environments."
     },
     {
-      "id": "post-3-1797516444",
-      "topic": "Scanning for Model Context Protocol MCP servers",
+      "id": "post-3-1797538696",
+      "topic": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
       "category": "cyber_soc",
-      "source_url": "https://isc.sans.edu/diary/rss/33596",
-      "source_platform": "SANS ISC Handler Diaries",
-      "posted_at": "Updated 2026-12-17 (Auto)",
-      "credibility_score": "9/10",
-      "credibility_rationale": "Data-driven research from SANS ISC honeypots monitoring real-world scan traffic.",
-      "key_takeaways": [
-        "2,969 MCP-related requests were logged across two honeypots over three months.",
-        "Exposed MCP servers reveal the full toolset available to an AI agent.",
-        "Scanners are actively probing for /mcp and JSON-RPC endpoints."
-      ],
-      "post_angle": "זווית סקפטית: בחינת החשיפה של סוכני AI דרך פרוטוקול MCP והסיכונים הכרוכים בכך.",
-      "opening_hook": "הפרוטוקול שנועד לחבר סוכני AI לכלים חיצוניים הופך למטרה חדשה לסורקים ברשת.",
-      "linkedin_post": "הפרוטוקול שנועד לחבר סוכני AI לכלים חיצוניים הופך למטרה חדשה לסורקים ברשת. הנתונים מה-Honeypots של SANS ISC מראים אלפי פניות לנקודות קצה של MCP, מה שמעיד על כך שתוקפים כבר מבינים ששרת MCP חשוף הוא בעצם תפריט של כל מה שהסוכן שלכם מסוגל לעשות. כשאתם חושפים שרת כזה לאינטרנט, אתם לא רק חושפים API, אתם חושפים את היכולות של הסוכן לבצע פעולות בשמכם.\n\nבתכלס, זה אומר שכל מי שבונה סוכני AI חייב להתייחס ל MCP כאל רכיב קריטי לאבטחה. אם השרת שלכם נגיש לכל דורש, אתם מזמינים תוקפים לבצע אינטראקציה עם הכלים של הסוכן שלכם, מה שעלול להוביל ל Prompt Injection או לשימוש לרעה בהרשאות שהסוכן קיבל. אבטחה של סוכני AI מתחילה בניהול גישה קפדני לכל נקודת קצה שמאפשרת תקשורת עם המודל.\n\nהאם אתם מוודאים ששרתי ה MCP שלכם מוגנים מאחורי אימות חזק או שהם חשופים לכל העולם?\n\n#AI #CyberSecurity #MCP #AgentSecurity #ThreatIntelligence",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797516444-scanning-for-model-co/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797516444-scanning-for-model-co/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך SANS ISC Handler Diaries:\nhttps://isc.sans.edu/diary/rss/33596",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך SANS ISC Handler Diaries: 2,969 MCP-related requests were logged across two honeypots over three months."
-    },
-    {
-      "id": "post-4-1797516444",
-      "topic": "Cryptanalytic results against ECC",
-      "category": "cyber_soc",
-      "source_url": "https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html",
-      "source_platform": "Schneier on Security (Cryptography, Security & AI)",
+      "source_url": "https://blog.cloudflare.com/terms-and-privacy-policy-update/",
+      "source_platform": "Cloudflare Blog (Security & Engineering)",
       "posted_at": "Updated 2026-12-17 (Auto)",
       "credibility_score": "8/10",
-      "credibility_rationale": "Expert commentary on academic cryptanalytic research regarding ECC strength.",
+      "credibility_rationale": "Official engineering and legal updates from Cloudflare addressing operational realities of machine-speed threats.",
       "key_takeaways": [
-        "New cryptanalytic results against Elliptic Curve Cryptography ECC were published.",
-        "The practical impact remains debated due to high constant factors in the attacks.",
-        "The trajectory of these attacks has shifted rapidly within 24 hours."
+        "AI accelerates vulnerability discovery, shrinking the window between discovery and exploitation.",
+        "Subscription agreements require updates to handle data processing for real-time automated threat response.",
+        "Transparency commitments and warrant canaries remain unchanged despite rapid infrastructure changes."
       ],
-      "post_angle": "לקח לבוני מערכות ואוטומציות: חשיבות הגמישות הארכיטקטונית מול איומים על קריפטוגרפיה.",
-      "opening_hook": "האם ה ECC שאנחנו מסתמכים עליו היום בדרך להפוך ללא רלוונטי?",
-      "linkedin_post": "האם ה ECC שאנחנו מסתמכים עליו היום בדרך להפוך ללא רלוונטי? הפרסומים האחרונים בתחום הקריפטואנליזה מראים שינוי משמעותי בגישה נגד עקומות אליפטיות, עם תוצאות שפורסמו בהפרש של יום אחד בלבד. אמנם כרגע מדובר בתוצאות אקדמיות עם פקטורים קבועים שהופכים אותן ללא מעשיות לשימוש מיידי, אבל המהירות שבה התחום הזה זז צריכה להדליק נורה אדומה לכל מי שמתכנן מערכות אבטחה לטווח ארוך.\n\nבתכלס, עבור מפתחים וארכיטקטים, זה אומר שגמישות היא שם המשחק. אל תבנו מערכות שנעולות על אלגוריתם יחיד ללא יכולת החלפה מהירה. המציאות שבה מחקר קריפטוגרפי יכול לערער הנחות יסוד תוך שעות מחייבת אותנו לתכנן את ה Infrastructure שלנו בצורה כזו שנוכל לבצע Migration מהיר לאלגוריתמים עמידים יותר במידת הצורך. האבטחה של מחר תלויה ביכולת שלנו להגיב לשינויים במתמטיקה שעליה הכל מבוסס.\n\nאיך אתם מתכננים את הארכיטקטורה שלכם כדי להתמודד עם שינויים פתאומיים בסטנדרטים של הצפנה?\n\n#Cryptography #CyberSecurity #ECC #Infrastructure #SecurityArchitecture",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797516444-cryptanalytic-results/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797516444-cryptanalytic-results/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Schneier on Security:\nhttps://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Schneier on Security: New cryptanalytic results against Elliptic Curve Cryptography ECC were published."
+      "post_angle": "פוסט ג (זווית סקפטית / Reality Check) - מאתגר את ההנחה שחוזים משפטיים ותשתיות אבטחה קלאסיות יכולים להישאר ללא שינוי כשהתוקפים פועלים במהירות מכונה.",
+      "opening_hook": "כולם מדברים על אוטומציה של הגנה בסייבר, אבל מעטים מבינים שהחוזה המשפטי והארכיטקטורה של התשתיות צריכים להשתנות יחד כדי לעמוד בקצב של תוקפים מבוססי AI.",
+      "linkedin_post": "כולם מדברים על אוטומציה של הגנה בסייבר, אבל מעטים מבינים שהחוזה המשפטי והארכיטקטורה של התשתיות צריכים להשתנות יחד כדי לעמוד בקצב של תוקפים מבוססי AI.\n\nהעדכונים האחרונים של Cloudflare לתנאי השירות מבהירים שפרק הזמן בין גילוי חולשה לבין ניצול שלה התקצר משמעותית ברמת מכונה.\n\nהמשמעות היא שמערכות ההגנה חייבות להגיב בזמן אמת, מה שדורש שינוי מהותי באופן שבו מערכות ענן מעבדות נתונים ומנהלות הסכמים מול הלקוחות.\n\nבפועל, מה שזה אומר לצוותי האבטחה הוא שארכיטקטורת ההגנה חייבת להיות מובנית בתוך שכבות הרשת עוד לפני שמתחילים לאסוף לוגים לתוך ה SIEM הארגוני.\n\nהאם התשתיות שלכם ערוכות להגיב לאיומים בקצב שבו מודלים מזהים חולשות חדשות בשטח?\n\n#CloudSecurity #CyberDefense #Infrastructure #SecurityOperations #AI",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797538696-building-for-the-next/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797538696-building-for-the-next/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Cloudflare Blog:\nhttps://blog.cloudflare.com/terms-and-privacy-policy-update/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Cloudflare Blog: AI accelerates vulnerability discovery, shrinking the window between discovery and exploitation."
+    },
+    {
+      "id": "post-4-1797538696",
+      "topic": "Datasette Enrichments Datasette Advent Day 16",
+      "category": "ai_agents",
+      "source_url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+      "source_platform": "Simon Willison (AI Agents & LLM Architecture)",
+      "posted_at": "Updated 2026-12-17 (Auto)",
+      "credibility_score": "9/10",
+      "credibility_rationale": "Direct technical update from Simon Willison detailing agent-driven configurations for database table enrichments.",
+      "key_takeaways": [
+        "Datasette Enrichments allow row-by-row transformations like regex extraction and geocoding.",
+        "The latest release integrates Datasette Agent to suggest and configure enrichments autonomously.",
+        "AI agents act as configuration partners directly inside data processing pipelines."
+      ],
+      "post_angle": "פוסט ב (פירוק מנגנון הנדסי) - צולל ישר לאינטגרציה שבה סוכן מציג ומגדיר טרנספורמציות נתונים שורה אחרי שורה במסד נתונים.",
+      "opening_hook": "במקום לכתוב שאילתות מורכבות ידנית, העדכון החדש של Datasette מאפשר לסוכן AI להציע ולקבוע בעצמו את תהליכי העשרת הנתונים בבסיס הנתונים.",
+      "linkedin_post": "במקום לכתוב שאילתות מורכבות ידנית, העדכון החדש של Datasette מאפשר לסוכן AI להציע ולקבוע בעצמו את תהליכי העשרת הנתונים בבסיס הנתונים.\n\nהמנגנון החדש משלב את Datasette Agent כך שהוא מנתח את הטבלאות ומריץ טרנספורמציות שורה אחרי שורה, בין אם מדובר בגיאוקודינג או במיצוי טקסט בעזרת Regular Expressions.\n\nמתחת למכסה המנוע, מדובר במעבר מעבודה פסיבית של מודל שפה לעבודה אקטיבית שבה הסוכן מבין את סכמת הנתונים ומכין את תהליכי ה ETL באופן עצמאי.\n\nבפועל, מה שזה אומר למפתחים הוא שהאינטגרציה בין כלי AI לבסיסי נתונים מתקדמת לשלב שבו הסוכן מתפקד כארכיטקט נתונים לכל דבר ועניין.\n\nאיך אתם משלבים כיום סוכנים בתוך צינורות עיבוד הנתונים שלכם בייצור?\n\n#DataEngineering #AIAgents #Databases #Python #SoftwareArchitecture",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797538696-datasette-enrichments/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797538696-datasette-enrichments/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Simon Willison:\nhttps://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Simon Willison: Datasette Enrichments allow row-by-row transformations like regex extraction and geocoding."
     }
   ]
 }
