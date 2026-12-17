@@ -1,98 +1,98 @@
 {
-  "generated_at": "2026-12-16T22:54:08.707949+00:00",
+  "generated_at": "2026-12-17T14:07:24.463029+00:00",
   "stats": {
     "total_drafted": 4,
-    "cyber_count": 2,
-    "ai_count": 2
+    "cyber_count": 3,
+    "ai_count": 1
   },
   "posts": [
     {
-      "id": "post-1-1797461648",
-      "topic": "Redundant crawler requests and network efficiency",
+      "id": "post-1-1797516444",
+      "topic": "Exploitation of IIS2Bleed vulnerability in Windows HTTP.sys",
       "category": "cyber_soc",
-      "source_url": "https://blog.cloudflare.com/crawler-waste-freshness/",
-      "source_platform": "Cloudflare Blog (Security & Engineering)",
-      "posted_at": "Updated 2026-12-16 (Auto)",
-      "credibility_score": "9/10",
-      "credibility_rationale": "Data-driven analysis from Cloudflare's network telemetry, providing concrete metrics on crawler behavior.",
-      "key_takeaways": [
-        "32% of crawler requests are redundant.",
-        "14% of requests are loops occurring within a single minute.",
-        "Redundant crawling wastes origin resources and risks IP blocking."
-      ],
-      "post_angle": "SOC & Ops: Analyzing traffic patterns to identify inefficiencies and potential misconfigurations in automated scrapers.",
-      "opening_hook": "אם אתם מנהלים ניטור תעבורה ב SOC, כדאי שתסתכלו רגע על הלוגים של הבוטים שלכם.",
-      "linkedin_post": "אם אתם מנהלים ניטור תעבורה ב SOC, כדאי שתסתכלו רגע על הלוגים של הבוטים שלכם.\n\nמסתבר ששליש מהבקשות שמגיעות מצד סורקים הן מיותרות לחלוטין, כשחלקן הגדול הן פשוט לופים שחוזרים על עצמם בטווח של פחות מדקה.\n\nבפועל, זה אומר שצוותי התשתית והאבטחה מבזבזים משאבי שרת יקרים על בקשות שחוזרות על מידע שכבר קיים אצל הסורק, מה שמעלה את הסיכון לחסימות מיותרות של כתובות IP לגיטימיות.\n\nבתכלס, הגיע הזמן להטמיע מנגנוני זיהוי חכמים יותר שיודעים להבדיל בין רענון תוכן אמיתי לבין סריקה רובוטית עיוורת שרק מעמיסה על המערכת.\n\nבמקום לחסום גורף, אפשר לייעל את הגישה למידע ולחסוך המון רעש ב SIEM שלכם.\n\nמה הנתון הכי מפתיע שראיתם בטראפיק של הבוטים אצלכם לאחרונה?\n\n#CyberSecurity #SOC #NetworkMonitoring #Cloudflare #Automation",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797461648-redundant-crawler-req/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797461648-redundant-crawler-req/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Cloudflare Blog:\nhttps://blog.cloudflare.com/crawler-waste-freshness/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Cloudflare Blog: 32% of crawler requests are redundant."
-    },
-    {
-      "id": "post-2-1797461648",
-      "topic": "NVIDIA Kumo-Labs Tabular Language Prediction",
-      "category": "ai_agents",
-      "source_url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-      "source_platform": "Hugging Face Blog (AI Models & Engineering)",
-      "posted_at": "Updated 2026-12-16 (Auto)",
-      "credibility_score": "9/10",
-      "credibility_rationale": "Technical documentation from NVIDIA and Hugging Face regarding a specific research model for tabular data.",
-      "key_takeaways": [
-        "LLMs struggle to reason over large tables due to context window limits.",
-        "Tabular Language Prediction TLP uses foundation model encoders to guide predictions.",
-        "Reduces the need for manual feature engineering."
-      ],
-      "post_angle": "פירוק מנגנון הנדסי: איך המודל החדש של NVIDIA פותר את בעיית הטיפול בנתונים טבלאיים בתוך LLM.",
-      "opening_hook": "כולנו יודעים ש LLM הם מפלצות בעיבוד טקסט, אבל ברגע שזורקים עליהם טבלאות גדולות, הביצועים צונחים.",
-      "linkedin_post": "כולנו יודעים ש LLM הם מפלצות בעיבוד טקסט, אבל ברגע שזורקים עליהם טבלאות גדולות, הביצועים צונחים.\n\nהבעיה היא שהמרת טבלאות לטקסט רציף לא רק מאבדת את המבנה הארגוני, ושורפת את ה context window במהירות שיא.\n\nהמודל החדש של NVIDIA, ה TLP, מנסה לשנות את זה על ידי שילוב של Tabular Foundation Model שמנחה את ה LLM בביצוע תחזיות על בסיס נתונים טבלאיים.\n\nבפועל, זה אומר שצוותי דאטה ואבטחה יכולים להפסיק להשקיע שעות בפיצ'ר אינג'ינירינג ידני ולתת למודל להבין את ההקשר של העמודות והתוכן בצורה חכמה.\n\nבתכלס, זה כלי משנה משחק למי שבונה סוכני AI שמנתחים לוגים או רשומות פיננסיות בזמן אמת.\n\nאיך אתם מתמודדים היום עם הזרקת דאטה טבלאי למודלים שלכם?\n\n#AI #LLM #NVIDIA #DataScience #MachineLearning",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797461648-nvidia-kumo-labs-tabu/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797461648-nvidia-kumo-labs-tabu/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Hugging Face Blog:\nhttps://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Hugging Face Blog: LLMs struggle to reason over large tables due to context window limits."
-    },
-    {
-      "id": "post-3-1797461648",
-      "topic": "Apple December 2026 security patches",
-      "category": "cyber_soc",
-      "source_url": "https://isc.sans.edu/diary/rss/33626",
-      "source_platform": "SANS ISC Handler Diaries",
-      "posted_at": "Updated 2026-12-16 (Auto)",
+      "source_url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+      "source_platform": "BleepingComputer (Security & Incidents)",
+      "posted_at": "Updated 2026-12-17 (Auto)",
       "credibility_score": "10/10",
-      "credibility_rationale": "Direct reporting from SANS ISC on official CVE releases and patch statistics.",
+      "credibility_rationale": "Direct reporting from Microsoft security advisory and CISA KEV catalog inclusion.",
       "key_takeaways": [
-        "331 vulnerabilities patched in the December 2026 update.",
-        "Multiple sandbox escape issues addressed.",
-        "CVE-2026-112411 allows kernel memory disclosure."
+        "IIS2Bleed CVE-2026-145705 allows heap memory disclosure from privileged processes.",
+        "Attackers are actively targeting ASP.NET applications including SharePoint and Exchange.",
+        "CISA has mandated patching for FCEB agencies due to active exploitation."
       ],
-      "post_angle": "זווית סקפטית: בחינת קצב העדכונים של אפל מול ספקיות אחרות והמשמעות של sandbox escape.",
-      "opening_hook": "331 חולשות אבטחה בסט עדכונים אחד של אפל זה מספר שקשה להתעלם ממנו.",
-      "linkedin_post": "331 חולשות אבטחה בסט עדכונים אחד של אפל זה מספר שקשה להתעלם ממנו.\n\nלמרות שהמספר הזה נראה גבוה, כשמסתכלים על הגרפים של השנים האחרונות, אפל עדיין שומרת על קצב תיקונים מתון יחסית לענקיות תוכנה אחרות כמו מיקרוסופט.\n\nהאם זה אומר שהקוד שלהם בטוח יותר או שהם פשוט מתקנים פחות?\n\nהתשובה כנראה מורכבת יותר, במיוחד כשרואים חולשות כמו CVE-2026-112411 שמאפשרות חשיפת זיכרון קרנל.\n\nבפועל, זה אומר שצוותי ה SOC צריכים להמשיך להניח שכל sandbox הוא פגיע ושיש לתעדף את העדכונים האלו מיד בארגונים שבהם המכשירים האלו הם חלק מהציוד המשרדי.\n\nבתכלס, אל תסתנוורו מהשקט התקשורתי, תמיד תבדקו את ה Patch Notes של ה OS שרצים אצלכם בארגון.\n\nמה האסטרטגיה שלכם לניהול עדכוני קצה בארגון?\n\n#CyberSecurity #Apple #PatchManagement #SOC #VulnerabilityManagement",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797461648-apple-december-2026-s/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797461648-apple-december-2026-s/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך SANS ISC Handler Diaries:\nhttps://isc.sans.edu/diary/rss/33626",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך SANS ISC Handler Diaries: 331 vulnerabilities patched in the December 2026 update."
+      "post_angle": "SOC & Ops: Focusing on the rapid transition from patch release to active exploitation in the wild.",
+      "opening_hook": "העדכון האחרון של מיקרוסופט על IIS2Bleed הוא תזכורת כואבת למהירות שבה פגיעות הופכת לאיום פעיל.",
+      "linkedin_post": "העדכון האחרון של מיקרוסופט על IIS2Bleed הוא תזכורת כואבת למהירות שבה פגיעות הופכת לאיום פעיל. כשמדובר בפרצה בדרייבר הליבה של Windows HTTP.sys שמאפשרת חשיפת זיכרון heap מתהליכים מורשים, חלון ההזדמנויות של צוותי ה SOC נסגר תוך ימים בודדים. ראינו כבר דיווחים על תקיפות פעילות נגד שרתי Exchange ו SharePoint, מה שמציב את ה Patch Tuesday האחרון בראש סדר העדיפויות לכל מי שמנהל תשתיות On-premises.\n\nבתכלס, עבור צוותי ה SOC וה-IT, זה אומר שסריקות פגיעות פשוטות כבר לא מספיקות. אם השרתים שלכם חשופים לאינטרנט ומריצים ASP.NET, אתם צריכים לוודא שה-Patch הוטמע מיד, כי התוקפים כבר לא מחכים ל PoC ציבורי. הניצול של הפרצה הזו מאפשר שליפת מחרוזות חיבור לבסיסי נתונים וסיסמאות, מה שהופך כל רגע של עיכוב בתיקון לסיכון ממשי לחדירה עמוקה לרשת הארגונית.\n\nהאם הצוות שלכם כבר סיים את סבב ה Patching לכל ה Endpoints הרלוונטיים השבוע?\n\n#CyberSecurity #SOC #WindowsSecurity #InfoSec #PatchManagement",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797516444-exploitation-of-iis2b/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797516444-exploitation-of-iis2b/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:\nhttps://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך BleepingComputer: IIS2Bleed CVE-2026-145705 allows heap memory disclosure from privileged processes."
     },
     {
-      "id": "post-4-1797461648",
-      "topic": "Deutsche Telekom Magenta AI Assistant",
+      "id": "post-2-1797516444",
+      "topic": "Gemini Titanium performance in vulnerability discovery and patching",
       "category": "ai_agents",
-      "source_url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-      "source_platform": "OpenAI (AI Releases & Research)",
-      "posted_at": "Updated 2026-12-16 (Auto)",
-      "credibility_score": "8/10",
-      "credibility_rationale": "Official customer story from OpenAI detailing the integration of their models in telecommunications.",
+      "source_url": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/",
+      "source_platform": "Latent Space (AI Engineering & Agents)",
+      "posted_at": "Updated 2026-12-17 (Auto)",
+      "credibility_score": "9/10",
+      "credibility_rationale": "Detailed breakdown of performance benchmarks from Google DeepMind's evaluation report.",
       "key_takeaways": [
-        "Live translation integrated directly into the network.",
-        "No additional app or special phone hardware required.",
-        "Development cycle accelerated by working alongside model evolution."
+        "Gemini Titanium achieved 77.1% pass rate on CWE-Bench v2 for automated patching.",
+        "The model identified 140 previously unknown vulnerabilities in Chromium.",
+        "Performance on reverse engineering tasks reached 99.2% on SRE-Bench."
       ],
-      "post_angle": "לקח לבוני מערכות: איך לבנות מוצר AI שמשתלב בתשתית קיימת במקום לדרוש מהמשתמש להוריד אפליקציה חדשה.",
-      "opening_hook": "הדרך הכי טובה להטמיע AI במוצר היא לגרום לו להרגיש כמו חלק מהתשתית, לא כמו תוסף חיצוני.",
-      "linkedin_post": "הדרך הכי טובה להטמיע AI במוצר היא לגרום לו להרגיש כמו חלק מהתשתית, לא כמו תוסף חיצוני.\n\nדויטשה טלקום עשו מהלך מרשים עם ה Magenta AI Assistant, שבו הם הטמיעו יכולות תרגום בזמן אמת ישירות ברמת הרשת, בלי שהמשתמש יצטרך להתקין שום אפליקציה או להחליף מכשיר.\n\nבפועל, זה אומר שהמפתחים שלהם עבדו בצמוד לאבולוציה של המודלים של OpenAI במקום לחכות לטכנולוגיה בשלה, מה שקיצר משמעותית את זמני הפיתוח.\n\nבתכלס, עבור מי שבונה סוכני AI, הלקח הוא ברור: אל תבנו עוד אפליקציה, תבנו אינטגרציה שקופה שפותרת בעיה אמיתית בתוך זרימת העבודה הקיימת של המשתמש.\n\nאיפה אתם רואים את הפוטנציאל הגדול ביותר להטמעת AI שקופה בארגונים?\n\n#AI #Agents #OpenAI #ProductDevelopment #Innovation",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797461648-deutsche-telekom-mage/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797461648-deutsche-telekom-mage/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך OpenAI:\nhttps://openai.com/business/customer-stories/deutsche-telekom-iaw",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך OpenAI: Live translation integrated directly into the network."
+      "post_angle": "פירוק מנגנון הנדסי: ניתוח היכולות של Gemini Titanium בביצוע משימות אבטחה מורכבות.",
+      "opening_hook": "המספרים סביב Gemini Titanium מראים שאנחנו עוברים מעידן של כלי עזר לעידן של סוכני אבטחה אוטונומיים.",
+      "linkedin_post": "המספרים סביב Gemini Titanium מראים שאנחנו עוברים מעידן של כלי עזר לעידן של סוכני אבטחה אוטונומיים. המודל החדש, שפותח בשיתוף עם Wiz, מציג יכולות מרשימות של 77.1 אחוז הצלחה בתיקון פגיעויות ב CWE-Bench וזיהוי של 140 באגים לא מוכרים ב Chromium. מה שבאמת תפס את העין שלי זה ה-99.2 אחוז ב SRE-Bench, שמדד את היכולת של המודל לבצע הנדסה לאחור לתוכנות מקומפלות ללא גישה לקוד המקור.\n\nבתכלס, זה אומר שמפתחים וצוותי אבטחה הולכים לקבל עזרה משמעותית ב Review של קוד ובזיהוי חולשות לפני שהן מגיעות ל Production. היכולת להעריך אם באג הוא בר ניצול ולהציע Patch שעובר את כל הטסטים הקיימים היא קפיצת מדרגה שמשנה את הדינמיקה של ה CI/CD. אנחנו כבר לא מדברים על מודל שרק כותב קוד, אלא על כזה שמבין את הארכיטקטורה של המערכת ומחפש בה חורים בצורה אקטיבית.\n\nאיך אתם רואים את השילוב של סוכנים כאלה בתהליכי ה DevSecOps שלכם בשנה הקרובה?\n\n#AIAgents #CyberSecurity #DevSecOps #Gemini #MachineLearning",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797516444-gemini-titanium-perfo/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797516444-gemini-titanium-perfo/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Latent Space:\nhttps://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Latent Space: Gemini Titanium achieved 77.1% pass rate on CWE-Bench v2 for automated patching."
+    },
+    {
+      "id": "post-3-1797516444",
+      "topic": "Scanning for Model Context Protocol MCP servers",
+      "category": "cyber_soc",
+      "source_url": "https://isc.sans.edu/diary/rss/33596",
+      "source_platform": "SANS ISC Handler Diaries",
+      "posted_at": "Updated 2026-12-17 (Auto)",
+      "credibility_score": "9/10",
+      "credibility_rationale": "Data-driven research from SANS ISC honeypots monitoring real-world scan traffic.",
+      "key_takeaways": [
+        "2,969 MCP-related requests were logged across two honeypots over three months.",
+        "Exposed MCP servers reveal the full toolset available to an AI agent.",
+        "Scanners are actively probing for /mcp and JSON-RPC endpoints."
+      ],
+      "post_angle": "זווית סקפטית: בחינת החשיפה של סוכני AI דרך פרוטוקול MCP והסיכונים הכרוכים בכך.",
+      "opening_hook": "הפרוטוקול שנועד לחבר סוכני AI לכלים חיצוניים הופך למטרה חדשה לסורקים ברשת.",
+      "linkedin_post": "הפרוטוקול שנועד לחבר סוכני AI לכלים חיצוניים הופך למטרה חדשה לסורקים ברשת. הנתונים מה-Honeypots של SANS ISC מראים אלפי פניות לנקודות קצה של MCP, מה שמעיד על כך שתוקפים כבר מבינים ששרת MCP חשוף הוא בעצם תפריט של כל מה שהסוכן שלכם מסוגל לעשות. כשאתם חושפים שרת כזה לאינטרנט, אתם לא רק חושפים API, אתם חושפים את היכולות של הסוכן לבצע פעולות בשמכם.\n\nבתכלס, זה אומר שכל מי שבונה סוכני AI חייב להתייחס ל MCP כאל רכיב קריטי לאבטחה. אם השרת שלכם נגיש לכל דורש, אתם מזמינים תוקפים לבצע אינטראקציה עם הכלים של הסוכן שלכם, מה שעלול להוביל ל Prompt Injection או לשימוש לרעה בהרשאות שהסוכן קיבל. אבטחה של סוכני AI מתחילה בניהול גישה קפדני לכל נקודת קצה שמאפשרת תקשורת עם המודל.\n\nהאם אתם מוודאים ששרתי ה MCP שלכם מוגנים מאחורי אימות חזק או שהם חשופים לכל העולם?\n\n#AI #CyberSecurity #MCP #AgentSecurity #ThreatIntelligence",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797516444-scanning-for-model-co/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797516444-scanning-for-model-co/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך SANS ISC Handler Diaries:\nhttps://isc.sans.edu/diary/rss/33596",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך SANS ISC Handler Diaries: 2,969 MCP-related requests were logged across two honeypots over three months."
+    },
+    {
+      "id": "post-4-1797516444",
+      "topic": "Cryptanalytic results against ECC",
+      "category": "cyber_soc",
+      "source_url": "https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html",
+      "source_platform": "Schneier on Security (Cryptography, Security & AI)",
+      "posted_at": "Updated 2026-12-17 (Auto)",
+      "credibility_score": "8/10",
+      "credibility_rationale": "Expert commentary on academic cryptanalytic research regarding ECC strength.",
+      "key_takeaways": [
+        "New cryptanalytic results against Elliptic Curve Cryptography ECC were published.",
+        "The practical impact remains debated due to high constant factors in the attacks.",
+        "The trajectory of these attacks has shifted rapidly within 24 hours."
+      ],
+      "post_angle": "לקח לבוני מערכות ואוטומציות: חשיבות הגמישות הארכיטקטונית מול איומים על קריפטוגרפיה.",
+      "opening_hook": "האם ה ECC שאנחנו מסתמכים עליו היום בדרך להפוך ללא רלוונטי?",
+      "linkedin_post": "האם ה ECC שאנחנו מסתמכים עליו היום בדרך להפוך ללא רלוונטי? הפרסומים האחרונים בתחום הקריפטואנליזה מראים שינוי משמעותי בגישה נגד עקומות אליפטיות, עם תוצאות שפורסמו בהפרש של יום אחד בלבד. אמנם כרגע מדובר בתוצאות אקדמיות עם פקטורים קבועים שהופכים אותן ללא מעשיות לשימוש מיידי, אבל המהירות שבה התחום הזה זז צריכה להדליק נורה אדומה לכל מי שמתכנן מערכות אבטחה לטווח ארוך.\n\nבתכלס, עבור מפתחים וארכיטקטים, זה אומר שגמישות היא שם המשחק. אל תבנו מערכות שנעולות על אלגוריתם יחיד ללא יכולת החלפה מהירה. המציאות שבה מחקר קריפטוגרפי יכול לערער הנחות יסוד תוך שעות מחייבת אותנו לתכנן את ה Infrastructure שלנו בצורה כזו שנוכל לבצע Migration מהיר לאלגוריתמים עמידים יותר במידת הצורך. האבטחה של מחר תלויה ביכולת שלנו להגיב לשינויים במתמטיקה שעליה הכל מבוסס.\n\nאיך אתם מתכננים את הארכיטקטורה שלכם כדי להתמודד עם שינויים פתאומיים בסטנדרטים של הצפנה?\n\n#Cryptography #CyberSecurity #ECC #Infrastructure #SecurityArchitecture",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797516444-cryptanalytic-results/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797516444-cryptanalytic-results/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Schneier on Security:\nhttps://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Schneier on Security: New cryptanalytic results against Elliptic Curve Cryptography ECC were published."
     }
   ]
 }

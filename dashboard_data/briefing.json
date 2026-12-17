@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T12:43:25.936824+00:00",
+  "generated_at": "2026-12-17T14:07:27.279374+00:00",
   "date": "2026-12-17",
   "market": {
     "regime": "DEFENSIVE",
@@ -32,28 +32,28 @@
   },
   "jobs": [
     {
+      "id": "jobicy-169559",
+      "title": "Revenue Strategy Associate - AI Solutions Consulting (Mercury)",
+      "platform": "Jobicy (Live Cloud)",
+      "match_score": 90,
+      "has_poc": true,
+      "poc_live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/poc-jobicy-169559-revenue-strategy-associa/"
+    },
+    {
       "id": "hn-50856553",
       "title": "HN Contract: Location: Tallinn, Estonia Remote: Yes Willing to relocate: No Technologies: ",
       "platform": "HackerNews Freelance (Live)",
       "match_score": 85,
       "has_poc": true,
       "poc_live_url": ""
-    },
-    {
-      "id": "wwr-370256032",
-      "title": "Dragos: Associate OT Security Analyst (AUS)",
-      "platform": "WeWorkRemotely (Live Cloud)",
-      "match_score": 79,
-      "has_poc": false,
-      "poc_live_url": ""
     }
   ],
   "content": {
-    "id": "post-1-1797461648",
-    "topic": "Redundant crawler requests and network efficiency",
+    "id": "post-1-1797516444",
+    "topic": "Exploitation of IIS2Bleed vulnerability in Windows HTTP.sys",
     "category": "cyber_soc",
-    "opening_hook": "אם אתם מנהלים ניטור תעבורה ב SOC, כדאי שתסתכלו רגע על הלוגים של הבוטים שלכם.",
-    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797461648-redundant-crawler-req/"
+    "opening_hook": "העדכון האחרון של מיקרוסופט על IIS2Bleed הוא תזכורת כואבת למהירות שבה פגיעות הופכת לאיום פעיל.",
+    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797516444-exploitation-of-iis2b/"
   },
   "painpoint": {
     "title_en": "Custom Framed Wall Art with Room Visualizer",
@@ -64,31 +64,31 @@
   },
   "labs_builds": [
     {
-      "slug": "ecom-custom-framed-wall-art-with-room-visual",
-      "kind": "ecom_kit",
-      "title": "Custom Framed Wall Art with Room Visualizer",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-custom-framed-wall-art-with-room-visual/",
-      "status": "live"
-    },
-    {
-      "slug": "mvp-security-alert-synthesis-for-small-it",
-      "kind": "saas_mvp",
-      "title": "Security Alert Synthesis for Small IT",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/mvp-security-alert-synthesis-for-small-it/",
-      "status": "live"
-    },
-    {
-      "slug": "post-post-4-1797461648-deutsche-telekom-mage",
+      "slug": "post-post-4-1797516444-cryptanalytic-results",
       "kind": "content_pack",
-      "title": "Deutsche Telekom Magenta AI Assistant",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797461648-deutsche-telekom-mage/",
+      "title": "Cryptanalytic results against ECC",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797516444-cryptanalytic-results/",
       "status": "live"
     },
     {
-      "slug": "post-post-3-1797461648-apple-december-2026-s",
+      "slug": "post-post-3-1797516444-scanning-for-model-co",
       "kind": "content_pack",
-      "title": "Apple December 2026 security patches",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797461648-apple-december-2026-s/",
+      "title": "Scanning for Model Context Protocol MCP servers",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797516444-scanning-for-model-co/",
+      "status": "live"
+    },
+    {
+      "slug": "post-post-2-1797516444-gemini-titanium-perfo",
+      "kind": "content_pack",
+      "title": "Gemini Titanium performance in vulnerability discovery and patching",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797516444-gemini-titanium-perfo/",
+      "status": "live"
+    },
+    {
+      "slug": "post-post-1-1797516444-exploitation-of-iis2b",
+      "kind": "content_pack",
+      "title": "Exploitation of IIS2Bleed vulnerability in Windows HTTP.sys",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797516444-exploitation-of-iis2b/",
       "status": "live"
     }
   ]
