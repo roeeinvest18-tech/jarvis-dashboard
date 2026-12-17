@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-16T22:54:09.622992+00:00",
-  "date": "2026-12-16",
+  "generated_at": "2026-12-17T02:05:03.385408+00:00",
+  "date": "2026-12-17",
   "market": {
     "regime": "DEFENSIVE",
     "top3": [
       {
         "ticker": "PLNT",
-        "price": 52.900001525878906,
-        "pct_sma150": 1.1285386435240288,
+        "price": 52.45000076293945,
+        "pct_sma150": 0.274026341965549,
         "catalyst_label": "News catalyst"
       },
       {
-        "ticker": "CHDN",
-        "price": 91.33000183105469,
-        "pct_sma150": 4.376906201679984,
+        "ticker": "WST",
+        "price": 367.67999267578125,
+        "pct_sma150": 2.6405273831618477,
         "catalyst_label": "News catalyst"
       },
       {
-        "ticker": "ISRG",
-        "price": 408.2149963378906,
-        "pct_sma150": 0.49077442561347684,
+        "ticker": "MDT",
+        "price": 94.27999877929688,
+        "pct_sma150": 6.345538371128962,
         "catalyst_label": "News catalyst"
       }
     ]
