@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T01:01:30.776839+00:00",
+  "generated_at": "2026-12-18T12:21:20.744611+00:00",
   "date": "2026-12-18",
   "market": {
     "regime": "RISK-ON",
@@ -56,13 +56,20 @@
     "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797538696-ai-agents-at-fortune/"
   },
   "painpoint": {
-    "title_en": "Interactive Digital Planners for Tablets and iPads",
-    "title_he": "יומנים דיגיטליים מתקדמים לטאבלטים ואייפד",
-    "validation_score": 92,
-    "weekend_mvp_verdict_en": "Days 1-3: Create core planner PDF templates and launch Etsy & Gumroad stores. Days 4-7: Produce 10 TikTok demo videos. Days 8-14: Launch targeted Pinterest and TikTok ad campaigns.",
+    "title_en": "Admin URL Mapping Automation",
+    "title_he": "אוטומציה של קישורים למערכות ניהול",
+    "validation_score": 80,
+    "weekend_mvp_verdict_en": "Go - Very easy to build and solves a daily pain.",
     "mvp_live_url": ""
   },
   "labs_builds": [
+    {
+      "slug": "mvp-business-subscription-cancellation-manag",
+      "kind": "saas_mvp",
+      "title": "Business Subscription & Cancellation Management",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/mvp-business-subscription-cancellation-manag/",
+      "status": "live"
+    },
     {
       "slug": "post-post-4-1797538696-datasette-enrichments",
       "kind": "content_pack",
@@ -82,13 +89,6 @@
       "kind": "content_pack",
       "title": "Top 5 AI Software Development Trends of 2026",
       "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797538696-top-5-ai-software-dev/",
-      "status": "live"
-    },
-    {
-      "slug": "post-post-1-1797538696-ai-agents-at-fortune",
-      "kind": "content_pack",
-      "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experi",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797538696-ai-agents-at-fortune/",
       "status": "live"
     }
   ]

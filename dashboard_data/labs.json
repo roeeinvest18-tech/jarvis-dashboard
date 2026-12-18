@@ -1,13 +1,29 @@
 {
-  "generated_at": "2026-12-17T20:18:17.231958+00:00",
+  "generated_at": "2026-12-18T12:21:20.572599+00:00",
   "stats": {
     "total_live": 21,
-    "saas_mvp": 1,
+    "saas_mvp": 2,
     "ecom_kit": 1,
     "job_poc": 1,
-    "content_pack": 18
+    "content_pack": 17
   },
   "builds": [
+    {
+      "id": "mvp-business-subscription-cancellation-manag",
+      "slug": "mvp-business-subscription-cancellation-manag",
+      "kind": "saas_mvp",
+      "track": "saas",
+      "title": "Business Subscription & Cancellation Management",
+      "summary": "A centralized dashboard to track, manage, and execute one-click cancellations for business SaaS subscriptions.",
+      "score": 90,
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/mvp-business-subscription-cancellation-manag/",
+      "source_id": "pp-saas-business-subscription-cancellation-m",
+      "status": "live",
+      "human_gate_required": true,
+      "files_count": 5,
+      "created_at": "2026-12-18T12:21:20.563621+00:00",
+      "updated_at": "2026-12-18T12:21:20.563621+00:00"
+    },
     {
       "id": "post-post-4-1797538696-datasette-enrichments",
       "slug": "post-post-4-1797538696-datasette-enrichments",
@@ -327,22 +343,6 @@
       "files_count": 5,
       "created_at": "2026-12-16T07:39:04.797849+00:00",
       "updated_at": "2026-12-16T07:39:04.797849+00:00"
-    },
-    {
-      "id": "post-post-3-1797406741-the-reality-of-ai-age",
-      "slug": "post-post-3-1797406741-the-reality-of-ai-age",
-      "kind": "content_pack",
-      "track": "ai_agents",
-      "title": "The Reality of AI Agent Adoption",
-      "summary": "הפער בין חברות שרק מדברות על AI לבין אלו שבאמת מריצות סוכנים בארגון הולך וגדל בצורה קיצונית.",
-      "score": 90,
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797406741-the-reality-of-ai-age/",
-      "source_id": "post-3-1797406741",
-      "status": "live",
-      "human_gate_required": true,
-      "files_count": 5,
-      "created_at": "2026-12-16T07:39:04.763765+00:00",
-      "updated_at": "2026-12-16T07:39:04.763765+00:00"
     }
   ]
 }
