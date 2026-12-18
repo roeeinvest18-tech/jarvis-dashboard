@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-17T20:18:17.353922+00:00",
-  "date": "2026-12-17",
+  "generated_at": "2026-12-18T01:01:30.776839+00:00",
+  "date": "2026-12-18",
   "market": {
-    "regime": "DEFENSIVE",
+    "regime": "RISK-ON",
     "top3": [
       {
-        "ticker": "PLNT",
-        "price": 52.45000076293945,
-        "pct_sma150": 0.274026341965549,
+        "ticker": "KIM",
+        "price": 24.520000457763672,
+        "pct_sma150": 0.5750682447977264,
         "catalyst_label": "News catalyst"
       },
       {
-        "ticker": "WST",
-        "price": 367.67999267578125,
-        "pct_sma150": 2.6405273831618477,
+        "ticker": "AAPL",
+        "price": 328.7300109863281,
+        "pct_sma150": 1.0797906765301533,
         "catalyst_label": "News catalyst"
       },
       {
-        "ticker": "MDT",
-        "price": 94.27999877929688,
-        "pct_sma150": 6.345538371128962,
+        "ticker": "COST",
+        "price": 1019.7000122070312,
+        "pct_sma150": 3.9557643497512633,
         "catalyst_label": "News catalyst"
       }
     ]
