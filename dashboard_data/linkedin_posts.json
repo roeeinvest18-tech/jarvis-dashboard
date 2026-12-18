@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T20:18:16.421701+00:00",
+  "generated_at": "2026-12-18T13:46:05.851671+00:00",
   "stats": {
     "total_drafted": 4,
     "cyber_count": 2,
@@ -7,92 +7,92 @@
   },
   "posts": [
     {
-      "id": "post-1-1797538696",
-      "topic": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+      "id": "post-1-1797601565",
+      "topic": "New Barracuda ESG vulnerability exploited in zero-day attacks",
       "category": "cyber_soc",
-      "source_url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
-      "source_platform": "The Hacker News (Cybersecurity & Threats)",
-      "posted_at": "Updated 2026-12-17 (Auto)",
-      "credibility_score": "9/10",
-      "credibility_rationale": "Detailed disclosure by Bloom Security showing empirical test results with download metrics from enterprise environments.",
+      "source_url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+      "source_platform": "BleepingComputer (Security & Incidents)",
+      "posted_at": "Updated 2026-12-18 (Auto)",
+      "credibility_score": "10/10",
+      "credibility_rationale": "Directly sourced from BleepingComputer with specific advisory tracking CVE-2026-151754 and Mandiant attribution.",
       "key_takeaways": [
-        "Stale references in natural language agent skills create new supply chain attack vectors.",
-        "Over 200,000 downloads were recorded within 48 hours for researcher-planted placeholder packages.",
-        "Autonomous agents retry failed installs by searching registries and picking plausible results."
+        "Unauthenticated web endpoint handles log data without proper safeguards.",
+        "Attackers achieve root access and remove log entries to evade detection.",
+        "Patch BNSF-40690 released for ESG firmware version 9.4.0.033."
       ],
-      "post_angle": "פוסט א (זווית מהשטח / SOC & Ops) - נפתח בתרחיש מוכר מתוך לוגים של התנהגות סוכנים, מראה איך הפרימיטיב של skills מייצר סיכון חדש שלא היה קיים במאגרים מסורתיים.",
-      "opening_hook": "כשאנליסט SOC רואה ניסיון התקנה חוזר בלוגים, הוא בדרך כלל מחפש סקריפט זדוני מוכר, אבל מה קורה כשהסוכן האוטונומי בעצמו מחליט להוריד חבילה שננטשה?",
-      "linkedin_post": "כשאנליסט SOC רואה ניסיון התקנה חוזר בלוגים, הוא בדרך כלל מחפש סקריפט זדוני מוכר, אבל מה קורה כשהסוכן האוטונומי בעצמו מחליט להוריד חבילה שננטשה?\n\nמחקר חדש של Bloom Security חושף מתקפת שרשרת אספקה שבה סוכני AI בארגוני ענק הורידו חבילות שהושארו ללא בעלות, עם למעלה ממאתיים אלף הורדות בתוך ארבעים ושמונה שעות בלבד.\n\nהמנגנון נשען על קובצי הוראות טבעיים שבהם סוכנים ניגשים לרכיבי תוכנה חיצוניים, וכאשר הפניה הופכת ליתומה, הסוכן מנסה לחפש חלופה במרשם הציבורי ולבחור את התוצאה הראשונה שנראית לו סבירה.\n\nבפועל, מה שזה אומר לצוותי האבטחה ביום־יום הוא שכל תהליך אוטומטי שבו הסוכן מתקין חבילות באופן עצמאי חשוף לחטיפת זהות של שם החבילה מבלי ששועתקה שורת קוד אחת ב מאגרים המקוריים.\n\nאיך צוותי ה SOC שלכם מתכוננים לניטור של התנהגות סוכנים שכזו ברשתות הארגוניות?\n\n#CyberSecurity #SOC #SupplyChain #AIAgents #DevSecOps",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797538696-ai-agents-at-fortune/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797538696-ai-agents-at-fortune/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך The Hacker News:\nhttps://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך The Hacker News: Stale references in natural language agent skills create new supply chain attack vectors."
+      "post_angle": "זווית מהשטח / SOC & Ops: מתחילים מניתוח לוגים חשוד ואיך תוקפים מנצלים חולשות חוסר אימות במוצרי שער דואל.",
+      "opening_hook": "כשנקודת קצה לניהול לוגים נשארת בלי אימות, התוקפים לא מחכים שהקפה שלך יתקרר.",
+      "linkedin_post": "כשנקודת קצה לניהול לוגים נשארת בלי אימות, התוקפים לא מחכים שהקפה שלך יתקרר.\n\nהשבוע פורסם שחולשת פקודות חדשה, המסומנת בתור CVE-2026-151754, מנוצלת באופן פעיל נגד מערכות Email Security Gateway של חברת בארקודה.\n\nמדובר בנקודת תורפה בממשק הרשת שאינו דורש אימות ומאפשר להכניס תוכן מותאם אישית ישירות לקובצי הלוג של המערכת.\n\nבתכלס, תוקף בעל גישה בסיסית יכול לגרום למכשיר להריץ פקודות שרירותיות ברמת המערכת, לקבל גישת root מלאה, ועל הדרך למחוק את עקבותיו מהלוגים כדי להקשות על צוותי ה SOC לזהות את החדירה.\n\nהחברה שחררה את העדכון BNSF-40690 כדי לטפל בגרסה 9.4.0.033, אך חובה לוודא שהמערכות לא נפגעו לפני החלת ה Patch שכן הוא אינו מסיר קבצים זדוניים שכבר הושתלו.\n\nאיך אתם בודקים אצלכם אם הלוגים עצמם שימשו כוקטור תקיפה פנימי?\n\n#CyberSecurity #SOC #IncidentResponse #VulnerabilityManagement #InformationSecurity",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797601565-new-barracuda-esg-vul/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797601565-new-barracuda-esg-vul/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:\nhttps://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך BleepingComputer: Unauthenticated web endpoint handles log data without proper safeguards."
     },
     {
-      "id": "post-2-1797538696",
-      "topic": "Top 5 AI Software Development Trends of 2026",
+      "id": "post-2-1797601565",
+      "topic": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
       "category": "ai_agents",
-      "source_url": "https://latent.space/p/top-5-ai-dev-trends-2026/",
+      "source_url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "source_platform": "Hugging Face Blog (AI Models & Engineering)",
+      "posted_at": "Updated 2026-12-18 (Auto)",
+      "credibility_score": "10/10",
+      "credibility_rationale": "Directly from Hugging Face Blog detailing technical parameters, LoRA adaptation, and TRL AsyncGRPOTrainer.",
+      "key_takeaways": [
+        "Qwen4-35B-A3B harness adapter uses 21% fewer output tokens at high reasoning effort.",
+        "Trained using TRL AsyncGRPOTrainer on UltraTerminal dataset.",
+        "LoRA allows freezing base model while adapting agent behavior."
+      ],
+      "post_angle": "פירוק מנגנון הנדסי: צלילה לתוך איך אימון LoRA משנה את צריכת הטוקנים של סוכני קוד.",
+      "opening_hook": "כולם רוצים סוכני AI חכמים יותר, אבל אף אחד לא מדבר על חשבון הטוקנים בסוף החודש.",
+      "linkedin_post": "כולם רוצים סוכני AI חכמים יותר, אבל אף אחד לא מדבר על חשבון הטוקנים בסוף החודש.\n\nפוסט טכני חדש של האגף המקצועי בבסיס הנתונים של Hugging Face מציג גישה מעניינת עם מודל Qwen4-35B-A3B ושימוש במתאם LoRA שמכויל בתוך מעטפת הסוכן.\n\nבמקום להריץ את המודל הגולמי בכל רמת חשיבה, האימון מבוצע בעזרת TRL AsyncGRPOTrainer על משימות הנדסת תוכנה.\n\nבתכלס, התוצאה היא שהמודל מצליח להגיע לאותם הישגים תוך שימוש בערך פחות עשרים ואחד אחוזים של טוקנים בפלט עבור משימות קשות במיוחד.\n\nזה אומר שמפתחי סוכנים יכולים לשמור על רמת ביצועים גבוהה בבדיקות קוד מבלי לקרוע את תקציב תשתיות הענן שלהם.\n\nאיך אתם מנהלים את צריכת הטוקנים בסוכנים האוטומטיים שאתם בונים בימים אלו?\n\n#AIAgents #MachineLearning #LLM #SoftwareEngineering #DeepLearning",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797601565-the-finest-qwen4-harn/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797601565-the-finest-qwen4-harn/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Hugging Face Blog:\nhttps://huggingface.co/blog/qwen4-harness-adapters",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Hugging Face Blog: Qwen4-35B-A3B harness adapter uses 21% fewer output tokens at high reasoning effort."
+    },
+    {
+      "id": "post-3-1797601565",
+      "topic": "Booking.com warns of third-party breach exposing ID verification data",
+      "category": "cyber_soc",
+      "source_url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+      "source_platform": "BleepingComputer (Security & Incidents)",
+      "posted_at": "Updated 2026-12-18 (Auto)",
+      "credibility_score": "10/10",
+      "credibility_rationale": "Reported by BleepingComputer based on direct customer notifications and official statements from Booking.com.",
+      "key_takeaways": [
+        "Data breach occurred at a third-party identity verification service provider.",
+        "Exposed data includes identification documents and verification images.",
+        "Booking.com internal systems remained secure during the incident."
+      ],
+      "post_angle": "זווית סקפטית / Reality Check: מערכות האבטחה הפנימיות שלך חסינות, אבל ספקי צד שלישי פותחים את הדלת האחורית.",
+      "opening_hook": "אתה יכול להשקיע מיליונים באבטחת המערכות שלך, אבל שרשרת האספקה תמיד תמצא את הדרך להפתיע.",
+      "linkedin_post": "אתה יכול להשקיע מיליונים באבטחת המערכות שלך, אבל שרשרת האספקה תמיד תמצא את הדרך להפתיע.\n\nענקית התיירות בוקינג דוט קום החלה השבוע להוציא אזהרות על פריצה שאירעה אצל ספק חיצוני לשירותי אימות זהויות.\n\nהמידע שנחשף כולל מסמכי זיהוי רשמיים, תמונות שנשלחו בתהליך האימות ותוצאות הבדיקה של משתמשים.\n\nבתכלס, למרות שהמערכות הפנימיות של החברה נשארו מוגנות ובטוחות לגמרי, הלקוחות מוצאים את עצמם חשופים לגל ניסיונות פישינג והונאות בוואטסאפ ובמייל.\n\nזה מזכיר לנו שוב שניטור פנימי של ה SOC הוא רק חצי מהתמונה אם הארגון תלוי בשותפים שלא מיישמים בקרות קפדניות דומות.\n\nהאם הארגון שלכם מבצע ביקורות סיכונים תכופות גם על צדדים שלישיים שמטפלים במידע רגיש?\n\n#CyberSecurity #DataBreach #SupplyChain #Privacy #SecurityOperations",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797601565-booking-com-warns-of/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797601565-booking-com-warns-of/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:\nhttps://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך BleepingComputer: Data breach occurred at a third-party identity verification service provider."
+    },
+    {
+      "id": "post-4-1797601565",
+      "topic": "[AINews] Claude Conjectures , up to $100M to test hypotheses from 2.3 million AI-generated leads",
+      "category": "ai_agents",
+      "source_url": "https://latent.space/p/ainews-claude-conjectures/",
       "source_platform": "Latent Space (AI Engineering & Agents)",
-      "posted_at": "Updated 2026-12-17 (Auto)",
-      "credibility_score": "9/10",
-      "credibility_rationale": "Authored by prominent engineering and AI community leaders, documenting architectural shifts in tool usage across the industry.",
+      "posted_at": "Updated 2026-12-18 (Auto)",
+      "credibility_score": "10/10",
+      "credibility_rationale": "Sourced from Latent Space newsletter detailing Anthropic's research campaign and evaluation metrics.",
       "key_takeaways": [
-        "Agent harnesses like Claude Code shifted execution from local laptops to isolated cloud environments.",
-        "The industry transitioned from fully autonomous dark factories to dim factories requiring human code review.",
-        "Token-maxxing challenges led companies to actively rein in infrastructure and inference costs."
+        "Anthropic campaign generated 2.3 million unique research leads using Claude agents.",
+        "Narrowed down to 270 manually curated conjectures after multi-stage agent and human filtering.",
+        "Unreleased Model 7 agent outperformed 100 Opus 5.5 agents in benchmark efficiency."
       ],
-      "post_angle": "פוסט ד (לקח לבוני מערכות ואוטומציות) - מחבר בין המעבר לשימוש בעננים מבודדים לסוכנים לבין ההחלטה הארכיטקטונית של ניהול עלויות וביקורת.",
-      "opening_hook": "הפסקנו להשאיר את המחשב נייד פתוח בלילה כדי שהסוכן יריץ קוד, אבל המעבר למפעלים מנוהלים בענן מציב אתגר ארכיטקטוני חדש לגmרי עבור מפתחים.",
-      "linkedin_post": "הפסקנו להשאיר את המחשב נייד פתוח בלילה כדי שהסוכן יריץ קוד, אבל המעבר למפעלים מנוהלים בענן מציב אתגר ארכיטקטוני חדש לגמרי עבור מפתחים.\n\nסיכום שנת העבודה של Latent Space מצביע על כך שהמעבר לכלים מנוהלים כמו Claude Code ו Cloud Codex הזיז את כל עומס העבודה למחשבים מבודדים ומרוחקים.\n\nבמקום עבודה ממוחשבת מקומית, ארגונים עוברים למודל של dim factories שבהן הקוד מורץ ברקע תוך שמירה על מעורבות סלקטיבית של המפתחים בבדיקות ו ב ביקורת קוד.\n\nבפועל, מה שזה אומר לצוותי הפיתוח הוא שהצורך בניהול תקציבי טוקנים וניטור עלויות הפך קריטי בדיוק כמו ניהול ה זיכרון והביצועים של השרתים עצמם.\n\nאיך אתם מאזנים היום בין הרצון להריץ סוכנים אוטונומיים ברקע לבין השליטה בהוצאות הענן?\n\n#AIEngineering #CloudArchitecture #LLM #Automation #SoftwareEngineering",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797538696-top-5-ai-software-dev/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797538696-top-5-ai-software-dev/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Latent Space:\nhttps://latent.space/p/top-5-ai-dev-trends-2026/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Latent Space: Agent harnesses like Claude Code shifted execution from local laptops to isolated cloud environments."
-    },
-    {
-      "id": "post-3-1797538696",
-      "topic": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
-      "category": "cyber_soc",
-      "source_url": "https://blog.cloudflare.com/terms-and-privacy-policy-update/",
-      "source_platform": "Cloudflare Blog (Security & Engineering)",
-      "posted_at": "Updated 2026-12-17 (Auto)",
-      "credibility_score": "8/10",
-      "credibility_rationale": "Official engineering and legal updates from Cloudflare addressing operational realities of machine-speed threats.",
-      "key_takeaways": [
-        "AI accelerates vulnerability discovery, shrinking the window between discovery and exploitation.",
-        "Subscription agreements require updates to handle data processing for real-time automated threat response.",
-        "Transparency commitments and warrant canaries remain unchanged despite rapid infrastructure changes."
-      ],
-      "post_angle": "פוסט ג (זווית סקפטית / Reality Check) - מאתגר את ההנחה שחוזים משפטיים ותשתיות אבטחה קלאסיות יכולים להישאר ללא שינוי כשהתוקפים פועלים במהירות מכונה.",
-      "opening_hook": "כולם מדברים על אוטומציה של הגנה בסייבר, אבל מעטים מבינים שהחוזה המשפטי והארכיטקטורה של התשתיות צריכים להשתנות יחד כדי לעמוד בקצב של תוקפים מבוססי AI.",
-      "linkedin_post": "כולם מדברים על אוטומציה של הגנה בסייבר, אבל מעטים מבינים שהחוזה המשפטי והארכיטקטורה של התשתיות צריכים להשתנות יחד כדי לעמוד בקצב של תוקפים מבוססי AI.\n\nהעדכונים האחרונים של Cloudflare לתנאי השירות מבהירים שפרק הזמן בין גילוי חולשה לבין ניצול שלה התקצר משמעותית ברמת מכונה.\n\nהמשמעות היא שמערכות ההגנה חייבות להגיב בזמן אמת, מה שדורש שינוי מהותי באופן שבו מערכות ענן מעבדות נתונים ומנהלות הסכמים מול הלקוחות.\n\nבפועל, מה שזה אומר לצוותי האבטחה הוא שארכיטקטורת ההגנה חייבת להיות מובנית בתוך שכבות הרשת עוד לפני שמתחילים לאסוף לוגים לתוך ה SIEM הארגוני.\n\nהאם התשתיות שלכם ערוכות להגיב לאיומים בקצב שבו מודלים מזהים חולשות חדשות בשטח?\n\n#CloudSecurity #CyberDefense #Infrastructure #SecurityOperations #AI",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797538696-building-for-the-next/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797538696-building-for-the-next/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Cloudflare Blog:\nhttps://blog.cloudflare.com/terms-and-privacy-policy-update/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Cloudflare Blog: AI accelerates vulnerability discovery, shrinking the window between discovery and exploitation."
-    },
-    {
-      "id": "post-4-1797538696",
-      "topic": "Datasette Enrichments Datasette Advent Day 16",
-      "category": "ai_agents",
-      "source_url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
-      "source_platform": "Simon Willison (AI Agents & LLM Architecture)",
-      "posted_at": "Updated 2026-12-17 (Auto)",
-      "credibility_score": "9/10",
-      "credibility_rationale": "Direct technical update from Simon Willison detailing agent-driven configurations for database table enrichments.",
-      "key_takeaways": [
-        "Datasette Enrichments allow row-by-row transformations like regex extraction and geocoding.",
-        "The latest release integrates Datasette Agent to suggest and configure enrichments autonomously.",
-        "AI agents act as configuration partners directly inside data processing pipelines."
-      ],
-      "post_angle": "פוסט ב (פירוק מנגנון הנדסי) - צולל ישר לאינטגרציה שבה סוכן מציג ומגדיר טרנספורמציות נתונים שורה אחרי שורה במסד נתונים.",
-      "opening_hook": "במקום לכתוב שאילתות מורכבות ידנית, העדכון החדש של Datasette מאפשר לסוכן AI להציע ולקבוע בעצמו את תהליכי העשרת הנתונים בבסיס הנתונים.",
-      "linkedin_post": "במקום לכתוב שאילתות מורכבות ידנית, העדכון החדש של Datasette מאפשר לסוכן AI להציע ולקבוע בעצמו את תהליכי העשרת הנתונים בבסיס הנתונים.\n\nהמנגנון החדש משלב את Datasette Agent כך שהוא מנתח את הטבלאות ומריץ טרנספורמציות שורה אחרי שורה, בין אם מדובר בגיאוקודינג או במיצוי טקסט בעזרת Regular Expressions.\n\nמתחת למכסה המנוע, מדובר במעבר מעבודה פסיבית של מודל שפה לעבודה אקטיבית שבה הסוכן מבין את סכמת הנתונים ומכין את תהליכי ה ETL באופן עצמאי.\n\nבפועל, מה שזה אומר למפתחים הוא שהאינטגרציה בין כלי AI לבסיסי נתונים מתקדמת לשלב שבו הסוכן מתפקד כארכיטקט נתונים לכל דבר ועניין.\n\nאיך אתם משלבים כיום סוכנים בתוך צינורות עיבוד הנתונים שלכם בייצור?\n\n#DataEngineering #AIAgents #Databases #Python #SoftwareArchitecture",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797538696-datasette-enrichments/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797538696-datasette-enrichments/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Simon Willison:\nhttps://simonwillison.net/2026/Dec/16/datasette-enrichments/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Simon Willison: Datasette Enrichments allow row-by-row transformations like regex extraction and geocoding."
+      "post_angle": "לקח לבוני מערכות ואוטומציות: איך מעבירים סוכני AI מעבודה שטחיות ליצירת השערות מחקריות מובנות.",
+      "opening_hook": "סוכני AI מתחילים לייצר מדע בעצמם, והשאלה היא האם אנחנו יודעים לסנן את הרעש.",
+      "linkedin_post": "סוכני AI מתחילים לייצר מדע בעצמם, והשאלה היא האם אנחנו יודעים לסנן את הרעש.\n\nחברת אנתרופיק פרסמה לאחרונה נתונים על קמפיין מחקרי שבו סוכנים ייצרו שני מיליון ושלוש מאות אלף כיווני מחקר גנומיים שונים.\n\nמתוכם, מערכות הסינון האוטומטיות יחד עם סוכנים נוספים צמצמו את הרשימה לשלוש מאות אלף, וצוותי מדענים בחנו לבסוף מאתיים ושבעים השערות מובנות בלבד.\n\nבתכלס, המסנן האמיתי כאן הוא תהליך עבודה רב שלבי שבו סוכנים בודקים את הספרות הקיימת ומצליבים נתונים לפני שבני אדם נדרשים להשקיע זמן יקר בניסויים.\n\nבנוסף, עלה כי מודל מתקדם יחיד הצליח לייצר תוצאות עדיפות על פני מאה מודלים קודמים יחד באותו פרק זמן.\n\nאיזה מנגנון בקרה אתם מטמיעים כדי לוודא שהאוטומציות שלכם לא מייצרות רק מידע אלא ערך אמיתי?\n\n#AIAgents #Anthropic #Automation #Research #TechTrends",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797601565-ainews-claude-conjec/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797601565-ainews-claude-conjec/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Latent Space:\nhttps://latent.space/p/ainews-claude-conjectures/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Latent Space: Anthropic campaign generated 2.3 million unique research leads using Claude agents."
     }
   ]
 }

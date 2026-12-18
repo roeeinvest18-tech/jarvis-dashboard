@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; connect-src 'self' https://*.workers.dev https://*.up.railway.app; object-src 'none'; base-uri 'self'; frame-ancestors 'none'">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Datasette agent sandbox with Fly Sprites 2.0 — Publish Pack</title>
+  <title>New Barracuda ESG vulnerability exploited in zero-day attacks — Publish Pack</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -22,26 +22,26 @@
 
       <section class="card" dir="rtl">
         <h2 style="margin:0 0 8px; font-size:1rem;">2. פוסט מוכן + תגובה ראשונה</h2>
-        <pre id="post-body">כשאנחנו נותנים לסוכני AI הרשאה להריץ קוד בסביבת הייצור, אנחנו בעצם פותחים פתח לכל תרחיש סיכון אפשרי.
+        <pre id="post-body">כשנקודת קצה לניהול לוגים נשארת בלי אימות, התוקפים לא מחכים שהקפה שלך יתקרר.
 
-ההתמודדות עם הפעלה של סביבות בידוד דינמיות נבחנת עכשיו לעומק עם הפלאגין החדש של Datasette שמריץ סוכנים בתוך סביבת Sprites 2.0 של פליי.
+השבוע פורסם שחולשת פקודות חדשה, המסומנת בתור CVE-2026-151754, מנוצלת באופן פעיל נגד מערכות Email Security Gateway של חברת בארקודה.
 
-מתחת לכובע הטכני, הפלאגין הזה מפרק את המעטפת ומאפשר לסוכן להריץ קוד בתוך סביבה מבודדת לגמרי בלי לסכן את השרת המארח.
+מדובר בנקודת תורפה בממשק הרשת שאינו דורש אימות ומאפשר להכניס תוכן מותאם אישית ישירות לקובצי הלוג של המערכת.
 
-בתכלס, עבור מפתחי מערכות ובוני סוכנים, זה אומר שאפשר לבנות תהליכי עבודה אוטונומיים שמריצים סקריפטים ומנתחים נתונים בלי לפחד שפקודת זדון תצליח לצאת מהקונטיינר.
+בתכלס, תוקף בעל גישה בסיסית יכול לגרום למכשיר להריץ פקודות שרירותיות ברמת המערכת, לקבל גישת root מלאה, ועל הדרך למחוק את עקבותיו מהלוגים כדי להקשות על צוותי ה SOC לזהות את החדירה.
 
-ההפרדה בין שכבת קבלת ההחלטות של המודל לבין שכבת הביצוע הפיזי היא הדרך היחידה למנוע הרצת קוד בלתי מורשית.
+החברה שחררה את העדכון BNSF-40690 כדי לטפל בגרסה 9.4.0.033, אך חובה לוודא שהמערכות לא נפגעו לפני החלת ה Patch שכן הוא אינו מסיר קבצים זדוניים שכבר הושתלו.
 
-האם הארכיטקטורה של הסוכנים שלכם כוללת בידוד קשיח ברמת המעבד והזיכרון?
+איך אתם בודקים אצלכם אם הלוגים עצמם שימשו כוקטור תקיפה פנימי?
 
-AI Agents Sandbox Flyio Python Architecture Security</pre>
+#CyberSecurity #SOC #IncidentResponse #VulnerabilityManagement #InformationSecurity</pre>
         <div class="btns" dir="ltr">
           <button type="button" id="btn-copy-post">Copy Post Text</button>
           <button type="button" class="ghost" id="btn-copy-comment">Copy 1st Comment Link</button>
         </div>
         <p style="font-size:12px; color:var(--ink2); margin:14px 0 4px;">תגובה ראשונה (לשמירה על חשיפה אורגנית):</p>
-        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך Simon Willison:
-https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/</pre>
+        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:
+https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/</pre>
         <div id="pack-status" dir="ltr" style="font-size:13px; color:#5ec28f; min-height:20px; margin-top:8px;"></div>
       </section>
     </div>

@@ -1,8 +1,0 @@
-{
-  "slug": "post-post-1-1797443619-oidc-token-bindings-i",
-  "kind": "content_pack",
-  "track": "cyber_soc",
-  "title": "OIDC token bindings in Cloudflare Workers to prevent credential leaks",
-  "source_id": "post-1-1797443619",
-  "human_gate_required": true
-}
