@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T19:42:30.379006+00:00",
+  "generated_at": "2026-12-18T20:19:21.916478+00:00",
   "date": "2026-12-18",
   "market": {
     "regime": "RISK-ON",
@@ -35,25 +35,25 @@
       "id": "remoteok-1139086",
       "title": "SDE II Frontend (Contract) (Netomi)",
       "platform": "RemoteOK (Live Cloud)",
-      "match_score": 90,
-      "has_poc": true,
-      "poc_live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/poc-remoteok-1139086-sde-ii-frontend-contrac/"
+      "match_score": 76,
+      "has_poc": false,
+      "poc_live_url": ""
     },
     {
-      "id": "wwr-102547850",
+      "id": "wwr-418029698",
       "title": "TRM Labs: Senior AI Automation Engineer - Talent",
       "platform": "WeWorkRemotely (Live Cloud)",
-      "match_score": 84,
+      "match_score": 70,
       "has_poc": false,
       "poc_live_url": ""
     }
   ],
   "content": {
-    "id": "post-1-1797601565",
-    "topic": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+    "id": "post-1-1797625160",
+    "topic": "Proactive communication in incident management",
     "category": "cyber_soc",
-    "opening_hook": "כשנקודת קצה לניהול לוגים נשארת בלי אימות, התוקפים לא מחכים שהקפה שלך יתקרר.",
-    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797601565-new-barracuda-esg-vul/"
+    "opening_hook": "השקט של צוותי האבטחה בזמן אירוע הוא לא יתרון, הוא בור שמתמלא בשאלות מהנהלה.",
+    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797625160-proactive-communicati/"
   },
   "painpoint": {
     "title_en": "Custom Pet Portrait Wall Art",
@@ -64,31 +64,31 @@
   },
   "labs_builds": [
     {
-      "slug": "ecom-custom-pet-portrait-wall-art",
-      "kind": "ecom_kit",
-      "title": "Custom Pet Portrait Wall Art",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-custom-pet-portrait-wall-art/",
+      "slug": "post-post-4-1797625160-rpki-validation-and-r",
+      "kind": "content_pack",
+      "title": "RPKI validation and routing security",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797625160-rpki-validation-and-r/",
       "status": "live"
     },
     {
-      "slug": "post-post-4-1797601565-ainews-claude-conjec",
+      "slug": "post-post-3-1797625160-the-shift-from-buildi",
       "kind": "content_pack",
-      "title": "[AINews] Claude Conjectures , up to $100M to test hypotheses from 2.3 million AI-generated",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797601565-ainews-claude-conjec/",
+      "title": "The shift from building to deconstructing with AI",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797625160-the-shift-from-buildi/",
       "status": "live"
     },
     {
-      "slug": "post-post-3-1797601565-booking-com-warns-of",
+      "slug": "post-post-2-1797625160-human-oversight-in-ai",
       "kind": "content_pack",
-      "title": "Booking.com warns of third-party breach exposing ID verification data",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797601565-booking-com-warns-of/",
+      "title": "Human oversight in AI research agents",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797625160-human-oversight-in-ai/",
       "status": "live"
     },
     {
-      "slug": "post-post-2-1797601565-the-finest-qwen4-harn",
+      "slug": "post-post-1-1797625160-proactive-communicati",
       "kind": "content_pack",
-      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at e",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797601565-the-finest-qwen4-harn/",
+      "title": "Proactive communication in incident management",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797625160-proactive-communicati/",
       "status": "live"
     }
   ]

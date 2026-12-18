@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-18T13:44:42.382797+00:00",
+  "generated_at": "2026-12-18T20:18:45.518951+00:00",
   "stats": {
-    "total_scanned": 14,
-    "matched_count": 11,
-    "ai_count": 2,
-    "cyber_count": 4,
+    "total_scanned": 10,
+    "matched_count": 7,
+    "ai_count": 1,
+    "cyber_count": 1,
     "scraping_count": 0,
     "web_count": 5
   },
@@ -19,7 +19,7 @@
       "budget": "Remote / Competitive",
       "budget_type": "remote",
       "budget_val": 0,
-      "match_score": 90,
+      "match_score": 76,
       "skills": [
         "Frontend",
         "Ux Design",
@@ -28,14 +28,12 @@
         "Wireframe"
       ],
       "first_seen_at": "2026-12-18T13:44:42.382797+00:00",
-      "poc_blueprint": "Architecture: React SPA with Tailwind CSS, TypeScript, and state management via React Context. 3-Step MVP: Setup component library, build agent chat workspace view, and hook up real-time telemetry stream. Flow: User interaction -> Local State Dispatch -> UI Render.",
-      "client_problem": "Netomi needs an experienced frontend developer to build agentic AI customer experience interfaces in React.",
-      "proposal_draft": "Hey, I saw you are scaling the frontend for your agentic CX platform and I can jump right into building high performance React interfaces. I recently built a custom analytics dashboard using React and Tailwind with sub-second state updates. Are you managing agent states via local context or hooking into a centralized state store like Redux Toolkit?\n\nI also put together a small working prototype for your setup so you can test the flow directly: https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/poc-remoteok-1139086-sde-ii-frontend-contrac/\n\nBest,\nRoee",
-      "poc_live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/poc-remoteok-1139086-sde-ii-frontend-contrac/",
-      "poc_verified": true
+      "poc_blueprint": "",
+      "client_problem": "Netomi needs a frontend software engineer to build and scale their agentic AI customer experience platform interfaces.",
+      "proposal_draft": "Saw you are scaling your agentic AI customer experience interfaces and I build clean React and Next.js applications regularly. I can jump into your frontend codebase to ship responsive UI components and dashboard views quickly. Are you currently using Tailwind or standard CSS modules for your component styling?\n\nBest,\nRoee"
     },
     {
-      "id": "wwr-102547850",
+      "id": "wwr-418029698",
       "title": "TRM Labs: Senior AI Automation Engineer - Talent",
       "platform": "WeWorkRemotely (Live Cloud)",
       "track": "ai_automation",
@@ -44,7 +42,7 @@
       "budget": "Remote / Contract",
       "budget_type": "remote",
       "budget_val": 0,
-      "match_score": 84,
+      "match_score": 70,
       "skills": [
         "Ai",
         "Ai Automation",
@@ -53,111 +51,8 @@
       ],
       "first_seen_at": "2026-12-18T13:44:42.382797+00:00",
       "poc_blueprint": "",
-      "client_problem": "TRM Labs needs a senior engineer to build AI automation agents for intelligence investigation workflows.",
-      "proposal_draft": "Hey, building autonomous agents for threat intelligence workflows sounds like a great engineering challenge. I've built custom n8n and Python pipelines that orchestrate LLMs with external API tools for automated data triage. Are you planning to run these agents on local containerized infrastructure or serverless execution environments?\n\nBest,\nRoee"
-    },
-    {
-      "id": "jobicy-169720",
-      "title": "Principal Technical Consultant (Ping Identity)",
-      "platform": "Jobicy (Live Cloud)",
-      "track": "cyber_soc",
-      "url": "https://jobicy.com/jobs/169720-principal-technical-consultant-2",
-      "posted_at": "2026-12-18",
-      "budget": "Remote / Contract",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 81,
-      "skills": [
-        "Cybersecurity"
-      ],
-      "first_seen_at": "2026-12-18T13:44:42.382797+00:00",
-      "poc_blueprint": "",
-      "client_problem": "Ping Identity needs a technical consultant to secure digital identity cloud platform experiences.",
-      "proposal_draft": "Hey, I saw your opening for securing cloud identity platforms and my background as a SOC Tier 1 analyst gives me strong foundations here. I regularly investigate access logs and configure secure authentication flows. What specific log analysis tools do you use for monitoring identity events?\n\nBest,\nRoee"
-    },
-    {
-      "id": "jobicy-169714",
-      "title": "Contract Support Analyst (Ping Identity)",
-      "platform": "Jobicy (Live Cloud)",
-      "track": "cyber_soc",
-      "url": "https://jobicy.com/jobs/169714-contract-support-analyst",
-      "posted_at": "2026-12-18",
-      "budget": "Remote / Contract",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 81,
-      "skills": [
-        "Cybersecurity"
-      ],
-      "first_seen_at": "2026-12-18T13:44:42.382797+00:00",
-      "poc_blueprint": "",
-      "client_problem": "Ping Identity needs a support analyst to resolve technical issues for their cloud identity platform.",
-      "proposal_draft": "Hey, handling technical support for cloud identity infrastructure is something I can jump into with my security and systems background. I have hands-on experience troubleshooting network and authentication logs daily. How do you currently triage incoming critical severity tickets?\n\nBest,\nRoee"
-    },
-    {
-      "id": "remoteok-1139081",
-      "title": "Senior Frontend Engineer (React (FinStrat Management)",
-      "platform": "RemoteOK (Live Cloud)",
-      "track": "web_dashboards",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-frontend-engineer-react-finstrat-management-1139081",
-      "posted_at": "2026-12-17",
-      "budget": "Remote / Competitive",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 81,
-      "skills": [
-        "React",
-        "Frontend",
-        "Dashboard",
-        "Ux Design",
-        "Ui/Ux"
-      ],
-      "first_seen_at": "2026-12-18T13:44:42.382797+00:00",
-      "poc_blueprint": "",
-      "client_problem": "FinStrat Management needs a senior frontend engineer to build real-time accounting and financial agentic dashboards.",
-      "proposal_draft": "Hey, building real-time financial dashboards for FinStrat OS is right up my alley since I design and develop interactive React apps. I recently built a financial metrics dashboard using Next.js and Tailwind to display live metric feeds. Are you using WebSockets or polling for your real-time accounting data updates?\n\nBest,\nRoee"
-    },
-    {
-      "id": "arbeitnow-sps-programmierer-inbetriebnehmer-siemens-tia-berlin-441446",
-      "title": "SPS-Programmierer / Inbetriebnehmer (m/w/d) Siemens TIA (HiOffice)",
-      "platform": "Arbeitnow Remote (Live Cloud)",
-      "track": "cyber_soc",
-      "url": "https://www.arbeitnow.com/jobs/companies/hioffice/sps-programmierer-inbetriebnehmer-siemens-tia-berlin-441446",
-      "posted_at": "Recent",
-      "budget": "Remote",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 75,
-      "skills": [
-        "Siem"
-      ],
-      "first_seen_at": "2026-12-18T13:44:42.382797+00:00",
-      "poc_blueprint": "",
-      "client_problem": "HiOffice needs a Siemens TIA programmer to configure industrial automation control systems on site.",
-      "proposal_draft": "Hey, I saw you are looking for a Siemens TIA programmer for industrial automation control systems. While my main focus is software and AI automation, I wanted to reach out since I work heavily with complex control logic. Are these systems utilizing S7-1500 controllers for the new machinery lines?\n\nBest,\nRoee"
-    },
-    {
-      "id": "remoteok-1139082",
-      "title": "Senior Software Engineer (UI/UX) (FinStrat Management)",
-      "platform": "RemoteOK (Live Cloud)",
-      "track": "web_dashboards",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ui-ux-finstrat-management-1139082",
-      "posted_at": "2026-12-17",
-      "budget": "Remote / Competitive",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 72,
-      "skills": [
-        "Ui/Ux",
-        "Dashboard",
-        "Ux Design",
-        "React",
-        "Frontend"
-      ],
-      "first_seen_at": "2026-12-18T13:44:42.382797+00:00",
-      "poc_blueprint": "",
-      "client_problem": "FinStrat Management needs a UI/UX software engineer to design and build financial platform interfaces.",
-      "proposal_draft": "Hey, creating intuitive UI/UX for financial agentic platforms is a great fit for my design and frontend skillset. I design and code custom dashboards using Figma and Next.js to ensure a seamless handoff. Do you already have a component design system set up in Figma?\n\nBest,\nRoee"
+      "client_problem": "TRM Labs requires an AI automation engineer to build agentic workflows that support illicit activity investigations.",
+      "proposal_draft": "Your work on AI-powered intelligence tools for security investigations caught my eye. I build custom Python and n8n workflows that connect LLMs to external APIs for automated threat analysis. How are you currently orchestrating your multi-agent investigative pipelines?\n\nBest,\nRoee"
     },
     {
       "id": "remoteok-1138965",
@@ -179,8 +74,31 @@
       ],
       "first_seen_at": "2026-12-16T02:52:40.590145+00:00",
       "poc_blueprint": "",
-      "client_problem": "UltraViolet Cyber needs a Splunk SOAR engineer to build automated security orchestration workflows.",
-      "proposal_draft": "Hey, automating security operations with Splunk SOAR aligns well with my background as a SOC Tier 1 analyst and workflow builder. I build automated alert triage pipelines using Python and API integrations. What are your primary ticket volume sources feeding into the SOAR platform?\n\nBest,\nRoee"
+      "client_problem": "UltraViolet Cyber needs a Splunk SOAR Engineer II to build security automation and incident response playbooks.",
+      "proposal_draft": "As a SOC Tier 1 Analyst and automation builder, I write security-as-code playbooks to streamline incident triage. I can help configure your Splunk SOAR instances to reduce alert fatigue and speed up containment workflows. What is your current priority for reducing mean time to respond in the queue?\n\nBest,\nRoee"
+    },
+    {
+      "id": "remoteok-1139081",
+      "title": "Senior Frontend Engineer (React (FinStrat Management)",
+      "platform": "RemoteOK (Live Cloud)",
+      "track": "web_dashboards",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-frontend-engineer-react-finstrat-management-1139081",
+      "posted_at": "2026-12-17",
+      "budget": "Remote / Competitive",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 67,
+      "skills": [
+        "React",
+        "Frontend",
+        "Dashboard",
+        "Ux Design",
+        "Ui/Ux"
+      ],
+      "first_seen_at": "2026-12-18T13:44:42.382797+00:00",
+      "poc_blueprint": "",
+      "client_problem": "FinStrat Management needs a senior frontend engineer in React to build their proprietary financial agentic platform.",
+      "proposal_draft": "I saw you are building FinStrat OS to give clients real-time visibility into their financial operations. I design and build responsive React dashboards that handle complex data streams smoothly. Are you managing your financial data state with Redux or React Query?\n\nBest,\nRoee"
     },
     {
       "id": "remotive-2069746",
@@ -200,30 +118,11 @@
       ],
       "first_seen_at": "2026-12-16T17:52:03.828270+00:00",
       "poc_blueprint": "",
-      "client_problem": "Mitre Media needs a full-stack Rails tech lead to build AI-driven financial data tools and user experiences.",
-      "proposal_draft": "Hey, scaling AI-driven financial tools for millions of investors sounds like a fun engineering challenge. I build full-stack web applications and integrate LLM pipelines to deliver rich data interfaces. Are you hosting your Rails monolith and AI microservices on AWS or Heroku?\n\nBest,\nRoee"
+      "client_problem": "Mitre Media needs a full-stack Rails engineer to build AI-driven FinTech data tools and visual experiences.",
+      "proposal_draft": "Your integration of LLMs for financial data insights and investor tools aligns closely with my full-stack background. I can help build out clean UI components and backend endpoints to serve rich user experiences. Are you using standard ERB views or a decoupled frontend framework with your Rails API?\n\nBest,\nRoee"
     },
     {
-      "id": "wwr-224133784",
-      "title": "Paynada: AI Data Analyst - Merchant Acquisition",
-      "platform": "WeWorkRemotely (Live Cloud)",
-      "track": "ai_automation",
-      "url": "https://weworkremotely.com/remote-jobs/paynada-ai-data-analyst-merchant-acquisition?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "posted_at": "Wed, 16 Dec 2026",
-      "budget": "Remote / Contract",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 64,
-      "skills": [
-        "Ai"
-      ],
-      "first_seen_at": "2026-12-16T17:52:03.828270+00:00",
-      "poc_blueprint": "",
-      "client_problem": "Paynada needs an AI data analyst to process merchant acquisition and sales data insights.",
-      "proposal_draft": "Hey, analyzing merchant acquisition data with AI tools is right in my wheelhouse for custom automation pipelines. I build Python and n8n scripts that ingest raw sales datasets and output structured analytics. What database format is your current merchant pipeline data stored in?\n\nBest,\nRoee"
-    },
-    {
-      "id": "wwr-960169337",
+      "id": "wwr-782171756",
       "title": "Stripe: Product Designer, Terminal",
       "platform": "WeWorkRemotely (Live Cloud)",
       "track": "web_dashboards",
@@ -238,8 +137,31 @@
       ],
       "first_seen_at": "2026-12-13T22:43:56.149868+00:00",
       "poc_blueprint": "",
-      "client_problem": "Stripe needs a product designer to design payment terminal hardware and software experiences.",
-      "proposal_draft": "Hey, designing financial infrastructure interfaces for Stripe Terminal is an exciting UI/UX project. I design user dashboards and mobile-friendly web apps using Figma with a strong focus on developer ergonomics. Are you designing primarily for touchscreen device displays or companion web apps?\n\nBest,\nRoee"
+      "client_problem": "Stripe needs a product designer for their Terminal physical payment infrastructure platform.",
+      "proposal_draft": "I design complex developer tools and user dashboards with a strong focus on clean interface usability. I can help map out intuitive user flows for your financial infrastructure products using Figma. What design system libraries are you currently leveraging for Terminal?\n\nBest,\nRoee"
+    },
+    {
+      "id": "remoteok-1139082",
+      "title": "Senior Software Engineer (UI/UX) (FinStrat Management)",
+      "platform": "RemoteOK (Live Cloud)",
+      "track": "web_dashboards",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ui-ux-finstrat-management-1139082",
+      "posted_at": "2026-12-17",
+      "budget": "Remote / Competitive",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 58,
+      "skills": [
+        "Ui/Ux",
+        "Dashboard",
+        "Ux Design",
+        "React",
+        "Frontend"
+      ],
+      "first_seen_at": "2026-12-18T13:44:42.382797+00:00",
+      "poc_blueprint": "",
+      "client_problem": "FinStrat Management needs a senior UI/UX software engineer to design and develop their accounting platform interface.",
+      "proposal_draft": "I build intuitive web interfaces and dashboards that make complex financial data easy to navigate. I can translate your product requirements into clean React components and polished Figma wireframes. How are you currently handling user role permissions inside the platform UI?\n\nBest,\nRoee"
     }
   ]
 }
