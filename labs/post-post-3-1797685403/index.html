@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; connect-src 'self' https://*.workers.dev https://*.up.railway.app; object-src 'none'; base-uri 'self'; frame-ancestors 'none'">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Exploitation of IIS2Bleed vulnerability in Windows HTTP.sys — Publish Pack</title>
+  <title>שילוב שכבת הקשר מרכזית באתרי דאטה ואנליטיקה — Publish Pack</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -22,20 +22,22 @@
 
       <section class="card" dir="rtl">
         <h2 style="margin:0 0 8px; font-size:1rem;">2. פוסט מוכן + תגובה ראשונה</h2>
-        <pre id="post-body">העדכון האחרון של מיקרוסופט על IIS2Bleed הוא תזכורת כואבת למהירות שבה פגיעות הופכת לאיום פעיל. כשמדובר בפרצה בדרייבר הליבה של Windows HTTP.sys שמאפשרת חשיפת זיכרון heap מתהליכים מורשים, חלון ההזדמנויות של צוותי ה SOC נסגר תוך ימים בודדים. ראינו כבר דיווחים על תקיפות פעילות נגד שרתי Exchange ו SharePoint, מה שמציב את ה Patch Tuesday האחרון בראש סדר העדיפויות לכל מי שמנהל תשתיות On-premises.
+        <pre id="post-body">כולם מדברים על בניית סוכנים חכמים לארגונים, אבל שכחו שהבעיה האמיתית היא חוסר אחידות בשכבת ההקשר של הנתונים.
 
-בתכלס, עבור צוותי ה SOC וה-IT, זה אומר שסריקות פגיעות פשוטות כבר לא מספיקות. אם השרתים שלכם חשופים לאינטרנט ומריצים ASP.NET, אתם צריכים לוודא שה-Patch הוטמע מיד, כי התוקפים כבר לא מחכים ל PoC ציבורי. הניצול של הפרצה הזו מאפשר שליפת מחרוזות חיבור לבסיסי נתונים וסיסמאות, מה שהופך כל רגע של עיכוב בתיקון לסיכון ממשי לחדירה עמוקה לרשת הארגונית.
+ההחלטה של חברת Databricks לפתוח את הקוד של Unity Ontology מסמנת תפנית באופן שבו מערכות ארגוניות מטפלות בהקשר עסקי מבוזר.
 
-האם הצוות שלכם כבר סיים את סבב ה Patching לכל ה Endpoints הרלוונטיים השבוע?
+במקום להישען על שאילתות נקודיות, המערכת מחברת בין מדדי שימוש במוצר לבין דיונים שוטפים בערוצי תקשורת כמו Slack ומייצרת תמונת מצב אחידה.
 
-#CyberSecurity #SOC #WindowsSecurity #InfoSec #PatchManagement</pre>
+בתכלס, מה שזה מלמד מפתחים זה שסוכן AI לא יצליח לספק ערך אמיתי אם הוא מנותק מההקשר הארגוני הרחב שלו ומסתמך רק על טבלאות נתונים יבשות.
+
+האם הארגון שלכם מוכן לפתוח את ניהול ההקשר למודלים חיצוניים תחת ממשל מסודר?</pre>
         <div class="btns" dir="ltr">
           <button type="button" id="btn-copy-post">Copy Post Text</button>
           <button type="button" class="ghost" id="btn-copy-comment">Copy 1st Comment Link</button>
         </div>
         <p style="font-size:12px; color:var(--ink2); margin:14px 0 4px;">תגובה ראשונה (לשמירה על חשיפה אורגנית):</p>
-        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:
-https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/</pre>
+        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך Latent Space:
+https://latent.space/p/databricks-unity-ontology/</pre>
         <div id="pack-status" dir="ltr" style="font-size:13px; color:#5ec28f; min-height:20px; margin-top:8px;"></div>
       </section>
     </div>

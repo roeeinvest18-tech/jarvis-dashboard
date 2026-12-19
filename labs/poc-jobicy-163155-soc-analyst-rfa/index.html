@@ -4,15 +4,15 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; connect-src 'self' https://*.workers.dev https://*.up.railway.app; object-src 'none'; base-uri 'self'; frame-ancestors 'none'">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Revenue Strategy Associate - AI Solutions Consulting (Mercury) — Working PoC</title>
+  <title>SOC Analyst (RFA) — Working PoC</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <main class="wrap">
-    <div class="eyebrow">Working Technical Proof-of-Concept · ai automation</div>
-    <h1>Mercury AI Financial Workflow Automation</h1>
-    <p class="sub">Proof of Concept demonstrating automated finance operations for startup customers using AI tools and Model Context Protocol.</p>
-    <div class="pills"><span class="pill">Ai</span><span class="pill">Ai Tool</span><span class="pill">Workflow</span><span class="pill">Mcp</span></div>
+    <div class="eyebrow">Working Technical Proof-of-Concept · cyber soc</div>
+    <h1>SOC Analyst Proof-of-Concept for Tier 1 Security Operations</h1>
+    <p class="sub">Real-time monitoring and analysis of security tool outputs to identify malicious activity</p>
+    <div class="pills"><span class="pill">Soc</span><span class="pill">Cybersecurity</span><span class="pill">Siem</span><span class="pill">Detection</span></div>
 
     <div class="kpi-strip">
       <div class="kpi"><div class="kpi-val" id="kpi-processed">0</div><div class="kpi-lbl">Records processed</div></div>
@@ -25,24 +25,30 @@
         <h2>1. Live Input Payload (Editable JSON)</h2>
         <label for="poc-input" class="kpi-lbl">Modify the payload below and run the engine:</label>
         <textarea id="poc-input" rows="13">{
-  &quot;items&quot;: [
+  &quot;events&quot;: [
     {
-      &quot;id&quot;: &quot;req-101&quot;,
-      &quot;source&quot;: &quot;webhook&quot;,
-      &quot;text&quot;: &quot;Need urgent onboarding quote for 25 seats&quot;,
-      &quot;value_usd&quot;: 4500
+      &quot;ts&quot;: &quot;2026-11-25T08:14:02Z&quot;,
+      &quot;host&quot;: &quot;wks-fin-04&quot;,
+      &quot;event_id&quot;: 4625,
+      &quot;src_ip&quot;: &quot;185.220.101.42&quot;,
+      &quot;user&quot;: &quot;svc_backup&quot;,
+      &quot;attempts&quot;: 14
     },
     {
-      &quot;id&quot;: &quot;req-102&quot;,
-      &quot;source&quot;: &quot;email&quot;,
-      &quot;text&quot;: &quot;Newsletter unsubscribe request&quot;,
-      &quot;value_usd&quot;: 0
+      &quot;ts&quot;: &quot;2026-11-25T08:15:19Z&quot;,
+      &quot;host&quot;: &quot;wks-fin-04&quot;,
+      &quot;event_id&quot;: 4688,
+      &quot;cmd&quot;: &quot;powershell.exe -enc SQBFAFgA&quot;,
+      &quot;user&quot;: &quot;svc_backup&quot;,
+      &quot;attempts&quot;: 1
     },
     {
-      &quot;id&quot;: &quot;req-103&quot;,
-      &quot;source&quot;: &quot;form&quot;,
-      &quot;text&quot;: &quot;API integration sync failing on invoice export&quot;,
-      &quot;value_usd&quot;: 2800
+      &quot;ts&quot;: &quot;2026-11-25T08:16:00Z&quot;,
+      &quot;host&quot;: &quot;dc-01&quot;,
+      &quot;event_id&quot;: 4624,
+      &quot;src_ip&quot;: &quot;10.0.2.15&quot;,
+      &quot;user&quot;: &quot;alice&quot;,
+      &quot;attempts&quot;: 1
     }
   ]
 }</textarea>

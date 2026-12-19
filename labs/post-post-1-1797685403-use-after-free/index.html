@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; connect-src 'self' https://*.workers.dev https://*.up.railway.app; object-src 'none'; base-uri 'self'; frame-ancestors 'none'">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Scanning for Model Context Protocol MCP servers — Publish Pack</title>
+  <title>חולשת Use-After-Free בלינוקס ותקיפת TCP — Publish Pack</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -22,20 +22,26 @@
 
       <section class="card" dir="rtl">
         <h2 style="margin:0 0 8px; font-size:1rem;">2. פוסט מוכן + תגובה ראשונה</h2>
-        <pre id="post-body">הפרוטוקול שנועד לחבר סוכני AI לכלים חיצוניים הופך למטרה חדשה לסורקים ברשת. הנתונים מה-Honeypots של SANS ISC מראים אלפי פניות לנקודות קצה של MCP, מה שמעיד על כך שתוקפים כבר מבינים ששרת MCP חשוף הוא בעצם תפריט של כל מה שהסוכן שלכם מסוגל לעשות. כשאתם חושפים שרת כזה לאינטרנט, אתם לא רק חושפים API, אתם חושפים את היכולות של הסוכן לבצע פעולות בשמכם.
+        <pre id="post-body">חשבתם שכיבוי MPTCP שומר על השרתים שלכם מוגנים ממתקפות ליבה?
 
-בתכלס, זה אומר שכל מי שבונה סוכני AI חייב להתייחס ל MCP כאל רכיב קריטי לאבטחה. אם השרת שלכם נגיש לכל דורש, אתם מזמינים תוקפים לבצע אינטראקציה עם הכלים של הסוכן שלכם, מה שעלול להוביל ל Prompt Injection או לשימוש לרעה בהרשאות שהסוכן קיבל. אבטחה של סוכני AI מתחילה בניהול גישה קפדני לכל נקודת קצה שמאפשרת תקשורת עם המודל.
+מחקר חדש מראה כמה מהר הנחות עבודה ישנות מתפוגגות ברשת.
 
-האם אתם מוודאים ששרתי ה MCP שלכם מוגנים מאחורי אימות חזק או שהם חשופים לכל העולם?
+בניתוח שפרסם חוקר מפרספקטיבה של Project Zero התברר שחולשת השימוש בזיכרון פנוי המוכרת כ CVE-2026-98432 ניתנת להפעלה גם דרך חיבור TCP סטנדרטי לחלוטין.
 
-#AI #CyberSecurity #MCP #AgentSecurity #ThreatIntelligence</pre>
+התהליך מתבצע כאשר מנגנון חלוקת העבודה בין ליבות המעבד מטפל באפשרויות פרוטוקול בצורה שמייצרת מצב מירוץ מסוכן.
+
+בפועל, מה זה אומר לצוותי ה SOC והתשתיות שלכם ביום־יום?
+
+שעדכוני ה Patch המהירים של הליבה אינם בגדר המלצה רחוקה אלא קו ההגנה היחיד מול הרצת פקודות ברמת השורש.
+
+השאלה המרכזית היא האם מערכות הטורנינג והניטור שלכם יודעות לזהות אנומליות ברמת החיבורים המקבילים לפני שהן הופכות לתקרית אבטחה.</pre>
         <div class="btns" dir="ltr">
           <button type="button" id="btn-copy-post">Copy Post Text</button>
           <button type="button" class="ghost" id="btn-copy-comment">Copy 1st Comment Link</button>
         </div>
         <p style="font-size:12px; color:var(--ink2); margin:14px 0 4px;">תגובה ראשונה (לשמירה על חשיפה אורגנית):</p>
-        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך SANS ISC Handler Diaries:
-https://isc.sans.edu/diary/rss/33596</pre>
+        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך The Hacker News:
+https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html</pre>
         <div id="pack-status" dir="ltr" style="font-size:13px; color:#5ec28f; min-height:20px; margin-top:8px;"></div>
       </section>
     </div>

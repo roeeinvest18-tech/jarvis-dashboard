@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T20:19:20.551209+00:00",
+  "generated_at": "2026-12-19T13:03:23.659618+00:00",
   "stats": {
     "total_drafted": 4,
     "cyber_count": 2,
@@ -7,92 +7,92 @@
   },
   "posts": [
     {
-      "id": "post-1-1797625160",
-      "topic": "Proactive communication in incident management",
+      "id": "post-1-1797685403",
+      "topic": "חולשת Use-After-Free בלינוקס ותקיפת TCP",
       "category": "cyber_soc",
-      "source_url": "https://isc.sans.edu/diary/rss/33636",
-      "source_platform": "SANS ISC Handler Diaries",
-      "posted_at": "Updated 2026-12-18 (Auto)",
+      "source_url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+      "source_platform": "The Hacker News (Cybersecurity & Threats)",
+      "posted_at": "Updated 2026-12-19 (Auto)",
       "credibility_score": "9/10",
-      "credibility_rationale": "The SANS Internet Storm Center is a highly respected industry source for operational security advice.",
+      "credibility_rationale": "מדובר במחקר טכני מעמיק של חוקר מ Project Zero בגוגל על חולשת ליבה קריטית עם קוד זיהוי מדויק",
       "key_takeaways": [
-        "Executive inquiries during incidents create significant context switching for engineers",
-        "Silence from the security team is often interpreted by management as a crisis",
-        "Establishing a proactive communication rhythm reduces responder burnout"
+        "החולשה CVE-2026-98432 מאפשרת תקיפת TCP רגילה גם כשאין MPTCP",
+        "רכיבי חומרה שמחלקים תעבורה לליבות מעבד יוצרים מצב מירוץ קריטי",
+        "מערכות לינוקס רבות חשופות למרות הגדרות ברירת מחדל"
       ],
-      "post_angle": "SOC & Ops: Focus on the operational reality of managing executive expectations during a crisis.",
-      "opening_hook": "השקט של צוותי האבטחה בזמן אירוע הוא לא יתרון, הוא בור שמתמלא בשאלות מהנהלה.",
-      "linkedin_post": "השקט של צוותי האבטחה בזמן אירוע הוא לא יתרון, הוא בור שמתמלא בשאלות מהנהלה. כשאנחנו בתוך אירוע סייבר, השילוב של AI שמאיץ תקיפות וסריקות שמציפות פגיעויות חדשות גורם להנהלה לשאול את אותן שאלות שוב ושוב. כל דקה שמהנדס בכיר מבזבז על תרגום התראות טכניות לשפה עסקית היא דקה שנגזלת מהטיפול האמיתי באירוע.\n\nבתכלס, הפתרון הוא לא רק טכני אלא תהליכי. במקום לחכות לשאלות, בנו ערוץ תקשורת קבוע שמעדכן את ההנהלה על מצב הסיכונים בארגון באופן יזום. כשאתם שולטים בקצב המידע, אתם מונעים את הלחץ המיותר שגורם לשחיקה של אנשי ה SOC ומאפשרים לצוות להישאר ממוקד במשימות ההגנה הקריטיות.\n\nאיך אתם מנהלים את הציפיות של ההנהלה שלכם כשמתפרסמת פגיעות קריטית חדשה?\n\n#CyberSecurity #SOC #IncidentResponse #InfoSec #Management",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797625160-proactive-communicati/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797625160-proactive-communicati/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך SANS ISC Handler Diaries:\nhttps://isc.sans.edu/diary/rss/33636",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך SANS ISC Handler Diaries: Executive inquiries during incidents create significant context switching for engineers"
+      "post_angle": "זווית מהשטח / SOC & Ops",
+      "opening_hook": "חשבתם שכיבוי MPTCP שומר על השרתים שלכם מוגנים ממתקפות ליבה? מחקר חדש מראה כמה מהר הנחות עבודה ישנות מתפוגגות ברשת.",
+      "linkedin_post": "חשבתם שכיבוי MPTCP שומר על השרתים שלכם מוגנים ממתקפות ליבה?\n\nמחקר חדש מראה כמה מהר הנחות עבודה ישנות מתפוגגות ברשת.\n\nבניתוח שפרסם חוקר מפרספקטיבה של Project Zero התברר שחולשת השימוש בזיכרון פנוי המוכרת כ CVE-2026-98432 ניתנת להפעלה גם דרך חיבור TCP סטנדרטי לחלוטין.\n\nהתהליך מתבצע כאשר מנגנון חלוקת העבודה בין ליבות המעבד מטפל באפשרויות פרוטוקול בצורה שמייצרת מצב מירוץ מסוכן.\n\nבפועל, מה זה אומר לצוותי ה SOC והתשתיות שלכם ביום־יום?\n\nשעדכוני ה Patch המהירים של הליבה אינם בגדר המלצה רחוקה אלא קו ההגנה היחיד מול הרצת פקודות ברמת השורש.\n\nהשאלה המרכזית היא האם מערכות הטורנינג והניטור שלכם יודעות לזהות אנומליות ברמת החיבורים המקבילים לפני שהן הופכות לתקרית אבטחה.",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797685403-use-after-free/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797685403-use-after-free/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך The Hacker News:\nhttps://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך The Hacker News: החולשה CVE-2026-98432 מאפשרת תקיפת TCP רגילה גם כשאין MPTCP"
     },
     {
-      "id": "post-2-1797625160",
-      "topic": "Human oversight in AI research agents",
+      "id": "post-2-1797685403",
+      "topic": "ארכיטקטורת סוכני קול וידאו בזמן אמת ב OpenAI",
       "category": "ai_agents",
-      "source_url": "https://openai.com/index/human-oversight-of-ai-research",
-      "source_platform": "OpenAI (AI Releases & Research)",
-      "posted_at": "Updated 2026-12-18 (Auto)",
-      "credibility_score": "10/10",
-      "credibility_rationale": "Direct research report from the primary source regarding their internal AI agent usage.",
-      "key_takeaways": [
-        "Research design decisions made by agents increased 16x in seven months",
-        "Researchers struggle to understand the systems they rely on as complexity grows",
-        "Human accountability remains the bottleneck in AI-mediated research"
-      ],
-      "post_angle": "Reality Check: Challenging the assumption that AI agents are fully transparent or easily supervised.",
-      "opening_hook": "אנחנו נותנים לסוכני AI לקבל החלטות מחקריות, אבל האם אנחנו באמת מבינים מה הם עושים?",
-      "linkedin_post": "אנחנו נותנים לסוכני AI לקבל החלטות מחקריות, אבל האם אנחנו באמת מבינים מה הם עושים? הנתונים מראים שבאופן עקבי, ככל שהסוכנים הופכים למורכבים יותר, היכולת של החוקרים להסביר את ההחלטות שלהם יורדת. במחקר שבוצע, חוקרים הצליחו לזהות נכון מה הסוכן עשה רק ב-51 אחוזים מהמקרים, מה שמשאיר אותנו עם פער הבנה מסוכן.\n\nבתכלס, זה אומר שגם כשאנחנו בונים סוכנים לאוטומציה של קוד או מחקר, אנחנו חייבים להשקיע בתיעוד ובמנגנוני בקרה שלא מסתמכים רק על התוצאה הסופית. אם אתם לא יכולים להסביר למה הסוכן בחר בדרך מסוימת, אתם לא באמת בשליטה על המערכת שלכם. האוטומציה היא כלי חזק, אבל היא לא תחליף לאחריות הנדסית.\n\nהאם אתם בודקים את ההחלטות של הסוכנים שלכם או שאתם סומכים על הפלט שלהם בעיניים עצומות?\n\n#AIAgents #MachineLearning #AIResearch #Engineering #Automation",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797625160-human-oversight-in-ai/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797625160-human-oversight-in-ai/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך OpenAI:\nhttps://openai.com/index/human-oversight-of-ai-research",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך OpenAI: Research design decisions made by agents increased 16x in seven months"
-    },
-    {
-      "id": "post-3-1797625160",
-      "topic": "The shift from building to deconstructing with AI",
-      "category": "ai_agents",
-      "source_url": "https://simonwillison.net/2026/Dec/18/hang-xu/",
-      "source_platform": "Simon Willison (AI Agents & LLM Architecture)",
-      "posted_at": "Updated 2026-12-18 (Auto)",
+      "source_url": "https://latent.space/p/ainews-gpt-live-1-2/",
+      "source_platform": "Latent Space (AI Engineering & Agents)",
+      "posted_at": "Updated 2026-12-19 (Auto)",
       "credibility_score": "9/10",
-      "credibility_rationale": "Curated insight from a highly regarded expert in the LLM and AI agent space.",
+      "credibility_rationale": "סקירה הנדסית מדויקת של ארכיטקטורת מודלי ריל־טיים מתוך תיעוד מעודכן של קהילת פיתוח מובילה",
       "key_takeaways": [
-        "AI design tools force a shift from building to deconstructing",
-        "Designers now spend more time removing AI-generated features",
-        "The workflow is moving from simple MVP to complex broad generation"
+        "הפרדה ארכיטקטונית בין ממשק קדמי רב־ערוצי למודל הסקת מסקנות אחורי",
+        "ניהול הקשר רציף ללא עצירה בזמן קטיעות שיחה של המשתמש",
+        "הגדרות מתקדמות לשליטה בקצב ההתערבות של הסוכן הממוחשב"
       ],
-      "post_angle": "לקח לבוני מערכות ואוטומציות: איך לשנות את הגישה התכנונית בעבודה עם סוכני AI.",
-      "opening_hook": "התפקיד של מפתחי מערכות ובוני סוכני AI משתנה מול העיניים שלנו.",
-      "linkedin_post": "התפקיד של מפתחי מערכות ובוני סוכני AI משתנה מול העיניים שלנו. במקום להתחיל מ MVP פשוט ולבנות לאט, הכלים החדשים מאפשרים לייצר מורכבות רחבה כבר מההתחלה. זה אומר שהמשימה העיקרית שלנו כמתכננים היא כבר לא רק לבנות, אלא להחליט מה להסיר מתוך מה שהסוכן יצר.\n\nבתכלס, זה דורש מאיתנו מיומנות חדשה של דקונסטרוקציה. אתם צריכים להגדיר גבולות גזרה ברורים ל AI כדי שלא תמצאו את עצמכם מנהלים ערימות של קוד מיותר או פיצ'רים שלא תורמים למוצר. היכולת שלכם לסנן ולהחליט מה נשאר היא שתקבע את האיכות של המערכת הסופית.\n\nאיך אתם מתמודדים עם עודף היצירתיות של סוכני ה AI בתהליכי הפיתוח שלכם?\n\n#AI #SoftwareEngineering #LLM #ProductDesign #Development",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797625160-the-shift-from-buildi/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797625160-the-shift-from-buildi/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Simon Willison:\nhttps://simonwillison.net/2026/Dec/18/hang-xu/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Simon Willison: AI design tools force a shift from building to deconstructing"
+      "post_angle": "פירוק מנגנון הנדסי",
+      "opening_hook": "המעבר ממודלי שיחה מסורתיים למערכות קול ווידאו רציפות דורש חשיבה מחודשת על צורת העברת הנתונים בין רכיבי המערכת.",
+      "linkedin_post": "המעבר ממודלי שיחה מסורתיים למערכות קול ווידאו רציפות דורש חשיבה מחודשת על צורת העברת הנתונים בין רכיבי המערכת.\n\nהעדכונים האחרונים במודלי GPT Live חושפים ארכיטקטורה שבה החלק הקדמי מעבד וידאו ושמע בקצבים גבוהים ומעביר משימות למערכת הסקה אחורית.\n\nהחלק המעניין הוא היכולת של המערכת להמשיך בעיבוד המידע גם בזמן שהמשתמש קוטע את דבריה באמצע המשפט.\n\nבתכלס, עבור מפתחים ובונים של סוכני AI, המשמעות היא שאין עוד צורך להסתמך על צינורות טקסט נוקשים אלא לתכנן ממשקים המבוססים על האזנה ואסכור אסינכרוני.\n\nאיך אתם מתכננים את ניהול המצב בסוכנים שלכם כשריבוי ערוצים הופך לברירת המחדל?",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797685403/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797685403/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Latent Space:\nhttps://latent.space/p/ainews-gpt-live-1-2/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Latent Space: הפרדה ארכיטקטונית בין ממשק קדמי רב־ערוצי למודל הסקת מסקנות אחורי"
     },
     {
-      "id": "post-4-1797625160",
-      "topic": "RPKI validation and routing security",
+      "id": "post-3-1797685403",
+      "topic": "שילוב שכבת הקשר מרכזית באתרי דאטה ואנליטיקה",
+      "category": "ai_agents",
+      "source_url": "https://latent.space/p/databricks-unity-ontology/",
+      "source_platform": "Latent Space (AI Engineering & Agents)",
+      "posted_at": "Updated 2026-12-19 (Auto)",
+      "credibility_score": "8/10",
+      "credibility_rationale": "ניתוח עסקי וטכנולוגי של פתיחת קוד מקור לשכבות ניהול נתונים ארגוניות",
+      "key_takeaways": [
+        "הפיכת שכבת האונטולוגיה לכלי פתוח ומנוהל לכלל הארגונים",
+        "שילוב בין נתוני מוצר פנימיים לבין שיחות צוותיות במערכות תקשורת",
+        "מעבר מפלטפורמות אגירת נתונים גולמיות למערכות המונעות בינה מלאכותית"
+      ],
+      "post_angle": "זווית סקפטית / Reality Check",
+      "opening_hook": "כולם מדברים על בניית סוכנים חכמים לארגונים, אבל שכחו שהבעיה האמיתית היא חוסר אחידות בשכבת ההקשר של הנתונים.",
+      "linkedin_post": "כולם מדברים על בניית סוכנים חכמים לארגונים, אבל שכחו שהבעיה האמיתית היא חוסר אחידות בשכבת ההקשר של הנתונים.\n\nההחלטה של חברת Databricks לפתוח את הקוד של Unity Ontology מסמנת תפנית באופן שבו מערכות ארגוניות מטפלות בהקשר עסקי מבוזר.\n\nבמקום להישען על שאילתות נקודיות, המערכת מחברת בין מדדי שימוש במוצר לבין דיונים שוטפים בערוצי תקשורת כמו Slack ומייצרת תמונת מצב אחידה.\n\nבתכלס, מה שזה מלמד מפתחים זה שסוכן AI לא יצליח לספק ערך אמיתי אם הוא מנותק מההקשר הארגוני הרחב שלו ומסתמך רק על טבלאות נתונים יבשות.\n\nהאם הארגון שלכם מוכן לפתוח את ניהול ההקשר למודלים חיצוניים תחת ממשל מסודר?",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797685403/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797685403/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Latent Space:\nhttps://latent.space/p/databricks-unity-ontology/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Latent Space: הפיכת שכבת האונטולוגיה לכלי פתוח ומנוהל לכלל הארגונים"
+    },
+    {
+      "id": "post-4-1797685403",
+      "topic": "פריצות לאפליקציות זדוניות בחנויות אפליקציות רשמיות",
       "category": "cyber_soc",
-      "source_url": "https://blog.cloudflare.com/bgp-during-rpki-outage/",
-      "source_platform": "Cloudflare Blog (Security & Engineering)",
-      "posted_at": "Updated 2026-12-18 (Auto)",
-      "credibility_score": "10/10",
-      "credibility_rationale": "Cloudflare provides high-quality, data-driven technical analysis of network incidents.",
+      "source_url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+      "source_platform": "The Hacker News (Cybersecurity & Threats)",
+      "posted_at": "Updated 2026-12-19 (Auto)",
+      "credibility_score": "9/10",
+      "credibility_rationale": "דיווח נקודתי על מתקפה מוצלחת שבה אפליקציות פיקטיביות עקפו את מנגנוני הבדיקה של חנות רשמית",
       "key_takeaways": [
-        "RPKI certificate renewal issues can impact global internet routing stability",
-        "Visibility of certificates before they are valid can cause synchronization issues",
-        "Diverse validator implementations are key to mitigating RPKI outages"
+        "שימוש באפליקציות חזותיות תמימות לכאורה כדי לגנוב זהויות דיגיטליות",
+        "פעילות מתואמת ממערכת后端 משותפת המאפשרת שליטה על חשבונות",
+        "עקיפת מנגנוני אימות דו שלבי דרך השתלטות על סשנים פעילים"
       ],
-      "post_angle": "פירוק מנגנון הנדסי: איך תקלות ב RPKI משפיעות על יציבות הניתוב העולמי.",
-      "opening_hook": "חשבתם ש RPKI נועד רק לאבטחת ניתוב? התקלה האחרונה מוכיחה שהוא הפך לעמוד השדרה של היציבות באינטרנט.",
-      "linkedin_post": "חשבתם ש RPKI נועד רק לאבטחת ניתוב? התקלה האחרונה מוכיחה שהוא הפך לעמוד השדרה של היציבות באינטרנט. כשאישור ה TA של RIPE NCC התחדש, ראינו איך תהליך פרסום האישורים משפיע ישירות על ה BGP. האישור היה גלוי ל Relying Parties כ-15 דקות לפני שהוא הפך לתקף בפועל, מה שיצר אתגרים בסינכרון של מערכות הניתוב.\n\nבתכלס, זה אומר שצוותי תשתיות ואבטחה צריכים להסתכל על RPKI לא רק ככלי הגנה אלא כנקודת כשל קריטית. הפתרון ההנדסי הנכון הוא פריסה של מספר ולידטורים שונים כדי להבטיח עמידות גם כשיש בעיה באחד מהם. בלי יתירות כזו, אתם חשופים לשיבושים בניתוב שקשה מאוד לאבחן בזמן אמת.\n\nהאם אתם מנטרים את תקינות ה RPKI בארגון שלכם כחלק מה-SOC או שזה נשאר מחוץ לרדאר?\n\n#Networking #BGP #RPKI #Cloudflare #CyberSecurity",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797625160-rpki-validation-and-r/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797625160-rpki-validation-and-r/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Cloudflare Blog:\nhttps://blog.cloudflare.com/bgp-during-rpki-outage/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Cloudflare Blog: RPKI certificate renewal issues can impact global internet routing stability"
+      "post_angle": "לקח לבוני מערכות ואוטומציות",
+      "opening_hook": "גם חנויות אפליקציות מוקפדות ביותר מוצאות את עצמן מתמודדות עם יישומים מתחזים שעוברים את מבחני האישור בהצלחה.",
+      "linkedin_post": "גם חנויות אפליקציות מוקפדות ביותר מוצאות את עצמן מתמודדות עם יישומים מתחזים שעוברים את מבחני האישור בהצלחה.\n\nהחשיפה האחרונה של חמש אפליקציות המזדהות כסוכן הבינה של חברת Meta מוכיחה ששחקנים עוינים יודעים לנצל את האמון שטמון במותגים מוכרים.\n\nהאפליקציות הללו נבנו כך שייראו תמימות לחלוטין בזמן תהליך ה Review ורק לאחר מכן הפעילו מנגנוני גניבת פרטי התחברות וזהות.\n\nבתכלס, עבור צוותי פיתוח ואבטחה שבונים מערכות אוטומציה וחיבוריות, המשמעות היא שאי אפשר לסמוך אך ורק על בדיקות סף סטטיות של צד שלישי.\n\nמהו מנגנון הניטור הפנימי שאתם מפעילים כדי לוודא שאינטגרציות צד ג לא הופכות לפתח לזליגת מידע רגיש?",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797685403/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797685403/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך The Hacker News:\nhttps://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך The Hacker News: שימוש באפליקציות חזותיות תמימות לכאורה כדי לגנוב זהויות דיגיטליות"
     }
   ]
 }

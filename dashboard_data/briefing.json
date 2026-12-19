@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T11:46:39.853694+00:00",
+  "generated_at": "2026-12-19T13:03:26.627059+00:00",
   "date": "2026-12-19",
   "market": {
     "regime": "RISK-ON",
@@ -32,28 +32,28 @@
   },
   "jobs": [
     {
-      "id": "remoteok-1139086",
-      "title": "SDE II Frontend (Contract) (Netomi)",
-      "platform": "RemoteOK (Live Cloud)",
-      "match_score": 76,
-      "has_poc": false,
-      "poc_live_url": ""
+      "id": "jobicy-163155",
+      "title": "SOC Analyst (RFA)",
+      "platform": "Jobicy (Live Cloud)",
+      "match_score": 97,
+      "has_poc": true,
+      "poc_live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/poc-jobicy-163155-soc-analyst-rfa/"
     },
     {
-      "id": "wwr-418029698",
-      "title": "TRM Labs: Senior AI Automation Engineer - Talent",
+      "id": "wwr-394362016",
+      "title": "EVERSANA: VP, Product Design – AI Agency",
       "platform": "WeWorkRemotely (Live Cloud)",
-      "match_score": 70,
+      "match_score": 81,
       "has_poc": false,
       "poc_live_url": ""
     }
   ],
   "content": {
-    "id": "post-1-1797625160",
-    "topic": "Proactive communication in incident management",
+    "id": "post-1-1797685403",
+    "topic": "חולשת Use-After-Free בלינוקס ותקיפת TCP",
     "category": "cyber_soc",
-    "opening_hook": "השקט של צוותי האבטחה בזמן אירוע הוא לא יתרון, הוא בור שמתמלא בשאלות מהנהלה.",
-    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797625160-proactive-communicati/"
+    "opening_hook": "חשבתם שכיבוי MPTCP שומר על השרתים שלכם מוגנים ממתקפות ליבה? מחקר חדש מראה כמה מהר הנחות עבודה ישנות מתפוגגות ברשת.",
+    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797685403-use-after-free/"
   },
   "painpoint": {
     "title_en": "Digital Planners and Productivity Templates for Tablets",
@@ -64,31 +64,31 @@
   },
   "labs_builds": [
     {
-      "slug": "post-post-4-1797625160-rpki-validation-and-r",
+      "slug": "post-post-4-1797685403",
       "kind": "content_pack",
-      "title": "RPKI validation and routing security",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797625160-rpki-validation-and-r/",
+      "title": "פריצות לאפליקציות זדוניות בחנויות אפליקציות רשמיות",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797685403/",
       "status": "live"
     },
     {
-      "slug": "post-post-3-1797625160-the-shift-from-buildi",
+      "slug": "post-post-3-1797685403",
       "kind": "content_pack",
-      "title": "The shift from building to deconstructing with AI",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797625160-the-shift-from-buildi/",
+      "title": "שילוב שכבת הקשר מרכזית באתרי דאטה ואנליטיקה",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797685403/",
       "status": "live"
     },
     {
-      "slug": "post-post-2-1797625160-human-oversight-in-ai",
+      "slug": "post-post-2-1797685403",
       "kind": "content_pack",
-      "title": "Human oversight in AI research agents",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797625160-human-oversight-in-ai/",
+      "title": "ארכיטקטורת סוכני קול וידאו בזמן אמת ב OpenAI",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797685403/",
       "status": "live"
     },
     {
-      "slug": "post-post-1-1797625160-proactive-communicati",
+      "slug": "post-post-1-1797685403-use-after-free",
       "kind": "content_pack",
-      "title": "Proactive communication in incident management",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797625160-proactive-communicati/",
+      "title": "חולשת Use-After-Free בלינוקס ותקיפת TCP",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797685403-use-after-free/",
       "status": "live"
     }
   ]

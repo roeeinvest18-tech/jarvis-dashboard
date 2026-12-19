@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; connect-src 'self' https://*.workers.dev https://*.up.railway.app; object-src 'none'; base-uri 'self'; frame-ancestors 'none'">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Gemini Titanium performance in vulnerability discovery and patching — Publish Pack</title>
+  <title>ארכיטקטורת סוכני קול וידאו בזמן אמת ב OpenAI — Publish Pack</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -22,20 +22,22 @@
 
       <section class="card" dir="rtl">
         <h2 style="margin:0 0 8px; font-size:1rem;">2. פוסט מוכן + תגובה ראשונה</h2>
-        <pre id="post-body">המספרים סביב Gemini Titanium מראים שאנחנו עוברים מעידן של כלי עזר לעידן של סוכני אבטחה אוטונומיים. המודל החדש, שפותח בשיתוף עם Wiz, מציג יכולות מרשימות של 77.1 אחוז הצלחה בתיקון פגיעויות ב CWE-Bench וזיהוי של 140 באגים לא מוכרים ב Chromium. מה שבאמת תפס את העין שלי זה ה-99.2 אחוז ב SRE-Bench, שמדד את היכולת של המודל לבצע הנדסה לאחור לתוכנות מקומפלות ללא גישה לקוד המקור.
+        <pre id="post-body">המעבר ממודלי שיחה מסורתיים למערכות קול ווידאו רציפות דורש חשיבה מחודשת על צורת העברת הנתונים בין רכיבי המערכת.
 
-בתכלס, זה אומר שמפתחים וצוותי אבטחה הולכים לקבל עזרה משמעותית ב Review של קוד ובזיהוי חולשות לפני שהן מגיעות ל Production. היכולת להעריך אם באג הוא בר ניצול ולהציע Patch שעובר את כל הטסטים הקיימים היא קפיצת מדרגה שמשנה את הדינמיקה של ה CI/CD. אנחנו כבר לא מדברים על מודל שרק כותב קוד, אלא על כזה שמבין את הארכיטקטורה של המערכת ומחפש בה חורים בצורה אקטיבית.
+העדכונים האחרונים במודלי GPT Live חושפים ארכיטקטורה שבה החלק הקדמי מעבד וידאו ושמע בקצבים גבוהים ומעביר משימות למערכת הסקה אחורית.
 
-איך אתם רואים את השילוב של סוכנים כאלה בתהליכי ה DevSecOps שלכם בשנה הקרובה?
+החלק המעניין הוא היכולת של המערכת להמשיך בעיבוד המידע גם בזמן שהמשתמש קוטע את דבריה באמצע המשפט.
 
-#AIAgents #CyberSecurity #DevSecOps #Gemini #MachineLearning</pre>
+בתכלס, עבור מפתחים ובונים של סוכני AI, המשמעות היא שאין עוד צורך להסתמך על צינורות טקסט נוקשים אלא לתכנן ממשקים המבוססים על האזנה ואסכור אסינכרוני.
+
+איך אתם מתכננים את ניהול המצב בסוכנים שלכם כשריבוי ערוצים הופך לברירת המחדל?</pre>
         <div class="btns" dir="ltr">
           <button type="button" id="btn-copy-post">Copy Post Text</button>
           <button type="button" class="ghost" id="btn-copy-comment">Copy 1st Comment Link</button>
         </div>
         <p style="font-size:12px; color:var(--ink2); margin:14px 0 4px;">תגובה ראשונה (לשמירה על חשיפה אורגנית):</p>
         <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך Latent Space:
-https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/</pre>
+https://latent.space/p/ainews-gpt-live-1-2/</pre>
         <div id="pack-status" dir="ltr" style="font-size:13px; color:#5ec28f; min-height:20px; margin-top:8px;"></div>
       </section>
     </div>
