@@ -1,77 +1,56 @@
 {
-  "generated_at": "2026-12-19T13:03:01.578522+00:00",
+  "generated_at": "2026-12-19T19:30:16.145184+00:00",
   "stats": {
-    "total_scanned": 15,
-    "matched_count": 12,
-    "ai_count": 3,
+    "total_scanned": 18,
+    "matched_count": 14,
+    "ai_count": 4,
     "cyber_count": 1,
     "scraping_count": 0,
-    "web_count": 8
+    "web_count": 9
   },
   "jobs": [
     {
-      "id": "jobicy-163155",
-      "title": "SOC Analyst (RFA)",
+      "id": "jobicy-170012",
+      "title": "Frontend Software Engineer (Newsweek)",
       "platform": "Jobicy (Live Cloud)",
-      "track": "cyber_soc",
-      "url": "https://jobicy.com/jobs/163155-soc-analyst",
+      "track": "web_dashboards",
+      "url": "https://jobicy.com/jobs/170012-frontend-software-engineer-4",
       "posted_at": "2026-12-19",
       "budget": "Remote / Contract",
       "budget_type": "remote",
       "budget_val": 0,
-      "match_score": 97,
+      "match_score": 84,
       "skills": [
-        "Soc",
-        "Cybersecurity",
-        "Siem",
-        "Detection"
+        "Frontend",
+        "Next.Js",
+        "React",
+        "Web App",
+        "Responsive"
       ],
-      "first_seen_at": "2026-12-19T13:03:01.578522+00:00",
-      "poc_blueprint": "Architecture: Microsoft Sentinel connected to client security tools via native connectors and ingestion rules. 3-Step MVP: 1. Configure alert rules for anomalous activity, 2. Build automated triage playbooks, 3. Establish containment and escalation procedures. Flow: Security Alert -> SIEM Ingestion -> Tier 1 Triage and Escalation.",
-      "client_problem": "The client needs a SOC Tier 1 analyst to monitor and analyze security tool outputs for malicious activity.",
-      "proposal_draft": "Hey, I saw you need support monitoring security logs and triage workflows inside your SOC. I have hands-on analyst experience reviewing alerts and following escalation playbooks. Are you using Microsoft Sentinel or a different SIEM for your log aggregation?\n\nI also put together a small working prototype for your setup so you can test the flow directly: https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/poc-jobicy-163155-soc-analyst-rfa/",
-      "poc_live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/poc-jobicy-163155-soc-analyst-rfa/",
-      "poc_verified": true
-    },
-    {
-      "id": "wwr-394362016",
-      "title": "EVERSANA: VP, Product Design – AI Agency",
-      "platform": "WeWorkRemotely (Live Cloud)",
-      "track": "web_dashboards",
-      "url": "https://weworkremotely.com/remote-jobs/eversana-vp-product-design-ai-agency?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "posted_at": "Sat, 19 Dec 2026",
-      "budget": "Remote / Contract",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 81,
-      "skills": [
-        "Product Design",
-        "Analytics"
-      ],
-      "first_seen_at": "2026-12-19T13:03:01.578522+00:00",
+      "first_seen_at": "2026-12-19T19:30:16.145184+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client requires a VP of Product Design to lead AI agency creative and user experience initiatives.",
-      "proposal_draft": "Best,\nRoee"
+      "client_problem": "Newsweek is hiring a Frontend Software Engineer proficient in React and Next.js to build and scale digital media platforms.",
+      "proposal_draft": "I saw you need a React and Next.js engineer to scale your digital publishing platforms. I build fast, accessible web interfaces using Next.js app router and Tailwind CSS. Are you currently handling state management with Server Components or relying on a client-side store like Zustand?\nBest,\nRoee"
     },
     {
-      "id": "jobicy-163157",
-      "title": "Full Stack Engineer (Vantage)",
+      "id": "jobicy-170010",
+      "title": "Application Security Engineer (Dropbox)",
       "platform": "Jobicy (Live Cloud)",
-      "track": "web_dashboards",
-      "url": "https://jobicy.com/jobs/163157-full-stack-engineer-11",
+      "track": "cyber_soc",
+      "url": "https://jobicy.com/jobs/170010-application-security-engineer-5",
       "posted_at": "2026-12-19",
       "budget": "Remote / Contract",
       "budget_type": "remote",
       "budget_val": 0,
       "match_score": 78,
       "skills": [
-        "Full Stack",
-        "React"
+        "Cybersecurity",
+        "Threat"
       ],
-      "first_seen_at": "2026-12-19T13:03:01.578522+00:00",
+      "first_seen_at": "2026-12-19T19:30:16.145184+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client wants a full-stack engineer to build and maintain scalable platform systems.",
-      "proposal_draft": "Best,\nRoee"
+      "client_problem": "Dropbox needs an Application Security Engineer to build security infrastructure, automation, and tooling for the SDLC.",
+      "proposal_draft": "I read your description about embedding secure-by-default tooling into the product engineering lifecycle. My background as a SOC Tier 1 analyst gives me a strong perspective on automating security guardrails early in development. Are you focusing primarily on CI/CD pipeline scanning checks or custom runtime monitoring hooks?\nBest,\nRoee"
     },
     {
       "id": "remoteok-1139086",
@@ -93,53 +72,90 @@
       ],
       "first_seen_at": "2026-12-18T13:44:42.382797+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs a frontend developer to build enterprise-grade agentic AI platform interfaces.",
-      "proposal_draft": "Best,\nRoee"
+      "client_problem": "Netomi requires a Frontend SDE II to build scalable interfaces for their enterprise agentic AI customer experience platform.",
+      "proposal_draft": "Building intuitive frontend interfaces for agentic AI platforms requires handling real-time streaming states efficiently. I build interactive dashboards and web applications using React and TypeScript. How are you currently managing WebSocket event streams for your AI agent responses?\nBest,\nRoee"
     },
     {
-      "id": "jobicy-169945",
-      "title": "Senior Product Designer (Nextiva)",
+      "id": "jobicy-170016",
+      "title": "AI Deployment Strategist - Mexico (Axion)",
       "platform": "Jobicy (Live Cloud)",
-      "track": "web_dashboards",
-      "url": "https://jobicy.com/jobs/169945-senior-product-designer-25",
+      "track": "ai_automation",
+      "url": "https://jobicy.com/jobs/170016-ai-deployment-strategist-mexico",
       "posted_at": "2026-12-19",
       "budget": "Remote / Contract",
       "budget_type": "remote",
       "budget_val": 0,
-      "match_score": 74,
+      "match_score": 75,
       "skills": [
-        "Ux Design",
-        "Product Design"
+        "Ai"
       ],
-      "first_seen_at": "2026-12-19T13:03:01.578522+00:00",
+      "first_seen_at": "2026-12-19T19:30:16.145184+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs a senior product designer to shape their AI-native operating system experiences.",
-      "proposal_draft": "Best,\nRoee"
+      "client_problem": "Axion is seeking an AI Deployment Strategist in Mexico to help manufacturers implement quality intelligence and AI platforms.",
+      "proposal_draft": "I saw your opening for deploying AI platforms into manufacturing workflows to resolve quality issues. I build custom AI apps and Python automation pipelines that integrate directly into operational systems. What underlying data stack are your manufacturing clients currently using for quality logs?\nBest,\nRoee"
     },
     {
-      "id": "remoteok-1139116",
-      "title": "Senior Software Engineer AI Enablement (NinjaOne)",
-      "platform": "RemoteOK (Live Cloud)",
+      "id": "jobicy-169999",
+      "title": "AI Solutions Director - Mexico (Axion)",
+      "platform": "Jobicy (Live Cloud)",
       "track": "ai_automation",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ai-enablement-ninjaone-1139116",
+      "url": "https://jobicy.com/jobs/169999-ai-solutions-director-mexico",
+      "posted_at": "2026-12-19",
+      "budget": "Remote / Contract",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 75,
+      "skills": [
+        "Ai"
+      ],
+      "first_seen_at": "2026-12-19T19:30:16.145184+00:00",
+      "poc_blueprint": "",
+      "client_problem": "Axion Ray needs an AI Solutions Director in Mexico to drive adoption of their quality intelligence platform.",
+      "proposal_draft": "I noticed you are expanding your AI solutions footprint to help manufacturers investigate quality telemetry. I design and build custom data workflows and AI agents that turn raw operational data into actionable insights. Are you deploying these models primarily via cloud APIs or on-premise infrastructure?\nBest,\nRoee"
+    },
+    {
+      "id": "remoteok-1139237",
+      "title": "Full Stack Engineer III - Infrastructure team (Remote) (CrowdStrike)",
+      "platform": "RemoteOK (Live Cloud)",
+      "track": "web_dashboards",
+      "url": "https://remoteOK.com/remote-jobs/remote-full-stack-engineer-iii-infrastructure-team-remote-crowdstrike-1139237",
+      "posted_at": "2026-12-18",
+      "budget": "Remote / Competitive",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 75,
+      "skills": [
+        "Full Stack"
+      ],
+      "first_seen_at": "2026-12-19T19:30:16.145184+00:00",
+      "poc_blueprint": "",
+      "client_problem": "CrowdStrike is looking for a Full Stack Engineer III for their infrastructure team to support large-scale distributed security systems.",
+      "proposal_draft": "Handling massive event processing pipelines requires robust backend architecture and clean full-stack visibility. I build high-performance web applications and backend services using Python and modern frontend frameworks. Are you using Kafka for event ingestion across your distributed pipeline nodes?\nBest,\nRoee"
+    },
+    {
+      "id": "remoteok-1139236",
+      "title": "Senior Full Stack Software Engineer (C#/.NET and Angular) (Motorola Solutions)",
+      "platform": "RemoteOK (Live Cloud)",
+      "track": "web_dashboards",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-c-net-and-angular-motorola-solutions-1139236",
       "posted_at": "2026-12-18",
       "budget": "Remote / Competitive",
       "budget_type": "remote",
       "budget_val": 0,
       "match_score": 72,
       "skills": [
-        "Ai",
-        "Ai Agent",
-        "Ai Workflow",
-        "Workflow"
+        "Full Stack",
+        "Dashboard",
+        "Power Bi",
+        "Analytics"
       ],
-      "first_seen_at": "2026-12-19T13:03:01.578522+00:00",
+      "first_seen_at": "2026-12-19T19:30:16.145184+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client is looking for an AI enablement software engineer to automate IT endpoint management operations.",
-      "proposal_draft": "Best,\nRoee"
+      "client_problem": "Motorola Solutions needs a Senior Full Stack Software Engineer experienced in C#/.NET and Angular to build public safety technologies.",
+      "proposal_draft": "I saw your requirement for an experienced C#/.NET and Angular developer to build safety-critical software. I build enterprise dashboards and web tools with clean component architectures. Are you using Entity Framework Core for your data access layer in the backend?\nBest,\nRoee"
     },
     {
-      "id": "wwr-41473052",
+      "id": "wwr-179451518",
       "title": "TRM Labs: Senior AI Automation Engineer - Talent",
       "platform": "WeWorkRemotely (Live Cloud)",
       "track": "ai_automation",
@@ -157,29 +173,28 @@
       ],
       "first_seen_at": "2026-12-18T13:44:42.382797+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs an AI automation engineer to build investigative intelligence agent workflows.",
-      "proposal_draft": "Best,\nRoee"
+      "client_problem": "TRM Labs is hiring a Senior AI Automation Engineer to build agentic workflows for criminal investigation platforms.",
+      "proposal_draft": "I build custom AI agents and Python automation pipelines that streamline complex investigative workflows. I can help wire up your LLM agents to securely query blockchain intelligence endpoints. Are you using LangChain or custom async Python scripts for your agent orchestration?\nBest,\nRoee"
     },
     {
-      "id": "remoteok-1139157",
-      "title": "Senior Manager, AI-Enabled Operations (Tilt)",
-      "platform": "RemoteOK (Live Cloud)",
-      "track": "ai_automation",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-manager-ai-enabled-operations-tilt-1139157",
-      "posted_at": "2026-12-18",
-      "budget": "$160,000-$190,000/yr",
+      "id": "wwr-714478399",
+      "title": "EVERSANA: VP, Product Design – AI Agency",
+      "platform": "WeWorkRemotely (Live Cloud)",
+      "track": "web_dashboards",
+      "url": "https://weworkremotely.com/remote-jobs/eversana-vp-product-design-ai-agency?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "posted_at": "Sat, 19 Dec 2026",
+      "budget": "Remote / Contract",
       "budget_type": "remote",
-      "budget_val": 190000,
-      "match_score": 69,
+      "budget_val": 0,
+      "match_score": 67,
       "skills": [
-        "Ai",
-        "Ai Agent",
-        "Automation"
+        "Product Design",
+        "Analytics"
       ],
       "first_seen_at": "2026-12-19T13:03:01.578522+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client requires an AI-enabled operations manager to scale credit decisioning models and data pipelines.",
-      "proposal_draft": "Best,\nRoee"
+      "client_problem": "EVERSANA is looking for a VP of Product Design to lead creative and UX initiatives for their life sciences AI agency.",
+      "proposal_draft": "I design and build data-heavy dashboards and AI application interfaces with a strong focus on user experience. I use Figma and Next.js to turn complex analytics into clean, usable workflows. What is your primary design system setup across your life sciences product suite?\nBest,\nRoee"
     },
     {
       "id": "remoteok-1139081",
@@ -201,8 +216,8 @@
       ],
       "first_seen_at": "2026-12-18T13:44:42.382797+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs a frontend engineer proficient in React to build a financial analytics dashboard.",
-      "proposal_draft": "Best,\nRoee"
+      "client_problem": "FinStrat Management needs a Senior Frontend Engineer to build FinStrat OS, their proprietary accounting and financial agentic platform.",
+      "proposal_draft": "I build interactive analytics dashboards and financial admin panels using React and Tailwind CSS. I can help translate your complex accounting data into a clean, responsive web interface. Are you using Recharts or Chart.js for rendering your real-time financial metrics?\nBest,\nRoee"
     },
     {
       "id": "remotive-2069746",
@@ -222,11 +237,11 @@
       ],
       "first_seen_at": "2026-12-16T17:52:03.828270+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs a full-stack Rails engineer to develop LLM-powered fintech data tools.",
-      "proposal_draft": "Best,\nRoee"
+      "client_problem": "Mitre Media requires a Tech Lead Full-Stack Rails Engineer to build AI-driven FinTech tools and data platforms.",
+      "proposal_draft": "I build full-stack web applications and integrate LLM data pipelines for financial analytics tools. I am comfortable working across Ruby on Rails backends and modern frontend components. How are you caching LLM-generated insights in your Rails backend?\nBest,\nRoee"
     },
     {
-      "id": "wwr-135011735",
+      "id": "wwr-766523539",
       "title": "Stripe: Product Designer, Terminal",
       "platform": "WeWorkRemotely (Live Cloud)",
       "track": "web_dashboards",
@@ -241,8 +256,30 @@
       ],
       "first_seen_at": "2026-12-13T22:43:56.149868+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client is seeking a product designer to create financial infrastructure and payment terminal experiences.",
-      "proposal_draft": "Best,\nRoee"
+      "client_problem": "Stripe is looking for a Product Designer for their Terminal team to design payment infrastructure interfaces.",
+      "proposal_draft": "I design clean, developer-friendly interfaces and administrative dashboards using Figma and modern web frameworks. I focus on reducing cognitive load in complex hardware and software workflows. Are you designing primarily for web-based merchant portals or embedded touchscreen devices?\nBest,\nRoee"
+    },
+    {
+      "id": "remoteok-1139116",
+      "title": "Senior Software Engineer AI Enablement (NinjaOne)",
+      "platform": "RemoteOK (Live Cloud)",
+      "track": "ai_automation",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ai-enablement-ninjaone-1139116",
+      "posted_at": "2026-12-18",
+      "budget": "Remote / Competitive",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 58,
+      "skills": [
+        "Ai",
+        "Ai Agent",
+        "Ai Workflow",
+        "Workflow"
+      ],
+      "first_seen_at": "2026-12-19T13:03:01.578522+00:00",
+      "poc_blueprint": "",
+      "client_problem": "NinjaOne needs a Senior Software Engineer for AI Enablement to build automation features into their IT operations platform.",
+      "proposal_draft": "I build custom AI agents and automation workflows that integrate with enterprise operations platforms using Python and n8n. I can help wire up your IT endpoint management tools with reliable LLM backend services. Are you triggering your AI enablement tasks via webhook events or scheduled background workers?\nBest,\nRoee"
     },
     {
       "id": "remoteok-1139082",
@@ -264,8 +301,8 @@
       ],
       "first_seen_at": "2026-12-18T13:44:42.382797+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs a UI/UX software engineer to design and develop a proprietary accounting platform.",
-      "proposal_draft": "Best,\nRoee"
+      "client_problem": "FinStrat Management is seeking a Senior Software Engineer with strong UI/UX skills for their financial agentic platform.",
+      "proposal_draft": "I design and develop responsive admin panels and analytics dashboards tailored for complex financial data. I use Figma for rapid prototyping and React for clean frontend implementation. What UI component library are you currently using in your design system?\nBest,\nRoee"
     }
   ]
 }

@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; connect-src 'self' https://*.workers.dev https://*.up.railway.app; object-src 'none'; base-uri 'self'; frame-ancestors 'none'">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Datasette Enrichments Datasette Advent Day 16 — Publish Pack</title>
+  <title>שילוב נתונים ומערכות ארכיטקטוניות בבניית תשתית סוכני AI מתקדמת — Publish Pack</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -22,24 +22,20 @@
 
       <section class="card" dir="rtl">
         <h2 style="margin:0 0 8px; font-size:1rem;">2. פוסט מוכן + תגובה ראשונה</h2>
-        <pre id="post-body">במקום לכתוב שאילתות מורכבות ידנית, העדכון החדש של Datasette מאפשר לסוכן AI להציע ולקבוע בעצמו את תהליכי העשרת הנתונים בבסיס הנתונים.
+        <pre id="post-body">המספר האמיתי על שימוש ב AI לפיתוח תוכנה הוא לא כמה קוד מייצרים, אלא כמה ממנו באמת שורד מיזוג. לפי נתונים עדכניים מתוך Atlassian, נתח הקוד הממוזג שנוצר על ידי מערכות אוטומטיות הגיע כבר באוקטובר לשבעה אחוזים מכלל הקוד, אבל האתגר האמיתי נותר מתן הקשר נכון לצוותים. במקום להסתמך רק על ביצועי מודל השפה, המערכות החדשות בנות קיימא נשענות על גרפים של צוותים ונתונים מובנים שמחברים בין משימות ב Jira לבין סביבות כמו Claude Code.
 
-המנגנון החדש משלב את Datasette Agent כך שהוא מנתח את הטבלאות ומריץ טרנספורמציות שורה אחרי שורה, בין אם מדובר בגיאוקודינג או במיצוי טקסט בעזרת Regular Expressions.
+בתכלס, עבור מהנדסים ובוני סוכנים, זה אומר שהערך האמיתי נמצא בצינור הנתונים שמעביר את ההקשר למודל ולא בפרומפט הבודד. מערכת שלא יודעת לשלוף את ההיסטוריה המדויקת של המשימה תייצר בסוף רק קוד מבודד שלא מתאים לארכיטקטורה של הארגון.
 
-מתחת למכסה המנוע, מדובר במעבר מעבודה פסיבית של מודל שפה לעבודה אקטיבית שבה הסוכן מבין את סכמת הנתונים ומכין את תהליכי ה ETL באופן עצמאי.
+האם המערכות שלכם בנויות לתמוך בהקשר רוחבי או שהן עדיין עובדות במודל של פרומפט בודד?
 
-בפועל, מה שזה אומר למפתחים הוא שהאינטגרציה בין כלי AI לבסיסי נתונים מתקדמת לשלב שבו הסוכן מתפקד כארכיטקט נתונים לכל דבר ועניין.
-
-איך אתם משלבים כיום סוכנים בתוך צינורות עיבוד הנתונים שלכם בייצור?
-
-#DataEngineering #AIAgents #Databases #Python #SoftwareArchitecture</pre>
+AIAgents LLM SoftwareEngineering Architecture Developers</pre>
         <div class="btns" dir="ltr">
           <button type="button" id="btn-copy-post">Copy Post Text</button>
           <button type="button" class="ghost" id="btn-copy-comment">Copy 1st Comment Link</button>
         </div>
         <p style="font-size:12px; color:var(--ink2); margin:14px 0 4px;">תגובה ראשונה (לשמירה על חשיפה אורגנית):</p>
-        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך Simon Willison:
-https://simonwillison.net/2026/Dec/16/datasette-enrichments/</pre>
+        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך Latent Space:
+https://latent.space/p/atlassian/</pre>
         <div id="pack-status" dir="ltr" style="font-size:13px; color:#5ec28f; min-height:20px; margin-top:8px;"></div>
       </section>
     </div>

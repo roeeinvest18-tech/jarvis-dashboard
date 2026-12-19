@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T19:10:00.118632+00:00",
+  "generated_at": "2026-12-19T19:31:57.268303+00:00",
   "date": "2026-12-19",
   "market": {
     "regime": "RISK-ON",
@@ -32,28 +32,28 @@
   },
   "jobs": [
     {
-      "id": "jobicy-163155",
-      "title": "SOC Analyst (RFA)",
+      "id": "jobicy-170012",
+      "title": "Frontend Software Engineer (Newsweek)",
       "platform": "Jobicy (Live Cloud)",
-      "match_score": 97,
-      "has_poc": true,
-      "poc_live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/poc-jobicy-163155-soc-analyst-rfa/"
+      "match_score": 84,
+      "has_poc": false,
+      "poc_live_url": ""
     },
     {
-      "id": "wwr-394362016",
-      "title": "EVERSANA: VP, Product Design – AI Agency",
-      "platform": "WeWorkRemotely (Live Cloud)",
-      "match_score": 81,
+      "id": "jobicy-170010",
+      "title": "Application Security Engineer (Dropbox)",
+      "platform": "Jobicy (Live Cloud)",
+      "match_score": 78,
       "has_poc": false,
       "poc_live_url": ""
     }
   ],
   "content": {
-    "id": "post-1-1797685403",
-    "topic": "חולשת Use-After-Free בלינוקס ותקיפת TCP",
+    "id": "post-1-1797708715",
+    "topic": "קמפיין פישינג המשתמש בתיקוני באגים מזויפים ב GitHub Issues עבור כלי פיתוח מובילים",
     "category": "cyber_soc",
-    "opening_hook": "חשבתם שכיבוי MPTCP שומר על השרתים שלכם מוגנים ממתקפות ליבה? מחקר חדש מראה כמה מהר הנחות עבודה ישנות מתפוגגות ברשת.",
-    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797685403-use-after-free/"
+    "opening_hook": "הפעם הראשונה שמפתח מפיל את הגנת ה SOC היא כשהוא פשוט מעתיק פתרון לבאג מתוך דיון ב GitHub.",
+    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797708715/"
   },
   "painpoint": {
     "title_en": "Digital Planners and Productivity Dashboards for Tablets",
@@ -64,31 +64,31 @@
   },
   "labs_builds": [
     {
-      "slug": "post-post-4-1797685403",
+      "slug": "post-post-4-1797708715",
       "kind": "content_pack",
-      "title": "פריצות לאפליקציות זדוניות בחנויות אפליקציות רשמיות",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797685403/",
+      "title": "איתור פרצות חוקיות באמצעות מערכות לוגיקה פורמלית ומודלי שפה",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797708715/",
       "status": "live"
     },
     {
-      "slug": "post-post-3-1797685403",
+      "slug": "post-post-3-1797708715",
       "kind": "content_pack",
-      "title": "שילוב שכבת הקשר מרכזית באתרי דאטה ואנליטיקה",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797685403/",
+      "title": "אירוע אבטחה ב פלטפורמת הענן FreshBooks והשפעתו על פעילות עסקית",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797708715/",
       "status": "live"
     },
     {
-      "slug": "post-post-2-1797685403",
+      "slug": "post-post-2-1797708715",
       "kind": "content_pack",
-      "title": "ארכיטקטורת סוכני קול וידאו בזמן אמת ב OpenAI",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797685403/",
+      "title": "שילוב נתונים ומערכות ארכיטקטוניות בבניית תשתית סוכני AI מתקדמת",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797708715/",
       "status": "live"
     },
     {
-      "slug": "post-post-1-1797685403-use-after-free",
+      "slug": "post-post-1-1797708715",
       "kind": "content_pack",
-      "title": "חולשת Use-After-Free בלינוקס ותקיפת TCP",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797685403-use-after-free/",
+      "title": "קמפיין פישינג המשתמש בתיקוני באגים מזויפים ב GitHub Issues עבור כלי פיתוח מובילים",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797708715/",
       "status": "live"
     }
   ]
