@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T13:11:46.822881+00:00",
+  "generated_at": "2026-12-20T19:17:15.377069+00:00",
   "date": "2026-12-20",
   "market": {
     "regime": "RISK-ON",
@@ -56,11 +56,11 @@
     "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797772287-konami-data-breach-an/"
   },
   "painpoint": {
-    "title_en": "AI-Powered Personalized Pet Portraits & Merchandise",
-    "title_he": "פורטרטים ומוצרים מותאמים אישית לחיות מחמד עם הדמיית AI מיידית",
-    "validation_score": 90,
-    "weekend_mvp_verdict_en": "Days 1-3: Set up Shopify store and connect Printify API. Days 4-7: Integrate AI image preview widget. Days 8-14: Launch initial TikTok ad campaign and list 20 optimized items on Etsy.",
-    "mvp_live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-ai-powered-personalized-pet-portraits-m/"
+    "title_en": "AI-Driven Custom Framed Wall Art Platform with Room Visualizer",
+    "title_he": "פלטפורמת הפקת תמונות קיר ממוסגרות בהתאמה אישית עם ויזואליזטור חדרים מבוסס AI",
+    "validation_score": 94,
+    "weekend_mvp_verdict_en": "Days 1-3: Set up Shopify store and connect Gelato API. Days 4-7: Integrate AI room visualizer app and upload initial catalog. Days 8-14: Launch initial TikTok campaign with 3 UGC creators and open store.",
+    "mvp_live_url": ""
   },
   "labs_builds": [
     {
