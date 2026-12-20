@@ -1,5 +1,5 @@
 (function () {
-  const SLUG = "mvp-business-subscription-cancellation-manag";
+  const SLUG = "mvp-custom-recurring-billing-schedule-automa";
   const inputEl = document.getElementById('mvp-input');
   const rateEl = document.getElementById('mvp-threshold');
   const outEl = document.getElementById('mvp-output');

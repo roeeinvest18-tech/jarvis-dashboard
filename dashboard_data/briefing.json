@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T19:31:57.268303+00:00",
-  "date": "2026-12-19",
+  "generated_at": "2026-12-20T11:53:37.615980+00:00",
+  "date": "2026-12-20",
   "market": {
     "regime": "RISK-ON",
     "top3": [
@@ -56,13 +56,27 @@
     "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797708715/"
   },
   "painpoint": {
-    "title_en": "Digital Planners and Productivity Dashboards for Tablets",
-    "title_he": "תוכניות דיגיטליות ולוחות שנה לטאבלטים",
-    "validation_score": 92,
-    "weekend_mvp_verdict_en": "Days 1-3: Design core templates and hyperlink architecture. Days 4-7: Open Etsy shop and publish initial listings. Days 8-14: Publish tablet ASMR workflow videos on TikTok.",
-    "mvp_live_url": ""
+    "title_en": "AI-Powered Personalized Pet Portraits & Merchandise",
+    "title_he": "פורטרטים ומוצרים מותאמים אישית לחיות מחמד עם הדמיית AI מיידית",
+    "validation_score": 90,
+    "weekend_mvp_verdict_en": "Days 1-3: Set up Shopify store and connect Printify API. Days 4-7: Integrate AI image preview widget. Days 8-14: Launch initial TikTok ad campaign and list 20 optimized items on Etsy.",
+    "mvp_live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-ai-powered-personalized-pet-portraits-m/"
   },
   "labs_builds": [
+    {
+      "slug": "ecom-ai-powered-personalized-pet-portraits-m",
+      "kind": "ecom_kit",
+      "title": "AI-Powered Personalized Pet Portraits & Merchandise",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-ai-powered-personalized-pet-portraits-m/",
+      "status": "live"
+    },
+    {
+      "slug": "mvp-custom-recurring-billing-schedule-automa",
+      "kind": "saas_mvp",
+      "title": "Custom Recurring Billing Schedule Automation",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/mvp-custom-recurring-billing-schedule-automa/",
+      "status": "live"
+    },
     {
       "slug": "post-post-4-1797708715",
       "kind": "content_pack",
@@ -75,20 +89,6 @@
       "kind": "content_pack",
       "title": "אירוע אבטחה ב פלטפורמת הענן FreshBooks והשפעתו על פעילות עסקית",
       "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797708715/",
-      "status": "live"
-    },
-    {
-      "slug": "post-post-2-1797708715",
-      "kind": "content_pack",
-      "title": "שילוב נתונים ומערכות ארכיטקטוניות בבניית תשתית סוכני AI מתקדמת",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797708715/",
-      "status": "live"
-    },
-    {
-      "slug": "post-post-1-1797708715",
-      "kind": "content_pack",
-      "title": "קמפיין פישינג המשתמש בתיקוני באגים מזויפים ב GitHub Issues עבור כלי פיתוח מובילים",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797708715/",
       "status": "live"
     }
   ]

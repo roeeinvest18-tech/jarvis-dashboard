@@ -4,20 +4,20 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; connect-src 'self' https://*.workers.dev https://*.up.railway.app; object-src 'none'; base-uri 'self'; frame-ancestors 'none'">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>SubTrack — Interactive MVP</title>
+  <title>CycleBill — Interactive MVP</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <main class="wrap">
     <span class="badge">Jarvis Labs · Interactive SaaS MVP</span>
-    <h1>SubTrack</h1>
-    <p class="lead">Centralized oversight and automated cancellation for business software subscriptions.</p>
+    <h1>CycleBill</h1>
+    <p class="lead">Automate custom recurring billing schedules and smart dunning without complex engineering.</p>
 
     <div class="grid grid-2">
       <section class="card">
         <h2>Try the Working Prototype</h2>
         <label class="field-label" for="mvp-input">Paste raw operational items / logs (one per line):</label>
-        <textarea id="mvp-input" rows="7">Hours: 4 | Rate: 120, Hours: 2 | Rate: 150, Hours: 8 | Rate: 95</textarea>
+        <textarea id="mvp-input" rows="7">Hours: 120 | Rate: 150</textarea>
         <label class="field-label" for="mvp-threshold">Alert threshold (hours / severity):</label>
         <input type="number" id="mvp-threshold" value="6" min="1" max="100">
         <div class="actions">
@@ -30,15 +30,15 @@
         <h2>Structured Output</h2>
         <div class="out-box" id="mvp-output" aria-live="polite">Initializing...</div>
         <div class="meta-row">
-          <span><strong>Built for:</strong> E-commerce store owners and freelancers using various SaaS tools</span>
-          <span><strong>Planned pricing:</strong> Monthly subscription model at $19-$49/month for managing up to 20 subscriptions.</span>
+          <span><strong>Built for:</strong> Digital agencies, service providers, and small businesses</span>
+          <span><strong>Planned pricing:</strong> $29 - $79/month or a flat low transaction fee</span>
         </div>
       </section>
     </div>
 
     <section class="card">
       <h2>Why We Built This &amp; Early Access</h2>
-      <p class="lead" style="margin-bottom:12px;">Competitors are enterprise-focused and expensive; there is no simple tool for the end-user.</p>
+      <p class="lead" style="margin-bottom:12px;">Major gateways force rigid monthly or yearly intervals, ignoring bespoke multi-month billing schedules requested by SMBs.</p>
       <form id="waitlist-form">
         <div class="grid grid-2" style="margin-bottom:0;">
           <div>
