@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-20T13:09:37.403847+00:00",
+  "generated_at": "2026-12-20T19:47:01.959939+00:00",
   "stats": {
     "total_scanned": 18,
     "matched_count": 14,
-    "ai_count": 4,
+    "ai_count": 5,
     "cyber_count": 0,
     "scraping_count": 0,
-    "web_count": 10
+    "web_count": 9
   },
   "jobs": [
     {
@@ -19,7 +19,7 @@
       "budget": "Remote / Contract",
       "budget_type": "remote",
       "budget_val": 0,
-      "match_score": 93,
+      "match_score": 79,
       "skills": [
         "Ui/Ux",
         "Next.Js",
@@ -28,32 +28,9 @@
         "Wordpress"
       ],
       "first_seen_at": "2026-12-20T13:09:37.403847+00:00",
-      "poc_blueprint": "Architecture: React frontend communicating with a RESTful Node.js backend API and PostgreSQL database. 3-Step MVP: Scaffold component layout, integrate core data fetching hooks, and deploy preview instance. Flow: User Action -> React State Update -> API Sync.",
-      "client_problem": "The client needs a senior full-stack developer experienced in React to build and scale web applications.",
-      "proposal_draft": "I build responsive full-stack web applications using React and modern component libraries. We can set up your frontend state management and API integration cleanly. Are you using Tailwind CSS for styling on this project?\n\nI also put together a small working prototype for your setup so you can test the flow directly: https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/poc-remotive-2091138-senior-react-full-stack/\n\nBest,\nRoee",
-      "poc_live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/poc-remotive-2091138-senior-react-full-stack/",
-      "poc_verified": true
-    },
-    {
-      "id": "remoteok-1139269",
-      "title": "AI Solutions Specialist Editor (Thomson Reuters)",
-      "platform": "RemoteOK (Live Cloud)",
-      "track": "ai_automation",
-      "url": "https://remoteOK.com/remote-jobs/remote-ai-solutions-specialist-editor-thomson-reuters-1139269",
-      "posted_at": "2026-12-19",
-      "budget": "Remote / Competitive",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 81,
-      "skills": [
-        "Ai",
-        "Workflow",
-        "Prompt"
-      ],
-      "first_seen_at": "2026-12-20T13:09:37.403847+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs a tax professional with expertise in applied AI to edit and improve AI-generated tax advisory content.",
-      "proposal_draft": "I build automated AI workflows and text processing pipelines using Python and LLM integrations. We can set up validation layers to ensure content accuracy for domain-specific tasks. What format do you use for your current content review queue?\n\nBest,\nRoee"
+      "client_problem": "The client needs an experienced full-stack React engineer to build and scale web applications through a managed network.",
+      "proposal_draft": "I build responsive web applications using React and TypeScript with clean state management. I can jump into your frontend codebase right away to build out modular components. Are you using Tailwind or custom CSS modules for styling?\n\nBest,\nRoee"
     },
     {
       "id": "remoteok-1139086",
@@ -75,49 +52,30 @@
       ],
       "first_seen_at": "2026-12-18T13:44:42.382797+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs a frontend engineer to build agentic AI customer experience platforms and user interfaces.",
-      "proposal_draft": "I build interactive web interfaces and chat components using React and TypeScript. We can connect your chat agents to a clean, low-latency UI. How are you currently managing message state in your frontend components?\n\nBest,\nRoee"
+      "client_problem": "The client requires a frontend developer to build user interfaces for enterprise agentic AI customer experience platforms.",
+      "proposal_draft": "I build interactive web dashboards and user interfaces using React and modern component libraries. I can help wire up your AI agent platform interfaces cleanly. Are you handling state with Zustand or Redux Toolkit?\n\nBest,\nRoee"
     },
     {
-      "id": "remoteok-1139276",
-      "title": "Software Engineer III - AI SDLC Engineer (Remote) (CrowdStrike)",
-      "platform": "RemoteOK (Live Cloud)",
-      "track": "ai_automation",
-      "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-iii-ai-sdlc-engineer-remote-crowdstrike-1139276",
-      "posted_at": "2026-12-19",
-      "budget": "Remote / Competitive",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 75,
-      "skills": [
-        "Ai"
-      ],
-      "first_seen_at": "2026-12-20T13:09:37.403847+00:00",
-      "poc_blueprint": "",
-      "client_problem": "The client needs a software engineer to build and scale AI-driven software development lifecycle platforms.",
-      "proposal_draft": "I build automated developer workflows and internal tooling using Python and modern CI/CD pipelines. We can automate your code analysis and deployment verification steps. Which version control platform are you using for your pipelines?\n\nBest,\nRoee"
-    },
-    {
-      "id": "jobicy-170146",
-      "title": "Product Data Scientist - New York (Conveo.ai)",
+      "id": "jobicy-170186",
+      "title": "AI Engineer (Ent)",
       "platform": "Jobicy (Live Cloud)",
-      "track": "web_dashboards",
-      "url": "https://jobicy.com/jobs/170146-product-data-scientist-new-york",
+      "track": "ai_automation",
+      "url": "https://jobicy.com/jobs/170186-ai-engineer-8",
       "posted_at": "2026-12-20",
       "budget": "Remote / Contract",
       "budget_type": "remote",
       "budget_val": 0,
       "match_score": 75,
       "skills": [
-        "Analytics"
+        "Ai"
       ],
-      "first_seen_at": "2026-12-20T13:09:37.403847+00:00",
+      "first_seen_at": "2026-12-20T19:47:01.959939+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs a product data scientist to make AI research analytics and brand tracking tools scientifically sound.",
-      "proposal_draft": "I build analytics dashboards and data processing pipelines using Python and interactive visualization libraries. We can structure your metric calculations to handle edge cases cleanly. What data warehouse are you querying for your analytics?\n\nBest,\nRoee"
+      "client_problem": "The client needs an AI engineer to develop workspace security platforms that understand and intervene in human and agent actions.",
+      "proposal_draft": "I build custom AI agents and automation workflows using Python and LLM integrations. I can help set up the intent-monitoring logic for your security platform. What LLM providers are you integrating for the core analysis?\n\nBest,\nRoee"
     },
     {
-      "id": "wwr-767483276",
+      "id": "wwr-578666882",
       "title": "TRM Labs: Senior AI Automation Engineer - Talent",
       "platform": "WeWorkRemotely (Live Cloud)",
       "track": "ai_automation",
@@ -135,11 +93,11 @@
       ],
       "first_seen_at": "2026-12-18T13:44:42.382797+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs an AI automation engineer to build agentic intelligence solutions for investigative workflows.",
-      "proposal_draft": "I build custom AI agents and automation workflows using Python and n8n. We can connect your LLMs to external APIs to handle multi-step investigative tasks reliably. What tools are your current agents using for data retrieval?\n\nBest,\nRoee"
+      "client_problem": "The client needs an AI automation engineer to build intelligence solutions that help agencies investigate and disrupt crime.",
+      "proposal_draft": "I build automated AI workflows and data-processing pipelines using Python and n8n. I can help connect your intelligence feeds to autonomous agent loops. What vector database are you currently using for case retrieval?\n\nBest,\nRoee"
     },
     {
-      "id": "wwr-571370948",
+      "id": "wwr-947937789",
       "title": "EVERSANA: VP, Product Design – AI Agency",
       "platform": "WeWorkRemotely (Live Cloud)",
       "track": "web_dashboards",
@@ -155,8 +113,29 @@
       ],
       "first_seen_at": "2026-12-19T13:03:01.578522+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs a product design leader to shape user experiences for life sciences marketing and AI applications.",
-      "proposal_draft": "I design clean dashboards and web interfaces using Figma and implement them in code with modern frameworks. We can streamline your user flows for complex data platforms. Are you designing in Figma for your current design system?\n\nBest,\nRoee"
+      "client_problem": "The client needs a product design leader to drive creative services and data analytics interfaces for life sciences.",
+      "proposal_draft": "I design intuitive UI/UX for complex data dashboards and web applications using Figma and modern design systems. I can help streamline your agency's product design workflows. Are you designing primarily for desktop dashboards or multi-device platforms?\n\nBest,\nRoee"
+    },
+    {
+      "id": "remoteok-1139269",
+      "title": "AI Solutions Specialist Editor (Thomson Reuters)",
+      "platform": "RemoteOK (Live Cloud)",
+      "track": "ai_automation",
+      "url": "https://remoteOK.com/remote-jobs/remote-ai-solutions-specialist-editor-thomson-reuters-1139269",
+      "posted_at": "2026-12-19",
+      "budget": "Remote / Competitive",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 67,
+      "skills": [
+        "Ai",
+        "Workflow",
+        "Prompt"
+      ],
+      "first_seen_at": "2026-12-20T13:09:37.403847+00:00",
+      "poc_blueprint": "",
+      "client_problem": "The client needs a tax professional with applied AI expertise to edit and transform tax advisory content using AI tools.",
+      "proposal_draft": "I build custom AI solutions and automated workflows that process domain-specific text and data. I can help structure your AI editing pipelines for maximum accuracy. What format are your source tax documents currently stored in?\n\nBest,\nRoee"
     },
     {
       "id": "remoteok-1139081",
@@ -178,8 +157,8 @@
       ],
       "first_seen_at": "2026-12-18T13:44:42.382797+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs a frontend engineer to build real-time visibility dashboards for accounting operations.",
-      "proposal_draft": "I build real-time analytics dashboards and client portals using React and Tailwind CSS. We can structure your financial data into clear charts and summary cards. What charting library are you using for your metric displays?\n\nBest,\nRoee"
+      "client_problem": "The client needs a frontend engineer to build real-time financial dashboards for an accounting and financial agentic platform.",
+      "proposal_draft": "I build real-time analytics dashboards and client portals using React, Tailwind, and modular chart libraries. I can help construct the frontend views for your financial agent platform. Are you fetching financial data via REST endpoints or WebSockets?\n\nBest,\nRoee"
     },
     {
       "id": "remotive-2069746",
@@ -199,27 +178,46 @@
       ],
       "first_seen_at": "2026-12-16T17:52:03.828270+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs a full-stack Rails engineer to build fintech tools powered by language models.",
-      "proposal_draft": "I build full-stack web applications integrating LLM features and structured data pipelines. We can connect your backend services to responsive frontend views. Are you using Ruby on Rails for your core API layer?\n\nBest,\nRoee"
+      "client_problem": "The client needs a full-stack Rails engineer to build AI-driven financial data tools and user interfaces.",
+      "proposal_draft": "I build full-stack web applications combining Ruby on Rails backends with dynamic frontend interfaces. I can help integrate your LLM-driven data insights into clean user views. Are you rendering financial charts server-side or via a client-side library like Chart.js?\n\nBest,\nRoee"
     },
     {
-      "id": "wwr-560781951",
-      "title": "Stripe: Product Designer, Terminal",
-      "platform": "WeWorkRemotely (Live Cloud)",
+      "id": "jobicy-170146",
+      "title": "Product Data Scientist - New York (Conveo.ai)",
+      "platform": "Jobicy (Live Cloud)",
       "track": "web_dashboards",
-      "url": "https://weworkremotely.com/remote-jobs/stripe-product-designer-terminal?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-      "posted_at": "Sun, 13 Dec 2026",
+      "url": "https://jobicy.com/jobs/170146-product-data-scientist-new-york",
+      "posted_at": "2026-12-20",
       "budget": "Remote / Contract",
       "budget_type": "remote",
       "budget_val": 0,
-      "match_score": 64,
+      "match_score": 61,
       "skills": [
-        "Product Design"
+        "Analytics"
       ],
-      "first_seen_at": "2026-12-13T22:43:56.149868+00:00",
+      "first_seen_at": "2026-12-20T13:09:37.403847+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs a product designer to create interfaces and hardware-adjacent experiences for financial infrastructure.",
-      "proposal_draft": "I design intuitive dashboard interfaces and user flows using Figma with a strong focus on usability. We can clean up your navigation patterns for complex merchant tools. What prototyping tool do you prefer for user testing?\n\nBest,\nRoee"
+      "client_problem": "The client needs a product data scientist to make AI research and video analytics insights scientifically sound.",
+      "proposal_draft": "I build data-driven web applications and analytics pipelines that process user research metrics cleanly. I can help validate the metrics displayed in your brand analytics studio. What tool are you using for statistical analysis currently?\n\nBest,\nRoee"
+    },
+    {
+      "id": "remoteok-1139276",
+      "title": "Software Engineer III - AI SDLC Engineer (Remote) (CrowdStrike)",
+      "platform": "RemoteOK (Live Cloud)",
+      "track": "ai_automation",
+      "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-iii-ai-sdlc-engineer-remote-crowdstrike-1139276",
+      "posted_at": "2026-12-19",
+      "budget": "Remote / Competitive",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 61,
+      "skills": [
+        "Ai"
+      ],
+      "first_seen_at": "2026-12-20T13:09:37.403847+00:00",
+      "poc_blueprint": "",
+      "client_problem": "The client needs a software engineer to build AI-native security tooling and lifecycle engineering systems.",
+      "proposal_draft": "I build robust automation scripts and backend services in Python to handle data pipelines. I can help build out your AI-native development lifecycle tools. What telemetry format do your existing security pipelines ingest?\n\nBest,\nRoee"
     },
     {
       "id": "remoteok-1139237",
@@ -237,8 +235,8 @@
       ],
       "first_seen_at": "2026-12-19T19:30:16.145184+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs a full-stack engineer to build and maintain large-scale infrastructure and distributed systems.",
-      "proposal_draft": "I build reliable backend services and infrastructure monitoring dashboards using modern web technologies. We can set up clean logging and status views for your services. What database systems power your backend infrastructure?\n\nBest,\nRoee"
+      "client_problem": "The client needs a full stack engineer to build and scale infrastructure for high-throughput distributed security systems.",
+      "proposal_draft": "I build full-stack applications and backend automation services with a strong focus on system reliability. I can help develop infrastructure services for your platform. Are your backend services built in Go or Java?\n\nBest,\nRoee"
     },
     {
       "id": "remoteok-1139236",
@@ -259,8 +257,8 @@
       ],
       "first_seen_at": "2026-12-19T19:30:16.145184+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs a full-stack software engineer proficient in C# .NET and Angular to build safety and security tech.",
-      "proposal_draft": "I build enterprise web applications and administrative dashboards with a focus on maintainable code. We can structure your frontend components to handle real-time event feeds efficiently. Are you using Angular CLI for your current frontend workspace?\n\nBest,\nRoee"
+      "client_problem": "The client needs a full stack software engineer to build enterprise safety applications using C# .NET and Angular.",
+      "proposal_draft": "I build robust full-stack applications with clean separation between backend APIs and frontend UI components. I can help build out your enterprise safety interfaces. Are you using Entity Framework for the backend data layer?\n\nBest,\nRoee"
     },
     {
       "id": "remoteok-1139116",
@@ -281,8 +279,8 @@
       ],
       "first_seen_at": "2026-12-19T13:03:01.578522+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs a software engineer to build AI enablement features for IT operations platforms.",
-      "proposal_draft": "I build backend automation workflows and AI integration layers using Python and REST APIs. We can connect your endpoint management tools to intelligent automation scripts. How are you authenticating your current API endpoints?\n\nBest,\nRoee"
+      "client_problem": "The client needs a software engineer to build AI enablement features into an IT operations platform.",
+      "proposal_draft": "I build custom AI agents and integration workflows using Python and automated connectors. I can help implement your endpoint automation features. What framework are you using for your backend services?\n\nBest,\nRoee"
     },
     {
       "id": "remoteok-1139082",
@@ -304,8 +302,8 @@
       ],
       "first_seen_at": "2026-12-18T13:44:42.382797+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs a senior frontend engineer focused on UI/UX to build real-time financial agentic platforms.",
-      "proposal_draft": "I design and build user interfaces for data-heavy applications using Figma and React. We can organize your financial metrics into clean, responsive dashboard layouts. Do you have an existing component library we should build upon?\n\nBest,\nRoee"
+      "client_problem": "The client needs a UI/UX and software engineer to design and build financial agentic platform interfaces.",
+      "proposal_draft": "I design and code intuitive user interfaces and dashboards using Figma, Tailwind, and React. I can help build out clean admin views for your financial platform. Are you starting with wireframes in Figma or jumping straight into component code?\n\nBest,\nRoee"
     }
   ]
 }

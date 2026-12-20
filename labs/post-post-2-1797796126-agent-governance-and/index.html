@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; connect-src 'self' https://*.workers.dev https://*.up.railway.app; object-src 'none'; base-uri 'self'; frame-ancestors 'none'">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>RPKI validation and routing security — Publish Pack</title>
+  <title>Agent Governance and the evolution of Open SWE to Robin — Publish Pack</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -22,20 +22,20 @@
 
       <section class="card" dir="rtl">
         <h2 style="margin:0 0 8px; font-size:1rem;">2. פוסט מוכן + תגובה ראשונה</h2>
-        <pre id="post-body">חשבתם ש RPKI נועד רק לאבטחת ניתוב? התקלה האחרונה מוכיחה שהוא הפך לעמוד השדרה של היציבות באינטרנט. כשאישור ה TA של RIPE NCC התחדש, ראינו איך תהליך פרסום האישורים משפיע ישירות על ה BGP. האישור היה גלוי ל Relying Parties כ-15 דקות לפני שהוא הפך לתקף בפועל, מה שיצר אתגרים בסינכרון של מערכות הניתוב.
+        <pre id="post-body">ההבדל בין סוכן AI שעובד איתך לבין סוכן שעובד לבד הוא הרבה מעבר ל Prompt, הוא נמצא בארכיטקטורת ההרשאות. בשיחה מרתקת ב Latent Space על האבולוציה של סוכני קוד כמו Robin, עלה לקח חשוב לכל מי שבונה אוטומציות מבוססות LLM. כשאתה נמצא ליד המקלדת, אתה נותן הקשר ומתקן טעויות בזמן אמת, אבל כשאתה עוזב את העמדה, הסוכן צריך הגדרות עבודה והרשאות הרבה יותר מוגדרות כדי לא למחוק בטעות את ה Repo תוך ניסיון לפתור באגים.
 
-בתכלס, זה אומר שצוותי תשתיות ואבטחה צריכים להסתכל על RPKI לא רק ככלי הגנה אלא כנקודת כשל קריטית. הפתרון ההנדסי הנכון הוא פריסה של מספר ולידטורים שונים כדי להבטיח עמידות גם כשיש בעיה באחד מהם. בלי יתירות כזו, אתם חשופים לשיבושים בניתוב שקשה מאוד לאבחן בזמן אמת.
+בתכלס, עבור מפתחי סוכנים, זה אומר שצריך להפסיק לחשוב על סוכן אחד שעושה הכל ולעבור למודל של התמחות. אם הסוכן עובד ללא השגחה, תנו לו הרשאות מינימליות ותגדירו לו תפקיד ספציפי עם Skill Set מוגבל במקום לתת לו גישה כללית לכל הכלים של החברה. ניהול סוכנים דורש היום שכבת Governance שבודקת לא רק מה הסוכן יכול לעשות, אלא מה הוא אמור לעשות בכל רגע נתון.
 
-האם אתם מנטרים את תקינות ה RPKI בארגון שלכם כחלק מה-SOC או שזה נשאר מחוץ לרדאר?
+איך אתם מגדירים את גבולות הגזרה של הסוכנים שלכם בסביבת הפיתוח?
 
-#Networking #BGP #RPKI #Cloudflare #CyberSecurity</pre>
+#AIAgents #LangChain #AgentEngineering #DevOps #Automation</pre>
         <div class="btns" dir="ltr">
           <button type="button" id="btn-copy-post">Copy Post Text</button>
           <button type="button" class="ghost" id="btn-copy-comment">Copy 1st Comment Link</button>
         </div>
         <p style="font-size:12px; color:var(--ink2); margin:14px 0 4px;">תגובה ראשונה (לשמירה על חשיפה אורגנית):</p>
-        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך Cloudflare Blog:
-https://blog.cloudflare.com/bgp-during-rpki-outage/</pre>
+        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך Latent Space:
+https://latent.space/p/langchain-agents/</pre>
         <div id="pack-status" dir="ltr" style="font-size:13px; color:#5ec28f; min-height:20px; margin-top:8px;"></div>
       </section>
     </div>

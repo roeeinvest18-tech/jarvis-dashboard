@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T19:17:15.377069+00:00",
+  "generated_at": "2026-12-20T19:48:47.204682+00:00",
   "date": "2026-12-20",
   "market": {
     "regime": "RISK-ON",
@@ -35,25 +35,25 @@
       "id": "remotive-2091138",
       "title": "Senior React Full-stack Developer (Lemon.io)",
       "platform": "Remotive (Live Cloud)",
-      "match_score": 93,
-      "has_poc": true,
-      "poc_live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/poc-remotive-2091138-senior-react-full-stack/"
+      "match_score": 79,
+      "has_poc": false,
+      "poc_live_url": ""
     },
     {
-      "id": "remoteok-1139269",
-      "title": "AI Solutions Specialist Editor (Thomson Reuters)",
+      "id": "remoteok-1139086",
+      "title": "SDE II Frontend (Contract) (Netomi)",
       "platform": "RemoteOK (Live Cloud)",
-      "match_score": 81,
+      "match_score": 76,
       "has_poc": false,
       "poc_live_url": ""
     }
   ],
   "content": {
-    "id": "post-1-1797772287",
-    "topic": "Konami data breach and the challenge of legacy system exposure",
+    "id": "post-1-1797796126",
+    "topic": "Exploitation of Acronis Backup plugin vulnerabilities",
     "category": "cyber_soc",
-    "opening_hook": "כשמדברים על ניהול סיכונים ב SOC אנחנו נוטים להתמקד בנכסים החדשים, אבל לפעמים הבעיה הכי גדולה יושבת על דאטה משנת 2003.",
-    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797772287-konami-data-breach-an/"
+    "opening_hook": "כשחולשה בתוסף גיבוי הופכת לנתיב כניסה ישיר להרשאות גבוהות, התיעדוף של ה Patch הופך למשימה קריטית.",
+    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797796126-exploitation-of-acron/"
   },
   "painpoint": {
     "title_en": "AI-Driven Custom Framed Wall Art Platform with Room Visualizer",
@@ -64,31 +64,31 @@
   },
   "labs_builds": [
     {
-      "slug": "post-post-4-1797772287-the-practical-applica",
+      "slug": "post-post-4-1797796126-intelligent-ui-in-cha",
       "kind": "content_pack",
-      "title": "The practical application of AI in document recovery",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797772287-the-practical-applica/",
+      "title": "Intelligent UI in ChatGPT architecture",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797796126-intelligent-ui-in-cha/",
       "status": "live"
     },
     {
-      "slug": "post-post-3-1797772287-the-divide-between-ai",
+      "slug": "post-post-3-1797796126-data-breach-at-quest",
       "kind": "content_pack",
-      "title": "The divide between AI practitioners and theorists",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797772287-the-divide-between-ai/",
+      "title": "Data breach at Quest Diagnostics",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797796126-data-breach-at-quest/",
       "status": "live"
     },
     {
-      "slug": "post-post-2-1797772287-anonymizing-unstructu",
+      "slug": "post-post-2-1797796126-agent-governance-and",
       "kind": "content_pack",
-      "title": "Anonymizing unstructured data for AI training at Meta",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797772287-anonymizing-unstructu/",
+      "title": "Agent Governance and the evolution of Open SWE to Robin",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797796126-agent-governance-and/",
       "status": "live"
     },
     {
-      "slug": "post-post-1-1797772287-konami-data-breach-an",
+      "slug": "post-post-1-1797796126-exploitation-of-acron",
       "kind": "content_pack",
-      "title": "Konami data breach and the challenge of legacy system exposure",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797772287-konami-data-breach-an/",
+      "title": "Exploitation of Acronis Backup plugin vulnerabilities",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797796126-exploitation-of-acron/",
       "status": "live"
     }
   ]

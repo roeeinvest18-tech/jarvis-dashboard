@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T13:11:27.212276+00:00",
+  "generated_at": "2026-12-20T19:48:46.020406+00:00",
   "stats": {
     "total_drafted": 4,
     "cyber_count": 2,
@@ -7,92 +7,92 @@
   },
   "posts": [
     {
-      "id": "post-1-1797772287",
-      "topic": "Konami data breach and the challenge of legacy system exposure",
+      "id": "post-1-1797796126",
+      "topic": "Exploitation of Acronis Backup plugin vulnerabilities",
       "category": "cyber_soc",
-      "source_url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
-      "source_platform": "BleepingComputer (Security & Incidents)",
+      "source_url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+      "source_platform": "The Hacker News (Cybersecurity & Threats)",
       "posted_at": "Updated 2026-12-20 (Auto)",
       "credibility_score": "9/10",
-      "credibility_rationale": "Direct report from a reputable security news outlet citing official company disclosures and SEC-style filings regarding a confirmed breach.",
+      "credibility_rationale": "The information is based on a CISA KEV catalog update and official advisory from the Canadian Centre for Cyber Security.",
       "key_takeaways": [
-        "Data breaches often target legacy databases that remain connected to modern storefronts.",
-        "Exposure of 2.24 million registration records and 6 million shipping records highlights the risk of long-term data retention.",
-        "The incident demonstrates that even without password or credit card leaks, the exposure of PII like addresses and phone numbers carries significant risk."
+        "CVE-2026-152070 and CVE-2026-152079 are actively exploited in the wild.",
+        "Vulnerabilities allow for local privilege escalation via log collection and command injection.",
+        "Patches are available in version 1.9.3 HF5 and HF6."
       ],
-      "post_angle": "SOC & Ops: Focusing on the reality that legacy data from 2003 is still a massive liability in modern SOC environments.",
-      "opening_hook": "כשמדברים על ניהול סיכונים ב SOC אנחנו נוטים להתמקד בנכסים החדשים, אבל לפעמים הבעיה הכי גדולה יושבת על דאטה משנת 2003.",
-      "linkedin_post": "כשמדברים על ניהול סיכונים ב SOC אנחנו נוטים להתמקד בנכסים החדשים, אבל לפעמים הבעיה הכי גדולה יושבת על דאטה משנת 2003.\n\nהפריצה האחרונה ל Konami חושפת 2.24 מיליון רשומות משתמשים ו 6 מיליון רשומות משלוחים, מה שמוכיח שוב שדאטה שנשמר ללא צורך הופך למטרה נוחה לתוקפים.\n\nבפועל, זה אומר לצוותי ה SOC שכל מערכת ישנה שמחוברת לרשת החיצונית היא סיכון חי, גם אם היא לא מכילה סיסמאות או כרטיסי אשראי.\n\nהלקח כאן הוא שחייבים לבצע ניקוי תקופתי של דאטה ישן ולבודד מערכות legacy שאין להן הצדקה עסקית מודרנית.\n\nבסוף, התוקפים לא צריכים לפרוץ את השרת הכי מאובטח שלכם, הם רק צריכים למצוא את הפינה הכי מוזנחת בארכיטקטורה.\n\n#CyberSecurity #SOC #DataPrivacy #IncidentResponse #InfoSec",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797772287-konami-data-breach-an/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797772287-konami-data-breach-an/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:\nhttps://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך BleepingComputer: Data breaches often target legacy databases that remain connected to modern storefronts."
+      "post_angle": "SOC & Ops: Focus on the operational reality of patching tools that are already being abused in the wild.",
+      "opening_hook": "כשחולשה בתוסף גיבוי הופכת לנתיב כניסה ישיר להרשאות גבוהות, התיעדוף של ה Patch הופך למשימה קריטית.",
+      "linkedin_post": "כשחולשה בתוסף גיבוי הופכת לנתיב כניסה ישיר להרשאות גבוהות, התיעדוף של ה Patch הופך למשימה קריטית. ראינו השבוע שוב איך הוספת CVE-2026-152070 ו CVE-2026-152079 לקטלוג ה KEV של CISA היא לא רק עניין בירוקרטי, אלא סימן ברור לניצול פעיל בשטח. מדובר בפרצות בתוסף Acronis לניהול cPanel שמאפשרות Command Injection והסלמת הרשאות מקומית, מה שנותן לתוקף שליטה מלאה על השרת.\n\nבתכלס, עבור צוותי ה SOC והתפעול, זה אומר שצריך לעבור מיידית לגרסה 1.9.3 HF6 ולבדוק לוגים של מערכות הגיבוי לכל פעילות חריגה מהשבוע האחרון. אל תחכו ללוח הזמנים הרגיל של ה Maintenance, כי הכלים שאנחנו סומכים עליהם לגיבוי הם בדיוק אלו שהתוקפים מחפשים לנצל כדי להשיג דריסת רגל עמוקה. אם אתם מריצים את התוסף הזה, תוודאו שגם ה Protection Agent מעודכן לגרסה C26.11 לפני שאתם מריצים את ה Patch.\n\nאיך אתם מנהלים את התיעדוף של עדכונים לכלים צד שלישי בסביבת השרתים שלכם?\n\n#CyberSecurity #SOC #InfraSecurity #PatchManagement #LinuxSecurity",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797796126-exploitation-of-acron/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797796126-exploitation-of-acron/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך The Hacker News:\nhttps://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך The Hacker News: CVE-2026-152070 and CVE-2026-152079 are actively exploited in the wild."
     },
     {
-      "id": "post-2-1797772287",
-      "topic": "Anonymizing unstructured data for AI training at Meta",
+      "id": "post-2-1797796126",
+      "topic": "Agent Governance and the evolution of Open SWE to Robin",
       "category": "ai_agents",
-      "source_url": "https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/",
-      "source_platform": "Engineering at Meta (AI & Systems)",
+      "source_url": "https://latent.space/p/langchain-agents/",
+      "source_platform": "Latent Space (AI Engineering & Agents)",
       "posted_at": "Updated 2026-12-20 (Auto)",
       "credibility_score": "10/10",
-      "credibility_rationale": "Official engineering blog post from Meta detailing their internal security framework for data anonymization.",
+      "credibility_rationale": "Direct interview content with LangChain leadership regarding their internal agent development and governance.",
       "key_takeaways": [
-        "Anonymizing unstructured text is critical for training AI models without leaking PII.",
-        "Meta uses a multi-layered transformation technique to reduce identifiability.",
-        "The goal is to learn patterns from user-generated content while stripping away personal details."
+        "Agent behavior changes significantly when moving from human-in-the-loop to autonomous operation.",
+        "Governance requires defining specific permissions and instructions for different agent roles.",
+        "Generalist agents can be replaced by specialized agents when the human is away."
       ],
-      "post_angle": "Engineering: Connecting research to the architectural challenge of building privacy-preserving AI pipelines.",
-      "opening_hook": "איך מאמנים מודלי שפה על דאטה של משתמשים בלי להדליף פרטים מזהים? זו הבעיה הכי גדולה בבניית סוכני AI היום.",
-      "linkedin_post": "איך מאמנים מודלי שפה על דאטה של משתמשים בלי להדליף פרטים מזהים?\n\nזו הבעיה הכי גדולה בבניית סוכני AI היום.\n\nב Meta פרסמו לאחרונה את הגישה שלהם לאנונימיזציה של דאטה לא מובנה, והיא מבוססת על סדרה של טרנספורמציות שנועדו להוריד את רמת הזיהוי למינימום.\n\nבתכלס, למפתחי מערכות AI זה אומר שצריך להטמיע שכבת סינון PII חכמה בתוך ה pipeline של ה training, ולא להסתמך על ניקוי ידני או פשוט.\n\nהמטרה היא ללמוד תבניות שיחה ודקדוק בלי לשמור שום דבר שיכול לחשוף את המשתמש הקצה.\n\nאם אתם בונים סוכנים שצריכים לעבוד עם מידע רגיש, תסתכלו על הארכיטקטורה הזו כסטנדרט עבודה.\n\n#AI #MachineLearning #DataSecurity #PrivacyEngineering #LLM",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797772287-anonymizing-unstructu/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797772287-anonymizing-unstructu/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Engineering at Meta:\nhttps://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Engineering at Meta: Anonymizing unstructured text is critical for training AI models without leaking PII."
+      "post_angle": "לקח לבוני מערכות ואוטומציות: החיבור בין תכנון הרשאות לבין התנהגות סוכני AI בסביבות עבודה.",
+      "opening_hook": "ההבדל בין סוכן AI שעובד איתך לבין סוכן שעובד לבד הוא הרבה מעבר ל Prompt, הוא נמצא בארכיטקטורת ההרשאות.",
+      "linkedin_post": "ההבדל בין סוכן AI שעובד איתך לבין סוכן שעובד לבד הוא הרבה מעבר ל Prompt, הוא נמצא בארכיטקטורת ההרשאות. בשיחה מרתקת ב Latent Space על האבולוציה של סוכני קוד כמו Robin, עלה לקח חשוב לכל מי שבונה אוטומציות מבוססות LLM. כשאתה נמצא ליד המקלדת, אתה נותן הקשר ומתקן טעויות בזמן אמת, אבל כשאתה עוזב את העמדה, הסוכן צריך הגדרות עבודה והרשאות הרבה יותר מוגדרות כדי לא למחוק בטעות את ה Repo תוך ניסיון לפתור באגים.\n\nבתכלס, עבור מפתחי סוכנים, זה אומר שצריך להפסיק לחשוב על סוכן אחד שעושה הכל ולעבור למודל של התמחות. אם הסוכן עובד ללא השגחה, תנו לו הרשאות מינימליות ותגדירו לו תפקיד ספציפי עם Skill Set מוגבל במקום לתת לו גישה כללית לכל הכלים של החברה. ניהול סוכנים דורש היום שכבת Governance שבודקת לא רק מה הסוכן יכול לעשות, אלא מה הוא אמור לעשות בכל רגע נתון.\n\nאיך אתם מגדירים את גבולות הגזרה של הסוכנים שלכם בסביבת הפיתוח?\n\n#AIAgents #LangChain #AgentEngineering #DevOps #Automation",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797796126-agent-governance-and/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797796126-agent-governance-and/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Latent Space:\nhttps://latent.space/p/langchain-agents/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Latent Space: Agent behavior changes significantly when moving from human-in-the-loop to autonomous operation."
     },
     {
-      "id": "post-3-1797772287",
-      "topic": "The divide between AI practitioners and theorists",
-      "category": "ai_agents",
-      "source_url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
-      "source_platform": "Simon Willison (AI Agents & LLM Architecture)",
-      "posted_at": "Updated 2026-12-20 (Auto)",
-      "credibility_score": "9/10",
-      "credibility_rationale": "Analysis by a well-known industry expert reflecting on the current state of AI adoption and discourse.",
-      "key_takeaways": [
-        "There is a sharp divide between those using AI coding assistants and those observing from the outside.",
-        "Hands-on experience with AI tools is essential for understanding their transformative potential.",
-        "Theoretical skepticism often ignores the practical productivity gains seen in real-world engineering."
-      ],
-      "post_angle": "Reality Check: Challenging the hype vs. reality debate by focusing on the 'code/text' divide.",
-      "opening_hook": "יש פער עצום בין מי שכותב קוד עם סוכני AI לבין מי שרק קורא עליהם בחדשות.",
-      "linkedin_post": "יש פער עצום בין מי שכותב קוד עם סוכני AI לבין מי שרק קורא עליהם בחדשות.\n\nמי שמשתמש בכלי עזר לכתיבת קוד מבין מהר מאוד שמדובר בשינוי פרדיגמה, בעוד שמי שנשאר ברמת התיאוריה נוטה לראות בזה רק הייפ או בעיות זכויות יוצרים.\n\nבפועל, הדיון הזה לא מקדם אף אחד.\n\nאם אתם אנשי פיתוח או SOC, הדרך היחידה להבין את הערך של הכלים האלו היא פשוט להכניס אותם ל workflow היומיומי שלכם.\n\nבמקום להתווכח אם זה טוב או רע, תבדקו כמה זמן אתם חוסכים בבדיקת לוגים או בכתיבת סקריפטים לאוטומציה.\n\nהניסיון מהשטח הוא המדד היחיד שקובע כאן.\n\n#AI #CodingAgents #DeveloperExperience #Productivity #TechTrends",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797772287-the-divide-between-ai/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797772287-the-divide-between-ai/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Simon Willison:\nhttps://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Simon Willison: There is a sharp divide between those using AI coding assistants and those observing from the outside."
-    },
-    {
-      "id": "post-4-1797772287",
-      "topic": "The practical application of AI in document recovery",
+      "id": "post-3-1797796126",
+      "topic": "Data breach at Quest Diagnostics",
       "category": "cyber_soc",
-      "source_url": "https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html",
-      "source_platform": "Schneier on Security (Cryptography, Security & AI)",
+      "source_url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+      "source_platform": "BleepingComputer (Security & Incidents)",
       "posted_at": "Updated 2026-12-20 (Auto)",
-      "credibility_score": "8/10",
-      "credibility_rationale": "Reported by a highly credible security expert, Bruce Schneier, regarding advancements in forensic reconstruction technology.",
+      "credibility_score": "10/10",
+      "credibility_rationale": "Based on a formal SEC Form 8-K filing by the company.",
       "key_takeaways": [
-        "AI can now reconstruct shredded documents from simple overhead scans.",
-        "The process is fast and requires no prior context on the documents.",
-        "Physical destruction of data is no longer a guaranteed security measure against advanced AI."
+        "Unauthorized access to Quanum Lab Services Manager LSM system.",
+        "2.45 million individuals affected by the exposure of personal and medical information.",
+        "The breach was discovered on October 21, 2026."
       ],
-      "post_angle": "Engineering: How AI changes the threat model for physical data destruction.",
-      "opening_hook": "חשבתם שמגרסת נייר היא הדרך הכי בטוחה להשמיד מסמכים רגישים? כדאי שתחשבו שוב.",
-      "linkedin_post": "חשבתם שמגרסת נייר היא הדרך הכי בטוחה להשמיד מסמכים רגישים?\n\nכדאי שתחשבו שוב.\n\nטכנולוגיות AI זמינות היום מאפשרות לשחזר מסמכים גרוסים תוך דקות ספורות באמצעות סריקה פשוטה, בלי צורך בהקשר מוקדם על התוכן.\n\nבתכלס, עבור צוותי אבטחה זה אומר שצריך לעדכן את מדיניות השמדת המידע הארגונית.\n\nאם פעם גריסה נחשבה לסטנדרט, היום היא כבר לא מספיקה מול יכולות העיבוד של המודלים החדשים.\n\nאם אתם מטפלים במידע רגיש, תעברו להשמדה דיגיטלית מאובטחת או לשיטות השמדה פיזיות הרבה יותר אגרסיביות.\n\nהטכנולוגיה תמיד מוצאת דרך לעקוף את המחסומים הפיזיים הישנים.\n\n#CyberSecurity #DataProtection #Forensics #AI #SecurityPolicy",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797772287-the-practical-applica/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797772287-the-practical-applica/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Schneier on Security:\nhttps://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Schneier on Security: AI can now reconstruct shredded documents from simple overhead scans."
+      "post_angle": "זווית סקפטית / Reality Check: ניפוץ האשליה שפריצות למערכות צד שלישי הן אירוע שולי.",
+      "opening_hook": "הדיווח על 2.45 מיליון רשומות רפואיות שנחשפו ב Quest Diagnostics הוא תזכורת כואבת למחיר של מערכות ניהול צד שלישי.",
+      "linkedin_post": "הדיווח על 2.45 מיליון רשומות רפואיות שנחשפו ב Quest Diagnostics הוא תזכורת כואבת למחיר של מערכות ניהול צד שלישי. למרות שהחברה טוענת שהאירוע לא שיבש את הפעילות העסקית באופן מהותי, העובדה שתוקף הצליח לחדור למערכת Quanum LSM מראה שוב שהחוליה החלשה היא לעיתים קרובות הפלטפורמה שדרכה אנחנו מנהלים את המידע הרגיש ביותר שלנו.\n\nבתכלס, עבור צוותי אבטחה, זה אומר שצריך להסתכל על כל מערכת חיצונית שמחוברת למידע שלכם כעל הרחבה של ה Perimeter שלכם. אם אתם לא מבצעים Audit קפדני להרשאות הגישה של ספקים חיצוניים למערכות הליבה, אתם מסתכנים בחשיפת מידע שאתם אפילו לא מנהלים ישירות. אין כאן פתרון קסם, רק עבודה סיזיפית של ניטור גישות וצמצום הרשאות למינימום ההכרחי.\n\nהאם אתם באמת יודעים למי יש גישה למערכות הניהול שלכם ברגע זה?\n\n#DataBreach #CyberSecurity #InfoSec #QuestDiagnostics #RiskManagement",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797796126-data-breach-at-quest/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797796126-data-breach-at-quest/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:\nhttps://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך BleepingComputer: Unauthorized access to Quanum Lab Services Manager LSM system."
+    },
+    {
+      "id": "post-4-1797796126",
+      "topic": "Intelligent UI in ChatGPT architecture",
+      "category": "ai_agents",
+      "source_url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "source_platform": "OpenAI (AI Releases & Research)",
+      "posted_at": "Updated 2026-12-20 (Auto)",
+      "credibility_score": "10/10",
+      "credibility_rationale": "Official technical blog post from OpenAI detailing their internal architecture.",
+      "key_takeaways": [
+        "OpenAI implemented a server-side compiler and client runtime for UI generation.",
+        "New response format allows for platform-native rendering.",
+        "The architecture decouples UI logic from the LLM response generation."
+      ],
+      "post_angle": "פירוק מנגנון הנדסי: איך בונים ממשק משתמש דינמי שמונחה על ידי מודל שפה.",
+      "opening_hook": "המעבר של ChatGPT לממשק חכם מבוסס קומפיילר צד שרת הוא שיעור מאלף בארכיטקטורת מערכות AI.",
+      "linkedin_post": "המעבר של ChatGPT לממשק חכם מבוסס קומפיילר צד שרת הוא שיעור מאלף בארכיטקטורת מערכות AI. במקום להסתמך רק על טקסט, OpenAI בנו מנגנון שכולל קומפיילר צד שרת ו Runtime בצד הלקוח, מה שמאפשר להם להציג רכיבי ממשק נייטיב שנוצרים בזמן אמת. נראה טוב יותר, זה מאפשר למודל לשלוט במבנה המידע בצורה הרבה יותר מדוייקת.\n\nבתכלס, עבור מפתחים שבוני סוכני AI, זה אומר שהעתיד הוא לא רק בטקסט אלא בפורמטים מובנים שמאפשרים למודל להפעיל רכיבי ממשק מורכבים. אם אתם בונים סוכנים שצריכים להציג מידע למשתמש, כדאי לשקול ארכיטקטורה שמפרידה בין ה Logic של המודל לבין ה Rendering של הממשק באמצעות פורמט מוגדר מראש. זה הופך את האינטראקציה להרבה יותר עשירה ופחות תלויה בפרשנות של המודל לטקסט חופשי.\n\nמישהו כבר התנסה בבניית ממשק מבוסס רכיבים דינמיים שנוצרים על ידי LLM?\n\n#AI #OpenAI #SoftwareArchitecture #Frontend #LLM",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797796126-intelligent-ui-in-cha/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797796126-intelligent-ui-in-cha/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך OpenAI:\nhttps://openai.com/index/how-we-built-intelligent-ui",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך OpenAI: OpenAI implemented a server-side compiler and client runtime for UI generation."
     }
   ]
 }
