@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T11:53:37.615980+00:00",
+  "generated_at": "2026-12-20T13:11:46.822881+00:00",
   "date": "2026-12-20",
   "market": {
     "regime": "RISK-ON",
@@ -32,28 +32,28 @@
   },
   "jobs": [
     {
-      "id": "jobicy-170012",
-      "title": "Frontend Software Engineer (Newsweek)",
-      "platform": "Jobicy (Live Cloud)",
-      "match_score": 84,
-      "has_poc": false,
-      "poc_live_url": ""
+      "id": "remotive-2091138",
+      "title": "Senior React Full-stack Developer (Lemon.io)",
+      "platform": "Remotive (Live Cloud)",
+      "match_score": 93,
+      "has_poc": true,
+      "poc_live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/poc-remotive-2091138-senior-react-full-stack/"
     },
     {
-      "id": "jobicy-170010",
-      "title": "Application Security Engineer (Dropbox)",
-      "platform": "Jobicy (Live Cloud)",
-      "match_score": 78,
+      "id": "remoteok-1139269",
+      "title": "AI Solutions Specialist Editor (Thomson Reuters)",
+      "platform": "RemoteOK (Live Cloud)",
+      "match_score": 81,
       "has_poc": false,
       "poc_live_url": ""
     }
   ],
   "content": {
-    "id": "post-1-1797708715",
-    "topic": "קמפיין פישינג המשתמש בתיקוני באגים מזויפים ב GitHub Issues עבור כלי פיתוח מובילים",
+    "id": "post-1-1797772287",
+    "topic": "Konami data breach and the challenge of legacy system exposure",
     "category": "cyber_soc",
-    "opening_hook": "הפעם הראשונה שמפתח מפיל את הגנת ה SOC היא כשהוא פשוט מעתיק פתרון לבאג מתוך דיון ב GitHub.",
-    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797708715/"
+    "opening_hook": "כשמדברים על ניהול סיכונים ב SOC אנחנו נוטים להתמקד בנכסים החדשים, אבל לפעמים הבעיה הכי גדולה יושבת על דאטה משנת 2003.",
+    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797772287-konami-data-breach-an/"
   },
   "painpoint": {
     "title_en": "AI-Powered Personalized Pet Portraits & Merchandise",
@@ -64,31 +64,31 @@
   },
   "labs_builds": [
     {
-      "slug": "ecom-ai-powered-personalized-pet-portraits-m",
-      "kind": "ecom_kit",
-      "title": "AI-Powered Personalized Pet Portraits & Merchandise",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-ai-powered-personalized-pet-portraits-m/",
-      "status": "live"
-    },
-    {
-      "slug": "mvp-custom-recurring-billing-schedule-automa",
-      "kind": "saas_mvp",
-      "title": "Custom Recurring Billing Schedule Automation",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/mvp-custom-recurring-billing-schedule-automa/",
-      "status": "live"
-    },
-    {
-      "slug": "post-post-4-1797708715",
+      "slug": "post-post-4-1797772287-the-practical-applica",
       "kind": "content_pack",
-      "title": "איתור פרצות חוקיות באמצעות מערכות לוגיקה פורמלית ומודלי שפה",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797708715/",
+      "title": "The practical application of AI in document recovery",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797772287-the-practical-applica/",
       "status": "live"
     },
     {
-      "slug": "post-post-3-1797708715",
+      "slug": "post-post-3-1797772287-the-divide-between-ai",
       "kind": "content_pack",
-      "title": "אירוע אבטחה ב פלטפורמת הענן FreshBooks והשפעתו על פעילות עסקית",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797708715/",
+      "title": "The divide between AI practitioners and theorists",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797772287-the-divide-between-ai/",
+      "status": "live"
+    },
+    {
+      "slug": "post-post-2-1797772287-anonymizing-unstructu",
+      "kind": "content_pack",
+      "title": "Anonymizing unstructured data for AI training at Meta",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797772287-anonymizing-unstructu/",
+      "status": "live"
+    },
+    {
+      "slug": "post-post-1-1797772287-konami-data-breach-an",
+      "kind": "content_pack",
+      "title": "Konami data breach and the challenge of legacy system exposure",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797772287-konami-data-breach-an/",
       "status": "live"
     }
   ]

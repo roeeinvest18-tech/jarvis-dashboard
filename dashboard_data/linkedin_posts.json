@@ -1,98 +1,98 @@
 {
-  "generated_at": "2026-12-19T19:31:55.291436+00:00",
+  "generated_at": "2026-12-20T13:11:27.212276+00:00",
   "stats": {
     "total_drafted": 4,
-    "cyber_count": 3,
-    "ai_count": 1
+    "cyber_count": 2,
+    "ai_count": 2
   },
   "posts": [
     {
-      "id": "post-1-1797708715",
-      "topic": "קמפיין פישינג המשתמש בתיקוני באגים מזויפים ב GitHub Issues עבור כלי פיתוח מובילים",
+      "id": "post-1-1797772287",
+      "topic": "Konami data breach and the challenge of legacy system exposure",
       "category": "cyber_soc",
-      "source_url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+      "source_url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
       "source_platform": "BleepingComputer (Security & Incidents)",
-      "posted_at": "Updated 2026-12-19 (Auto)",
+      "posted_at": "Updated 2026-12-20 (Auto)",
       "credibility_score": "9/10",
-      "credibility_rationale": "מדובר בדיווח מקיף ואמין של BleepingComputer המתעד מתקפה אמיתית שזוהתה במספר מאגרים גדולים כולל Claude Code ו OpenAI Codex, עם פירוט טכני מדויק על מנגנון ההפעלה של הנוזקה.",
+      "credibility_rationale": "Direct report from a reputable security news outlet citing official company disclosures and SEC-style filings regarding a confirmed breach.",
       "key_takeaways": [
-        "תוקפים מנצלים דיווחי באגים פתוחים כדי להגיב עם פתרונות מותאמים אישית שנוצרו על ידי אוטומציה.",
-        "הפקודה הזדונית מריצה PowerShell שמוריד וטוען נוזקה ישירות לזכרון ללא קובץ פיזי.",
-        "אנליסטים ב SOC חייבים לעקוב אחר חריגות בהרצת פקודות סקריפט מתוך ממשקי פיתוח."
+        "Data breaches often target legacy databases that remain connected to modern storefronts.",
+        "Exposure of 2.24 million registration records and 6 million shipping records highlights the risk of long-term data retention.",
+        "The incident demonstrates that even without password or credit card leaks, the exposure of PII like addresses and phone numbers carries significant risk."
       ],
-      "post_angle": "זווית מהשטח / SOC & Ops: בחינת דפוסי תקיפה חדשים שבהם תוקפים מנצלים את סביבת העבודה של מפתחים ב GitHub ומריצים קוד זדוני דרך PowerShell.",
-      "opening_hook": "הפעם הראשונה שמפתח מפיל את הגנת ה SOC היא כשהוא פשוט מעתיק פתרון לבאג מתוך דיון ב GitHub.",
-      "linkedin_post": "הפעם הראשונה שמפתח מפיל את הגנת ה SOC היא כשהוא פשוט מעתיק פתרון לבאג מתוך דיון ב GitHub. תוקפים מנצלים לאחרונה את הדיונים בפרויקטים כמו OpenAI Codex ו Claude Code כדי להציע תיקונים מותאמים אישית שגורמים למפתחים להריץ פקודות PowerShell זדוניות בלי לחשוב פעמיים. הפקודה מורכבת מחלקים מפוזרים כדי לעקוף פילטרים ומורידה נוזקה שמתחזה לכלי ניהול מערכת מוכר.\n\nבתכלס, עבור צוותי הפיתוח והאבטחה ביום־יום, זה אומר שאי אפשר יותר להתייחס לקוד או לפקודות שמופיעים בתוך פלטפורמות קוד פתוח כאל מקור בטוח. צריך להטריד לוגים של PowerShell ולהגדיר התראות על הרצת סקריפטים לא מוכרים שמבצעים פריסה של כתובות חיצוניות.\n\nאיך אתם מוודאים בצוות שלכם שמפתחים לא מריצים פקודות מהרשת בלי לעבור Review מסודר?\n\nCyberSecurity SOC BlueTeam ThreatIntelligence PowerShell",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797708715/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797708715/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:\nhttps://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך BleepingComputer: תוקפים מנצלים דיווחי באגים פתוחים כדי להגיב עם פתרונות מותאמים אישית שנוצרו על ידי אוטומציה."
+      "post_angle": "SOC & Ops: Focusing on the reality that legacy data from 2003 is still a massive liability in modern SOC environments.",
+      "opening_hook": "כשמדברים על ניהול סיכונים ב SOC אנחנו נוטים להתמקד בנכסים החדשים, אבל לפעמים הבעיה הכי גדולה יושבת על דאטה משנת 2003.",
+      "linkedin_post": "כשמדברים על ניהול סיכונים ב SOC אנחנו נוטים להתמקד בנכסים החדשים, אבל לפעמים הבעיה הכי גדולה יושבת על דאטה משנת 2003.\n\nהפריצה האחרונה ל Konami חושפת 2.24 מיליון רשומות משתמשים ו 6 מיליון רשומות משלוחים, מה שמוכיח שוב שדאטה שנשמר ללא צורך הופך למטרה נוחה לתוקפים.\n\nבפועל, זה אומר לצוותי ה SOC שכל מערכת ישנה שמחוברת לרשת החיצונית היא סיכון חי, גם אם היא לא מכילה סיסמאות או כרטיסי אשראי.\n\nהלקח כאן הוא שחייבים לבצע ניקוי תקופתי של דאטה ישן ולבודד מערכות legacy שאין להן הצדקה עסקית מודרנית.\n\nבסוף, התוקפים לא צריכים לפרוץ את השרת הכי מאובטח שלכם, הם רק צריכים למצוא את הפינה הכי מוזנחת בארכיטקטורה.\n\n#CyberSecurity #SOC #DataPrivacy #IncidentResponse #InfoSec",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797772287-konami-data-breach-an/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797772287-konami-data-breach-an/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:\nhttps://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך BleepingComputer: Data breaches often target legacy databases that remain connected to modern storefronts."
     },
     {
-      "id": "post-2-1797708715",
-      "topic": "שילוב נתונים ומערכות ארכיטקטוניות בבניית תשתית סוכני AI מתקדמת",
+      "id": "post-2-1797772287",
+      "topic": "Anonymizing unstructured data for AI training at Meta",
       "category": "ai_agents",
-      "source_url": "https://latent.space/p/atlassian/",
-      "source_platform": "Latent Space (AI Engineering & Agents)",
-      "posted_at": "Updated 2026-12-19 (Auto)",
+      "source_url": "https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/",
+      "source_platform": "Engineering at Meta (AI & Systems)",
+      "posted_at": "Updated 2026-12-20 (Auto)",
+      "credibility_score": "10/10",
+      "credibility_rationale": "Official engineering blog post from Meta detailing their internal security framework for data anonymization.",
+      "key_takeaways": [
+        "Anonymizing unstructured text is critical for training AI models without leaking PII.",
+        "Meta uses a multi-layered transformation technique to reduce identifiability.",
+        "The goal is to learn patterns from user-generated content while stripping away personal details."
+      ],
+      "post_angle": "Engineering: Connecting research to the architectural challenge of building privacy-preserving AI pipelines.",
+      "opening_hook": "איך מאמנים מודלי שפה על דאטה של משתמשים בלי להדליף פרטים מזהים? זו הבעיה הכי גדולה בבניית סוכני AI היום.",
+      "linkedin_post": "איך מאמנים מודלי שפה על דאטה של משתמשים בלי להדליף פרטים מזהים?\n\nזו הבעיה הכי גדולה בבניית סוכני AI היום.\n\nב Meta פרסמו לאחרונה את הגישה שלהם לאנונימיזציה של דאטה לא מובנה, והיא מבוססת על סדרה של טרנספורמציות שנועדו להוריד את רמת הזיהוי למינימום.\n\nבתכלס, למפתחי מערכות AI זה אומר שצריך להטמיע שכבת סינון PII חכמה בתוך ה pipeline של ה training, ולא להסתמך על ניקוי ידני או פשוט.\n\nהמטרה היא ללמוד תבניות שיחה ודקדוק בלי לשמור שום דבר שיכול לחשוף את המשתמש הקצה.\n\nאם אתם בונים סוכנים שצריכים לעבוד עם מידע רגיש, תסתכלו על הארכיטקטורה הזו כסטנדרט עבודה.\n\n#AI #MachineLearning #DataSecurity #PrivacyEngineering #LLM",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797772287-anonymizing-unstructu/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797772287-anonymizing-unstructu/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Engineering at Meta:\nhttps://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Engineering at Meta: Anonymizing unstructured text is critical for training AI models without leaking PII."
+    },
+    {
+      "id": "post-3-1797772287",
+      "topic": "The divide between AI practitioners and theorists",
+      "category": "ai_agents",
+      "source_url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+      "source_platform": "Simon Willison (AI Agents & LLM Architecture)",
+      "posted_at": "Updated 2026-12-20 (Auto)",
       "credibility_score": "9/10",
-      "credibility_rationale": "ראיון עומק מרתק מתוך Latent Space עם מנכ\"ל Atlassian המספק נתונים אמיתיים על תעשיות פיתוח ואימוץ סוכנים במערכות גדולות.",
+      "credibility_rationale": "Analysis by a well-known industry expert reflecting on the current state of AI adoption and discourse.",
       "key_takeaways": [
-        "אחוז הקוד הממוזג שנוצר על ידי AI הגיע ל 70 אחוז באוקטובר.",
-        "האתגר המרכזי במערכות סוכנים הוא מתן הקשר נכון וניהול מידע רוחבי ולא רק שיפור המודל.",
-        "ארכיטקטורה נכונה דורשת חיבור בין משימות הניהול ב Jira לבין הכלים האוטומטיים כמו Claude Code."
+        "There is a sharp divide between those using AI coding assistants and those observing from the outside.",
+        "Hands-on experience with AI tools is essential for understanding their transformative potential.",
+        "Theoretical skepticism often ignores the practical productivity gains seen in real-world engineering."
       ],
-      "post_angle": "פירוק מנגנון הנדסי: ניתוח הארכיטקטורה שמאחורי שילוב סוכני AI בסביבות עבודה מורכבות והבנת האתגר בניהול הקשר אמיתי.",
-      "opening_hook": "המספר האמיתי על שימוש ב AI לפיתוח תוכנה הוא לא כמה קוד מייצרים, אלא כמה ממנו באמת שורד מיזוג.",
-      "linkedin_post": "המספר האמיתי על שימוש ב AI לפיתוח תוכנה הוא לא כמה קוד מייצרים, אלא כמה ממנו באמת שורד מיזוג. לפי נתונים עדכניים מתוך Atlassian, נתח הקוד הממוזג שנוצר על ידי מערכות אוטומטיות הגיע כבר באוקטובר לשבעה אחוזים מכלל הקוד, אבל האתגר האמיתי נותר מתן הקשר נכון לצוותים. במקום להסתמך רק על ביצועי מודל השפה, המערכות החדשות בנות קיימא נשענות על גרפים של צוותים ונתונים מובנים שמחברים בין משימות ב Jira לבין סביבות כמו Claude Code.\n\nבתכלס, עבור מהנדסים ובוני סוכנים, זה אומר שהערך האמיתי נמצא בצינור הנתונים שמעביר את ההקשר למודל ולא בפרומפט הבודד. מערכת שלא יודעת לשלוף את ההיסטוריה המדויקת של המשימה תייצר בסוף רק קוד מבודד שלא מתאים לארכיטקטורה של הארגון.\n\nהאם המערכות שלכם בנויות לתמוך בהקשר רוחבי או שהן עדיין עובדות במודל של פרומפט בודד?\n\nAIAgents LLM SoftwareEngineering Architecture Developers",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797708715/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797708715/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Latent Space:\nhttps://latent.space/p/atlassian/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Latent Space: אחוז הקוד הממוזג שנוצר על ידי AI הגיע ל 70 אחוז באוקטובר."
+      "post_angle": "Reality Check: Challenging the hype vs. reality debate by focusing on the 'code/text' divide.",
+      "opening_hook": "יש פער עצום בין מי שכותב קוד עם סוכני AI לבין מי שרק קורא עליהם בחדשות.",
+      "linkedin_post": "יש פער עצום בין מי שכותב קוד עם סוכני AI לבין מי שרק קורא עליהם בחדשות.\n\nמי שמשתמש בכלי עזר לכתיבת קוד מבין מהר מאוד שמדובר בשינוי פרדיגמה, בעוד שמי שנשאר ברמת התיאוריה נוטה לראות בזה רק הייפ או בעיות זכויות יוצרים.\n\nבפועל, הדיון הזה לא מקדם אף אחד.\n\nאם אתם אנשי פיתוח או SOC, הדרך היחידה להבין את הערך של הכלים האלו היא פשוט להכניס אותם ל workflow היומיומי שלכם.\n\nבמקום להתווכח אם זה טוב או רע, תבדקו כמה זמן אתם חוסכים בבדיקת לוגים או בכתיבת סקריפטים לאוטומציה.\n\nהניסיון מהשטח הוא המדד היחיד שקובע כאן.\n\n#AI #CodingAgents #DeveloperExperience #Productivity #TechTrends",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797772287-the-divide-between-ai/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797772287-the-divide-between-ai/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Simon Willison:\nhttps://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Simon Willison: There is a sharp divide between those using AI coding assistants and those observing from the outside."
     },
     {
-      "id": "post-3-1797708715",
-      "topic": "אירוע אבטחה ב פלטפורמת הענן FreshBooks והשפעתו על פעילות עסקית",
+      "id": "post-4-1797772287",
+      "topic": "The practical application of AI in document recovery",
       "category": "cyber_soc",
-      "source_url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
-      "source_platform": "BleepingComputer (Security & Incidents)",
-      "posted_at": "Updated 2026-12-19 (Auto)",
-      "credibility_score": "8/10",
-      "credibility_rationale": "דיווח חדשותי מוצק על אירוע תקיפה ממשי שאילץ חברת ענן להוריד שירותים קריטיים למצב לא מקוון כדי לבלום איומים.",
-      "key_takeaways": [
-        "זיהוי איום סייבר הוביל להחלטה דרסטית של ניתוק תשתיות הענן למשך למעלה מ 24 שעות.",
-        "שקיפות מול לקוחות מחייבת בדיקה יסודית של שלמות המידע לפני החזרת השירותים לפעילות.",
-        "צוותי תגובה לאירועים נדרשים לתרחישי קיצון שבהם יש לנתק סביבות ענן באופן מיידי."
-      ],
-      "post_angle": "זווית סקפטית / Reality Check: ניתוח קבלת החלטות במצבי חירום בענן והמשמעות של ניתוק שירותים יזום מול שמירה על רציפות עסקית.",
-      "opening_hook": "ההבדל בין אירוע אבטחה שמנוהל נכון לבין אסון תפעולי הוא האומץ של החברה לנתק את השאלטר בזמן.",
-      "linkedin_post": "ההבדל בין אירוע אבטחה שמנוהל נכון לבין אסון תפעולי הוא האומץ של החברה לנתק את השאלטר בזמן. פלטפורמת הענן FreshBooks נאלצה השבוע להשבית את כל המערכות שלה למשך כיממה לאחר שזיהתה איום שמכוון לתשתית, מה שמנע גישה לשירותי הנהלת חשבונות ותשלומים. למרות הלחץ העצום מצד הלקוחות והפגיעה ברציפות העסקית, ההחלטה לבודד את המערכות מנעה פוטנציאל להתפשטות רחבה יותר בזמן שהצוותים ביצעו בדיקות מקיפות.\n\nבתכלס, עבור מנהלי אבטחה וצוותי SOC, זה מדגים למה נהלי תגובה לאירועים חייבים לכלול תרחיש של ניתוק מהיר ומוחלט של סביבות ענן ברגע שמתגלה חדירה פעילה. התאוששות מהירה דורשת לא רק גיבויים טובים, ותוכנית תקשורת שקופה למשתמשים.\n\nהאם החברה שלכם מתרגלת ניתוק יזום של סביבות הענן במקרה של מתקפה פעילה?\n\nCloudSecurity IncidentResponse SOC Cybersecurity BusinessContinuity",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797708715/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797708715/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:\nhttps://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך BleepingComputer: זיהוי איום סייבר הוביל להחלטה דרסטית של ניתוק תשתיות הענן למשך למעלה מ 24 שעות."
-    },
-    {
-      "id": "post-4-1797708715",
-      "topic": "איתור פרצות חוקיות באמצעות מערכות לוגיקה פורמלית ומודלי שפה",
-      "category": "cyber_soc",
-      "source_url": "https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html",
+      "source_url": "https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html",
       "source_platform": "Schneier on Security (Cryptography, Security & AI)",
-      "posted_at": "Updated 2026-12-19 (Auto)",
+      "posted_at": "Updated 2026-12-20 (Auto)",
       "credibility_score": "8/10",
-      "credibility_rationale": "ניתוח מקצועי מאת ברוס שناייר על השילוב בין מערכות הוכחה לוגיות לבין מציאת פרצות במערכות מורכבות.",
+      "credibility_rationale": "Reported by a highly credible security expert, Bruce Schneier, regarding advancements in forensic reconstruction technology.",
       "key_takeaways": [
-        "שילוב של הוכחות לוגיות מסוג LEAN עם מודלי שפה מאפשר לאתר פרצות ופערים רגולטוריים.",
-        "המודל משמש ככלי עזר לסימון מועמדים לפרצות, בזמן שמומחים אנושיים מאמתים אותן בפועל.",
-        "טכניקות אלו מתחילות להיות מיושמות בסביבות פיננסיות ומערכות קוד מורכבות."
+        "AI can now reconstruct shredded documents from simple overhead scans.",
+        "The process is fast and requires no prior context on the documents.",
+        "Physical destruction of data is no longer a guaranteed security measure against advanced AI."
       ],
-      "post_angle": "לקח לבוני מערכות ואוטומציות: כיצד שילוב של מערכות הוכחה לוגיות יוצר כלי חדש לאיתור פרצות ארכיטקטוניות במערכות מורכבות.",
-      "opening_hook": "הדרך למצוא פרצות במערכות מורכבות עוברת היום דרך הוכחות לוגיות ולא רק דרך בדיקות חדירה ידניות.",
-      "linkedin_post": "הדרך למצוא פרצות במערכות מורכבות עוברת היום דרך הוכחות לוגיות ולא רק דרך בדיקות חדירה ידניות. מחקרים חדשים מראים כיצד שימוש במערכות פורמליות כמו LEAN יחד עם יכולות ניתוח מאפשר לזהות פערים וחורים בסביבות חוקיות ופיננסיות מורכבות across מאות מדינות. הבינה המלאכותית פה לא מקבלת החלטות לבד אלא משמשת כמנוע שמזהה מועמדים לפרצות, בעוד שמומחים אנושיים מאמתים את הממצאים לפני כל פעולה.\n\nבתכלס, עבור מפתחים ומהנדסי אבטחה, זה אומר שארכיטקטורות עתידיות יצטרכו להתמודד עם כלים אוטומטיים שמנתחים את הלוגיקה של המערכת ברמת דיוק מתמטית. אם הקוד שלכם מורכב מדי מכדי להיבחן לוגית, סביר שגם תוקפים וגם מערכות אוטומטיות ימצאו בו את הפערים הראשונים.\n\nאיך אתם בודקים את תקינות הלוגיקה של המערכות שלכם לפני שהן עולות לייצור?\n\nFormalVerification SecurityArchitecture AIAutomation CodeReview Cybersecurity",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797708715/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797708715/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Schneier on Security:\nhttps://www.schneier.com/blog/archives/2026/12/hacking-the-law.html",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Schneier on Security: שילוב של הוכחות לוגיות מסוג LEAN עם מודלי שפה מאפשר לאתר פרצות ופערים רגולטוריים."
+      "post_angle": "Engineering: How AI changes the threat model for physical data destruction.",
+      "opening_hook": "חשבתם שמגרסת נייר היא הדרך הכי בטוחה להשמיד מסמכים רגישים? כדאי שתחשבו שוב.",
+      "linkedin_post": "חשבתם שמגרסת נייר היא הדרך הכי בטוחה להשמיד מסמכים רגישים?\n\nכדאי שתחשבו שוב.\n\nטכנולוגיות AI זמינות היום מאפשרות לשחזר מסמכים גרוסים תוך דקות ספורות באמצעות סריקה פשוטה, בלי צורך בהקשר מוקדם על התוכן.\n\nבתכלס, עבור צוותי אבטחה זה אומר שצריך לעדכן את מדיניות השמדת המידע הארגונית.\n\nאם פעם גריסה נחשבה לסטנדרט, היום היא כבר לא מספיקה מול יכולות העיבוד של המודלים החדשים.\n\nאם אתם מטפלים במידע רגיש, תעברו להשמדה דיגיטלית מאובטחת או לשיטות השמדה פיזיות הרבה יותר אגרסיביות.\n\nהטכנולוגיה תמיד מוצאת דרך לעקוף את המחסומים הפיזיים הישנים.\n\n#CyberSecurity #DataProtection #Forensics #AI #SecurityPolicy",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797772287-the-practical-applica/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797772287-the-practical-applica/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Schneier on Security:\nhttps://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Schneier on Security: AI can now reconstruct shredded documents from simple overhead scans."
     }
   ]
 }
