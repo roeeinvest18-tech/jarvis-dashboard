@@ -1,33 +1,14 @@
 {
-  "generated_at": "2026-12-21T16:45:39.239975+00:00",
+  "generated_at": "2026-12-21T22:50:29.898597+00:00",
   "stats": {
-    "total_scanned": 23,
+    "total_scanned": 21,
     "matched_count": 14,
-    "ai_count": 11,
+    "ai_count": 9,
     "cyber_count": 0,
     "scraping_count": 0,
-    "web_count": 3
+    "web_count": 5
   },
   "jobs": [
-    {
-      "id": "jobicy-170268",
-      "title": "Data Engineering Tech Lead - freelance (Lingaro)",
-      "platform": "Jobicy (Live Cloud)",
-      "track": "web_dashboards",
-      "url": "https://jobicy.com/jobs/170268-data-engineering-tech-lead-freelance",
-      "posted_at": "2026-12-21",
-      "budget": "Remote / Contract",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 81,
-      "skills": [
-        "Analytics"
-      ],
-      "first_seen_at": "2026-12-21T16:45:39.239975+00:00",
-      "poc_blueprint": "",
-      "client_problem": "The client needs a freelance Data Engineering Tech Lead to guide data infrastructure and architectural initiatives.",
-      "proposal_draft": "I saw your opening for a Data Engineering Tech Lead and wanted to connect directly. I build robust data pipelines using Python and SQL to streamline analytics and backend flows. Are you primarily working with cloud-native data warehouses like Snowflake or BigQuery right now?\nBest,\nRoee"
-    },
     {
       "id": "remotive-2091138",
       "title": "Senior React Full-stack Developer (Lemon.io)",
@@ -48,210 +29,11 @@
       ],
       "first_seen_at": "2026-12-20T13:09:37.403847+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs an experienced Senior React Full-stack Developer to join via Lemon.io for frontend and backend web applications.",
-      "proposal_draft": "I saw your opening for a Senior React Full-stack Developer and wanted to reach out. I build fast, scalable web apps and interactive dashboards using Next.js and Tailwind CSS. What is the current backend stack powering your React components?\nBest,\nRoee"
+      "client_problem": "The client needs an experienced full-stack engineer to integrate into their existing development teams for various client projects.",
+      "proposal_draft": "I have extensive experience building custom AI apps and interactive dashboards using React and Next.js. My background includes both UI/UX design and backend workflow automation. What is the primary tech stack and project management methodology used for your current client engagements? Best,\nRoee"
     },
     {
-      "id": "jobicy-170273",
-      "title": "LLM Engineer — Post-Training (Remote - Turkey) (EverAI)",
-      "platform": "Jobicy (Live Cloud)",
-      "track": "ai_automation",
-      "url": "https://jobicy.com/jobs/170273-llm-engineer-post-training-remote-turkey",
-      "posted_at": "2026-12-21",
-      "budget": "Remote / Contract",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 78,
-      "skills": [
-        "Llm",
-        "Ai"
-      ],
-      "first_seen_at": "2026-12-21T16:45:39.239975+00:00",
-      "poc_blueprint": "",
-      "client_problem": "The client needs an LLM Engineer focused on post-training to scale AI companionship models for a large user base.",
-      "proposal_draft": "I noticed your opening for an LLM Engineer and wanted to share my background. I fine-tune open-source models and build custom agent workflows using Python. What training frameworks are you currently leveraging for alignment and post-training?\nBest,\nRoee"
-    },
-    {
-      "id": "jobicy-170271",
-      "title": "LLM Engineer — Post-Training (Remote - Serbia) (EverAI)",
-      "platform": "Jobicy (Live Cloud)",
-      "track": "ai_automation",
-      "url": "https://jobicy.com/jobs/170271-llm-engineer-post-training-remote-serbia",
-      "posted_at": "2026-12-21",
-      "budget": "Remote / Contract",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 78,
-      "skills": [
-        "Llm",
-        "Ai"
-      ],
-      "first_seen_at": "2026-12-21T16:45:39.239975+00:00",
-      "poc_blueprint": "",
-      "client_problem": "The client needs an LLM Engineer focused on post-training to scale AI companionship models for a large user base.",
-      "proposal_draft": "I noticed your opening for an LLM Engineer and wanted to share my background. I fine-tune open-source models and build custom agent workflows using Python. What training frameworks are you currently leveraging for alignment and post-training?\nBest,\nRoee"
-    },
-    {
-      "id": "jobicy-170269",
-      "title": "LLM Engineer — Post-Training (Remote - Ireland) (EverAI)",
-      "platform": "Jobicy (Live Cloud)",
-      "track": "ai_automation",
-      "url": "https://jobicy.com/jobs/170269-llm-engineer-post-training-remote-ireland",
-      "posted_at": "2026-12-21",
-      "budget": "Remote / Contract",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 78,
-      "skills": [
-        "Llm",
-        "Ai"
-      ],
-      "first_seen_at": "2026-12-21T16:45:39.239975+00:00",
-      "poc_blueprint": "",
-      "client_problem": "The client needs an LLM Engineer focused on post-training to scale AI companionship models for a large user base.",
-      "proposal_draft": "I noticed your opening for an LLM Engineer and wanted to share my background. I fine-tune open-source models and build custom agent workflows using Python. What training frameworks are you currently leveraging for alignment and post-training?\nBest,\nRoee"
-    },
-    {
-      "id": "jobicy-170266",
-      "title": "LLM Engineer — Post-Training (Remote - Czech Republic) (EverAI)",
-      "platform": "Jobicy (Live Cloud)",
-      "track": "ai_automation",
-      "url": "https://jobicy.com/jobs/170266-llm-engineer-post-training-remote-czech-republic",
-      "posted_at": "2026-12-21",
-      "budget": "Remote / Contract",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 78,
-      "skills": [
-        "Llm",
-        "Ai"
-      ],
-      "first_seen_at": "2026-12-21T16:45:39.239975+00:00",
-      "poc_blueprint": "",
-      "client_problem": "The client needs an LLM Engineer focused on post-training to scale AI companionship models for a large user base.",
-      "proposal_draft": "I noticed your opening for an LLM Engineer and wanted to share my background. I fine-tune open-source models and build custom agent workflows using Python. What training frameworks are you currently leveraging for alignment and post-training?\nBest,\nRoee"
-    },
-    {
-      "id": "jobicy-170263",
-      "title": "LLM Engineer — Post-Training (Remote - Romania) (EverAI)",
-      "platform": "Jobicy (Live Cloud)",
-      "track": "ai_automation",
-      "url": "https://jobicy.com/jobs/170263-llm-engineer-post-training-remote-romania",
-      "posted_at": "2026-12-21",
-      "budget": "Remote / Contract",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 78,
-      "skills": [
-        "Llm",
-        "Ai"
-      ],
-      "first_seen_at": "2026-12-21T16:45:39.239975+00:00",
-      "poc_blueprint": "",
-      "client_problem": "The client needs an LLM Engineer focused on post-training to scale AI companionship models for a large user base.",
-      "proposal_draft": "I noticed your opening for an LLM Engineer and wanted to share my background. I fine-tune open-source models and build custom agent workflows using Python. What training frameworks are you currently leveraging for alignment and post-training?\nBest,\nRoee"
-    },
-    {
-      "id": "jobicy-170258",
-      "title": "LLM Engineer — Post-Training (Remote - Greece) (EverAI)",
-      "platform": "Jobicy (Live Cloud)",
-      "track": "ai_automation",
-      "url": "https://jobicy.com/jobs/170258-llm-engineer-post-training-remote-greece",
-      "posted_at": "2026-12-21",
-      "budget": "Remote / Contract",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 78,
-      "skills": [
-        "Llm",
-        "Ai"
-      ],
-      "first_seen_at": "2026-12-21T16:45:39.239975+00:00",
-      "poc_blueprint": "",
-      "client_problem": "The client needs an LLM Engineer focused on post-training to scale AI companionship models for a large user base.",
-      "proposal_draft": "I noticed your opening for an LLM Engineer and wanted to share my background. I fine-tune open-source models and build custom agent workflows using Python. What training frameworks are you currently leveraging for alignment and post-training?\nBest,\nRoee"
-    },
-    {
-      "id": "jobicy-170250",
-      "title": "LLM Engineer — Post-Training (Remote - Ukraine) (EverAI)",
-      "platform": "Jobicy (Live Cloud)",
-      "track": "ai_automation",
-      "url": "https://jobicy.com/jobs/170250-llm-engineer-post-training-remote-ukraine",
-      "posted_at": "2026-12-21",
-      "budget": "Remote / Contract",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 78,
-      "skills": [
-        "Llm",
-        "Ai"
-      ],
-      "first_seen_at": "2026-12-21T16:45:39.239975+00:00",
-      "poc_blueprint": "",
-      "client_problem": "The client needs an LLM Engineer focused on post-training to scale AI companionship models for a large user base.",
-      "proposal_draft": "I noticed your opening for an LLM Engineer and wanted to share my background. I fine-tune open-source models and build custom agent workflows using Python. What training frameworks are you currently leveraging for alignment and post-training?\nBest,\nRoee"
-    },
-    {
-      "id": "arbeitnow-working-student-robot-remote-operator-munich-347964",
-      "title": "Working Student (f/m/x) Robot Remote Operator (Magazino GmbH)",
-      "platform": "Arbeitnow Remote (Live Cloud)",
-      "track": "ai_automation",
-      "url": "https://www.arbeitnow.com/jobs/companies/magazino-gmbh/working-student-robot-remote-operator-munich-347964",
-      "posted_at": "Recent",
-      "budget": "Remote",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 75,
-      "skills": [
-        "Automation"
-      ],
-      "first_seen_at": "2026-12-21T16:45:39.239975+00:00",
-      "poc_blueprint": "",
-      "client_problem": "The client needs a remote working student to monitor and troubleshoot robotic systems.",
-      "proposal_draft": "I saw your opening for a Robot Remote Operator and wanted to apply. I bring strong analytical troubleshooting skills and experience tracking telemetry data. How do you currently log and categorize recurring operational errors?\nBest,\nRoee"
-    },
-    {
-      "id": "arbeitnow-werkstudent-robot-remote-operator-munich-256509",
-      "title": "Werkstudent (w/m/x) Robot Remote Operator (Magazino GmbH)",
-      "platform": "Arbeitnow Remote (Live Cloud)",
-      "track": "ai_automation",
-      "url": "https://www.arbeitnow.com/jobs/companies/magazino-gmbh/werkstudent-robot-remote-operator-munich-256509",
-      "posted_at": "Recent",
-      "budget": "Remote",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 75,
-      "skills": [
-        "Automation"
-      ],
-      "first_seen_at": "2026-12-21T16:45:39.239975+00:00",
-      "poc_blueprint": "",
-      "client_problem": "The client needs a remote working student to monitor and troubleshoot robotic systems.",
-      "proposal_draft": "I saw your opening for a Robot Remote Operator and wanted to apply. I bring strong analytical troubleshooting skills and experience tracking telemetry data. How do you currently log and categorize recurring operational errors?\nBest,\nRoee"
-    },
-    {
-      "id": "remoteok-1139332",
-      "title": "Senior Manager, Product Design - AI (Buildertrend)",
-      "platform": "RemoteOK (Live Cloud)",
-      "track": "ai_automation",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-manager-product-design-ai-buildertrend-1139332",
-      "posted_at": "2026-12-20",
-      "budget": "Remote / Competitive",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 69,
-      "skills": [
-        "Ai",
-        "Ai Agent",
-        "Workflow"
-      ],
-      "first_seen_at": "2026-12-21T16:45:39.239975+00:00",
-      "poc_blueprint": "",
-      "client_problem": "The client needs a Senior Manager of Product Design to lead UI/UX for construction AI agents.",
-      "proposal_draft": "I saw your opening for a Senior Manager of Product Design for AI and wanted to connect. I design intuitive interfaces and dashboards in Figma for complex AI workflows. What specific agent interactions are you currently prototyping?\nBest,\nRoee"
-    },
-    {
-      "id": "wwr-151676029",
+      "id": "wwr-669274076",
       "title": "EVERSANA: VP, Product Design – AI Agency",
       "platform": "WeWorkRemotely (Live Cloud)",
       "track": "web_dashboards",
@@ -267,8 +49,27 @@
       ],
       "first_seen_at": "2026-12-19T13:03:01.578522+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs a VP of Product Design to lead creative and marketing agency solutions for life sciences.",
-      "proposal_draft": "I saw your leadership opening in product design and wanted to reach out. I design data-driven analytics dashboards and client portals in Figma and React. How large is the current design team under this role?\nBest,\nRoee"
+      "client_problem": "The agency is looking for a design leader to oversee product strategy and AI-driven marketing solutions for life sciences clients.",
+      "proposal_draft": "I combine product design expertise with hands-on AI automation to build functional interfaces and data-driven dashboards. I can help bridge the gap between high-level product strategy and the technical implementation of AI features. Are you looking for someone to lead the design system or to also handle the technical prototyping of these AI tools? Best,\nRoee"
+    },
+    {
+      "id": "jobicy-170268",
+      "title": "Data Engineering Tech Lead - freelance (Lingaro)",
+      "platform": "Jobicy (Live Cloud)",
+      "track": "web_dashboards",
+      "url": "https://jobicy.com/jobs/170268-data-engineering-tech-lead-freelance",
+      "posted_at": "2026-12-21",
+      "budget": "Remote / Contract",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 67,
+      "skills": [
+        "Analytics"
+      ],
+      "first_seen_at": "2026-12-21T16:45:39.239975+00:00",
+      "poc_blueprint": "",
+      "client_problem": "The company requires a technical lead to manage data engineering projects on a freelance basis.",
+      "proposal_draft": "I specialize in building automated data workflows and interactive analytics dashboards that visualize complex datasets. My experience includes integrating Python-based pipelines with modern frontend interfaces for better data accessibility. What are the specific data sources and cloud infrastructure requirements for your current pipeline projects? Best,\nRoee"
     },
     {
       "id": "remoteok-1139269",
@@ -288,8 +89,208 @@
       ],
       "first_seen_at": "2026-12-20T13:09:37.403847+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs an AI Solutions Specialist Editor to combine tax expertise with applied AI solutions.",
-      "proposal_draft": "I saw your opening for an AI Solutions Specialist Editor and wanted to connect. I build custom AI workflows and chatbots using Python and n8n to process complex domain data. Are you utilizing retrieval-augmented generation for your tax domain knowledge base?\nBest,\nRoee"
+      "client_problem": "The client needs a tax professional with technical skills to integrate AI into their advisory services.",
+      "proposal_draft": "I build custom AI agents and automated workflows that can be tailored to handle complex domain-specific knowledge like tax advisory. I can help bridge the gap between your tax expertise and the technical implementation of AI-driven client tools. How are you currently managing your document ingestion and knowledge retrieval processes for these AI solutions? Best,\nRoee"
+    },
+    {
+      "id": "jobicy-170273",
+      "title": "LLM Engineer — Post-Training (Remote - Turkey) (EverAI)",
+      "platform": "Jobicy (Live Cloud)",
+      "track": "ai_automation",
+      "url": "https://jobicy.com/jobs/170273-llm-engineer-post-training-remote-turkey",
+      "posted_at": "2026-12-21",
+      "budget": "Remote / Contract",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 64,
+      "skills": [
+        "Llm",
+        "Ai"
+      ],
+      "first_seen_at": "2026-12-21T16:45:39.239975+00:00",
+      "poc_blueprint": "",
+      "client_problem": "The company is looking for an engineer to work on post-training processes for their large-scale AI companionship platform.",
+      "proposal_draft": "I have a strong background in AI automation and Python workflows which can be applied to post-training optimization tasks. I am comfortable working with large-scale systems and building the necessary tooling to support model performance. What specific post-training techniques or frameworks are you currently prioritizing in your development cycle? Best,\nRoee"
+    },
+    {
+      "id": "jobicy-170271",
+      "title": "LLM Engineer — Post-Training (Remote - Serbia) (EverAI)",
+      "platform": "Jobicy (Live Cloud)",
+      "track": "ai_automation",
+      "url": "https://jobicy.com/jobs/170271-llm-engineer-post-training-remote-serbia",
+      "posted_at": "2026-12-21",
+      "budget": "Remote / Contract",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 64,
+      "skills": [
+        "Llm",
+        "Ai"
+      ],
+      "first_seen_at": "2026-12-21T16:45:39.239975+00:00",
+      "poc_blueprint": "",
+      "client_problem": "The company is looking for an engineer to work on post-training processes for their large-scale AI companionship platform.",
+      "proposal_draft": "I have a strong background in AI automation and Python workflows which can be applied to post-training optimization tasks. I am comfortable working with large-scale systems and building the necessary tooling to support model performance. What specific post-training techniques or frameworks are you currently prioritizing in your development cycle? Best,\nRoee"
+    },
+    {
+      "id": "jobicy-170269",
+      "title": "LLM Engineer — Post-Training (Remote - Ireland) (EverAI)",
+      "platform": "Jobicy (Live Cloud)",
+      "track": "ai_automation",
+      "url": "https://jobicy.com/jobs/170269-llm-engineer-post-training-remote-ireland",
+      "posted_at": "2026-12-21",
+      "budget": "Remote / Contract",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 64,
+      "skills": [
+        "Llm",
+        "Ai"
+      ],
+      "first_seen_at": "2026-12-21T16:45:39.239975+00:00",
+      "poc_blueprint": "",
+      "client_problem": "The company is looking for an engineer to work on post-training processes for their large-scale AI companionship platform.",
+      "proposal_draft": "I have a strong background in AI automation and Python workflows which can be applied to post-training optimization tasks. I am comfortable working with large-scale systems and building the necessary tooling to support model performance. What specific post-training techniques or frameworks are you currently prioritizing in your development cycle? Best,\nRoee"
+    },
+    {
+      "id": "jobicy-170266",
+      "title": "LLM Engineer — Post-Training (Remote - Czech Republic) (EverAI)",
+      "platform": "Jobicy (Live Cloud)",
+      "track": "ai_automation",
+      "url": "https://jobicy.com/jobs/170266-llm-engineer-post-training-remote-czech-republic",
+      "posted_at": "2026-12-21",
+      "budget": "Remote / Contract",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 64,
+      "skills": [
+        "Llm",
+        "Ai"
+      ],
+      "first_seen_at": "2026-12-21T16:45:39.239975+00:00",
+      "poc_blueprint": "",
+      "client_problem": "The company is looking for an engineer to work on post-training processes for their large-scale AI companionship platform.",
+      "proposal_draft": "I have a strong background in AI automation and Python workflows which can be applied to post-training optimization tasks. I am comfortable working with large-scale systems and building the necessary tooling to support model performance. What specific post-training techniques or frameworks are you currently prioritizing in your development cycle? Best,\nRoee"
+    },
+    {
+      "id": "jobicy-170263",
+      "title": "LLM Engineer — Post-Training (Remote - Romania) (EverAI)",
+      "platform": "Jobicy (Live Cloud)",
+      "track": "ai_automation",
+      "url": "https://jobicy.com/jobs/170263-llm-engineer-post-training-remote-romania",
+      "posted_at": "2026-12-21",
+      "budget": "Remote / Contract",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 64,
+      "skills": [
+        "Llm",
+        "Ai"
+      ],
+      "first_seen_at": "2026-12-21T16:45:39.239975+00:00",
+      "poc_blueprint": "",
+      "client_problem": "The company is looking for an engineer to work on post-training processes for their large-scale AI companionship platform.",
+      "proposal_draft": "I have a strong background in AI automation and Python workflows which can be applied to post-training optimization tasks. I am comfortable working with large-scale systems and building the necessary tooling to support model performance. What specific post-training techniques or frameworks are you currently prioritizing in your development cycle? Best,\nRoee"
+    },
+    {
+      "id": "jobicy-170258",
+      "title": "LLM Engineer — Post-Training (Remote - Greece) (EverAI)",
+      "platform": "Jobicy (Live Cloud)",
+      "track": "ai_automation",
+      "url": "https://jobicy.com/jobs/170258-llm-engineer-post-training-remote-greece",
+      "posted_at": "2026-12-21",
+      "budget": "Remote / Contract",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 64,
+      "skills": [
+        "Llm",
+        "Ai"
+      ],
+      "first_seen_at": "2026-12-21T16:45:39.239975+00:00",
+      "poc_blueprint": "",
+      "client_problem": "The company is looking for an engineer to work on post-training processes for their large-scale AI companionship platform.",
+      "proposal_draft": "I have a strong background in AI automation and Python workflows which can be applied to post-training optimization tasks. I am comfortable working with large-scale systems and building the necessary tooling to support model performance. What specific post-training techniques or frameworks are you currently prioritizing in your development cycle? Best,\nRoee"
+    },
+    {
+      "id": "jobicy-170250",
+      "title": "LLM Engineer — Post-Training (Remote - Ukraine) (EverAI)",
+      "platform": "Jobicy (Live Cloud)",
+      "track": "ai_automation",
+      "url": "https://jobicy.com/jobs/170250-llm-engineer-post-training-remote-ukraine",
+      "posted_at": "2026-12-21",
+      "budget": "Remote / Contract",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 64,
+      "skills": [
+        "Llm",
+        "Ai"
+      ],
+      "first_seen_at": "2026-12-21T16:45:39.239975+00:00",
+      "poc_blueprint": "",
+      "client_problem": "The company is looking for an engineer to work on post-training processes for their large-scale AI companionship platform.",
+      "proposal_draft": "I have a strong background in AI automation and Python workflows which can be applied to post-training optimization tasks. I am comfortable working with large-scale systems and building the necessary tooling to support model performance. What specific post-training techniques or frameworks are you currently prioritizing in your development cycle? Best,\nRoee"
+    },
+    {
+      "id": "remoteok-1139276",
+      "title": "Software Engineer III - AI SDLC Engineer (Remote) (CrowdStrike)",
+      "platform": "RemoteOK (Live Cloud)",
+      "track": "ai_automation",
+      "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-iii-ai-sdlc-engineer-remote-crowdstrike-1139276",
+      "posted_at": "2026-12-19",
+      "budget": "Remote / Competitive",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 61,
+      "skills": [
+        "Ai"
+      ],
+      "first_seen_at": "2026-12-21T22:50:29.898597+00:00",
+      "poc_blueprint": "",
+      "client_problem": "The client needs an engineer to build and maintain AI-native systems for their security platform.",
+      "proposal_draft": "I have experience as a SOC Tier 1 Analyst and AI automation builder, which allows me to bridge the gap between security operations and AI-driven automation. I can help build robust workflows that improve incident response and system monitoring. What specific AI models or frameworks are you currently integrating into your security SDLC? Best,\nRoee"
+    },
+    {
+      "id": "remoteok-1139237",
+      "title": "Full Stack Engineer III - Infrastructure team (Remote) (CrowdStrike)",
+      "platform": "RemoteOK (Live Cloud)",
+      "track": "web_dashboards",
+      "url": "https://remoteOK.com/remote-jobs/remote-full-stack-engineer-iii-infrastructure-team-remote-crowdstrike-1139237",
+      "posted_at": "2026-12-18",
+      "budget": "Remote / Competitive",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 61,
+      "skills": [
+        "Full Stack"
+      ],
+      "first_seen_at": "2026-12-21T22:50:29.898597+00:00",
+      "poc_blueprint": "",
+      "client_problem": "The client needs a full-stack engineer to work on infrastructure and internal tooling for their security platform.",
+      "proposal_draft": "I build custom admin panels and interactive dashboards that help teams manage complex infrastructure and security data. My experience with n8n and Python allows me to automate the backend processes that support these interfaces. What is your preferred frontend framework for the internal tools you are currently developing? Best,\nRoee"
+    },
+    {
+      "id": "remoteok-1139236",
+      "title": "Senior Full Stack Software Engineer (C#/.NET and Angular) (Motorola Solutions)",
+      "platform": "RemoteOK (Live Cloud)",
+      "track": "web_dashboards",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-c-net-and-angular-motorola-solutions-1139236",
+      "posted_at": "2026-12-18",
+      "budget": "Remote / Competitive",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 58,
+      "skills": [
+        "Full Stack",
+        "Dashboard",
+        "Power Bi",
+        "Analytics"
+      ],
+      "first_seen_at": "2026-12-21T22:50:29.898597+00:00",
+      "poc_blueprint": "",
+      "client_problem": "The client needs a senior full-stack engineer proficient in C#/.NET and Angular to support their safety technology solutions.",
+      "proposal_draft": "I have extensive experience developing complex web dashboards and interfaces that require high reliability and performance. While my primary focus is often on modern JS frameworks, I am comfortable integrating with .NET backends to deliver robust user experiences. How are you currently handling the state management and data visualization requirements within your Angular applications? Best,\nRoee"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T22:33:48.754063+00:00",
+  "generated_at": "2026-12-21T22:52:04.158274+00:00",
   "date": "2026-12-21",
   "market": {
     "regime": "RISK-ON",
@@ -32,28 +32,28 @@
   },
   "jobs": [
     {
-      "id": "jobicy-170268",
-      "title": "Data Engineering Tech Lead - freelance (Lingaro)",
-      "platform": "Jobicy (Live Cloud)",
-      "match_score": 81,
-      "has_poc": false,
-      "poc_live_url": ""
-    },
-    {
       "id": "remotive-2091138",
       "title": "Senior React Full-stack Developer (Lemon.io)",
       "platform": "Remotive (Live Cloud)",
       "match_score": 79,
       "has_poc": false,
       "poc_live_url": ""
+    },
+    {
+      "id": "wwr-669274076",
+      "title": "EVERSANA: VP, Product Design – AI Agency",
+      "platform": "WeWorkRemotely (Live Cloud)",
+      "match_score": 67,
+      "has_poc": false,
+      "poc_live_url": ""
     }
   ],
   "content": {
-    "id": "post-1-1797871573",
-    "topic": "Automating honeypot log analysis for SOC efficiency",
+    "id": "post-1-1797893522",
+    "topic": "Meta Spies on Muse Conversations",
     "category": "cyber_soc",
-    "opening_hook": "אם אתם עדיין עוברים על לוגים של הוניפוט ידנית, אתם נלחמים בטחנות רוח.",
-    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797871573-automating-honeypot-l/"
+    "opening_hook": "כשכלי AI מתחילים לשמש כצינור להעברת נתוני משתמשים לרשתות חברתיות, גבולות הפרטיות מטשטשים לחלוטין.",
+    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797893522-meta-spies-on-muse-co/"
   },
   "painpoint": {
     "title_en": "Advanced Digital Planners Hub and Interactive Tablet Calendars",
@@ -64,31 +64,31 @@
   },
   "labs_builds": [
     {
-      "slug": "post-post-4-1797871573-post-quantum-cryptogr",
+      "slug": "post-post-4-1797893522-coinbase-discloses-ve",
       "kind": "content_pack",
-      "title": "Post-quantum cryptography migration strategy",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797871573-post-quantum-cryptogr/",
+      "title": "Coinbase discloses vendor data breach exposing KYC verification info",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797893522-coinbase-discloses-ve/",
       "status": "live"
     },
     {
-      "slug": "post-post-3-1797871573-global-rate-limiting",
+      "slug": "post-post-3-1797893522-how-y-combinator-rein",
       "kind": "content_pack",
-      "title": "Global rate limiting architecture",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797871573-global-rate-limiting/",
+      "title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797893522-how-y-combinator-rein/",
       "status": "live"
     },
     {
-      "slug": "post-post-2-1797871573-supply-chain-attack-v",
+      "slug": "post-post-2-1797893522-openai-pauses-eim1-mo",
       "kind": "content_pack",
-      "title": "Supply chain attack via fake AI agent skills",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797871573-supply-chain-attack-v/",
+      "title": "OpenAI pauses EIM1 model after AI agents go off-task, plan wedding",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797893522-openai-pauses-eim1-mo/",
       "status": "live"
     },
     {
-      "slug": "post-post-1-1797871573-automating-honeypot-l",
+      "slug": "post-post-1-1797893522-meta-spies-on-muse-co",
       "kind": "content_pack",
-      "title": "Automating honeypot log analysis for SOC efficiency",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797871573-automating-honeypot-l/",
+      "title": "Meta Spies on Muse Conversations",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797893522-meta-spies-on-muse-co/",
       "status": "live"
     }
   ]
