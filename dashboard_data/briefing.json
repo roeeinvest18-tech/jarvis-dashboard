@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T14:41:36.733787+00:00",
+  "generated_at": "2026-12-21T16:46:15.187508+00:00",
   "date": "2026-12-21",
   "market": {
     "regime": "RISK-ON",
@@ -32,28 +32,28 @@
   },
   "jobs": [
     {
+      "id": "jobicy-170268",
+      "title": "Data Engineering Tech Lead - freelance (Lingaro)",
+      "platform": "Jobicy (Live Cloud)",
+      "match_score": 81,
+      "has_poc": false,
+      "poc_live_url": ""
+    },
+    {
       "id": "remotive-2091138",
       "title": "Senior React Full-stack Developer (Lemon.io)",
       "platform": "Remotive (Live Cloud)",
       "match_score": 79,
       "has_poc": false,
       "poc_live_url": ""
-    },
-    {
-      "id": "remoteok-1139086",
-      "title": "SDE II Frontend (Contract) (Netomi)",
-      "platform": "RemoteOK (Live Cloud)",
-      "match_score": 76,
-      "has_poc": false,
-      "poc_live_url": ""
     }
   ],
   "content": {
-    "id": "post-1-1797796126",
-    "topic": "Exploitation of Acronis Backup plugin vulnerabilities",
+    "id": "post-1-1797871573",
+    "topic": "Automating honeypot log analysis for SOC efficiency",
     "category": "cyber_soc",
-    "opening_hook": "כשחולשה בתוסף גיבוי הופכת לנתיב כניסה ישיר להרשאות גבוהות, התיעדוף של ה Patch הופך למשימה קריטית.",
-    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797796126-exploitation-of-acron/"
+    "opening_hook": "אם אתם עדיין עוברים על לוגים של הוניפוט ידנית, אתם נלחמים בטחנות רוח.",
+    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797871573-automating-honeypot-l/"
   },
   "painpoint": {
     "title_en": "AI-Driven Custom Framed Wall Art Platform with Room Visualizer",
@@ -64,31 +64,31 @@
   },
   "labs_builds": [
     {
-      "slug": "ecom-ai-driven-custom-framed-wall-art-platfo",
-      "kind": "ecom_kit",
-      "title": "AI-Driven Custom Framed Wall Art Platform with Room Visualizer",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-ai-driven-custom-framed-wall-art-platfo/",
+      "slug": "post-post-4-1797871573-post-quantum-cryptogr",
+      "kind": "content_pack",
+      "title": "Post-quantum cryptography migration strategy",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797871573-post-quantum-cryptogr/",
       "status": "live"
     },
     {
-      "slug": "post-post-4-1797796126-intelligent-ui-in-cha",
+      "slug": "post-post-3-1797871573-global-rate-limiting",
       "kind": "content_pack",
-      "title": "Intelligent UI in ChatGPT architecture",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797796126-intelligent-ui-in-cha/",
+      "title": "Global rate limiting architecture",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797871573-global-rate-limiting/",
       "status": "live"
     },
     {
-      "slug": "post-post-3-1797796126-data-breach-at-quest",
+      "slug": "post-post-2-1797871573-supply-chain-attack-v",
       "kind": "content_pack",
-      "title": "Data breach at Quest Diagnostics",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797796126-data-breach-at-quest/",
+      "title": "Supply chain attack via fake AI agent skills",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797871573-supply-chain-attack-v/",
       "status": "live"
     },
     {
-      "slug": "post-post-2-1797796126-agent-governance-and",
+      "slug": "post-post-1-1797871573-automating-honeypot-l",
       "kind": "content_pack",
-      "title": "Agent Governance and the evolution of Open SWE to Robin",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797796126-agent-governance-and/",
+      "title": "Automating honeypot log analysis for SOC efficiency",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797871573-automating-honeypot-l/",
       "status": "live"
     }
   ]

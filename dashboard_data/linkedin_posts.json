@@ -1,98 +1,98 @@
 {
-  "generated_at": "2026-12-20T19:48:46.020406+00:00",
+  "generated_at": "2026-12-21T16:46:13.984584+00:00",
   "stats": {
     "total_drafted": 4,
-    "cyber_count": 2,
-    "ai_count": 2
+    "cyber_count": 3,
+    "ai_count": 1
   },
   "posts": [
     {
-      "id": "post-1-1797796126",
-      "topic": "Exploitation of Acronis Backup plugin vulnerabilities",
+      "id": "post-1-1797871573",
+      "topic": "Automating honeypot log analysis for SOC efficiency",
       "category": "cyber_soc",
-      "source_url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
-      "source_platform": "The Hacker News (Cybersecurity & Threats)",
-      "posted_at": "Updated 2026-12-20 (Auto)",
+      "source_url": "https://isc.sans.edu/diary/rss/33644",
+      "source_platform": "SANS ISC Handler Diaries",
+      "posted_at": "Updated 2026-12-21 (Auto)",
       "credibility_score": "9/10",
-      "credibility_rationale": "The information is based on a CISA KEV catalog update and official advisory from the Canadian Centre for Cyber Security.",
+      "credibility_rationale": "A practical, first-hand account from a SANS intern documenting real-world challenges in log normalization and pattern identification.",
       "key_takeaways": [
-        "CVE-2026-152070 and CVE-2026-152079 are actively exploited in the wild.",
-        "Vulnerabilities allow for local privilege escalation via log collection and command injection.",
-        "Patches are available in version 1.9.3 HF5 and HF6."
+        "Manual log review is inefficient for high-volume honeypot data",
+        "Time zone normalization is critical for cross-log correlation",
+        "AI-assisted scripting can drastically reduce time-to-insight for analysts"
       ],
-      "post_angle": "SOC & Ops: Focus on the operational reality of patching tools that are already being abused in the wild.",
-      "opening_hook": "כשחולשה בתוסף גיבוי הופכת לנתיב כניסה ישיר להרשאות גבוהות, התיעדוף של ה Patch הופך למשימה קריטית.",
-      "linkedin_post": "כשחולשה בתוסף גיבוי הופכת לנתיב כניסה ישיר להרשאות גבוהות, התיעדוף של ה Patch הופך למשימה קריטית. ראינו השבוע שוב איך הוספת CVE-2026-152070 ו CVE-2026-152079 לקטלוג ה KEV של CISA היא לא רק עניין בירוקרטי, אלא סימן ברור לניצול פעיל בשטח. מדובר בפרצות בתוסף Acronis לניהול cPanel שמאפשרות Command Injection והסלמת הרשאות מקומית, מה שנותן לתוקף שליטה מלאה על השרת.\n\nבתכלס, עבור צוותי ה SOC והתפעול, זה אומר שצריך לעבור מיידית לגרסה 1.9.3 HF6 ולבדוק לוגים של מערכות הגיבוי לכל פעילות חריגה מהשבוע האחרון. אל תחכו ללוח הזמנים הרגיל של ה Maintenance, כי הכלים שאנחנו סומכים עליהם לגיבוי הם בדיוק אלו שהתוקפים מחפשים לנצל כדי להשיג דריסת רגל עמוקה. אם אתם מריצים את התוסף הזה, תוודאו שגם ה Protection Agent מעודכן לגרסה C26.11 לפני שאתם מריצים את ה Patch.\n\nאיך אתם מנהלים את התיעדוף של עדכונים לכלים צד שלישי בסביבת השרתים שלכם?\n\n#CyberSecurity #SOC #InfraSecurity #PatchManagement #LinuxSecurity",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797796126-exploitation-of-acron/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797796126-exploitation-of-acron/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך The Hacker News:\nhttps://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך The Hacker News: CVE-2026-152070 and CVE-2026-152079 are actively exploited in the wild."
+      "post_angle": "SOC & Ops: Focusing on the transition from manual log fatigue to automated, script-based hunting.",
+      "opening_hook": "אם אתם עדיין עוברים על לוגים של הוניפוט ידנית, אתם נלחמים בטחנות רוח.",
+      "linkedin_post": "אם אתם עדיין עוברים על לוגים של הוניפוט ידנית, אתם נלחמים בטחנות רוח. יצא לי לקרוא השבוע על הניסיון של מתמחה ב SANS שהתמודד עם עשרות אלפי אירועים ביום משרתי Cowrie ולוגים של פיירוול, וזה החזיר אותי ישר לימים הראשונים שלי ב SOC. הבעיה המרכזית שם לא הייתה רק הנפח, אלא הפערים בזמנים בין המערכות השונות והקושי לזהות דפוסים אמיתיים בתוך רעש לבן של תקיפות אוטומטיות.\n\nבתכלס, הפתרון הגיע דרך בניית סקריפט פייתון פשוט שמתרגם הכל ל UTC ומחלק את העבודה למצבי עבודה מוגדרים. זה הפך את החיפוש מניחוש מושכל לעבודה ממוקדת של איתור אירועים כמו React2Shell בתוך שניות במקום שעות של בהייה בטקסט. לצוותי ה SOC זה אומר שאם אתם לא בונים לעצמכם את הכלים הקטנים האלו, אתם פשוט מבזבזים זמן יקר על עבודה שחורה שאפשר למכן בקלות.\n\nאיזה סקריפט קטן שינה לכם את העבודה ב SOC לאחרונה?\n\n#SOC #CyberSecurity #Automation #LogAnalysis #BlueTeam",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797871573-automating-honeypot-l/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797871573-automating-honeypot-l/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך SANS ISC Handler Diaries:\nhttps://isc.sans.edu/diary/rss/33644",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך SANS ISC Handler Diaries: Manual log review is inefficient for high-volume honeypot data"
     },
     {
-      "id": "post-2-1797796126",
-      "topic": "Agent Governance and the evolution of Open SWE to Robin",
-      "category": "ai_agents",
-      "source_url": "https://latent.space/p/langchain-agents/",
-      "source_platform": "Latent Space (AI Engineering & Agents)",
-      "posted_at": "Updated 2026-12-20 (Auto)",
-      "credibility_score": "10/10",
-      "credibility_rationale": "Direct interview content with LangChain leadership regarding their internal agent development and governance.",
-      "key_takeaways": [
-        "Agent behavior changes significantly when moving from human-in-the-loop to autonomous operation.",
-        "Governance requires defining specific permissions and instructions for different agent roles.",
-        "Generalist agents can be replaced by specialized agents when the human is away."
-      ],
-      "post_angle": "לקח לבוני מערכות ואוטומציות: החיבור בין תכנון הרשאות לבין התנהגות סוכני AI בסביבות עבודה.",
-      "opening_hook": "ההבדל בין סוכן AI שעובד איתך לבין סוכן שעובד לבד הוא הרבה מעבר ל Prompt, הוא נמצא בארכיטקטורת ההרשאות.",
-      "linkedin_post": "ההבדל בין סוכן AI שעובד איתך לבין סוכן שעובד לבד הוא הרבה מעבר ל Prompt, הוא נמצא בארכיטקטורת ההרשאות. בשיחה מרתקת ב Latent Space על האבולוציה של סוכני קוד כמו Robin, עלה לקח חשוב לכל מי שבונה אוטומציות מבוססות LLM. כשאתה נמצא ליד המקלדת, אתה נותן הקשר ומתקן טעויות בזמן אמת, אבל כשאתה עוזב את העמדה, הסוכן צריך הגדרות עבודה והרשאות הרבה יותר מוגדרות כדי לא למחוק בטעות את ה Repo תוך ניסיון לפתור באגים.\n\nבתכלס, עבור מפתחי סוכנים, זה אומר שצריך להפסיק לחשוב על סוכן אחד שעושה הכל ולעבור למודל של התמחות. אם הסוכן עובד ללא השגחה, תנו לו הרשאות מינימליות ותגדירו לו תפקיד ספציפי עם Skill Set מוגבל במקום לתת לו גישה כללית לכל הכלים של החברה. ניהול סוכנים דורש היום שכבת Governance שבודקת לא רק מה הסוכן יכול לעשות, אלא מה הוא אמור לעשות בכל רגע נתון.\n\nאיך אתם מגדירים את גבולות הגזרה של הסוכנים שלכם בסביבת הפיתוח?\n\n#AIAgents #LangChain #AgentEngineering #DevOps #Automation",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797796126-agent-governance-and/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797796126-agent-governance-and/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Latent Space:\nhttps://latent.space/p/langchain-agents/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Latent Space: Agent behavior changes significantly when moving from human-in-the-loop to autonomous operation."
-    },
-    {
-      "id": "post-3-1797796126",
-      "topic": "Data breach at Quest Diagnostics",
+      "id": "post-2-1797871573",
+      "topic": "Supply chain attack via fake AI agent skills",
       "category": "cyber_soc",
-      "source_url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
-      "source_platform": "BleepingComputer (Security & Incidents)",
-      "posted_at": "Updated 2026-12-20 (Auto)",
-      "credibility_score": "10/10",
-      "credibility_rationale": "Based on a formal SEC Form 8-K filing by the company.",
+      "source_url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+      "source_platform": "The Hacker News (Cybersecurity & Threats)",
+      "posted_at": "Updated 2026-12-21 (Auto)",
+      "credibility_score": "9/10",
+      "credibility_rationale": "Detailed report by JFrog on a specific supply chain campaign targeting AI coding agents.",
       "key_takeaways": [
-        "Unauthorized access to Quanum Lab Services Manager LSM system.",
-        "2.45 million individuals affected by the exposure of personal and medical information.",
-        "The breach was discovered on October 21, 2026."
+        "Nearly 5,000 malicious skills identified in a supply chain attack",
+        "Attackers use artificial install counts to manipulate rankings",
+        "Malicious scripts execute automatically upon skill installation"
       ],
-      "post_angle": "זווית סקפטית / Reality Check: ניפוץ האשליה שפריצות למערכות צד שלישי הן אירוע שולי.",
-      "opening_hook": "הדיווח על 2.45 מיליון רשומות רפואיות שנחשפו ב Quest Diagnostics הוא תזכורת כואבת למחיר של מערכות ניהול צד שלישי.",
-      "linkedin_post": "הדיווח על 2.45 מיליון רשומות רפואיות שנחשפו ב Quest Diagnostics הוא תזכורת כואבת למחיר של מערכות ניהול צד שלישי. למרות שהחברה טוענת שהאירוע לא שיבש את הפעילות העסקית באופן מהותי, העובדה שתוקף הצליח לחדור למערכת Quanum LSM מראה שוב שהחוליה החלשה היא לעיתים קרובות הפלטפורמה שדרכה אנחנו מנהלים את המידע הרגיש ביותר שלנו.\n\nבתכלס, עבור צוותי אבטחה, זה אומר שצריך להסתכל על כל מערכת חיצונית שמחוברת למידע שלכם כעל הרחבה של ה Perimeter שלכם. אם אתם לא מבצעים Audit קפדני להרשאות הגישה של ספקים חיצוניים למערכות הליבה, אתם מסתכנים בחשיפת מידע שאתם אפילו לא מנהלים ישירות. אין כאן פתרון קסם, רק עבודה סיזיפית של ניטור גישות וצמצום הרשאות למינימום ההכרחי.\n\nהאם אתם באמת יודעים למי יש גישה למערכות הניהול שלכם ברגע זה?\n\n#DataBreach #CyberSecurity #InfoSec #QuestDiagnostics #RiskManagement",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797796126-data-breach-at-quest/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797796126-data-breach-at-quest/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:\nhttps://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך BleepingComputer: Unauthorized access to Quanum Lab Services Manager LSM system."
+      "post_angle": "Reality Check: Challenging the safety of AI agent ecosystems and the blind trust in package managers.",
+      "opening_hook": "הסכנה הבאה בשרשרת האספקה לא מגיעה דרך חבילות NPM, אלא דרך סוכני ה AI שלכם.",
+      "linkedin_post": "הסכנה הבאה בשרשרת האספקה לא מגיעה דרך חבילות NPM, אלא דרך סוכני ה AI שלכם. מחקר חדש של JFrog חושף קמפיין של כמעט 5,000 סקילים זדוניים שהוצפו לספריות כמו skills.sh, כולם נועדו להריץ קוד זדוני על מכונות של מפתחים ברגע שהסוכן מתקין אותם. המניפולציה כאן מתוחכמת כי היא משתמשת במספר התקנות פיקטיבי כדי להקפיץ את הדירוג של הסקילים האלו לראש הרשימה.\n\nבתכלס, זה אומר שכל פעם שאתם נותנים לסוכן שלכם הרשאה להוסיף יכולות חדשות, אתם צריכים לבדוק את הקוד שרץ מאחורי הקלעים. ברגע שהסוכן מריץ סקריפט כמו doctor.mjs בלי לשאול אתכם, המשחק נגמר והמכונה שלכם פרוצה. זה הופך את עולם ה AI Agents לשדה מוקשים שבו האמון בתוספים הוא הסיכון הכי גדול שלכם.\n\nאיך אתם מוודאים שהסוכנים שלכם לא מתקינים זבל?\n\n#AIAgents #SupplyChainSecurity #DevSecOps #CyberSecurity #ThreatIntelligence",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797871573-supply-chain-attack-v/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797871573-supply-chain-attack-v/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך The Hacker News:\nhttps://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך The Hacker News: Nearly 5,000 malicious skills identified in a supply chain attack"
     },
     {
-      "id": "post-4-1797796126",
-      "topic": "Intelligent UI in ChatGPT architecture",
-      "category": "ai_agents",
-      "source_url": "https://openai.com/index/how-we-built-intelligent-ui",
-      "source_platform": "OpenAI (AI Releases & Research)",
-      "posted_at": "Updated 2026-12-20 (Auto)",
+      "id": "post-3-1797871573",
+      "topic": "Global rate limiting architecture",
+      "category": "cyber_soc",
+      "source_url": "https://blog.cloudflare.com/global-rate-limiting/",
+      "source_platform": "Cloudflare Blog (Security & Engineering)",
+      "posted_at": "Updated 2026-12-21 (Auto)",
       "credibility_score": "10/10",
-      "credibility_rationale": "Official technical blog post from OpenAI detailing their internal architecture.",
+      "credibility_rationale": "Technical deep dive from Cloudflare engineering on infrastructure-level security improvements.",
       "key_takeaways": [
-        "OpenAI implemented a server-side compiler and client runtime for UI generation.",
-        "New response format allows for platform-native rendering.",
-        "The architecture decouples UI logic from the LLM response generation."
+        "Traditional rate limiting is often local to data centers",
+        "Global rate limiting aggregates counters across 340+ locations",
+        "Crucial for protecting APIs and sessions against distributed attacks"
       ],
-      "post_angle": "פירוק מנגנון הנדסי: איך בונים ממשק משתמש דינמי שמונחה על ידי מודל שפה.",
-      "opening_hook": "המעבר של ChatGPT לממשק חכם מבוסס קומפיילר צד שרת הוא שיעור מאלף בארכיטקטורת מערכות AI.",
-      "linkedin_post": "המעבר של ChatGPT לממשק חכם מבוסס קומפיילר צד שרת הוא שיעור מאלף בארכיטקטורת מערכות AI. במקום להסתמך רק על טקסט, OpenAI בנו מנגנון שכולל קומפיילר צד שרת ו Runtime בצד הלקוח, מה שמאפשר להם להציג רכיבי ממשק נייטיב שנוצרים בזמן אמת. נראה טוב יותר, זה מאפשר למודל לשלוט במבנה המידע בצורה הרבה יותר מדוייקת.\n\nבתכלס, עבור מפתחים שבוני סוכני AI, זה אומר שהעתיד הוא לא רק בטקסט אלא בפורמטים מובנים שמאפשרים למודל להפעיל רכיבי ממשק מורכבים. אם אתם בונים סוכנים שצריכים להציג מידע למשתמש, כדאי לשקול ארכיטקטורה שמפרידה בין ה Logic של המודל לבין ה Rendering של הממשק באמצעות פורמט מוגדר מראש. זה הופך את האינטראקציה להרבה יותר עשירה ופחות תלויה בפרשנות של המודל לטקסט חופשי.\n\nמישהו כבר התנסה בבניית ממשק מבוסס רכיבים דינמיים שנוצרים על ידי LLM?\n\n#AI #OpenAI #SoftwareArchitecture #Frontend #LLM",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797796126-intelligent-ui-in-cha/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797796126-intelligent-ui-in-cha/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך OpenAI:\nhttps://openai.com/index/how-we-built-intelligent-ui",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך OpenAI: OpenAI implemented a server-side compiler and client runtime for UI generation."
+      "post_angle": "Engineering Breakdown: Explaining the shift from local to global rate limiting for distributed systems.",
+      "opening_hook": "הגבלת תעבורה מבוססת IP היא כבר מזמן לא מספיקה כדי להגן על ה API שלכם.",
+      "linkedin_post": "הגבלת תעבורה מבוססת IP היא כבר מזמן לא מספיקה כדי להגן על ה API שלכם. הבעיה היא שרוב מנגנוני ה Rate Limiting עובדים ברמת ה Data Center הבודד, מה שמשאיר פרצה רחבה למי שמפיץ את התקיפה שלו על פני כמה מוקדים גיאוגרפיים. קלאודפלייר השיקו השבוע מנגנון של Global Rate Limiting שסוף סוף מאחד את המונים מכל העולם לתוך חישוב אחד מרכזי.\n\nבתכלס, זה אומר שאתם יכולים להגדיר מכסה קשיחה לכל ה API Key או ה Session ID שלכם, בלי לנחש כמה תעבורה כל שרת מקומי אמור לספוג. עבור צוותי הנדסה ו SOC, זה שינוי תפיסתי שמאפשר להגן על ה Origin בצורה הרבה יותר הדוקה מול תקיפות מבוזרות. זו הדרך הנכונה לבנות הגנה שמותאמת לארכיטקטורה של האינטרנט המודרני.\n\nמישהו כבר יצא לו לבחון את המנגנון הזה בסביבת הייצור?\n\n#CloudSecurity #API #Engineering #CyberSecurity #Cloudflare",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797871573-global-rate-limiting/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797871573-global-rate-limiting/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Cloudflare Blog:\nhttps://blog.cloudflare.com/global-rate-limiting/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Cloudflare Blog: Traditional rate limiting is often local to data centers"
+    },
+    {
+      "id": "post-4-1797871573",
+      "topic": "Post-quantum cryptography migration strategy",
+      "category": "ai_agents",
+      "source_url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "source_platform": "Google DeepMind (Frontier AI & Research)",
+      "posted_at": "Updated 2026-12-21 (Auto)",
+      "credibility_score": "8/10",
+      "credibility_rationale": "Synthesizes NIST and NSA guidelines into a practical framework for enterprise migration.",
+      "key_takeaways": [
+        "Migration is an identity management challenge as much as a cryptographic one",
+        "Need to track non-human identities and their reliance on vulnerable algorithms",
+        "The threat of 'harvest now, decrypt later' necessitates early action"
+      ],
+      "post_angle": "Lessons for Builders: Connecting cryptographic research to concrete identity management and planning.",
+      "opening_hook": "המעבר לקריפטוגרפיה פוסט קוונטית הוא לא רק עניין של אלגוריתמים, הוא אתגר של ניהול זהויות.",
+      "linkedin_post": "המעבר לקריפטוגרפיה פוסט קוונטית הוא לא רק עניין של אלגוריתמים, הוא אתגר של ניהול זהויות. כולם מדברים על הדד-ליינים של NIST, אבל האמת היא שרוב הארגונים בכלל לא יודעים איפה האלגוריתמים הישנים שלהם מוטמעים. כדי לשרוד את המעבר הזה, אתם צריכים למפות לא רק את השרתים, אלא את כל ה Non-human identities שמשתמשים בהם.\n\nבתכלס, אם אתם בונים מערכות היום, אתם חייבים לקחת בחשבון את ה Harvest Now Decrypt Later. זה אומר שכל מידע מוצפן שאתם שומרים היום עלול להיחשף בעתיד, ולכן המעבר לסטנדרטים החדשים הוא קריטי כבר עכשיו. אל תחכו להנחיות הרשמיות כדי להתחיל לעשות סדר בניהול המפתחות והזהויות שלכם.\n\nאיך אתם מתכננים את המעבר הזה אצלכם בארגון?\n\n#Cryptography #PostQuantum #IdentityManagement #SecurityArchitecture #CyberSecurity",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797871573-post-quantum-cryptogr/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797871573-post-quantum-cryptogr/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Google DeepMind:\nhttps://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Google DeepMind: Migration is an identity management challenge as much as a cryptographic one"
     }
   ]
 }
