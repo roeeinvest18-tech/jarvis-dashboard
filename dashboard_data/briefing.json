@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-21T22:52:04.158274+00:00",
-  "date": "2026-12-21",
+  "generated_at": "2026-12-22T02:53:38.838239+00:00",
+  "date": "2026-12-22",
   "market": {
     "regime": "RISK-ON",
     "top3": [
       {
-        "ticker": "LTH",
-        "price": 43.959999084472656,
-        "pct_sma150": 5.225864597050163,
-        "catalyst_label": "Clean setup"
-      },
-      {
-        "ticker": "MAS",
-        "price": 77.47000122070312,
-        "pct_sma150": 2.4907182165793555,
+        "ticker": "POOL",
+        "price": 199.6199951171875,
+        "pct_sma150": 3.5142191524585233,
         "catalyst_label": "News catalyst"
       },
       {
-        "ticker": "BALL",
-        "price": 62.34000015258789,
-        "pct_sma150": 1.1777566142424576,
+        "ticker": "TREX",
+        "price": 48.54999923706055,
+        "pct_sma150": 3.2236371059782782,
+        "catalyst_label": "News catalyst"
+      },
+      {
+        "ticker": "MAS",
+        "price": 77.23999786376953,
+        "pct_sma150": 2.081000648930194,
         "catalyst_label": "News catalyst"
       }
     ]
@@ -27,7 +27,7 @@
   "paper_audit": {
     "best_strategy": "mean_rev",
     "win_rate_pct": 100.0,
-    "expectancy_r": 2.75,
+    "expectancy_r": 1.32,
     "live_trades": 15
   },
   "jobs": [
