@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; connect-src 'self' https://*.workers.dev https://*.up.railway.app; object-src 'none'; base-uri 'self'; frame-ancestors 'none'">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>The practical application of AI in document recovery — Publish Pack</title>
+  <title>Cloudflare Autonomous WAF and stateful detection of agentic attacks — Publish Pack</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -22,28 +22,26 @@
 
       <section class="card" dir="rtl">
         <h2 style="margin:0 0 8px; font-size:1rem;">2. פוסט מוכן + תגובה ראשונה</h2>
-        <pre id="post-body">חשבתם שמגרסת נייר היא הדרך הכי בטוחה להשמיד מסמכים רגישים?
+        <pre id="post-body">התוקפים היום כבר לא עובדים עם סקריפטים פשוטים שזורקים עלינו עשרות בקשות זהות.
 
-כדאי שתחשבו שוב.
+הם משתמשים בפריימוורקים של סוכני תקיפה שמחליפים IP, משנים טביעת אצבע של TLS ומדלגים בין נתיבים בצורה שנראית תמימה לחלוטין ברמת הבקשה הבודדת.
 
-טכנולוגיות AI זמינות היום מאפשרות לשחזר מסמכים גרוסים תוך דקות ספורות באמצעות סריקה פשוטה, בלי צורך בהקשר מוקדם על התוכן.
+הבעיה היא שהתקיפה נמצאת בדפוס, לא בבקשה אחת ספציפית.
 
-בתכלס, עבור צוותי אבטחה זה אומר שצריך לעדכן את מדיניות השמדת המידע הארגונית.
+בתכלס, זה אומר שצוותי ה SOC צריכים לעבור לניטור מבוסס מצב שמחבר נקודות לאורך זמן, במקום להסתמך על חתימות סטטיות שקל לעקוף.
 
-אם פעם גריסה נחשבה לסטנדרט, היום היא כבר לא מספיקה מול יכולות העיבוד של המודלים החדשים.
+המעבר לניתוח אנומליות של תעבורה הוא כבר לא מותרות, אלא הכרח כדי לזהות סריקות פגיעות אוטומטיות לפני שהן מגיעות לנקודת הקצה.
 
-אם אתם מטפלים במידע רגיש, תעברו להשמדה דיגיטלית מאובטחת או לשיטות השמדה פיזיות הרבה יותר אגרסיביות.
+הגיע הזמן להפסיק להסתכל על כל לוג בנפרד ולהתחיל להסתכל על הסיפור שהתוקף בונה לנו מול העיניים.
 
-הטכנולוגיה תמיד מוצאת דרך לעקוף את המחסומים הפיזיים הישנים.
-
-#CyberSecurity #DataProtection #Forensics #AI #SecurityPolicy</pre>
+#CyberSecurity #SOC #Cloudflare #ThreatDetection #InfoSec</pre>
         <div class="btns" dir="ltr">
           <button type="button" id="btn-copy-post">Copy Post Text</button>
           <button type="button" class="ghost" id="btn-copy-comment">Copy 1st Comment Link</button>
         </div>
         <p style="font-size:12px; color:var(--ink2); margin:14px 0 4px;">תגובה ראשונה (לשמירה על חשיפה אורגנית):</p>
-        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך Schneier on Security:
-https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html</pre>
+        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך Cloudflare Blog:
+https://blog.cloudflare.com/autonomous-waf/</pre>
         <div id="pack-status" dir="ltr" style="font-size:13px; color:#5ec28f; min-height:20px; margin-top:8px;"></div>
       </section>
     </div>

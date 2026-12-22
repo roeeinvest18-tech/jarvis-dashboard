@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T20:52:07.810258+00:00",
+  "generated_at": "2026-12-22T21:15:54.204331+00:00",
   "date": "2026-12-22",
   "market": {
     "regime": "RISK-ON",
@@ -32,28 +32,28 @@
   },
   "jobs": [
     {
-      "id": "wwr-143571754",
-      "title": "NetworkTigers, Inc.: Senior PHP Developer, AI-assisted (part-time contract)",
-      "platform": "WeWorkRemotely (Live Cloud)",
-      "match_score": 87,
-      "has_poc": true,
+      "id": "remoteok-1139366",
+      "title": "Incident Response Analyst (UV Cyber)",
+      "platform": "RemoteOK (Live Cloud)",
+      "match_score": 84,
+      "has_poc": false,
       "poc_live_url": ""
     },
     {
-      "id": "remoteok-1139356",
-      "title": "Cloud Incident Response Sr. Consultant (Remote) (CrowdStrike)",
-      "platform": "RemoteOK (Live Cloud)",
-      "match_score": 84,
+      "id": "remotive-2091138",
+      "title": "Senior React Full-stack Developer (Lemon.io)",
+      "platform": "Remotive (Live Cloud)",
+      "match_score": 79,
       "has_poc": false,
       "poc_live_url": ""
     }
   ],
   "content": {
-    "id": "post-1-1797951232",
-    "topic": "חולשת זיכרון קריטית ב GnuPG דרך מפתחות OpenPGP זדוניים",
+    "id": "post-1-1797974152",
+    "topic": "Cloudflare Autonomous WAF and stateful detection of agentic attacks",
     "category": "cyber_soc",
-    "opening_hook": "כשאתה בודק לוגים של הצפנה ב SOC ואתה מניח שקובצי מפתח תמיד מגיעים ממקור בטוח.",
-    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797951232/"
+    "opening_hook": "אם ה WAF שלכם עדיין מחפש רק SQL injection בודד, אתם מפספסים את התמונה הגדולה.",
+    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797974152-cloudflare-autonomous/"
   },
   "painpoint": {
     "title_en": "Automated Personalized Pet Memorial & Keepsake Products",
@@ -64,31 +64,31 @@
   },
   "labs_builds": [
     {
-      "slug": "post-post-4-1797951232",
+      "slug": "post-post-4-1797974152-efficiency-gains-and",
       "kind": "content_pack",
-      "title": "הטמעת סוכן פיקוח אבטחה בזמן אמת בסוכני AI של Google DeepMind",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797951232/",
+      "title": "Efficiency gains and cost reduction in GPT-6.3 Astra and Claude 5.6",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797974152-efficiency-gains-and/",
       "status": "live"
     },
     {
-      "slug": "post-post-3-1797951232",
+      "slug": "post-post-3-1797974152-targeting-of-non-prod",
       "kind": "content_pack",
-      "title": "מודל האבטחה והביצועים של Tophant MopMonk על ExploitGym",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797951232/",
+      "title": "Targeting of non-production environments by AI-powered frameworks",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797974152-targeting-of-non-prod/",
       "status": "live"
     },
     {
-      "slug": "post-post-2-1797951232-sandbox-escape",
+      "slug": "post-post-2-1797974152-anthropic-s-new-restr",
       "kind": "content_pack",
-      "title": "חולשת Sandbox Escape בעורך הרשת של Lean דרך תצורת IPC",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797951232-sandbox-escape/",
+      "title": "Anthropic's new restrictions on LLM pretraining research",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797974152-anthropic-s-new-restr/",
       "status": "live"
     },
     {
-      "slug": "post-post-1-1797951232",
+      "slug": "post-post-1-1797974152-cloudflare-autonomous",
       "kind": "content_pack",
-      "title": "חולשת זיכרון קריטית ב GnuPG דרך מפתחות OpenPGP זדוניים",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797951232/",
+      "title": "Cloudflare Autonomous WAF and stateful detection of agentic attacks",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797974152-cloudflare-autonomous/",
       "status": "live"
     }
   ]

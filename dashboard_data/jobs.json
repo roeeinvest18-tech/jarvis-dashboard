@@ -1,53 +1,35 @@
 {
-  "generated_at": "2026-12-22T14:53:08.098922+00:00",
+  "generated_at": "2026-12-22T21:14:27.103519+00:00",
   "stats": {
-    "total_scanned": 15,
-    "matched_count": 11,
+    "total_scanned": 17,
+    "matched_count": 13,
     "ai_count": 5,
-    "cyber_count": 1,
+    "cyber_count": 2,
     "scraping_count": 0,
-    "web_count": 5
+    "web_count": 6
   },
   "jobs": [
     {
-      "id": "wwr-143571754",
-      "title": "NetworkTigers, Inc.: Senior PHP Developer, AI-assisted (part-time contract)",
-      "platform": "WeWorkRemotely (Live Cloud)",
-      "track": "ai_automation",
-      "url": "https://weworkremotely.com/remote-jobs/networktigers-inc-senior-php-developer-ai-assisted-part-time-contract?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "posted_at": "Tue, 22 Dec 2026",
-      "budget": "Remote / Contract",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 87,
-      "skills": [
-        "Ai",
-        "Claude"
-      ],
-      "first_seen_at": "2026-12-22T14:53:08.098922+00:00",
-      "poc_blueprint": "Architecture: PHP application layer integrated with a Python microservice via REST APIs for AI processing.\n3-Step MVP: 1. Set up API endpoints in PHP to capture inventory data. 2. Build Python worker to format payloads for the AI model. 3. Render AI suggestions directly inside your Rastro admin dashboard.\nFlow: Inventory Record -> PHP Controller -> Python AI Worker -> Structured Database Update.",
-      "client_problem": "NetworkTigers needs a senior PHP developer to build and maintain AI-assisted features for their in-house enterprise inventory and e-commerce system.",
-      "proposal_draft": "I saw you are looking for a PHP developer to integrate AI tools into your internal system for managing inventory and listings. I frequently build custom Python and PHP workflows combined with LLM integrations to automate backend business logic. We can wire this up cleanly using standard API calls directly inside your existing codebase. Are you currently using a specific LLM provider for these AI features or should we evaluate options like OpenAI or Anthropic?"
-    },
-    {
-      "id": "remoteok-1139356",
-      "title": "Cloud Incident Response Sr. Consultant (Remote) (CrowdStrike)",
+      "id": "remoteok-1139366",
+      "title": "Incident Response Analyst (UV Cyber)",
       "platform": "RemoteOK (Live Cloud)",
       "track": "cyber_soc",
-      "url": "https://remoteOK.com/remote-jobs/remote-cloud-incident-response-sr-consultant-remote-crowdstrike-1139356",
+      "url": "https://remoteOK.com/remote-jobs/remote-incident-response-analyst-uv-cyber-1139366",
       "posted_at": "2026-12-21",
-      "budget": "Remote / Competitive",
+      "budget": "$120,000-$140,000/yr",
       "budget_type": "remote",
-      "budget_val": 0,
+      "budget_val": 140000,
       "match_score": 84,
       "skills": [
         "Incident Response",
-        "Cybersecurity"
+        "Soc",
+        "Threat",
+        "Detection"
       ],
-      "first_seen_at": "2026-12-22T14:53:08.098922+00:00",
+      "first_seen_at": "2026-12-22T21:14:27.103519+00:00",
       "poc_blueprint": "",
-      "client_problem": "CrowdStrike requires a senior consultant to handle cloud incident response and investigate security breaches across large-scale distributed systems.",
-      "proposal_draft": "I saw your opening for a cloud incident response consultant to handle high-volume security alerts and threat investigations. With my background as a SOC Tier 1 analyst, I am very familiar with parsing security telemetry and tracing suspicious behaviors in distributed cloud environments. We can streamline your triage workflow using custom scripts to quickly isolate anomalies before they impact production. What primary SIEM or log management tools are you currently relying on for your telemetry data?"
+      "client_problem": "The client needs an experienced Incident Response Analyst to investigate security alerts and contain threats across cloud and endpoint environments.",
+      "proposal_draft": "I saw you are scaling up your Incident Response capabilities to handle customer alerts across cloud and endpoint sources. I have hands-on SOC Tier 1 experience analyzing telemetry, triaging alerts, and mapping logs to the MITRE ATT&CK framework. Are you primarily using Splunk or Microsoft Defender for endpoint telemetry ingestion?"
     },
     {
       "id": "remotive-2091138",
@@ -69,49 +51,70 @@
       ],
       "first_seen_at": "2026-12-20T13:09:37.403847+00:00",
       "poc_blueprint": "",
-      "client_problem": "Lemon.io is looking to match experienced senior React full-stack developers with funded startups and tech companies.",
-      "proposal_draft": "I noticed you are matching senior React developers with growing engineering teams needing front-end and full-stack support. I build high-performance web applications using React, Next.js, and modern TypeScript architectures with a strong focus on clean UI/UX. We can spin up responsive dashboards or feature sets very quickly without bloated boilerplate. What frontend state management library or tooling do you typically prefer for your client apps?"
+      "client_problem": "The client is matching senior React and full-stack developers with startups and enterprises through an engineering placement network.",
+      "proposal_draft": "I saw you are matching experienced React developers with companies scaling their engineering teams. I build full-stack web applications using React, Next.js, and TypeScript with a heavy focus on clean component design and performance. What specific state management libraries do your client teams prefer to use?"
     },
     {
-      "id": "jobicy-170509",
-      "title": "Test Automation Engineer (f/m/d) (ecosio)",
-      "platform": "Jobicy (Live Cloud)",
+      "id": "remoteok-1139369",
+      "title": "Frontend Engineer (Airalo)",
+      "platform": "RemoteOK (Live Cloud)",
+      "track": "web_dashboards",
+      "url": "https://remoteOK.com/remote-jobs/remote-frontend-engineer-airalo-1139369",
+      "posted_at": "2026-12-21",
+      "budget": "$72,400-$108,600/yr",
+      "budget_type": "remote",
+      "budget_val": 108600,
+      "match_score": 75,
+      "skills": [
+        "Frontend"
+      ],
+      "first_seen_at": "2026-12-22T21:14:27.103519+00:00",
+      "poc_blueprint": "",
+      "client_problem": "The client requires a frontend engineer to build and scale user interfaces for a global eSIM travel platform.",
+      "proposal_draft": "I noticed you are expanding the frontend experiences for your global eSIM travel platform. I build responsive web interfaces using React and Next.js with clean UI/UX design in Figma. Are you utilizing Tailwind CSS for your component styling library?"
+    },
+    {
+      "id": "wwr-658174429",
+      "title": "NetworkTigers, Inc.: Senior PHP Developer, AI-assisted (part-time contract)",
+      "platform": "WeWorkRemotely (Live Cloud)",
       "track": "ai_automation",
-      "url": "https://jobicy.com/jobs/170509-test-automation-engineer-f-m-d-2",
-      "posted_at": "2026-12-22",
+      "url": "https://weworkremotely.com/remote-jobs/networktigers-inc-senior-php-developer-ai-assisted-part-time-contract?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "posted_at": "Tue, 22 Dec 2026",
       "budget": "Remote / Contract",
       "budget_type": "remote",
       "budget_val": 0,
-      "match_score": 75,
+      "match_score": 73,
       "skills": [
-        "Automation"
+        "Ai",
+        "Claude"
       ],
       "first_seen_at": "2026-12-22T14:53:08.098922+00:00",
       "poc_blueprint": "",
-      "client_problem": "ecosio needs a test automation engineer to support their B2B integration, electronic data interchange, and e-invoicing platforms.",
-      "proposal_draft": "I saw your opening for a test automation engineer to maintain reliability across your B2B integration and EDI services. I build robust testing pipelines and automation scripts using Python to catch regressions early in data-heavy environments. We can set up continuous validation checks to ensure your XML and EDI message payloads process without errors. What framework are you currently using for your automated test suites?"
+      "client_problem": "The client needs a senior PHP developer to maintain and enhance an in-house enterprise inventory and sales system with AI assistance.",
+      "proposal_draft": "I saw you are looking for a senior PHP developer to help maintain your custom Rastro ERP system. I have extensive experience building backend logic and integrating APIs to streamline inventory and order management workflows. Are you currently using OpenAI APIs or local LLMs for your AI-assisted features?"
     },
     {
-      "id": "remoteok-1139350",
-      "title": "Full Stack Engineer II - Infrastructure Team (Remote) (CrowdStrike)",
+      "id": "remoteok-1139356",
+      "title": "Cloud Incident Response Sr. Consultant (Remote) (CrowdStrike)",
       "platform": "RemoteOK (Live Cloud)",
-      "track": "web_dashboards",
-      "url": "https://remoteOK.com/remote-jobs/remote-full-stack-engineer-ii-infrastructure-team-remote-crowdstrike-1139350",
+      "track": "cyber_soc",
+      "url": "https://remoteOK.com/remote-jobs/remote-cloud-incident-response-sr-consultant-remote-crowdstrike-1139356",
       "posted_at": "2026-12-21",
       "budget": "Remote / Competitive",
       "budget_type": "remote",
       "budget_val": 0,
-      "match_score": 75,
+      "match_score": 70,
       "skills": [
-        "Full Stack"
+        "Incident Response",
+        "Cybersecurity"
       ],
       "first_seen_at": "2026-12-22T14:53:08.098922+00:00",
       "poc_blueprint": "",
-      "client_problem": "CrowdStrike needs a full stack engineer for their infrastructure team to support large-scale distributed systems processing massive daily event traffic.",
-      "proposal_draft": "I saw your infrastructure team is looking for a full stack engineer to build reliable systems handling massive daily traffic volumes. I develop scalable web applications and backend services with a focus on performance, clean APIs, and maintainable code. We can optimize your internal tooling or monitoring dashboards to make managing distributed infrastructure easier. What database technologies are powering your core infrastructure stack right now?"
+      "client_problem": "The client needs a cloud incident response consultant to investigate breaches and secure distributed environments.",
+      "proposal_draft": "I saw you are expanding your cloud incident response team to handle large-scale security events. I bring hands-on SOC analysis and investigation skills to trace unauthorized access across cloud and endpoint logs. What cloud log aggregation tools are you currently deploying for customer investigations?"
     },
     {
-      "id": "wwr-79379613",
+      "id": "wwr-472950644",
       "title": "EVERSANA: VP, Product Design – AI Agency",
       "platform": "WeWorkRemotely (Live Cloud)",
       "track": "web_dashboards",
@@ -127,8 +130,8 @@
       ],
       "first_seen_at": "2026-12-19T13:03:01.578522+00:00",
       "poc_blueprint": "",
-      "client_problem": "EVERSANA is seeking a VP of product design to lead creative and data analytics services within their life sciences marketing agency.",
-      "proposal_draft": "I saw your agency is looking for a product design leader to shape enterprise solutions and data analytics workflows for the life sciences sector. I design and build custom dashboards, data visualization tools, and clean user interfaces in Figma and Next.js. We can establish a streamlined design system that translates complex data into intuitive user experiences. How large is the current design team you would be managing?"
+      "client_problem": "The client is seeking a product design leader to shape artificial intelligence applications within a global life sciences marketing agency.",
+      "proposal_draft": "I saw you are leading product design for AI-driven agency workflows in the life sciences sector. I design custom dashboards and AI application interfaces with a strong emphasis on usability and clean Figma systems. What core user flows are you prioritizing for your AI agents right now?"
     },
     {
       "id": "remoteok-1139269",
@@ -148,8 +151,46 @@
       ],
       "first_seen_at": "2026-12-20T13:09:37.403847+00:00",
       "poc_blueprint": "",
-      "client_problem": "Thomson Reuters is seeking an AI solutions specialist editor to bridge tax advisory expertise with applied artificial intelligence applications.",
-      "proposal_draft": "I saw you are looking for a tax professional with applied AI experience to help shape intelligent solutions for customer use cases. I build custom AI agents and automation workflows that parse complex domain data and deliver structured insights. We can design evaluation loops to ensure the AI outputs remain accurate against strict compliance standards. What specific tax knowledge domains will the AI tool be focusing on first?"
+      "client_problem": "The client needs a tax professional and specialist editor to bridge tax advisory expertise with applied artificial intelligence solutions.",
+      "proposal_draft": "I noticed you are looking for someone at the intersection of domain expertise and applied AI tooling. I build custom AI agents and Python workflows designed to parse and structure complex domain documents. What document formats are you primarily feeding into your AI generation pipeline?"
+    },
+    {
+      "id": "jobicy-170509",
+      "title": "Test Automation Engineer (f/m/d) (ecosio)",
+      "platform": "Jobicy (Live Cloud)",
+      "track": "ai_automation",
+      "url": "https://jobicy.com/jobs/170509-test-automation-engineer-f-m-d-2",
+      "posted_at": "2026-12-22",
+      "budget": "Remote / Contract",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 61,
+      "skills": [
+        "Automation"
+      ],
+      "first_seen_at": "2026-12-22T14:53:08.098922+00:00",
+      "poc_blueprint": "",
+      "client_problem": "The client needs a test automation engineer to build reliable test suites for B2B electronic data interchange systems.",
+      "proposal_draft": "I saw you are scaling test automation suites for your B2B integration and electronic data interchange platform. I build robust automation scripts and Python pipelines to validate data integrity across complex system interfaces. Are you currently using PyTest or Jest for your test runner framework?"
+    },
+    {
+      "id": "remoteok-1139350",
+      "title": "Full Stack Engineer II - Infrastructure Team (Remote) (CrowdStrike)",
+      "platform": "RemoteOK (Live Cloud)",
+      "track": "web_dashboards",
+      "url": "https://remoteOK.com/remote-jobs/remote-full-stack-engineer-ii-infrastructure-team-remote-crowdstrike-1139350",
+      "posted_at": "2026-12-21",
+      "budget": "Remote / Competitive",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 61,
+      "skills": [
+        "Full Stack"
+      ],
+      "first_seen_at": "2026-12-22T14:53:08.098922+00:00",
+      "poc_blueprint": "",
+      "client_problem": "The client needs a full stack engineer to maintain and scale large distributed infrastructure systems.",
+      "proposal_draft": "I saw you are scaling infrastructure components for high-throughput distributed systems. I build full-stack applications and backend automation services using Python and TypeScript. What message broker are you using to handle your event streams?"
     },
     {
       "id": "remoteok-1139276",
@@ -167,8 +208,8 @@
       ],
       "first_seen_at": "2026-12-21T22:50:29.898597+00:00",
       "poc_blueprint": "",
-      "client_problem": "CrowdStrike is hiring a software engineer to build AI-driven tools for their software development lifecycle and distributed security platforms.",
-      "proposal_draft": "I saw your engineering team is building AI-native tooling to improve your internal software development lifecycle workflows. I frequently build custom LLM-powered utilities, Python automation scripts, and internal developer dashboards. We can integrate these AI agents directly into your existing development pipelines to speed up repetitive tasks. What version control and CI/CD platforms are you currently using?"
+      "client_problem": "The client needs a software engineer to build and optimize AI software development lifecycle tools within large-scale distributed systems.",
+      "proposal_draft": "I noticed you are building AI software development lifecycle tools to support large engineering organizations. I build custom AI agents and Python workflows that automate developer tasks and streamline engineering pipelines. Are you integrating LLMs via direct API calls or through an orchestrator like LangChain?"
     },
     {
       "id": "remoteok-1139237",
@@ -186,8 +227,8 @@
       ],
       "first_seen_at": "2026-12-21T22:50:29.898597+00:00",
       "poc_blueprint": "",
-      "client_problem": "CrowdStrike requires a full stack engineer for their infrastructure team to help maintain and scale large distributed security systems.",
-      "proposal_draft": "I saw your infrastructure team has an opening for a full stack engineer experienced with large-scale distributed environments. I build responsive web interfaces and backend microservices designed for high availability and clean data flow. We can build custom internal monitoring panels to help your engineers track system health more effectively. Are you primarily working with Node.js or Python on the backend services?"
+      "client_problem": "The client requires a full stack engineer to work on core infrastructure services in a remote team.",
+      "proposal_draft": "I saw you are adding infrastructure engineers to your remote platform team. I build robust web apps, backend APIs, and automation scripts using modern TypeScript and Python. What database systems power your core infrastructure services?"
     },
     {
       "id": "remoteok-1139236",
@@ -208,8 +249,8 @@
       ],
       "first_seen_at": "2026-12-21T22:50:29.898597+00:00",
       "poc_blueprint": "",
-      "client_problem": "Motorola Solutions is looking for a senior full stack software engineer proficient in C#, .NET, and Angular to build public safety technologies.",
-      "proposal_draft": "I saw you are looking for a senior full stack engineer with C# .NET and Angular experience to build mission-critical safety systems. I design and develop robust enterprise applications with structured backend APIs and clean, modular frontend interfaces. We can refactor legacy modules or add new feature sets while keeping performance high. What version of .NET and Angular are your current applications running on?"
+      "client_problem": "The client needs a senior full-stack software engineer proficient in C# .NET and Angular to build safety and communication technologies.",
+      "proposal_draft": "I saw you are building safety and communication tech using C# .NET and Angular. I have solid experience designing responsive web interfaces and connecting them to robust backend services. Are you using Entity Framework for your data access layer?"
     },
     {
       "id": "remoteok-1139332",
@@ -229,8 +270,8 @@
       ],
       "first_seen_at": "2026-12-22T14:53:08.098922+00:00",
       "poc_blueprint": "",
-      "client_problem": "Buildertrend needs a senior manager of product design to lead the user experience for AI agents managing construction business operations.",
-      "proposal_draft": "I saw you are looking for a product design leader to shape how users interact with AI agents in the construction management space. I design intuitive user interfaces and dashboards that make complex AI interactions clear and trustworthy for end users. We can prototype agent feedback loops in Figma to test different conversational and UI paradigms. What core tasks are the AI agents primarily handling for the builders right now?"
+      "client_problem": "The client needs a product design leader to create intuitive interfaces for AI agents managing construction business workflows.",
+      "proposal_draft": "I noticed you are designing interfaces where users collaborate with AI agents to manage construction operations. I design custom dashboards and AI application interfaces in Figma with a focus on making agent actions transparent and easy to steer. What primary mechanism are you using to let users review agent decisions before execution?"
     }
   ]
 }

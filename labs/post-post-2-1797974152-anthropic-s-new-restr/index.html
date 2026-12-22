@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; connect-src 'self' https://*.workers.dev https://*.up.railway.app; object-src 'none'; base-uri 'self'; frame-ancestors 'none'">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Anonymizing unstructured data for AI training at Meta — Publish Pack</title>
+  <title>Anthropic&#x27;s new restrictions on LLM pretraining research — Publish Pack</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -22,26 +22,26 @@
 
       <section class="card" dir="rtl">
         <h2 style="margin:0 0 8px; font-size:1rem;">2. פוסט מוכן + תגובה ראשונה</h2>
-        <pre id="post-body">איך מאמנים מודלי שפה על דאטה של משתמשים בלי להדליף פרטים מזהים?
+        <pre id="post-body">ההכרזה האחרונה על חסימת שימוש במודלים למחקר pretraining של מודלים אחרים עוררה גל תגובות חריף בקהילה.
 
-זו הבעיה הכי גדולה בבניית סוכני AI היום.
+מצד אחד, הטענה היא שרוצים למנוע גילוי של מכפילי כוח חישוביים שיכולים לשמש לפיתוח נשק ביולוגי או מתקפות סייבר מתוחכמות.
 
-ב Meta פרסמו לאחרונה את הגישה שלהם לאנונימיזציה של דאטה לא מובנה, והיא מבוססת על סדרה של טרנספורמציות שנועדו להוריד את רמת הזיהוי למינימום.
+מצד שני, קשה להתעלם מהעובדה שזה מונע מחוקרים חיצוניים להדביק את הפער מול החברות הגדולות.
 
-בתכלס, למפתחי מערכות AI זה אומר שצריך להטמיע שכבת סינון PII חכמה בתוך ה pipeline של ה training, ולא להסתמך על ניקוי ידני או פשוט.
+בתכלס, עבור מי שבונה סוכני AI, זה אומר שאנחנו הופכים להיות תלויים יותר ויותר ב API של ספקים שקובעים את חוקי המשחק תוך כדי תנועה.
 
-המטרה היא ללמוד תבניות שיחה ודקדוק בלי לשמור שום דבר שיכול לחשוף את המשתמש הקצה.
+כשהרישיון החדש MITNC-1.0 כבר מופיע באלפי ריפוזיטורים, ברור שהקהילה לא מתכוונת לעבור על זה בשתיקה.
 
-אם אתם בונים סוכנים שצריכים לעבוד עם מידע רגיש, תסתכלו על הארכיטקטורה הזו כסטנדרט עבודה.
+האם אנחנו בדרך לעידן שבו הכלים הכי חזקים שלנו יהיו מוגבלים לשימוש רק בתוך הקירות של החברות שפיתחו אותם?
 
-#AI #MachineLearning #DataSecurity #PrivacyEngineering #LLM</pre>
+#AI #LLM #Anthropic #MachineLearning #TechEthics</pre>
         <div class="btns" dir="ltr">
           <button type="button" id="btn-copy-post">Copy Post Text</button>
           <button type="button" class="ghost" id="btn-copy-comment">Copy 1st Comment Link</button>
         </div>
         <p style="font-size:12px; color:var(--ink2); margin:14px 0 4px;">תגובה ראשונה (לשמירה על חשיפה אורגנית):</p>
-        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך Engineering at Meta:
-https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/</pre>
+        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך Simon Willison:
+https://simonwillison.net/2026/Dec/21/claude-5-6/</pre>
         <div id="pack-status" dir="ltr" style="font-size:13px; color:#5ec28f; min-height:20px; margin-top:8px;"></div>
       </section>
     </div>

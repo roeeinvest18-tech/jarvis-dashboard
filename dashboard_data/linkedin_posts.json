@@ -1,98 +1,98 @@
 {
-  "generated_at": "2026-12-22T14:53:52.127653+00:00",
+  "generated_at": "2026-12-22T21:15:52.974633+00:00",
   "stats": {
     "total_drafted": 4,
-    "cyber_count": 3,
-    "ai_count": 1
+    "cyber_count": 2,
+    "ai_count": 2
   },
   "posts": [
     {
-      "id": "post-1-1797951232",
-      "topic": "חולשת זיכרון קריטית ב GnuPG דרך מפתחות OpenPGP זדוניים",
+      "id": "post-1-1797974152",
+      "topic": "Cloudflare Autonomous WAF and stateful detection of agentic attacks",
       "category": "cyber_soc",
-      "source_url": "https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/",
-      "source_platform": "Trail of Bits (Security Research & AI)",
+      "source_url": "https://blog.cloudflare.com/autonomous-waf/",
+      "source_platform": "Cloudflare Blog (Security & Engineering)",
       "posted_at": "Updated 2026-12-22 (Auto)",
-      "credibility_score": "9/10",
-      "credibility_rationale": "מבוסס על ניתוח עומק קריפטוגרפי וממצאי מחקר אבטחה שהוכחו בדיווחים קודמים ודורגו גבוה מאוד על ידי המשתמש",
+      "credibility_score": "10/10",
+      "credibility_rationale": "Official engineering blog from a major security vendor detailing a new product capability based on real traffic analysis.",
       "key_takeaways": [
-        "מפתחות הצפייה והחתימה אינם חסינים בפני קלט זדוני מתוחכם",
-        "ניתוח מבנה הפענוח של OpenPGP חושף פרצות זיכרון עמוקות",
-        "חובה לעדכן ספריות קריפטוגרפיה באופן מיידי בכל מערכות הליבה"
+        "Traditional WAFs struggle with agentic frameworks that rotate IPs and fingerprints.",
+        "Stateful detection is required to identify patterns across multiple requests.",
+        "Autonomous WAF aims to automate mitigation by profiling traffic anomalies over time."
       ],
-      "post_angle": "פוסט א (זווית מהשטח / SOC & Ops)",
-      "opening_hook": "כשאתה בודק לוגים של הצפנה ב SOC ואתה מניח שקובצי מפתח תמיד מגיעים ממקור בטוח.",
-      "linkedin_post": "כשאתה בודק לוגים של הצפנה ב SOC ואתה מניח שקובצי מפתח תמיד מגיעים ממקור בטוח.\n\nבשטח אנחנו רואים לא מעט אירועים שבהם תוקפים מעבירים מפתחות OpenPGP שנבנו במיוחד כדי לנצל חולשות זיכרון במנגנוני הפענוח של GnuPG.\n\nבפועל, מה זה אומר לצוותי ה SOC ביום־יום?\nשצריך לנטר לא רק את התעבורה הרשתית, ואת התנהגות תהליכי הפענוח בעת ייבוא מפתחות חדשים לחנות המפתחות המרכזית.\n\nבדיקה פשוטה של הודעות השגיאה בקובצי הדיבוק יכולה לחשוף חריגות זיכרון רגע לפני שהן הופכות לניצול מוצלח של התוקף.\n\nבואו נודה על האמת, קריפטוגרפיה היא מזמן כבר לא רק מתמטיקה נקייה, ושדה בטלנות של ניהול זיכרון מורכב.\n\n#CyberSecurity #SOC #OpenPGP #GnuPG #ThreatIntel",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797951232/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797951232/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Trail of Bits:\nhttps://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Trail of Bits: מפתחות הצפייה והחתימה אינם חסינים בפני קלט זדוני מתוחכם"
+      "post_angle": "SOC & Ops: Focusing on the shift from signature-based detection to stateful behavioral analysis for modern agentic threats.",
+      "opening_hook": "אם ה WAF שלכם עדיין מחפש רק SQL injection בודד, אתם מפספסים את התמונה הגדולה.",
+      "linkedin_post": "התוקפים היום כבר לא עובדים עם סקריפטים פשוטים שזורקים עלינו עשרות בקשות זהות.\n\nהם משתמשים בפריימוורקים של סוכני תקיפה שמחליפים IP, משנים טביעת אצבע של TLS ומדלגים בין נתיבים בצורה שנראית תמימה לחלוטין ברמת הבקשה הבודדת.\n\nהבעיה היא שהתקיפה נמצאת בדפוס, לא בבקשה אחת ספציפית.\n\nבתכלס, זה אומר שצוותי ה SOC צריכים לעבור לניטור מבוסס מצב שמחבר נקודות לאורך זמן, במקום להסתמך על חתימות סטטיות שקל לעקוף.\n\nהמעבר לניתוח אנומליות של תעבורה הוא כבר לא מותרות, אלא הכרח כדי לזהות סריקות פגיעות אוטומטיות לפני שהן מגיעות לנקודת הקצה.\n\nהגיע הזמן להפסיק להסתכל על כל לוג בנפרד ולהתחיל להסתכל על הסיפור שהתוקף בונה לנו מול העיניים.\n\n#CyberSecurity #SOC #Cloudflare #ThreatDetection #InfoSec",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797974152-cloudflare-autonomous/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797974152-cloudflare-autonomous/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Cloudflare Blog:\nhttps://blog.cloudflare.com/autonomous-waf/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Cloudflare Blog: Traditional WAFs struggle with agentic frameworks that rotate IPs and fingerprints."
     },
     {
-      "id": "post-2-1797951232",
-      "topic": "חולשת Sandbox Escape בעורך הרשת של Lean דרך תצורת IPC",
-      "category": "cyber_soc",
-      "source_url": "https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/",
-      "source_platform": "Trail of Bits (Security Research & AI)",
-      "posted_at": "Updated 2026-12-22 (Auto)",
-      "credibility_score": "9/10",
-      "credibility_rationale": "מחקר טכני מעמיק של Trail of Bits על מנגנוני בידוד ובונקרים בסביבות פיתוח",
-      "key_takeaways": [
-        "חסרון של דגל בודד בקונפיגורציית Bubblewrap חושף את מרחב ה IPC",
-        "הפרדת סביבות הרצה דורשת הגדרה מוקפדת של Namespaces",
-        "בדיקת קוד הוכחה אינה מעידה בהכרח על אבטחת תשתית ההרצה"
-      ],
-      "post_angle": "פוסט ב (פירוק מנגנון הנדסי)",
-      "opening_hook": "שכחת דגל תצורה בודד בסביבת Bubblewrap מספיקה כדי להפיל את כל מנגנון הבידוד.",
-      "linkedin_post": "שכחת דגל תצורה בודד בסביבת Bubblewrap מספיקה כדי להפיל את כל מנגנון הבידוד.\n\nחוקרי Trail of Bits חשפו השבוע פרצת בריחה ממרחב מוגן בעורך הרשת של Lean, שנוצרה בגלל היעדר דגל ההרצה unshare-ipc בקונפיגורציה.\n\nמתחת למכסה המנוע, המשמעות היא שסביבות ריצה שונות יכלו לרשת את אותו מרחב IPC ולגשת לאובייקטים של משתמשים אחרים באותה תשתית משותפת.\n\nבפועל, מה זה אומר למפתחים ובונים של מערכות מבודדות?\n\nשצריך להגדיר מראש אילו משאבים מותר לשיתוף בין סביבות ולהריץ סקריפטים של בדיקת חדירה לודא שאין זליגת מידע דרך תורים משותפים.\n\nבסופו של דבר, ארכיטקטורה בטוחה דורשת בדיקה קפדנית של כל פעימת קונפיגורציה ברמת מערכת ההפעלה.\n\n#AppSec #Bubblewrap #CloudSecurity #DevSecOps #Sandboxing",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797951232-sandbox-escape/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797951232-sandbox-escape/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Trail of Bits:\nhttps://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Trail of Bits: חסרון של דגל בודד בקונפיגורציית Bubblewrap חושף את מרחב ה IPC"
-    },
-    {
-      "id": "post-3-1797951232",
-      "topic": "מודל האבטחה והביצועים של Tophant MopMonk על ExploitGym",
-      "category": "cyber_soc",
-      "source_url": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
-      "source_platform": "The Hacker News (Cybersecurity & Threats)",
-      "posted_at": "Updated 2026-12-22 (Auto)",
-      "credibility_score": "8/10",
-      "credibility_rationale": "ניתוח ארכיטקטוני של מודל שפה ייעודי לאבטחה התקפית ובדיקות חדירה אוטומטיות",
-      "key_takeaways": [
-        "אימון המשך מותאם תחום משפר דרמטית את יכולות פתרון האקספלויטים",
-        "מודלים ייעודיים עוקפים מודלים גנרליסטיים במשימות אבטחה מורכבות",
-        "אתגר הניצול האוטומטי ממשיך להציב רף גבוה לבוני מערכות AI"
-      ],
-      "post_angle": "פוסט ג (זווית סקפטית / Reality Check)",
-      "opening_hook": "הייפ סביב מודלי שפה גנרליסטיים שמבטיחים לפתור כל בעיית אבטחה מתנפץ מול מבחני אמת.",
-      "linkedin_post": "הייפ סביב מודלי שפה גנרליסטיים שמבטיחים לפתור כל בעיית אבטחה מתנפץ מול מבחני אמת.\n\nחברת Tophant חשפה את פרטי הארכיטקטורה של מודל MopMonk שהגיע לתוצאה מרשימה בבדיקת ExploitGym בזכות אימון המשך מותאם תחום על גבי DeepSeek.\n\nבפועל, מה זה אומר לצוותי פיתוח ואינטגרציה של כלי AI?\n\nשמודל כללי לא יעשה עבודה טובה באיתור וניצול חולשות בלי התאמה עמוקה לפרוטוקולים ולקוד אמיתי של מערכות הפעלה.\n\nאין תחליף להבנה הנדסית של בינארי מנוהל ושל מנגנוני לינוקס, גם בעידן שבו סוכני AI לוקחים על עצמם משימות אוטומציה מורכבות.\n\nהאמת היא שפיתוח סוכני אבטחה מחייב תכנון מדוקדק ולא רק זריקת פרומפטים על מודל מדף סטנדרטי.\n\n#AIAgents #OffensiveSecurity #MachineLearning #DeepSeek #SecOps",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797951232/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797951232/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך The Hacker News:\nhttps://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך The Hacker News: אימון המשך מותאם תחום משפר דרמטית את יכולות פתרון האקספלויטים"
-    },
-    {
-      "id": "post-4-1797951232",
-      "topic": "הטמעת סוכן פיקוח אבטחה בזמן אמת בסוכני AI של Google DeepMind",
+      "id": "post-2-1797974152",
+      "topic": "Anthropic's new restrictions on LLM pretraining research",
       "category": "ai_agents",
-      "source_url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "source_platform": "Google DeepMind (Frontier AI & Research)",
+      "source_url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "source_platform": "Simon Willison (AI Agents & LLM Architecture)",
       "posted_at": "Updated 2026-12-22 (Auto)",
       "credibility_score": "9/10",
-      "credibility_rationale": "מסמך לבן ודיווח רשמי של Google DeepMind על אבטחת פעולות סוכני AI בסביבות לייב",
+      "credibility_rationale": "Expert analysis of industry trends and licensing changes by a well-regarded technical commentator.",
       "key_takeaways": [
-        "שילוב של חוקי אבטחה קלאסיים עם הסקת דעת של AI יוצר הגנה רב-שכבתית",
-        "פיקוח פעיל על פעולות מונע זליגת מידע לפני ביצוע בפועל",
-        "בדיקת פעולות מרובות שלבים חיונית לעצירת מתקפות הזרקת הנחיות"
+        "Anthropic is restricting the use of its models for LLM pretraining research.",
+        "The move is framed as a safety measure but is perceived by the community as a competitive barrier.",
+        "A new MITNC-1.0 license has emerged as a community response."
       ],
-      "post_angle": "פוסט ד (לקח לבוני מערכות ואוטומציות)",
-      "opening_hook": "כשאנחנו בונים סוכני AI אוטונומיים שרצים על תשתיות ארגוניות, השאלה היא לא אם הם יטעו אלא מה יבלום אותם.",
-      "linkedin_post": "כשאנחנו בונים סוכני AI אוטונומיים שרצים על תשתיות ארגוניות, השאלה היא לא אם הם יטעו אלא מה יבלום אותם.\n\nצוות Google DeepMind פרסם השבוע את הארכיטקטורה של סוכן פיקוח האבטחה שלהם, המשלב חוקי אבטחה קלאסיים עם הסקת דעת של מודל כדי לפקח על פעולות בזמן אמת.\n\nבפועל, מה זה אומר למפתחי מערכות וסוכני אוטומציה ביום־יום?\n\nשאי אפשר להסתמך רק על בדיקת קלט ופלט סטטית, אלא חובה לשלב שכבת ביקורת פעילה שבולמת או דורשת אישור ידני לפני כל הרצת פקודה או גישה למשאב חיצוני.\n\nהתכנון הזה מוכיח שארכיטקטורת האבטחה של הסוכן חייבת להיות נפרדת מהלוגיקה המרכזית שלו כדי למנוע ממנו לעקוף את המגבלות של עצמו.\n\nמי שבונה סוכנים חכמים בלי שכבת בקרה קשיחה בפרוטוקול העבודה מזמין את אירוע האבטחה הבא.\n\n#AIArchitecture #SecurityOversight #GoogleDeepMind #Automation #PromptInjection",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797951232/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797951232/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Google DeepMind:\nhttps://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Google DeepMind: שילוב של חוקי אבטחה קלאסיים עם הסקת דעת של AI יוצר הגנה רב-שכבתית"
+      "post_angle": "Reality Check: Challenging the narrative of safety versus competitive gatekeeping in the AI ecosystem.",
+      "opening_hook": "האם בטיחות AI היא באמת הסיבה להגבלות החדשות של Anthropic, או שפשוט סוגרים את השערים מאחור?",
+      "linkedin_post": "ההכרזה האחרונה על חסימת שימוש במודלים למחקר pretraining של מודלים אחרים עוררה גל תגובות חריף בקהילה.\n\nמצד אחד, הטענה היא שרוצים למנוע גילוי של מכפילי כוח חישוביים שיכולים לשמש לפיתוח נשק ביולוגי או מתקפות סייבר מתוחכמות.\n\nמצד שני, קשה להתעלם מהעובדה שזה מונע מחוקרים חיצוניים להדביק את הפער מול החברות הגדולות.\n\nבתכלס, עבור מי שבונה סוכני AI, זה אומר שאנחנו הופכים להיות תלויים יותר ויותר ב API של ספקים שקובעים את חוקי המשחק תוך כדי תנועה.\n\nכשהרישיון החדש MITNC-1.0 כבר מופיע באלפי ריפוזיטורים, ברור שהקהילה לא מתכוונת לעבור על זה בשתיקה.\n\nהאם אנחנו בדרך לעידן שבו הכלים הכי חזקים שלנו יהיו מוגבלים לשימוש רק בתוך הקירות של החברות שפיתחו אותם?\n\n#AI #LLM #Anthropic #MachineLearning #TechEthics",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797974152-anthropic-s-new-restr/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797974152-anthropic-s-new-restr/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Simon Willison:\nhttps://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Simon Willison: Anthropic is restricting the use of its models for LLM pretraining research."
+    },
+    {
+      "id": "post-3-1797974152",
+      "topic": "Targeting of non-production environments by AI-powered frameworks",
+      "category": "cyber_soc",
+      "source_url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+      "source_platform": "Cloudflare Blog (Security & Engineering)",
+      "posted_at": "Updated 2026-12-22 (Auto)",
+      "credibility_score": "10/10",
+      "credibility_rationale": "Direct observations from incident response teams tracking real-world attacks.",
+      "key_takeaways": [
+        "AI-powered frameworks are increasingly targeting non-production environments.",
+        "These environments often lack the security controls of production but contain sensitive data.",
+        "Business logic flaws are becoming more prevalent than traditional SQL injection."
+      ],
+      "post_angle": "Lessons for System Builders: Connecting research findings to concrete architectural decisions for dev and security teams.",
+      "opening_hook": "הסביבה הכי פגיעה בארגון שלכם היא כנראה זו שאתם הכי פחות מנטרים.",
+      "linkedin_post": "אנחנו רואים עלייה חדה בתקיפות שמכוונות לסביבות פיתוח, בדיקות ו QA.\n\nאלו סביבות שלרוב חסרות את שכבות ההגנה של ה Production, אבל מכילות קוד רגיש, דאמפים של בסיסי נתונים וגישה ל API פנימיים.\n\nהתוקפים משתמשים בפריימוורקים מבוססי AI כדי לסרוק את הכתובות האלו ולנצל פגמים בלוגיקה העסקית במקום בשיטות הישנות של SQL injection.\n\nבתכלס, זה אומר שצוותי אבטחה חייבים להחיל מדיניות אבטחה ברמת Production גם על סביבות ה Staging וה-Dev.\n\nאם יש לכם URL של Pull Request שחשוף לעולם או API שנשכח מאחור, זה רק עניין של זמן עד שסוכן אוטומטי ימצא אותו.\n\nהגיע הזמן להכניס Identity-gated edge גם לסביבות הלא-יצרניות שלנו.\n\n#DevSecOps #CyberSecurity #CloudSecurity #AI #IncidentResponse",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797974152-targeting-of-non-prod/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797974152-targeting-of-non-prod/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Cloudflare Blog:\nhttps://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Cloudflare Blog: AI-powered frameworks are increasingly targeting non-production environments."
+    },
+    {
+      "id": "post-4-1797974152",
+      "topic": "Efficiency gains and cost reduction in GPT-6.3 Astra and Claude 5.6",
+      "category": "ai_agents",
+      "source_url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
+      "source_platform": "Latent Space (AI Engineering & Agents)",
+      "posted_at": "Updated 2026-12-22 (Auto)",
+      "credibility_score": "9/10",
+      "credibility_rationale": "Detailed breakdown of performance benchmarks and cost metrics from a reputable AI engineering newsletter.",
+      "key_takeaways": [
+        "New models like Claude 5.6 and GPT-6.3 Astra show massive efficiency gains.",
+        "The cost per task has dropped significantly while intelligence levels have increased.",
+        "Lower-effort models are becoming increasingly capable, often outperforming older high-end models."
+      ],
+      "post_angle": "Engineering Mechanism: Breaking down the technical shift in cost-to-intelligence ratios and its impact on agent design.",
+      "opening_hook": "המספרים החדשים מראים שעלות האינטליגנציה ירדה בערך פי עשר, וזה משנה את כל מה שחשבנו על ארכיטקטורת סוכנים.",
+      "linkedin_post": "הדור החדש של המודלים, כמו Claude 5.6 ו GPT-6.3 Astra, מציג שיפור דרמטי ביחס שבין ביצועים לעלות.\n\nאנחנו כבר לא צריכים להשתמש במודל הכי יקר כדי לקבל תוצאות מעולות במשימות מורכבות, כי המודלים הקטנים יותר הפכו להיות חכמים מספיק כדי להחליף את ה Heavy hitters של אתמול.\n\nבתכלס, זה אומר שמפתחי סוכני AI יכולים עכשיו לבנות מערכות מורכבות עם הרבה יותר שלבי הסקה מבלי לפשוט רגל.\n\nזה מאפשר לנו להכניס יותר לוגיקה של בקרה, בדיקות חוזרות ושיפור עצמי בתוך ה Pipeline של הסוכן.\n\nכשהעלות למשימה צונחת, היכולת שלנו להטמיע סוכנים אוטונומיים באפליקציות יומיומיות הופכת להרבה יותר פרקטית וכלכלית.\n\n#AI #LLM #Agents #Engineering #Innovation",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797974152-efficiency-gains-and/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797974152-efficiency-gains-and/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Latent Space:\nhttps://latent.space/p/ainews-claude-opus-sonnet-5-6/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Latent Space: New models like Claude 5.6 and GPT-6.3 Astra show massive efficiency gains."
     }
   ]
 }
