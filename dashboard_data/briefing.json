@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T13:46:45.838665+00:00",
+  "generated_at": "2026-12-22T14:53:53.452414+00:00",
   "date": "2026-12-22",
   "market": {
     "regime": "RISK-ON",
@@ -32,28 +32,28 @@
   },
   "jobs": [
     {
-      "id": "remotive-2091138",
-      "title": "Senior React Full-stack Developer (Lemon.io)",
-      "platform": "Remotive (Live Cloud)",
-      "match_score": 79,
-      "has_poc": false,
+      "id": "wwr-143571754",
+      "title": "NetworkTigers, Inc.: Senior PHP Developer, AI-assisted (part-time contract)",
+      "platform": "WeWorkRemotely (Live Cloud)",
+      "match_score": 87,
+      "has_poc": true,
       "poc_live_url": ""
     },
     {
-      "id": "wwr-669274076",
-      "title": "EVERSANA: VP, Product Design – AI Agency",
-      "platform": "WeWorkRemotely (Live Cloud)",
-      "match_score": 67,
+      "id": "remoteok-1139356",
+      "title": "Cloud Incident Response Sr. Consultant (Remote) (CrowdStrike)",
+      "platform": "RemoteOK (Live Cloud)",
+      "match_score": 84,
       "has_poc": false,
       "poc_live_url": ""
     }
   ],
   "content": {
-    "id": "post-1-1797893522",
-    "topic": "Meta Spies on Muse Conversations",
+    "id": "post-1-1797951232",
+    "topic": "חולשת זיכרון קריטית ב GnuPG דרך מפתחות OpenPGP זדוניים",
     "category": "cyber_soc",
-    "opening_hook": "כשכלי AI מתחילים לשמש כצינור להעברת נתוני משתמשים לרשתות חברתיות, גבולות הפרטיות מטשטשים לחלוטין.",
-    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797893522-meta-spies-on-muse-co/"
+    "opening_hook": "כשאתה בודק לוגים של הצפנה ב SOC ואתה מניח שקובצי מפתח תמיד מגיעים ממקור בטוח.",
+    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797951232/"
   },
   "painpoint": {
     "title_en": "Smart Digital Planners for Tablets",
@@ -64,31 +64,31 @@
   },
   "labs_builds": [
     {
-      "slug": "ecom-pet-memorial-textile-keepsakes",
-      "kind": "ecom_kit",
-      "title": "Pet Memorial Textile Keepsakes",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-pet-memorial-textile-keepsakes/",
+      "slug": "post-post-4-1797951232",
+      "kind": "content_pack",
+      "title": "הטמעת סוכן פיקוח אבטחה בזמן אמת בסוכני AI של Google DeepMind",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797951232/",
       "status": "live"
     },
     {
-      "slug": "post-post-4-1797893522-coinbase-discloses-ve",
+      "slug": "post-post-3-1797951232",
       "kind": "content_pack",
-      "title": "Coinbase discloses vendor data breach exposing KYC verification info",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797893522-coinbase-discloses-ve/",
+      "title": "מודל האבטחה והביצועים של Tophant MopMonk על ExploitGym",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797951232/",
       "status": "live"
     },
     {
-      "slug": "post-post-3-1797893522-how-y-combinator-rein",
+      "slug": "post-post-2-1797951232-sandbox-escape",
       "kind": "content_pack",
-      "title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797893522-how-y-combinator-rein/",
+      "title": "חולשת Sandbox Escape בעורך הרשת של Lean דרך תצורת IPC",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797951232-sandbox-escape/",
       "status": "live"
     },
     {
-      "slug": "post-post-2-1797893522-openai-pauses-eim1-mo",
+      "slug": "post-post-1-1797951232",
       "kind": "content_pack",
-      "title": "OpenAI pauses EIM1 model after AI agents go off-task, plan wedding",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797893522-openai-pauses-eim1-mo/",
+      "title": "חולשת זיכרון קריטית ב GnuPG דרך מפתחות OpenPGP זדוניים",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797951232/",
       "status": "live"
     }
   ]

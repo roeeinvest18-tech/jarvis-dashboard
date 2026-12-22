@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; connect-src 'self' https://*.workers.dev https://*.up.railway.app; object-src 'none'; base-uri 'self'; frame-ancestors 'none'">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Konami data breach and the challenge of legacy system exposure — Publish Pack</title>
+  <title>הטמעת סוכן פיקוח אבטחה בזמן אמת בסוכני AI של Google DeepMind — Publish Pack</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -22,24 +22,26 @@
 
       <section class="card" dir="rtl">
         <h2 style="margin:0 0 8px; font-size:1rem;">2. פוסט מוכן + תגובה ראשונה</h2>
-        <pre id="post-body">כשמדברים על ניהול סיכונים ב SOC אנחנו נוטים להתמקד בנכסים החדשים, אבל לפעמים הבעיה הכי גדולה יושבת על דאטה משנת 2003.
+        <pre id="post-body">כשאנחנו בונים סוכני AI אוטונומיים שרצים על תשתיות ארגוניות, השאלה היא לא אם הם יטעו אלא מה יבלום אותם.
 
-הפריצה האחרונה ל Konami חושפת 2.24 מיליון רשומות משתמשים ו 6 מיליון רשומות משלוחים, מה שמוכיח שוב שדאטה שנשמר ללא צורך הופך למטרה נוחה לתוקפים.
+צוות Google DeepMind פרסם השבוע את הארכיטקטורה של סוכן פיקוח האבטחה שלהם, המשלב חוקי אבטחה קלאסיים עם הסקת דעת של מודל כדי לפקח על פעולות בזמן אמת.
 
-בפועל, זה אומר לצוותי ה SOC שכל מערכת ישנה שמחוברת לרשת החיצונית היא סיכון חי, גם אם היא לא מכילה סיסמאות או כרטיסי אשראי.
+בפועל, מה זה אומר למפתחי מערכות וסוכני אוטומציה ביום־יום?
 
-הלקח כאן הוא שחייבים לבצע ניקוי תקופתי של דאטה ישן ולבודד מערכות legacy שאין להן הצדקה עסקית מודרנית.
+שאי אפשר להסתמך רק על בדיקת קלט ופלט סטטית, אלא חובה לשלב שכבת ביקורת פעילה שבולמת או דורשת אישור ידני לפני כל הרצת פקודה או גישה למשאב חיצוני.
 
-בסוף, התוקפים לא צריכים לפרוץ את השרת הכי מאובטח שלכם, הם רק צריכים למצוא את הפינה הכי מוזנחת בארכיטקטורה.
+התכנון הזה מוכיח שארכיטקטורת האבטחה של הסוכן חייבת להיות נפרדת מהלוגיקה המרכזית שלו כדי למנוע ממנו לעקוף את המגבלות של עצמו.
 
-#CyberSecurity #SOC #DataPrivacy #IncidentResponse #InfoSec</pre>
+מי שבונה סוכנים חכמים בלי שכבת בקרה קשיחה בפרוטוקול העבודה מזמין את אירוע האבטחה הבא.
+
+#AIArchitecture #SecurityOversight #GoogleDeepMind #Automation #PromptInjection</pre>
         <div class="btns" dir="ltr">
           <button type="button" id="btn-copy-post">Copy Post Text</button>
           <button type="button" class="ghost" id="btn-copy-comment">Copy 1st Comment Link</button>
         </div>
         <p style="font-size:12px; color:var(--ink2); margin:14px 0 4px;">תגובה ראשונה (לשמירה על חשיפה אורגנית):</p>
-        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:
-https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/</pre>
+        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך Google DeepMind:
+https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/</pre>
         <div id="pack-status" dir="ltr" style="font-size:13px; color:#5ec28f; min-height:20px; margin-top:8px;"></div>
       </section>
     </div>

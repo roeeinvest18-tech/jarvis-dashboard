@@ -1,14 +1,54 @@
 {
-  "generated_at": "2026-12-21T22:50:29.898597+00:00",
+  "generated_at": "2026-12-22T14:53:08.098922+00:00",
   "stats": {
-    "total_scanned": 21,
-    "matched_count": 14,
-    "ai_count": 9,
-    "cyber_count": 0,
+    "total_scanned": 15,
+    "matched_count": 11,
+    "ai_count": 5,
+    "cyber_count": 1,
     "scraping_count": 0,
     "web_count": 5
   },
   "jobs": [
+    {
+      "id": "wwr-143571754",
+      "title": "NetworkTigers, Inc.: Senior PHP Developer, AI-assisted (part-time contract)",
+      "platform": "WeWorkRemotely (Live Cloud)",
+      "track": "ai_automation",
+      "url": "https://weworkremotely.com/remote-jobs/networktigers-inc-senior-php-developer-ai-assisted-part-time-contract?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "posted_at": "Tue, 22 Dec 2026",
+      "budget": "Remote / Contract",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 87,
+      "skills": [
+        "Ai",
+        "Claude"
+      ],
+      "first_seen_at": "2026-12-22T14:53:08.098922+00:00",
+      "poc_blueprint": "Architecture: PHP application layer integrated with a Python microservice via REST APIs for AI processing.\n3-Step MVP: 1. Set up API endpoints in PHP to capture inventory data. 2. Build Python worker to format payloads for the AI model. 3. Render AI suggestions directly inside your Rastro admin dashboard.\nFlow: Inventory Record -> PHP Controller -> Python AI Worker -> Structured Database Update.",
+      "client_problem": "NetworkTigers needs a senior PHP developer to build and maintain AI-assisted features for their in-house enterprise inventory and e-commerce system.",
+      "proposal_draft": "I saw you are looking for a PHP developer to integrate AI tools into your internal system for managing inventory and listings. I frequently build custom Python and PHP workflows combined with LLM integrations to automate backend business logic. We can wire this up cleanly using standard API calls directly inside your existing codebase. Are you currently using a specific LLM provider for these AI features or should we evaluate options like OpenAI or Anthropic?"
+    },
+    {
+      "id": "remoteok-1139356",
+      "title": "Cloud Incident Response Sr. Consultant (Remote) (CrowdStrike)",
+      "platform": "RemoteOK (Live Cloud)",
+      "track": "cyber_soc",
+      "url": "https://remoteOK.com/remote-jobs/remote-cloud-incident-response-sr-consultant-remote-crowdstrike-1139356",
+      "posted_at": "2026-12-21",
+      "budget": "Remote / Competitive",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 84,
+      "skills": [
+        "Incident Response",
+        "Cybersecurity"
+      ],
+      "first_seen_at": "2026-12-22T14:53:08.098922+00:00",
+      "poc_blueprint": "",
+      "client_problem": "CrowdStrike requires a senior consultant to handle cloud incident response and investigate security breaches across large-scale distributed systems.",
+      "proposal_draft": "I saw your opening for a cloud incident response consultant to handle high-volume security alerts and threat investigations. With my background as a SOC Tier 1 analyst, I am very familiar with parsing security telemetry and tracing suspicious behaviors in distributed cloud environments. We can streamline your triage workflow using custom scripts to quickly isolate anomalies before they impact production. What primary SIEM or log management tools are you currently relying on for your telemetry data?"
+    },
     {
       "id": "remotive-2091138",
       "title": "Senior React Full-stack Developer (Lemon.io)",
@@ -29,11 +69,49 @@
       ],
       "first_seen_at": "2026-12-20T13:09:37.403847+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs an experienced full-stack engineer to integrate into their existing development teams for various client projects.",
-      "proposal_draft": "I have extensive experience building custom AI apps and interactive dashboards using React and Next.js. My background includes both UI/UX design and backend workflow automation. What is the primary tech stack and project management methodology used for your current client engagements? Best,\nRoee"
+      "client_problem": "Lemon.io is looking to match experienced senior React full-stack developers with funded startups and tech companies.",
+      "proposal_draft": "I noticed you are matching senior React developers with growing engineering teams needing front-end and full-stack support. I build high-performance web applications using React, Next.js, and modern TypeScript architectures with a strong focus on clean UI/UX. We can spin up responsive dashboards or feature sets very quickly without bloated boilerplate. What frontend state management library or tooling do you typically prefer for your client apps?"
     },
     {
-      "id": "wwr-669274076",
+      "id": "jobicy-170509",
+      "title": "Test Automation Engineer (f/m/d) (ecosio)",
+      "platform": "Jobicy (Live Cloud)",
+      "track": "ai_automation",
+      "url": "https://jobicy.com/jobs/170509-test-automation-engineer-f-m-d-2",
+      "posted_at": "2026-12-22",
+      "budget": "Remote / Contract",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 75,
+      "skills": [
+        "Automation"
+      ],
+      "first_seen_at": "2026-12-22T14:53:08.098922+00:00",
+      "poc_blueprint": "",
+      "client_problem": "ecosio needs a test automation engineer to support their B2B integration, electronic data interchange, and e-invoicing platforms.",
+      "proposal_draft": "I saw your opening for a test automation engineer to maintain reliability across your B2B integration and EDI services. I build robust testing pipelines and automation scripts using Python to catch regressions early in data-heavy environments. We can set up continuous validation checks to ensure your XML and EDI message payloads process without errors. What framework are you currently using for your automated test suites?"
+    },
+    {
+      "id": "remoteok-1139350",
+      "title": "Full Stack Engineer II - Infrastructure Team (Remote) (CrowdStrike)",
+      "platform": "RemoteOK (Live Cloud)",
+      "track": "web_dashboards",
+      "url": "https://remoteOK.com/remote-jobs/remote-full-stack-engineer-ii-infrastructure-team-remote-crowdstrike-1139350",
+      "posted_at": "2026-12-21",
+      "budget": "Remote / Competitive",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 75,
+      "skills": [
+        "Full Stack"
+      ],
+      "first_seen_at": "2026-12-22T14:53:08.098922+00:00",
+      "poc_blueprint": "",
+      "client_problem": "CrowdStrike needs a full stack engineer for their infrastructure team to support large-scale distributed systems processing massive daily event traffic.",
+      "proposal_draft": "I saw your infrastructure team is looking for a full stack engineer to build reliable systems handling massive daily traffic volumes. I develop scalable web applications and backend services with a focus on performance, clean APIs, and maintainable code. We can optimize your internal tooling or monitoring dashboards to make managing distributed infrastructure easier. What database technologies are powering your core infrastructure stack right now?"
+    },
+    {
+      "id": "wwr-79379613",
       "title": "EVERSANA: VP, Product Design – AI Agency",
       "platform": "WeWorkRemotely (Live Cloud)",
       "track": "web_dashboards",
@@ -49,27 +127,8 @@
       ],
       "first_seen_at": "2026-12-19T13:03:01.578522+00:00",
       "poc_blueprint": "",
-      "client_problem": "The agency is looking for a design leader to oversee product strategy and AI-driven marketing solutions for life sciences clients.",
-      "proposal_draft": "I combine product design expertise with hands-on AI automation to build functional interfaces and data-driven dashboards. I can help bridge the gap between high-level product strategy and the technical implementation of AI features. Are you looking for someone to lead the design system or to also handle the technical prototyping of these AI tools? Best,\nRoee"
-    },
-    {
-      "id": "jobicy-170268",
-      "title": "Data Engineering Tech Lead - freelance (Lingaro)",
-      "platform": "Jobicy (Live Cloud)",
-      "track": "web_dashboards",
-      "url": "https://jobicy.com/jobs/170268-data-engineering-tech-lead-freelance",
-      "posted_at": "2026-12-21",
-      "budget": "Remote / Contract",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 67,
-      "skills": [
-        "Analytics"
-      ],
-      "first_seen_at": "2026-12-21T16:45:39.239975+00:00",
-      "poc_blueprint": "",
-      "client_problem": "The company requires a technical lead to manage data engineering projects on a freelance basis.",
-      "proposal_draft": "I specialize in building automated data workflows and interactive analytics dashboards that visualize complex datasets. My experience includes integrating Python-based pipelines with modern frontend interfaces for better data accessibility. What are the specific data sources and cloud infrastructure requirements for your current pipeline projects? Best,\nRoee"
+      "client_problem": "EVERSANA is seeking a VP of product design to lead creative and data analytics services within their life sciences marketing agency.",
+      "proposal_draft": "I saw your agency is looking for a product design leader to shape enterprise solutions and data analytics workflows for the life sciences sector. I design and build custom dashboards, data visualization tools, and clean user interfaces in Figma and Next.js. We can establish a streamlined design system that translates complex data into intuitive user experiences. How large is the current design team you would be managing?"
     },
     {
       "id": "remoteok-1139269",
@@ -89,148 +148,8 @@
       ],
       "first_seen_at": "2026-12-20T13:09:37.403847+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs a tax professional with technical skills to integrate AI into their advisory services.",
-      "proposal_draft": "I build custom AI agents and automated workflows that can be tailored to handle complex domain-specific knowledge like tax advisory. I can help bridge the gap between your tax expertise and the technical implementation of AI-driven client tools. How are you currently managing your document ingestion and knowledge retrieval processes for these AI solutions? Best,\nRoee"
-    },
-    {
-      "id": "jobicy-170273",
-      "title": "LLM Engineer — Post-Training (Remote - Turkey) (EverAI)",
-      "platform": "Jobicy (Live Cloud)",
-      "track": "ai_automation",
-      "url": "https://jobicy.com/jobs/170273-llm-engineer-post-training-remote-turkey",
-      "posted_at": "2026-12-21",
-      "budget": "Remote / Contract",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 64,
-      "skills": [
-        "Llm",
-        "Ai"
-      ],
-      "first_seen_at": "2026-12-21T16:45:39.239975+00:00",
-      "poc_blueprint": "",
-      "client_problem": "The company is looking for an engineer to work on post-training processes for their large-scale AI companionship platform.",
-      "proposal_draft": "I have a strong background in AI automation and Python workflows which can be applied to post-training optimization tasks. I am comfortable working with large-scale systems and building the necessary tooling to support model performance. What specific post-training techniques or frameworks are you currently prioritizing in your development cycle? Best,\nRoee"
-    },
-    {
-      "id": "jobicy-170271",
-      "title": "LLM Engineer — Post-Training (Remote - Serbia) (EverAI)",
-      "platform": "Jobicy (Live Cloud)",
-      "track": "ai_automation",
-      "url": "https://jobicy.com/jobs/170271-llm-engineer-post-training-remote-serbia",
-      "posted_at": "2026-12-21",
-      "budget": "Remote / Contract",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 64,
-      "skills": [
-        "Llm",
-        "Ai"
-      ],
-      "first_seen_at": "2026-12-21T16:45:39.239975+00:00",
-      "poc_blueprint": "",
-      "client_problem": "The company is looking for an engineer to work on post-training processes for their large-scale AI companionship platform.",
-      "proposal_draft": "I have a strong background in AI automation and Python workflows which can be applied to post-training optimization tasks. I am comfortable working with large-scale systems and building the necessary tooling to support model performance. What specific post-training techniques or frameworks are you currently prioritizing in your development cycle? Best,\nRoee"
-    },
-    {
-      "id": "jobicy-170269",
-      "title": "LLM Engineer — Post-Training (Remote - Ireland) (EverAI)",
-      "platform": "Jobicy (Live Cloud)",
-      "track": "ai_automation",
-      "url": "https://jobicy.com/jobs/170269-llm-engineer-post-training-remote-ireland",
-      "posted_at": "2026-12-21",
-      "budget": "Remote / Contract",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 64,
-      "skills": [
-        "Llm",
-        "Ai"
-      ],
-      "first_seen_at": "2026-12-21T16:45:39.239975+00:00",
-      "poc_blueprint": "",
-      "client_problem": "The company is looking for an engineer to work on post-training processes for their large-scale AI companionship platform.",
-      "proposal_draft": "I have a strong background in AI automation and Python workflows which can be applied to post-training optimization tasks. I am comfortable working with large-scale systems and building the necessary tooling to support model performance. What specific post-training techniques or frameworks are you currently prioritizing in your development cycle? Best,\nRoee"
-    },
-    {
-      "id": "jobicy-170266",
-      "title": "LLM Engineer — Post-Training (Remote - Czech Republic) (EverAI)",
-      "platform": "Jobicy (Live Cloud)",
-      "track": "ai_automation",
-      "url": "https://jobicy.com/jobs/170266-llm-engineer-post-training-remote-czech-republic",
-      "posted_at": "2026-12-21",
-      "budget": "Remote / Contract",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 64,
-      "skills": [
-        "Llm",
-        "Ai"
-      ],
-      "first_seen_at": "2026-12-21T16:45:39.239975+00:00",
-      "poc_blueprint": "",
-      "client_problem": "The company is looking for an engineer to work on post-training processes for their large-scale AI companionship platform.",
-      "proposal_draft": "I have a strong background in AI automation and Python workflows which can be applied to post-training optimization tasks. I am comfortable working with large-scale systems and building the necessary tooling to support model performance. What specific post-training techniques or frameworks are you currently prioritizing in your development cycle? Best,\nRoee"
-    },
-    {
-      "id": "jobicy-170263",
-      "title": "LLM Engineer — Post-Training (Remote - Romania) (EverAI)",
-      "platform": "Jobicy (Live Cloud)",
-      "track": "ai_automation",
-      "url": "https://jobicy.com/jobs/170263-llm-engineer-post-training-remote-romania",
-      "posted_at": "2026-12-21",
-      "budget": "Remote / Contract",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 64,
-      "skills": [
-        "Llm",
-        "Ai"
-      ],
-      "first_seen_at": "2026-12-21T16:45:39.239975+00:00",
-      "poc_blueprint": "",
-      "client_problem": "The company is looking for an engineer to work on post-training processes for their large-scale AI companionship platform.",
-      "proposal_draft": "I have a strong background in AI automation and Python workflows which can be applied to post-training optimization tasks. I am comfortable working with large-scale systems and building the necessary tooling to support model performance. What specific post-training techniques or frameworks are you currently prioritizing in your development cycle? Best,\nRoee"
-    },
-    {
-      "id": "jobicy-170258",
-      "title": "LLM Engineer — Post-Training (Remote - Greece) (EverAI)",
-      "platform": "Jobicy (Live Cloud)",
-      "track": "ai_automation",
-      "url": "https://jobicy.com/jobs/170258-llm-engineer-post-training-remote-greece",
-      "posted_at": "2026-12-21",
-      "budget": "Remote / Contract",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 64,
-      "skills": [
-        "Llm",
-        "Ai"
-      ],
-      "first_seen_at": "2026-12-21T16:45:39.239975+00:00",
-      "poc_blueprint": "",
-      "client_problem": "The company is looking for an engineer to work on post-training processes for their large-scale AI companionship platform.",
-      "proposal_draft": "I have a strong background in AI automation and Python workflows which can be applied to post-training optimization tasks. I am comfortable working with large-scale systems and building the necessary tooling to support model performance. What specific post-training techniques or frameworks are you currently prioritizing in your development cycle? Best,\nRoee"
-    },
-    {
-      "id": "jobicy-170250",
-      "title": "LLM Engineer — Post-Training (Remote - Ukraine) (EverAI)",
-      "platform": "Jobicy (Live Cloud)",
-      "track": "ai_automation",
-      "url": "https://jobicy.com/jobs/170250-llm-engineer-post-training-remote-ukraine",
-      "posted_at": "2026-12-21",
-      "budget": "Remote / Contract",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 64,
-      "skills": [
-        "Llm",
-        "Ai"
-      ],
-      "first_seen_at": "2026-12-21T16:45:39.239975+00:00",
-      "poc_blueprint": "",
-      "client_problem": "The company is looking for an engineer to work on post-training processes for their large-scale AI companionship platform.",
-      "proposal_draft": "I have a strong background in AI automation and Python workflows which can be applied to post-training optimization tasks. I am comfortable working with large-scale systems and building the necessary tooling to support model performance. What specific post-training techniques or frameworks are you currently prioritizing in your development cycle? Best,\nRoee"
+      "client_problem": "Thomson Reuters is seeking an AI solutions specialist editor to bridge tax advisory expertise with applied artificial intelligence applications.",
+      "proposal_draft": "I saw you are looking for a tax professional with applied AI experience to help shape intelligent solutions for customer use cases. I build custom AI agents and automation workflows that parse complex domain data and deliver structured insights. We can design evaluation loops to ensure the AI outputs remain accurate against strict compliance standards. What specific tax knowledge domains will the AI tool be focusing on first?"
     },
     {
       "id": "remoteok-1139276",
@@ -248,8 +167,8 @@
       ],
       "first_seen_at": "2026-12-21T22:50:29.898597+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs an engineer to build and maintain AI-native systems for their security platform.",
-      "proposal_draft": "I have experience as a SOC Tier 1 Analyst and AI automation builder, which allows me to bridge the gap between security operations and AI-driven automation. I can help build robust workflows that improve incident response and system monitoring. What specific AI models or frameworks are you currently integrating into your security SDLC? Best,\nRoee"
+      "client_problem": "CrowdStrike is hiring a software engineer to build AI-driven tools for their software development lifecycle and distributed security platforms.",
+      "proposal_draft": "I saw your engineering team is building AI-native tooling to improve your internal software development lifecycle workflows. I frequently build custom LLM-powered utilities, Python automation scripts, and internal developer dashboards. We can integrate these AI agents directly into your existing development pipelines to speed up repetitive tasks. What version control and CI/CD platforms are you currently using?"
     },
     {
       "id": "remoteok-1139237",
@@ -267,8 +186,8 @@
       ],
       "first_seen_at": "2026-12-21T22:50:29.898597+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs a full-stack engineer to work on infrastructure and internal tooling for their security platform.",
-      "proposal_draft": "I build custom admin panels and interactive dashboards that help teams manage complex infrastructure and security data. My experience with n8n and Python allows me to automate the backend processes that support these interfaces. What is your preferred frontend framework for the internal tools you are currently developing? Best,\nRoee"
+      "client_problem": "CrowdStrike requires a full stack engineer for their infrastructure team to help maintain and scale large distributed security systems.",
+      "proposal_draft": "I saw your infrastructure team has an opening for a full stack engineer experienced with large-scale distributed environments. I build responsive web interfaces and backend microservices designed for high availability and clean data flow. We can build custom internal monitoring panels to help your engineers track system health more effectively. Are you primarily working with Node.js or Python on the backend services?"
     },
     {
       "id": "remoteok-1139236",
@@ -289,8 +208,29 @@
       ],
       "first_seen_at": "2026-12-21T22:50:29.898597+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs a senior full-stack engineer proficient in C#/.NET and Angular to support their safety technology solutions.",
-      "proposal_draft": "I have extensive experience developing complex web dashboards and interfaces that require high reliability and performance. While my primary focus is often on modern JS frameworks, I am comfortable integrating with .NET backends to deliver robust user experiences. How are you currently handling the state management and data visualization requirements within your Angular applications? Best,\nRoee"
+      "client_problem": "Motorola Solutions is looking for a senior full stack software engineer proficient in C#, .NET, and Angular to build public safety technologies.",
+      "proposal_draft": "I saw you are looking for a senior full stack engineer with C# .NET and Angular experience to build mission-critical safety systems. I design and develop robust enterprise applications with structured backend APIs and clean, modular frontend interfaces. We can refactor legacy modules or add new feature sets while keeping performance high. What version of .NET and Angular are your current applications running on?"
+    },
+    {
+      "id": "remoteok-1139332",
+      "title": "Senior Manager, Product Design - AI (Buildertrend)",
+      "platform": "RemoteOK (Live Cloud)",
+      "track": "ai_automation",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-manager-product-design-ai-buildertrend-1139332",
+      "posted_at": "2026-12-20",
+      "budget": "Remote / Competitive",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 55,
+      "skills": [
+        "Ai",
+        "Ai Agent",
+        "Workflow"
+      ],
+      "first_seen_at": "2026-12-22T14:53:08.098922+00:00",
+      "poc_blueprint": "",
+      "client_problem": "Buildertrend needs a senior manager of product design to lead the user experience for AI agents managing construction business operations.",
+      "proposal_draft": "I saw you are looking for a product design leader to shape how users interact with AI agents in the construction management space. I design intuitive user interfaces and dashboards that make complex AI interactions clear and trustworthy for end users. We can prototype agent feedback loops in Figma to test different conversational and UI paradigms. What core tasks are the AI agents primarily handling for the builders right now?"
     }
   ]
 }
