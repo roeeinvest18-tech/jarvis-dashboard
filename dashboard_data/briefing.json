@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:27:36.795805+00:00",
+  "generated_at": "2026-12-23T14:47:26.259683+00:00",
   "date": "2026-12-23",
   "market": {
     "regime": "RISK-ON",
@@ -32,28 +32,28 @@
   },
   "jobs": [
     {
-      "id": "remoteok-1139366",
-      "title": "Incident Response Analyst (UV Cyber)",
-      "platform": "RemoteOK (Live Cloud)",
-      "match_score": 84,
+      "id": "jobicy-170812",
+      "title": "Process Automation Specialist (Nebius)",
+      "platform": "Jobicy (Live Cloud)",
+      "match_score": 81,
       "has_poc": false,
       "poc_live_url": ""
     },
     {
-      "id": "remotive-2091138",
-      "title": "Senior React Full-stack Developer (Lemon.io)",
-      "platform": "Remotive (Live Cloud)",
-      "match_score": 79,
+      "id": "jobicy-170775",
+      "title": "Cyber Incident Commander | NDA (GT)",
+      "platform": "Jobicy (Live Cloud)",
+      "match_score": 81,
       "has_poc": false,
       "poc_live_url": ""
     }
   ],
   "content": {
-    "id": "post-1-1797974152",
-    "topic": "Cloudflare Autonomous WAF and stateful detection of agentic attacks",
+    "id": "post-1-1798037244",
+    "topic": "ServiceNow AI Platform Zero-Day CVE-2026-138442",
     "category": "cyber_soc",
-    "opening_hook": "אם ה WAF שלכם עדיין מחפש רק SQL injection בודד, אתם מפספסים את התמונה הגדולה.",
-    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1797974152-cloudflare-autonomous/"
+    "opening_hook": "כשפלטפורמות AI הופכות לליבה של הארגון, ה Sandbox הוא כבר לא רק המלצה, הוא קו ההגנה האחרון.",
+    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798037244-servicenow-ai-platfor/"
   },
   "painpoint": {
     "title_en": "Aesthetic Digital Planners and Calendars for Tablets and Smart Displays",
@@ -64,31 +64,31 @@
   },
   "labs_builds": [
     {
-      "slug": "ecom-personalized-pet-portraits-and-kept-mer",
-      "kind": "ecom_kit",
-      "title": "Personalized Pet Portraits and Kept Merchandise with Instant Preview",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-personalized-pet-portraits-and-kept-mer/",
+      "slug": "post-post-4-1798037244-safety-cases-for-rese",
+      "kind": "content_pack",
+      "title": "Safety Cases for Research Workloads at OpenAI",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1798037244-safety-cases-for-rese/",
       "status": "live"
     },
     {
-      "slug": "post-post-4-1797974152-efficiency-gains-and",
+      "slug": "post-post-3-1798037244-acquisition-of-openha",
       "kind": "content_pack",
-      "title": "Efficiency gains and cost reduction in GPT-6.3 Astra and Claude 5.6",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1797974152-efficiency-gains-and/",
+      "title": "Acquisition of OpenHands by micro1",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1798037244-acquisition-of-openha/",
       "status": "live"
     },
     {
-      "slug": "post-post-3-1797974152-targeting-of-non-prod",
+      "slug": "post-post-2-1798037244-cryptogrep-for-post-q",
       "kind": "content_pack",
-      "title": "Targeting of non-production environments by AI-powered frameworks",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1797974152-targeting-of-non-prod/",
+      "title": "Cryptogrep for Post-Quantum Migration",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1798037244-cryptogrep-for-post-q/",
       "status": "live"
     },
     {
-      "slug": "post-post-2-1797974152-anthropic-s-new-restr",
+      "slug": "post-post-1-1798037244-servicenow-ai-platfor",
       "kind": "content_pack",
-      "title": "Anthropic's new restrictions on LLM pretraining research",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797974152-anthropic-s-new-restr/",
+      "title": "ServiceNow AI Platform Zero-Day CVE-2026-138442",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798037244-servicenow-ai-platfor/",
       "status": "live"
     }
   ]

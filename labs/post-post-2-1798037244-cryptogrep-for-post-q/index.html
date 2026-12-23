@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; connect-src 'self' https://*.workers.dev https://*.up.railway.app; object-src 'none'; base-uri 'self'; frame-ancestors 'none'">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Intelligent UI in ChatGPT architecture — Publish Pack</title>
+  <title>Cryptogrep for Post-Quantum Migration — Publish Pack</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -22,20 +22,22 @@
 
       <section class="card" dir="rtl">
         <h2 style="margin:0 0 8px; font-size:1rem;">2. פוסט מוכן + תגובה ראשונה</h2>
-        <pre id="post-body">המעבר של ChatGPT לממשק חכם מבוסס קומפיילר צד שרת הוא שיעור מאלף בארכיטקטורת מערכות AI. במקום להסתמך רק על טקסט, OpenAI בנו מנגנון שכולל קומפיילר צד שרת ו Runtime בצד הלקוח, מה שמאפשר להם להציג רכיבי ממשק נייטיב שנוצרים בזמן אמת. נראה טוב יותר, זה מאפשר למודל לשלוט במבנה המידע בצורה הרבה יותר מדוייקת.
+        <pre id="post-body">החבר&#x27;ה ב Trail of Bits שחררו כלי חדש בשם Cryptogrep, והוא פותר בעיה הנדסית אמיתית: איך סורקים בסיס קוד ענק כדי להבין איזה אלגוריתמים קריפטוגרפיים באמת בשימוש.
 
-בתכלס, עבור מפתחים שבוני סוכני AI, זה אומר שהעתיד הוא לא רק בטקסט אלא בפורמטים מובנים שמאפשרים למודל להפעיל רכיבי ממשק מורכבים. אם אתם בונים סוכנים שצריכים להציג מידע למשתמש, כדאי לשקול ארכיטקטורה שמפרידה בין ה Logic של המודל לבין ה Rendering של הממשק באמצעות פורמט מוגדר מראש. זה הופך את האינטראקציה להרבה יותר עשירה ופחות תלויה בפרשנות של המודל לטקסט חופשי.
+במקום לנחש, הכלי הזה עושה Static Analysis ומייצר CBOM, שזה בעצם ביל אוף מטיריאלס קריפטוגרפי, שמאפשר לכם לראות בדיוק איפה מוטמעים אלגוריתמים כמו ChaCha20 או AES-256.
 
-מישהו כבר התנסה בבניית ממשק מבוסס רכיבים דינמיים שנוצרים על ידי LLM?
+בתכלס, זה אומר שצוותי אבטחה יכולים סוף סוף להפסיק לעבוד עם רשימות ידניות ולעבור לאוטומציה שמזהה חולשות בממשקים קריפטוגרפיים לפני שהן הופכות לסיכון.
 
-#AI #OpenAI #SoftwareArchitecture #Frontend #LLM</pre>
+זה כלי שחוסך המון זמן ב Code Review ומאפשר למפתחים להבין את ה Inventory שלהם ברמת ה JSON או ה SARIF.
+
+האם אתם יודעים להגיד היום איזה ספריות קריפטוגרפיות מותקנות אצלכם ב CI/CD?</pre>
         <div class="btns" dir="ltr">
           <button type="button" id="btn-copy-post">Copy Post Text</button>
           <button type="button" class="ghost" id="btn-copy-comment">Copy 1st Comment Link</button>
         </div>
         <p style="font-size:12px; color:var(--ink2); margin:14px 0 4px;">תגובה ראשונה (לשמירה על חשיפה אורגנית):</p>
-        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך OpenAI:
-https://openai.com/index/how-we-built-intelligent-ui</pre>
+        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך Trail of Bits:
+https://blog.trailofbits.com/2026/12/23/its-10-p.m.-do-you-know-what-your-crypto-is-doing/</pre>
         <div id="pack-status" dir="ltr" style="font-size:13px; color:#5ec28f; min-height:20px; margin-top:8px;"></div>
       </section>
     </div>
