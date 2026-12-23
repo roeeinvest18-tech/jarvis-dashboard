@@ -1,13 +1,29 @@
 {
-  "generated_at": "2026-12-22T21:15:54.033813+00:00",
+  "generated_at": "2026-12-23T13:27:36.607449+00:00",
   "stats": {
     "total_live": 21,
     "saas_mvp": 0,
-    "ecom_kit": 2,
+    "ecom_kit": 3,
     "job_poc": 0,
-    "content_pack": 19
+    "content_pack": 18
   },
   "builds": [
+    {
+      "id": "ecom-personalized-pet-portraits-and-kept-mer",
+      "slug": "ecom-personalized-pet-portraits-and-kept-mer",
+      "kind": "ecom_kit",
+      "track": "ecommerce",
+      "title": "Personalized Pet Portraits and Kept Merchandise with Instant Preview",
+      "summary": "Retail $45 · 60% margin · Max CAC $14",
+      "score": 92,
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-personalized-pet-portraits-and-kept-mer/",
+      "source_id": "pp-ecom-personalized-pet-portraits-and-kept",
+      "status": "live",
+      "human_gate_required": true,
+      "files_count": 6,
+      "created_at": "2026-12-23T13:27:36.587736+00:00",
+      "updated_at": "2026-12-23T13:27:36.587736+00:00"
+    },
     {
       "id": "post-post-4-1797974152-efficiency-gains-and",
       "slug": "post-post-4-1797974152-efficiency-gains-and",
@@ -327,22 +343,6 @@
       "files_count": 5,
       "created_at": "2026-12-20T19:48:46.998502+00:00",
       "updated_at": "2026-12-20T19:48:46.998502+00:00"
-    },
-    {
-      "id": "post-post-2-1797796126-agent-governance-and",
-      "slug": "post-post-2-1797796126-agent-governance-and",
-      "kind": "content_pack",
-      "track": "ai_agents",
-      "title": "Agent Governance and the evolution of Open SWE to Robin",
-      "summary": "ההבדל בין סוכן AI שעובד איתך לבין סוכן שעובד לבד הוא הרבה מעבר ל Prompt, הוא נמצא בארכיטקטורת ההרשאות.",
-      "score": 90,
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797796126-agent-governance-and/",
-      "source_id": "post-2-1797796126",
-      "status": "live",
-      "human_gate_required": true,
-      "files_count": 5,
-      "created_at": "2026-12-20T19:48:46.962275+00:00",
-      "updated_at": "2026-12-20T19:48:46.962275+00:00"
     }
   ]
 }
