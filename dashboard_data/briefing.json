@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T14:47:26.259683+00:00",
+  "generated_at": "2026-12-23T20:39:33.382988+00:00",
   "date": "2026-12-23",
   "market": {
     "regime": "RISK-ON",
@@ -56,10 +56,10 @@
     "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798037244-servicenow-ai-platfor/"
   },
   "painpoint": {
-    "title_en": "Aesthetic Digital Planners and Calendars for Tablets and Smart Displays",
-    "title_he": "לוחות שנה ויומנים דיגיטליים מעוצבים לטאבלטים ומסכים חכמים",
-    "validation_score": 94,
-    "weekend_mvp_verdict_en": "Days 1-4: Build digital planner in InDesign and export hyperlinked PDFs. Days 5-7: Launch Etsy and Gumroad stores with optimized SEO. Days 8-14: Publish TikTok and Reels videos to acquire the first 10 buyers.",
+    "title_en": "Instant AI Personalized Pet Memorial Gifts and Merchandise",
+    "title_he": "מוצרי הנצחה ומתנות לחיות מחמד בעיצוב אישי מיידי",
+    "validation_score": 88,
+    "weekend_mvp_verdict_en": "Build Shopify store in 3 days, connect Printify API, install preview widget, and launch TikTok ads by day 10.",
     "mvp_live_url": ""
   },
   "labs_builds": [
