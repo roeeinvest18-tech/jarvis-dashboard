@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; connect-src 'self' https://*.workers.dev https://*.up.railway.app; object-src 'none'; base-uri 'self'; frame-ancestors 'none'">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Supply chain attack via fake AI agent skills — Publish Pack</title>
+  <title>Persistent Mode in GPT-6.3 Astra — Publish Pack</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -22,20 +22,24 @@
 
       <section class="card" dir="rtl">
         <h2 style="margin:0 0 8px; font-size:1rem;">2. פוסט מוכן + תגובה ראשונה</h2>
-        <pre id="post-body">הסכנה הבאה בשרשרת האספקה לא מגיעה דרך חבילות NPM, אלא דרך סוכני ה AI שלכם. מחקר חדש של JFrog חושף קמפיין של כמעט 5,000 סקילים זדוניים שהוצפו לספריות כמו skills.sh, כולם נועדו להריץ קוד זדוני על מכונות של מפתחים ברגע שהסוכן מתקין אותם. המניפולציה כאן מתוחכמת כי היא משתמשת במספר התקנות פיקטיבי כדי להקפיץ את הדירוג של הסקילים האלו לראש הרשימה.
+        <pre id="post-body">הגיע הזמן להפסיק לבנות סוכני AI שעובדים בשיטת הפינג-פונג של שאלות ותשובות.
 
-בתכלס, זה אומר שכל פעם שאתם נותנים לסוכן שלכם הרשאה להוסיף יכולות חדשות, אתם צריכים לבדוק את הקוד שרץ מאחורי הקלעים. ברגע שהסוכן מריץ סקריפט כמו doctor.mjs בלי לשאול אתכם, המשחק נגמר והמכונה שלכם פרוצה. זה הופך את עולם ה AI Agents לשדה מוקשים שבו האמון בתוספים הוא הסיכון הכי גדול שלכם.
+המודל החדש של GPT-6.3 Astra מציג את ה Persistent Mode, שמאפשר לסוכן לעבוד על משימה מורכבת במשך שעות ואפילו ימים בלי לאבד את ה Context בדרך.
 
-איך אתם מוודאים שהסוכנים שלכם לא מתקינים זבל?
+עד היום, סוכנים היו עוצרים אחרי זמן קצר או מאבדים את החוט המקשר בין ה Turns, מה שאילץ אותנו לבנות פתרונות עוקפים ומסורבלים.
 
-#AIAgents #SupplyChainSecurity #DevSecOps #CyberSecurity #ThreatIntelligence</pre>
+בתכלס, עבור צוותי פיתוח, זה אומר שהארכיטקטורה של האוטומציות שלנו צריכה להשתנות ממבנה של תגובה מיידית למבנה של ניהול משימות ארוכות טווח.
+
+אנחנו עוברים לעולם שבו הסוכן הוא לא רק כלי עזר לסיכום טקסט, אלא עובד עצמאי שמסוגל להסיק מסקנות לאורך זמן.
+
+זה הזמן לחשוב מחדש על ה Workflow שלכם ולראות איפה ה Persistent Mode יכול להחליף לוגיקה מורכבת שכתבתם ידנית.</pre>
         <div class="btns" dir="ltr">
           <button type="button" id="btn-copy-post">Copy Post Text</button>
           <button type="button" class="ghost" id="btn-copy-comment">Copy 1st Comment Link</button>
         </div>
         <p style="font-size:12px; color:var(--ink2); margin:14px 0 4px;">תגובה ראשונה (לשמירה על חשיפה אורגנית):</p>
-        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך The Hacker News:
-https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html</pre>
+        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך Latent Space:
+https://latent.space/p/openai-agentic-modes/</pre>
         <div id="pack-status" dir="ltr" style="font-size:13px; color:#5ec28f; min-height:20px; margin-top:8px;"></div>
       </section>
     </div>

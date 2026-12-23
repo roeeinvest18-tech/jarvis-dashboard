@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T20:39:33.382988+00:00",
+  "generated_at": "2026-12-23T21:05:51.125081+00:00",
   "date": "2026-12-23",
   "market": {
     "regime": "RISK-ON",
@@ -32,28 +32,28 @@
   },
   "jobs": [
     {
-      "id": "jobicy-170812",
-      "title": "Process Automation Specialist (Nebius)",
-      "platform": "Jobicy (Live Cloud)",
-      "match_score": 81,
+      "id": "wwr-440688814",
+      "title": "M-Files: AI Solutions Engineer - US",
+      "platform": "WeWorkRemotely (Live Cloud)",
+      "match_score": 84,
       "has_poc": false,
       "poc_live_url": ""
     },
     {
-      "id": "jobicy-170775",
-      "title": "Cyber Incident Commander | NDA (GT)",
-      "platform": "Jobicy (Live Cloud)",
+      "id": "arbeitnow-remote-ai-translation-quality-reviewer-french-ital",
+      "title": "AI Translation Quality Reviewer - French & Italian (Independent Contractor) (Cloudfactory)",
+      "platform": "Arbeitnow Remote (Live Cloud)",
       "match_score": 81,
       "has_poc": false,
       "poc_live_url": ""
     }
   ],
   "content": {
-    "id": "post-1-1798037244",
-    "topic": "ServiceNow AI Platform Zero-Day CVE-2026-138442",
+    "id": "post-1-1798059950",
+    "topic": "TEPD disaggregation in LLM serving",
     "category": "cyber_soc",
-    "opening_hook": "כשפלטפורמות AI הופכות לליבה של הארגון, ה Sandbox הוא כבר לא רק המלצה, הוא קו ההגנה האחרון.",
-    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798037244-servicenow-ai-platfor/"
+    "opening_hook": "כשמריצים מודלי שפה בסקייל, ה Bottleneck הוא כמעט אף פעם לא איפה שחשבתם.",
+    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798059950-tepd-disaggregation-i/"
   },
   "painpoint": {
     "title_en": "Instant AI Personalized Pet Memorial Gifts and Merchandise",
@@ -64,31 +64,31 @@
   },
   "labs_builds": [
     {
-      "slug": "post-post-4-1798037244-safety-cases-for-rese",
+      "slug": "post-post-4-1798059950-claude-code-adoption",
       "kind": "content_pack",
-      "title": "Safety Cases for Research Workloads at OpenAI",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1798037244-safety-cases-for-rese/",
+      "title": "Claude Code adoption and coding agents",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1798059950-claude-code-adoption/",
       "status": "live"
     },
     {
-      "slug": "post-post-3-1798037244-acquisition-of-openha",
+      "slug": "post-post-3-1798059950-ai-powered-attacks-on",
       "kind": "content_pack",
-      "title": "Acquisition of OpenHands by micro1",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1798037244-acquisition-of-openha/",
+      "title": "AI-powered attacks on network infrastructure",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1798059950-ai-powered-attacks-on/",
       "status": "live"
     },
     {
-      "slug": "post-post-2-1798037244-cryptogrep-for-post-q",
+      "slug": "post-post-2-1798059950-persistent-mode-in-gp",
       "kind": "content_pack",
-      "title": "Cryptogrep for Post-Quantum Migration",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1798037244-cryptogrep-for-post-q/",
+      "title": "Persistent Mode in GPT-6.3 Astra",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1798059950-persistent-mode-in-gp/",
       "status": "live"
     },
     {
-      "slug": "post-post-1-1798037244-servicenow-ai-platfor",
+      "slug": "post-post-1-1798059950-tepd-disaggregation-i",
       "kind": "content_pack",
-      "title": "ServiceNow AI Platform Zero-Day CVE-2026-138442",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798037244-servicenow-ai-platfor/",
+      "title": "TEPD disaggregation in LLM serving",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798059950-tepd-disaggregation-i/",
       "status": "live"
     }
   ]

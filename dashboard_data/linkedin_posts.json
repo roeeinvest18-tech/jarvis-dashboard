@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T14:47:24.906090+00:00",
+  "generated_at": "2026-12-23T21:05:50.067412+00:00",
   "stats": {
     "total_drafted": 4,
     "cyber_count": 2,
@@ -7,92 +7,92 @@
   },
   "posts": [
     {
-      "id": "post-1-1798037244",
-      "topic": "ServiceNow AI Platform Zero-Day CVE-2026-138442",
+      "id": "post-1-1798059950",
+      "topic": "TEPD disaggregation in LLM serving",
       "category": "cyber_soc",
-      "source_url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
-      "source_platform": "BleepingComputer (Security & Incidents)",
-      "posted_at": "Updated 2026-12-23 (Auto)",
-      "credibility_score": "10/10",
-      "credibility_rationale": "Reported by BleepingComputer with specific CVE identifier and confirmation from CISA regarding active exploitation.",
-      "key_takeaways": [
-        "Sandbox escape vulnerability in ServiceNow AI Platform.",
-        "Allows unauthenticated RCE on unpatched instances.",
-        "CISA has mandated patching for federal agencies."
-      ],
-      "post_angle": "SOC & Ops: Focus on the reality of managing vulnerabilities in AI-integrated enterprise platforms.",
-      "opening_hook": "כשפלטפורמות AI הופכות לליבה של הארגון, ה Sandbox הוא כבר לא רק המלצה, הוא קו ההגנה האחרון.",
-      "linkedin_post": "ראינו לא מעט מקרים של חולשות ב Now Platform, אבל ה Zero-Day האחרון שדווח, CVE-2026-138442, הוא תזכורת כואבת למה שקורה כשסביבת ה AI לא מבודדת מספיק.\n\nמדובר בפרצה שמאפשרת לכל תוקף לא מאומת לעקוף את ה Script Sandbox ולהריץ קוד שרירותי על האינסטנס שלכם.\n\nבפועל, זה אומר שצוותי ה SOC צריכים להסתכל על ה AI Platform לא כעל כלי עזר, אלא כעל נקודת כניסה קריטית שדורשת ניטור הדוק ו Patching מיידי.\n\nאם אתם מריצים גרסאות On-premise או Self-hosted, אל תחכו ל Maintenance Window הקרוב, תעדכנו את המערכות עכשיו כי התוקפים כבר בשטח.\n\nהאם האוטומציות שלכם ב SOC יודעות לזהות חריגות בתוך ה Sandbox של ה AI או שאנחנו עדיין מסתמכים על חתימות מיושנות?",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798037244-servicenow-ai-platfor/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798037244-servicenow-ai-platfor/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:\nhttps://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך BleepingComputer: Sandbox escape vulnerability in ServiceNow AI Platform."
-    },
-    {
-      "id": "post-2-1798037244",
-      "topic": "Cryptogrep for Post-Quantum Migration",
-      "category": "cyber_soc",
-      "source_url": "https://blog.trailofbits.com/2026/12/23/its-10-p.m.-do-you-know-what-your-crypto-is-doing/",
-      "source_platform": "Trail of Bits (Security Research & AI)",
-      "posted_at": "Updated 2026-12-23 (Auto)",
-      "credibility_score": "10/10",
-      "credibility_rationale": "Official release announcement from Trail of Bits, a highly reputable security research firm.",
-      "key_takeaways": [
-        "Inventorying cryptographic algorithms is essential for post-quantum migration.",
-        "Cryptogrep supports 26 libraries across 9 languages.",
-        "Generates CBOM Cryptographic Bill of Materials for visibility."
-      ],
-      "post_angle": "פירוק מנגנון הנדסי: איך בונים נראות לקריפטוגרפיה בתוך קוד מורכב.",
-      "opening_hook": "המעבר לקריפטוגרפיה עמידה לקוונטים לא יקרה ביום אחד, והצעד הראשון הוא להבין מה בכלל רץ לכם ב Production.",
-      "linkedin_post": "החבר'ה ב Trail of Bits שחררו כלי חדש בשם Cryptogrep, והוא פותר בעיה הנדסית אמיתית: איך סורקים בסיס קוד ענק כדי להבין איזה אלגוריתמים קריפטוגרפיים באמת בשימוש.\n\nבמקום לנחש, הכלי הזה עושה Static Analysis ומייצר CBOM, שזה בעצם ביל אוף מטיריאלס קריפטוגרפי, שמאפשר לכם לראות בדיוק איפה מוטמעים אלגוריתמים כמו ChaCha20 או AES-256.\n\nבתכלס, זה אומר שצוותי אבטחה יכולים סוף סוף להפסיק לעבוד עם רשימות ידניות ולעבור לאוטומציה שמזהה חולשות בממשקים קריפטוגרפיים לפני שהן הופכות לסיכון.\n\nזה כלי שחוסך המון זמן ב Code Review ומאפשר למפתחים להבין את ה Inventory שלהם ברמת ה JSON או ה SARIF.\n\nהאם אתם יודעים להגיד היום איזה ספריות קריפטוגרפיות מותקנות אצלכם ב CI/CD?",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1798037244-cryptogrep-for-post-q/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1798037244-cryptogrep-for-post-q/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Trail of Bits:\nhttps://blog.trailofbits.com/2026/12/23/its-10-p.m.-do-you-know-what-your-crypto-is-doing/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Trail of Bits: Inventorying cryptographic algorithms is essential for post-quantum migration."
-    },
-    {
-      "id": "post-3-1798037244",
-      "topic": "Acquisition of OpenHands by micro1",
-      "category": "ai_agents",
-      "source_url": "https://latent.space/p/ainews-openhands-micro1/",
-      "source_platform": "Latent Space (AI Engineering & Agents)",
+      "source_url": "https://blog.cloudflare.com/tepd-disaggregation/",
+      "source_platform": "Cloudflare Blog (Security & Engineering)",
       "posted_at": "Updated 2026-12-23 (Auto)",
       "credibility_score": "9/10",
-      "credibility_rationale": "Detailed analysis from Latent Space, a recognized source for AI engineering trends.",
+      "credibility_rationale": "Direct engineering blog post from Cloudflare detailing specific architectural changes for performance optimization.",
       "key_takeaways": [
-        "OpenHands acquired for over $100M.",
-        "High value placed on real-world agent trajectory data.",
-        "Shift from model-only training to human-correlated workflow data."
+        "Decoupling tokenization and encoding from inference stages improves performance.",
+        "CPU-based tokenization and GPU-based encoding can be scaled independently.",
+        "p95 TTFT reduced by 51.9% using this architecture."
       ],
-      "post_angle": "זווית סקפטית / Reality Check: האם הערך האמיתי של סוכני AI נמצא בקוד או בדאטה?",
-      "opening_hook": "העסקה של OpenHands ב-100 מיליון דולר היא לא רק אקזיט, היא הוכחה שהשוק צמא לדאטה של תהליכי עבודה אמיתיים.",
-      "linkedin_post": "כולם מדברים על מודלים, אבל העסקה הזו מראה שהערך האמיתי נמצא ב Trajectories, כלומר בתיעוד של איך מפתחים באמת עובדים עם סוכני AI.\n\nכשחברה כמו micro1 קונה פרויקט קוד פתוח בסכום כזה, היא לא קונה רק את ה Repo, היא קונה את הדאטה שמתעד את האינטראקציה בין האדם למכונה.\n\nבפועל, זה אומר שהיתרון התחרותי של סוכני AI בעתיד לא יהיה רק ב Fine-tuning על טקסט, אלא ביכולת ללמוד מתוך דאטה של תהליכי עבודה מורכבים שקורים ב Slack, ב Email וב-HubSpot.\n\nזה אולי נשמע כמו עוד הייפ, אבל זה מסמן שינוי בדרך שבה בונים סוכנים: פחות תיאוריה, יותר למידה מתוך התנהגות אנושית אמיתית.\n\nהאם אנחנו בדרך לעולם שבו הדאטה של ה Workflow שלכם שווה יותר מהקוד שאתם כותבים?",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1798037244-acquisition-of-openha/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1798037244-acquisition-of-openha/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Latent Space:\nhttps://latent.space/p/ainews-openhands-micro1/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Latent Space: OpenHands acquired for over $100M."
+      "post_angle": "פירוק מנגנון הנדסי: איך מפרידים שלבים בשרשרת ה Inference כדי להוריד לטנסי ולשפר סקיילאביליות.",
+      "opening_hook": "כשמריצים מודלי שפה בסקייל, ה Bottleneck הוא כמעט אף פעם לא איפה שחשבתם.",
+      "linkedin_post": "כשמריצים מודלי שפה בסקייל, ה Bottleneck הוא כמעט אף פעם לא איפה שחשבתם.\n\nבדרך כלל אנחנו מסתכלים על ה Prefill וה-Decode, אבל Cloudflare הראו שדווקא שלבי ה Tokenization וה-Vision Encoding הם אלו שתוקעים את ה Time To First Token.\n\nהפתרון שלהם היה להפריד את השלבים האלו לשירותים עצמאיים לחלוטין, מה שמאפשר להריץ את ה Tokenizer על ה CPU ולשמור את ה GPU רק למשימות הכבדות באמת.\n\nבתכלס, זה אומר שאם אתם בונים מערכות AI, אתם חייבים להפסיק להתייחס ל Pipeline כאל יחידה אחת ולפרק אותו לרכיבים שניתן לסקייל בנפרד לפי צריכת המשאבים האמיתית שלהם.\n\nהתוצאה היא שיפור של מעל 50 אחוז ב p95 TTFT, שזה מספר שאי אפשר להתעלם ממנו באפליקציות Real-time.\n\nבסוף הנדסה טובה היא לא רק לבחור את המודל הנכון, אלא לדעת איפה להעביר את העומס כדי לא לחנוק את המערכת.",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798059950-tepd-disaggregation-i/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798059950-tepd-disaggregation-i/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Cloudflare Blog:\nhttps://blog.cloudflare.com/tepd-disaggregation/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Cloudflare Blog: Decoupling tokenization and encoding from inference stages improves performance."
     },
     {
-      "id": "post-4-1798037244",
-      "topic": "Safety Cases for Research Workloads at OpenAI",
+      "id": "post-2-1798059950",
+      "topic": "Persistent Mode in GPT-6.3 Astra",
       "category": "ai_agents",
-      "source_url": "https://openai.com/index/openai-safety-cases-update",
-      "source_platform": "OpenAI (AI Releases & Research)",
+      "source_url": "https://latent.space/p/openai-agentic-modes/",
+      "source_platform": "Latent Space (AI Engineering & Agents)",
       "posted_at": "Updated 2026-12-23 (Auto)",
-      "credibility_score": "10/10",
-      "credibility_rationale": "Direct source from OpenAI's official blog regarding their internal safety protocols.",
+      "credibility_score": "8/10",
+      "credibility_rationale": "Detailed discussion with OpenAI developer experience lead regarding new agentic capabilities.",
       "key_takeaways": [
-        "Mandatory safety cases for all research workloads.",
-        "Control Room system automates enforcement of safety requirements.",
-        "Focus on alignment, perimeter protection, and monitoring."
+        "Persistent mode allows agents to work independently for over a day.",
+        "Reduces context loss compared to traditional turn-based approaches.",
+        "Enables complex reasoning tasks that previously hit early stopping limits."
       ],
-      "post_angle": "לקח לבוני מערכות ואוטומציות: איך מטמיעים בקרות אבטחה בתהליכי פיתוח של AI.",
-      "opening_hook": "אם אתם בונים מערכות AI, הגיע הזמן להפסיק להתייחס ל Safety כאל שלב סופי ולהתחיל לבנות אותו לתוך ה CI/CD.",
-      "linkedin_post": "OpenAI עברו למודל שבו כל הרצת מחקר חייבת לעבור Safety Case מאושר לפני שהיא יוצאת לפועל, וזה לקח חשוב לכל מי שבונה סוכני AI בארגון.\n\nהם משתמשים במערכת בשם Control Room כדי לאכוף את זה אוטומטית, מה שאומר שאי אפשר להריץ מודל בלי להוכיח שיש הגנה על ה Perimeter וניטור של התנהגות לא רצויה.\n\nבתכלס, זה אומר שצוותי פיתוח צריכים להטמיע את ה Safety כחלק מה-Pipeline, לא כתוספת חיצונית.\n\nזה מאט את המהירות בהתחלה, אבל זה מונע את ה Egress הלא מבוקר של מודלים.\n\nאיך אתם מוודאים שהסוכנים שלכם לא חורגים מהגדרות האבטחה שלהם בזמן ריצה?",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1798037244-safety-cases-for-rese/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1798037244-safety-cases-for-rese/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך OpenAI:\nhttps://openai.com/index/openai-safety-cases-update",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך OpenAI: Mandatory safety cases for all research workloads."
+      "post_angle": "לקח לבוני מערכות ואוטומציות: המעבר מ Turn-based ל Persistent Mode משנה את כללי המשחק בתכנון סוכנים.",
+      "opening_hook": "הגיע הזמן להפסיק לבנות סוכני AI שעובדים בשיטת הפינג-פונג של שאלות ותשובות.",
+      "linkedin_post": "הגיע הזמן להפסיק לבנות סוכני AI שעובדים בשיטת הפינג-פונג של שאלות ותשובות.\n\nהמודל החדש של GPT-6.3 Astra מציג את ה Persistent Mode, שמאפשר לסוכן לעבוד על משימה מורכבת במשך שעות ואפילו ימים בלי לאבד את ה Context בדרך.\n\nעד היום, סוכנים היו עוצרים אחרי זמן קצר או מאבדים את החוט המקשר בין ה Turns, מה שאילץ אותנו לבנות פתרונות עוקפים ומסורבלים.\n\nבתכלס, עבור צוותי פיתוח, זה אומר שהארכיטקטורה של האוטומציות שלנו צריכה להשתנות ממבנה של תגובה מיידית למבנה של ניהול משימות ארוכות טווח.\n\nאנחנו עוברים לעולם שבו הסוכן הוא לא רק כלי עזר לסיכום טקסט, אלא עובד עצמאי שמסוגל להסיק מסקנות לאורך זמן.\n\nזה הזמן לחשוב מחדש על ה Workflow שלכם ולראות איפה ה Persistent Mode יכול להחליף לוגיקה מורכבת שכתבתם ידנית.",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1798059950-persistent-mode-in-gp/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1798059950-persistent-mode-in-gp/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Latent Space:\nhttps://latent.space/p/openai-agentic-modes/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Latent Space: Persistent mode allows agents to work independently for over a day."
+    },
+    {
+      "id": "post-3-1798059950",
+      "topic": "AI-powered attacks on network infrastructure",
+      "category": "cyber_soc",
+      "source_url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+      "source_platform": "BleepingComputer (Security & Incidents)",
+      "posted_at": "Updated 2026-12-23 (Auto)",
+      "credibility_score": "9/10",
+      "credibility_rationale": "Report tracks specific vulnerabilities and CISA KEV catalog entries related to AI-assisted exploitation.",
+      "key_takeaways": [
+        "Threat actors are using AI agents to discover and exploit vulnerabilities.",
+        "15 vulnerabilities in CISA KEV were targeted by AI-driven campaigns.",
+        "Hardening updates are critical as they address flaws before public disclosure."
+      ],
+      "post_angle": "זווית סקפטית / Reality Check: האם ה AI באמת משנה את קצב התקיפות או שזו רק עוד שכבת רעש?",
+      "opening_hook": "הדיווחים על תקיפות מבוססות AI הם כבר לא תיאוריה, הם הופכים לנתון יבש ב CISA KEV.",
+      "linkedin_post": "הדיווחים על תקיפות מבוססות AI הם כבר לא תיאוריה, הם הופכים לנתון יבש ב CISA KEV.\n\nדוח של InfraTrust מראה ש-15 חולשות שנוספו לאחרונה לקטלוג ה KEV נוצלו על ידי סוכני AI שסרקו וזיהו את הפרצות ללא התערבות אנושית משמעותית.\n\nזה לא אומר שהעולם נגמר, אבל זה בהחלט אומר שקצב ה Exploitation הולך לעלות משמעותית ברגע שחולשה מתפרסמת.\n\nבתכלס, צוותי SOC חייבים להפסיק להסתמך על ה Patching המסורתי כקו הגנה ראשון.\n\nאם ה AI של התוקף מהיר יותר מה-Patch של הספק, אנחנו בבעיה.\n\nהדרך היחידה להתמודד היא להקדים את התוקפים עם Hardening מוקדם ולצמצם את ה Attack Surface של מכשירי רשת שחשופים לאינטרנט.\n\nאל תחכו לעדכון הגרסה הרשמי אם יש לכם דרך להקשיח את המערכת כבר היום.",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1798059950-ai-powered-attacks-on/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1798059950-ai-powered-attacks-on/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:\nhttps://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך BleepingComputer: Threat actors are using AI agents to discover and exploit vulnerabilities."
+    },
+    {
+      "id": "post-4-1798059950",
+      "topic": "Claude Code adoption and coding agents",
+      "category": "ai_agents",
+      "source_url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+      "source_platform": "Simon Willison (AI Agents & LLM Architecture)",
+      "posted_at": "Updated 2026-12-23 (Auto)",
+      "credibility_score": "8/10",
+      "credibility_rationale": "Direct quote from an industry lead at Anthropic regarding internal adoption of coding agents.",
+      "key_takeaways": [
+        "Claude Code now writes nearly 100% of code at Anthropic.",
+        "Long-term roadmapping is becoming obsolete due to rapid iteration speed.",
+        "The shift from human-written code to agent-generated code is nearly complete."
+      ],
+      "post_angle": "זווית מהשטח / SOC & Ops: איך נראה ה Workflow של מפתחים כשכמעט 100 אחוז מהקוד נכתב על ידי סוכן?",
+      "opening_hook": "השבוע נתקלתי בנתון מטורף: בתוך Anthropic, כמעט 100 אחוז מהקוד נכתב על ידי Claude Code.",
+      "linkedin_post": "השבוע נתקלתי בנתון מטורף: בתוך Anthropic, כמעט 100 אחוז מהקוד נכתב על ידי Claude Code.\n\nשיפור בפריון, זה שינוי תפיסתי עמוק שבו המפתח הופך מכותב קוד למנהל של תהליכי פיתוח.\n\nבוריס צ'רני מציין שהם אפילו ויתרו על תכנון מפת דרכים לטווח ארוך, כי הקצב שבו הסוכנים מייצרים ומשפרים את המוצר הפך את התכנון המסורתי ללא רלוונטי.\n\nבתכלס, זה אומר שאנחנו צריכים להתחיל לחשוב על ה Security של הקוד שלנו בצורה שונה לגמרי.\n\nאם הסוכן כותב את הקוד, אנחנו צריכים להשקיע הרבה יותר ב Automated Review וב-Guardrails שמוודאים שה-Agent לא מכניס חולשות או לוגיקה לא תקינה.\n\nה Code Review המסורתי הופך לצוואר בקבוק, והפתרון הוא לבנות אוטומציות שבודקות את ה Agent בזמן אמת.\n\nאנחנו נכנסים לעידן שבו ה Codebase הוא תוצר של אינטראקציה בין מודלים, והאבטחה צריכה לעקוב אחרי זה.",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1798059950-claude-code-adoption/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1798059950-claude-code-adoption/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Simon Willison:\nhttps://simonwillison.net/2026/Dec/23/boris-cherny/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Simon Willison: Claude Code now writes nearly 100% of code at Anthropic."
     }
   ]
 }

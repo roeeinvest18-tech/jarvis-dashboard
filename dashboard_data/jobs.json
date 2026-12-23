@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T14:44:47.680620+00:00",
+  "generated_at": "2026-12-23T21:04:13.234087+00:00",
   "stats": {
     "total_scanned": 18,
     "matched_count": 14,
@@ -10,46 +10,44 @@
   },
   "jobs": [
     {
-      "id": "jobicy-170812",
-      "title": "Process Automation Specialist (Nebius)",
-      "platform": "Jobicy (Live Cloud)",
+      "id": "wwr-440688814",
+      "title": "M-Files: AI Solutions Engineer - US",
+      "platform": "WeWorkRemotely (Live Cloud)",
       "track": "ai_automation",
-      "url": "https://jobicy.com/jobs/170812-process-automation-specialist",
-      "posted_at": "2026-12-23",
+      "url": "https://weworkremotely.com/remote-jobs/m-files-ai-solutions-engineer-us?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "posted_at": "Wed, 23 Dec 2026",
       "budget": "Remote / Contract",
       "budget_type": "remote",
       "budget_val": 0,
-      "match_score": 81,
+      "match_score": 84,
       "skills": [
-        "Automation",
         "Ai",
+        "Llm",
         "Workflow"
       ],
-      "first_seen_at": "2026-12-23T14:44:47.680620+00:00",
+      "first_seen_at": "2026-12-23T21:04:13.234087+00:00",
       "poc_blueprint": "",
-      "client_problem": "About Nebius : Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through t",
-      "proposal_draft": "Hi,\n\nI read the brief for Process Automation Specialist (Nebius). I design and build custom dashboards, clean web interfaces, and Automation, Ai, Workflow systems, and can scope a clear first milestone from your existing setup. What is the main screen, workflow, or manual bottleneck you want shipped first?\n\nBest,\nRoee"
+      "client_problem": "M-Files is looking for an AI solutions engineer to build context-first document management and automated business workflows.",
+      "proposal_draft": "Hey. I saw you are scaling your context-first document management workflows and need an AI solutions engineer to handle implementations. I build custom AI pipelines and retrieval agents using Python and n8n, ensuring secure permission boundaries. How are you currently handling permission inheritance across large document repositories during AI indexing?\n\nBest,\nRoee"
     },
     {
-      "id": "jobicy-170775",
-      "title": "Cyber Incident Commander | NDA (GT)",
-      "platform": "Jobicy (Live Cloud)",
-      "track": "cyber_soc",
-      "url": "https://jobicy.com/jobs/170775-cyber-incident-commander-nda-2",
-      "posted_at": "2026-12-23",
-      "budget": "Remote / Contract",
+      "id": "arbeitnow-remote-ai-translation-quality-reviewer-french-italian-independent-contractor-germany-351736",
+      "title": "AI Translation Quality Reviewer - French & Italian (Independent Contractor) (Cloudfactory)",
+      "platform": "Arbeitnow Remote (Live Cloud)",
+      "track": "ai_automation",
+      "url": "https://www.arbeitnow.com/jobs/companies/cloudfactory/remote-ai-translation-quality-reviewer-french-italian-independent-contractor-germany-351736",
+      "posted_at": "Recent",
+      "budget": "Remote",
       "budget_type": "remote",
       "budget_val": 0,
       "match_score": 81,
       "skills": [
-        "Cybersecurity",
-        "Incident Response",
-        "Threat"
+        "Ai"
       ],
-      "first_seen_at": "2026-12-23T14:44:47.680620+00:00",
+      "first_seen_at": "2026-12-23T21:04:13.234087+00:00",
       "poc_blueprint": "",
-      "client_problem": "GT was founded in 2019 by a former Apple, Nest, and Google executive. GT’s mission is to connect the world’s best talent with product careers offered by high-growth companies in the UK, USA, Canada, Germany, and the Neth",
-      "proposal_draft": "Hi,\n\nI read the brief for Cyber Incident Commander | NDA (GT). I design and build custom dashboards, clean web interfaces, and Cybersecurity, Incident Response, Threat systems, and can scope a clear first milestone from your existing setup. What is the main screen, workflow, or manual bottleneck you want shipped first?\n\nBest,\nRoee"
+      "client_problem": "CloudFactory needs an AI translation quality reviewer for French and Italian to make unusable data usable and inference reliable.",
+      "proposal_draft": "Hey. I saw you need an AI translation quality reviewer for French and Italian workflows to ensure reliable model inference. I build custom AI automation apps and regularly evaluate LLM outputs for contextual nuance. What specific benchmark metrics are you tracking for translation accuracy?\n\nBest,\nRoee"
     },
     {
       "id": "remotive-2091138",
@@ -71,106 +69,109 @@
       ],
       "first_seen_at": "2026-12-20T13:09:37.403847+00:00",
       "poc_blueprint": "",
-      "client_problem": "Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 companies have hired engin",
-      "proposal_draft": "Hi,\n\nI read the brief for Senior React Full-stack Developer (Lemon.io). I design and build custom dashboards, clean web interfaces, and Ui/Ux, Next.Js, React systems, and can scope a clear first milestone from your existing setup. What is the main screen, workflow, or manual bottleneck you want shipped first?\n\nBest,\nRoee"
+      "client_problem": "Lemon.io is sourcing experienced senior React full-stack developers for funded startups and scaling tech companies.",
+      "proposal_draft": "Hey. I saw Lemon.io matches experienced developers with companies needing full-stack React engineers for product development. I build production-grade web applications using Next.js, TypeScript, and Tailwind, focusing on clean UI/UX and robust dashboards. Are you currently matching developers primarily for Next.js or legacy React codebases?\n\nBest,\nRoee"
     },
     {
-      "id": "jobicy-170808",
-      "title": "Microsoft 365 Engineer (Nebius)",
+      "id": "jobicy-170890",
+      "title": "Application Security Engineer (m/f/d) (SoSafe)",
       "platform": "Jobicy (Live Cloud)",
       "track": "cyber_soc",
-      "url": "https://jobicy.com/jobs/170808-microsoft-365-engineer-3",
+      "url": "https://jobicy.com/jobs/170890-application-security-engineer-m-f-d",
+      "posted_at": "2026-12-23",
+      "budget": "Remote / Contract",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 78,
+      "skills": [
+        "Cybersecurity",
+        "Threat"
+      ],
+      "first_seen_at": "2026-12-23T21:04:13.234087+00:00",
+      "poc_blueprint": "",
+      "client_problem": "SoSafe requires an Application Security Engineer to secure platforms and mitigate human risk management threats.",
+      "proposal_draft": "Hey. I saw SoSafe is scaling its human risk management platform and needs an application security engineer to secure software workflows. As a SOC Tier 1 analyst and full-stack developer, I integrate security best practices directly into web applications and CI pipelines. What application security scanning tools are currently integrated into your deployment pipeline?\n\nBest,\nRoee"
+    },
+    {
+      "id": "remoteok-1139421",
+      "title": "Manager, AI Implementation (Firm Library & Integrations) (Thomson Reuters)",
+      "platform": "RemoteOK (Live Cloud)",
+      "track": "ai_automation",
+      "url": "https://remoteOK.com/remote-jobs/remote-manager-ai-implementation-firm-library-integrations-thomson-reuters-1139421",
+      "posted_at": "2026-12-22",
+      "budget": "Remote / Competitive",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 75,
+      "skills": [
+        "Ai"
+      ],
+      "first_seen_at": "2026-12-23T21:04:13.234087+00:00",
+      "poc_blueprint": "",
+      "client_problem": "Thomson Reuters needs a technical owner to manage AI integrations and law firm document connections on iManage Cloud.",
+      "proposal_draft": "Hey. I saw you are looking for a technical owner to manage law firm document integrations and ensure ethical walls are enforced at scale. I build secure data pipelines and automated workflows handling sensitive enterprise data using Python. How do you currently validate permission boundaries during automated iManage migrations?\n\nBest,\nRoee"
+    },
+    {
+      "id": "jobicy-170902",
+      "title": "206840 - Data Architect-Snr (Orion Innovation)",
+      "platform": "Jobicy (Live Cloud)",
+      "track": "web_dashboards",
+      "url": "https://jobicy.com/jobs/170902-206840-data-architect-snr",
       "posted_at": "2026-12-23",
       "budget": "Remote / Contract",
       "budget_type": "remote",
       "budget_val": 0,
       "match_score": 75,
       "skills": [
-        "Cybersecurity"
-      ],
-      "first_seen_at": "2026-12-23T14:44:47.680620+00:00",
-      "poc_blueprint": "",
-      "client_problem": "About Nebius : Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through t",
-      "proposal_draft": "Hi,\n\nI read the brief for Microsoft 365 Engineer (Nebius). I design and build custom dashboards, clean web interfaces, and Cybersecurity systems, and can scope a clear first milestone from your existing setup. What is the main screen, workflow, or manual bottleneck you want shipped first?\n\nBest,\nRoee"
-    },
-    {
-      "id": "remoteok-1139406",
-      "title": "Business Finance Manager (Lyzr Inc.)",
-      "platform": "RemoteOK (Live Cloud)",
-      "track": "cyber_soc",
-      "url": "https://remoteOK.com/remote-jobs/remote-business-finance-manager-lyzr-inc-1139406",
-      "posted_at": "2026-12-22",
-      "budget": "Remote / Competitive",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 75,
-      "skills": [
-        "Infosec"
-      ],
-      "first_seen_at": "2026-12-23T14:44:47.680620+00:00",
-      "poc_blueprint": "",
-      "client_problem": "About Lyzr Lyzr is a Series Aâbacked enterprise AI company building a full-stack agent infrastructure platform that helps organizations design, deploy, and govern AI agents. Our platform enables enterprises to move bey",
-      "proposal_draft": "Hi,\n\nI read the brief for Business Finance Manager (Lyzr Inc.). I design and build custom dashboards, clean web interfaces, and Infosec systems, and can scope a clear first milestone from your existing setup. What is the main screen, workflow, or manual bottleneck you want shipped first?\n\nBest,\nRoee"
-    },
-    {
-      "id": "arbeitnow-remote-data-analytics-engineer-bonn-345441",
-      "title": "Data Analytics Engineer (m/w/d) (virtual7 GmbH)",
-      "platform": "Arbeitnow Remote (Live Cloud)",
-      "track": "web_dashboards",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-data-analytics-engineer-bonn-345441",
-      "posted_at": "Recent",
-      "budget": "Remote",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 75,
-      "skills": [
         "Analytics"
       ],
-      "first_seen_at": "2026-12-23T14:44:47.680620+00:00",
+      "first_seen_at": "2026-12-23T21:04:13.234087+00:00",
       "poc_blueprint": "",
-      "client_problem": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspart",
-      "proposal_draft": "Hi,\n\nI read the brief for Data Analytics Engineer (m/w/d) (virtual7 GmbH). I design and build custom dashboards, clean web interfaces, and Analytics systems, and can scope a clear first milestone from your existing setup. What is the main screen, workflow, or manual bottleneck you want shipped first?\n\nBest,\nRoee"
+      "client_problem": "Orion Innovation requires a senior data architect to deliver digital transformation and product development strategies.",
+      "proposal_draft": "Hey. I saw you are looking for a senior data architect to lead digital transformation and data pipeline engineering across enterprise systems. I design custom data architectures and interactive analytics dashboards using Python, PostgreSQL, and Next.js. What primary cloud data warehouse stack are you using for these transformations?\n\nBest,\nRoee"
     },
     {
-      "id": "remoteok-1139386",
-      "title": "Salesforce Administrator (Absorb)",
-      "platform": "RemoteOK (Live Cloud)",
+      "id": "jobicy-170878",
+      "title": "Senior Detection & Response Engineer (SecOps) (100% Remote within Spain) (Docplanner)",
+      "platform": "Jobicy (Live Cloud)",
       "track": "cyber_soc",
-      "url": "https://remoteOK.com/remote-jobs/remote-salesforce-administrator-absorb-1139386",
-      "posted_at": "2026-12-22",
-      "budget": "Remote / Competitive",
+      "url": "https://jobicy.com/jobs/170878-senior-detection-response-engineer-secops-100-remote-within-spain",
+      "posted_at": "2026-12-23",
+      "budget": "Remote / Contract",
       "budget_type": "remote",
       "budget_val": 0,
-      "match_score": 75,
+      "match_score": 74,
       "skills": [
-        "Infosec"
+        "Cybersecurity",
+        "Detection"
       ],
-      "first_seen_at": "2026-12-23T14:44:47.680620+00:00",
+      "first_seen_at": "2026-12-23T21:04:13.234087+00:00",
       "poc_blueprint": "",
-      "client_problem": "\"The Marketing team is poised for unprecedented growth and opportunity. We're in a very unique position where we've experienced tremendous success but are far from exhausting the whitespace around us. There is a unique o",
-      "proposal_draft": "Hi,\n\nI read the brief for Salesforce Administrator (Absorb). I design and build custom dashboards, clean web interfaces, and Infosec systems, and can scope a clear first milestone from your existing setup. What is the main screen, workflow, or manual bottleneck you want shipped first?\n\nBest,\nRoee"
+      "client_problem": "Docplanner needs a Senior Detection and Response Engineer to integrate AI directly into patient care and SecOps pipelines.",
+      "proposal_draft": "Hey. I saw Docplanner is scaling its SecOps team in Spain and integrating AI into healthcare infrastructure. As a SOC Tier 1 analyst, I monitor security events, investigate anomalies, and build automated threat response scripts. What SIEM platform are you currently using for log aggregation?\n\nBest,\nRoee"
     },
     {
-      "id": "arbeitnow-remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-376347",
-      "title": "Cloud DevSecOps Engineer – Software Supply Chain Security (m/w/d) (virtual7 GmbH)",
-      "platform": "Arbeitnow Remote (Live Cloud)",
+      "id": "jobicy-170868",
+      "title": "Senior Detection & Response Engineer (SecOps) (100% Remote within Poland) (Docplanner)",
+      "platform": "Jobicy (Live Cloud)",
       "track": "cyber_soc",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-376347",
-      "posted_at": "Recent",
-      "budget": "Remote",
+      "url": "https://jobicy.com/jobs/170868-senior-detection-response-engineer-secops-100-remote-within-poland",
+      "posted_at": "2026-12-23",
+      "budget": "Remote / Contract",
       "budget_type": "remote",
       "budget_val": 0,
-      "match_score": 75,
+      "match_score": 74,
       "skills": [
-        "Devsecops"
+        "Cybersecurity",
+        "Detection"
       ],
-      "first_seen_at": "2026-12-23T14:44:47.680620+00:00",
+      "first_seen_at": "2026-12-23T21:04:13.234087+00:00",
       "poc_blueprint": "",
-      "client_problem": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspart",
-      "proposal_draft": "Hi,\n\nI read the brief for Cloud DevSecOps Engineer - Software Supply Chain Security (m/w/d) (virtual7 GmbH). I design and build custom dashboards, clean web interfaces, and Devsecops systems, and can scope a clear first milestone from your existing setup. What is the main screen, workflow, or manual bottleneck you want shipped first?\n\nBest,\nRoee"
+      "client_problem": "Docplanner needs a Senior Detection and Response Engineer in Poland to manage SecOps and incident response.",
+      "proposal_draft": "Hey. I saw Docplanner is expanding its SecOps team in Poland to handle detection engineering and incident response. As a SOC Tier 1 analyst, I work with EDR alerts, log analysis, and automated incident triage workflows. Which endpoint detection and response tools make up your primary stack?\n\nBest,\nRoee"
     },
     {
-      "id": "wwr-745601012",
+      "id": "wwr-535867417",
       "title": "NetworkTigers, Inc.: Senior PHP Developer, AI-assisted (part-time contract)",
       "platform": "WeWorkRemotely (Live Cloud)",
       "track": "ai_automation",
@@ -186,8 +187,8 @@
       ],
       "first_seen_at": "2026-12-22T14:53:08.098922+00:00",
       "poc_blueprint": "",
-      "client_problem": "Headquarters: San Mateo, California, USA URL: http://www.networktigers.com About us NetworkTigers was founded in 1996 and is based in San Mateo, California. We sell new and refurbished enterprise networking equipment (Ci",
-      "proposal_draft": "Hi,\n\nI read the brief for NetworkTigers, Inc.: Senior PHP Developer, AI-assisted (part-time contract). I design and build custom dashboards, clean web interfaces, and Ai, Claude systems, and can scope a clear first milestone from your existing setup. What is the main screen, workflow, or manual bottleneck you want shipped first?\n\nBest,\nRoee"
+      "client_problem": "NetworkTigers is looking for a senior PHP developer to build AI-assisted features for their in-house ERP and inventory system.",
+      "proposal_draft": "Hey. I saw NetworkTigers is looking for a senior PHP developer to build AI-assisted features into your Rastro inventory system. I build custom AI apps and integrate LLM APIs into existing backend codebases via Python and webhooks. Are you planning to connect the AI features directly into the existing PHP monolith or via a microservice?\n\nBest,\nRoee"
     },
     {
       "id": "remoteok-1139366",
@@ -208,29 +209,46 @@
       ],
       "first_seen_at": "2026-12-22T21:14:27.103519+00:00",
       "poc_blueprint": "",
-      "client_problem": "UltraVioletâs Threat Intelligence & Detection Engineering (TIDE) team is looking for an experienced Incident Response Analyst to join and support our new Incident Response (IR) program. This individual will play a pivo",
-      "proposal_draft": "Hi,\n\nI read the brief for Incident Response Analyst (UV Cyber). I design and build custom dashboards, clean web interfaces, and Incident Response, Soc, Threat systems, and can scope a clear first milestone from your existing setup. What is the main screen, workflow, or manual bottleneck you want shipped first?\n\nBest,\nRoee"
+      "client_problem": "UV Cyber is seeking an Incident Response Analyst to investigate security incidents and support their threat intelligence program.",
+      "proposal_draft": "Hey. I saw UltraViolet is growing its threat intelligence team and needs an incident response analyst to contain customer security incidents. As a SOC Tier 1 analyst, I triage endpoint and cloud alerts, investigate root causes, and write incident reports. What is your average ticket volume per analyst during active shifts?\n\nBest,\nRoee"
     },
     {
-      "id": "remoteok-1139269",
-      "title": "AI Solutions Specialist Editor (Thomson Reuters)",
+      "id": "remoteok-1139406",
+      "title": "Business Finance Manager (Lyzr Inc.)",
       "platform": "RemoteOK (Live Cloud)",
-      "track": "ai_automation",
-      "url": "https://remoteOK.com/remote-jobs/remote-ai-solutions-specialist-editor-thomson-reuters-1139269",
-      "posted_at": "2026-12-19",
+      "track": "cyber_soc",
+      "url": "https://remoteOK.com/remote-jobs/remote-business-finance-manager-lyzr-inc-1139406",
+      "posted_at": "2026-12-22",
       "budget": "Remote / Competitive",
       "budget_type": "remote",
       "budget_val": 0,
-      "match_score": 67,
+      "match_score": 61,
       "skills": [
-        "Ai",
-        "Workflow",
-        "Prompt"
+        "Infosec"
       ],
-      "first_seen_at": "2026-12-20T13:09:37.403847+00:00",
+      "first_seen_at": "2026-12-23T14:44:47.680620+00:00",
       "poc_blueprint": "",
-      "client_problem": "AI Solutions Specialist Editor Â Job Description We are seeking a passionate tax professional who thrives at the intersection of tax advisory expertise and applied AI. The ideal candidate is a lifelong learner with an in",
-      "proposal_draft": "Hi,\n\nI read the brief for AI Solutions Specialist Editor (Thomson Reuters). I design and build custom dashboards, clean web interfaces, and Ai, Workflow, Prompt systems, and can scope a clear first milestone from your existing setup. What is the main screen, workflow, or manual bottleneck you want shipped first?\n\nBest,\nRoee"
+      "client_problem": "Lyzr Inc. needs a Business Finance Manager to support their enterprise AI agent infrastructure platform.",
+      "proposal_draft": "Hey. I saw Lyzr is scaling its enterprise AI agent platform and needs financial operations management. I understand AI infrastructure costs, API token economics, and SaaS operational metrics. What billing model are you using for enterprise agent execution tiers?\n\nBest,\nRoee"
+    },
+    {
+      "id": "remoteok-1139386",
+      "title": "Salesforce Administrator (Absorb)",
+      "platform": "RemoteOK (Live Cloud)",
+      "track": "cyber_soc",
+      "url": "https://remoteOK.com/remote-jobs/remote-salesforce-administrator-absorb-1139386",
+      "posted_at": "2026-12-22",
+      "budget": "Remote / Competitive",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 61,
+      "skills": [
+        "Infosec"
+      ],
+      "first_seen_at": "2026-12-23T14:44:47.680620+00:00",
+      "poc_blueprint": "",
+      "client_problem": "Absorb is looking for a Salesforce Administrator to optimize marketing automation and CRM workflows.",
+      "proposal_draft": "Hey. I saw Absorb is scaling its marketing team and needs a Salesforce administrator to optimize CRM workflows. I build automated workflows, connect external APIs via webhooks, and design clean internal dashboards. What is the biggest bottleneck in your current lead routing setup?\n\nBest,\nRoee"
     },
     {
       "id": "remoteok-1139369",
@@ -248,8 +266,8 @@
       ],
       "first_seen_at": "2026-12-22T21:14:27.103519+00:00",
       "poc_blueprint": "",
-      "client_problem": "Help Us Build The Future of Travel At Airalo, we're making it easier for people to stay connected wherever they travel. As the world's first eSIM store, we help millions of travelers access affordable mobile data in 200+",
-      "proposal_draft": "Hi,\n\nI read the brief for Frontend Engineer (Airalo). I design and build custom dashboards, clean web interfaces, and Frontend systems, and can scope a clear first milestone from your existing setup. What is the main screen, workflow, or manual bottleneck you want shipped first?\n\nBest,\nRoee"
+      "client_problem": "Airalo needs a Frontend Engineer to build and scale their global eSIM travel platform.",
+      "proposal_draft": "Hey. I saw Airalo is scaling its global eSIM platform and needs a frontend engineer to build user-facing products. I build responsive web apps and interactive dashboards using React, Next.js, and Tailwind CSS. Are you currently using Next.js for your main storefront web app?\n\nBest,\nRoee"
     },
     {
       "id": "remoteok-1139350",
@@ -267,27 +285,8 @@
       ],
       "first_seen_at": "2026-12-22T14:53:08.098922+00:00",
       "poc_blueprint": "",
-      "client_problem": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve re",
-      "proposal_draft": "Hi,\n\nI read the brief for Full Stack Engineer II - Infrastructure Team (Remote) (CrowdStrike). I design and build custom dashboards, clean web interfaces, and Full Stack systems, and can scope a clear first milestone from your existing setup. What is the main screen, workflow, or manual bottleneck you want shipped first?\n\nBest,\nRoee"
-    },
-    {
-      "id": "remoteok-1139276",
-      "title": "Software Engineer III - AI SDLC Engineer (Remote) (CrowdStrike)",
-      "platform": "RemoteOK (Live Cloud)",
-      "track": "ai_automation",
-      "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-iii-ai-sdlc-engineer-remote-crowdstrike-1139276",
-      "posted_at": "2026-12-19",
-      "budget": "Remote / Competitive",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 61,
-      "skills": [
-        "Ai"
-      ],
-      "first_seen_at": "2026-12-21T22:50:29.898597+00:00",
-      "poc_blueprint": "",
-      "client_problem": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve re",
-      "proposal_draft": "Hi,\n\nI read the brief for Software Engineer III - AI SDLC Engineer (Remote) (CrowdStrike). I design and build custom dashboards, clean web interfaces, and Ai systems, and can scope a clear first milestone from your existing setup. What is the main screen, workflow, or manual bottleneck you want shipped first?\n\nBest,\nRoee"
+      "client_problem": "CrowdStrike requires a Full Stack Engineer to build large-scale distributed systems for their AI-native security platform.",
+      "proposal_draft": "Hey. I saw CrowdStrike is expanding its infrastructure team to build high-scale distributed security platforms. I build robust web applications and backend automation tools using Python, TypeScript, and modern web frameworks. How do you handle real-time event streaming in your frontend dashboards?\n\nBest,\nRoee"
     }
   ]
 }

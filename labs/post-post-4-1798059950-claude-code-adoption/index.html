@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; connect-src 'self' https://*.workers.dev https://*.up.railway.app; object-src 'none'; base-uri 'self'; frame-ancestors 'none'">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Post-quantum cryptography migration strategy — Publish Pack</title>
+  <title>Claude Code adoption and coding agents — Publish Pack</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -22,20 +22,26 @@
 
       <section class="card" dir="rtl">
         <h2 style="margin:0 0 8px; font-size:1rem;">2. פוסט מוכן + תגובה ראשונה</h2>
-        <pre id="post-body">המעבר לקריפטוגרפיה פוסט קוונטית הוא לא רק עניין של אלגוריתמים, הוא אתגר של ניהול זהויות. כולם מדברים על הדד-ליינים של NIST, אבל האמת היא שרוב הארגונים בכלל לא יודעים איפה האלגוריתמים הישנים שלהם מוטמעים. כדי לשרוד את המעבר הזה, אתם צריכים למפות לא רק את השרתים, אלא את כל ה Non-human identities שמשתמשים בהם.
+        <pre id="post-body">השבוע נתקלתי בנתון מטורף: בתוך Anthropic, כמעט 100 אחוז מהקוד נכתב על ידי Claude Code.
 
-בתכלס, אם אתם בונים מערכות היום, אתם חייבים לקחת בחשבון את ה Harvest Now Decrypt Later. זה אומר שכל מידע מוצפן שאתם שומרים היום עלול להיחשף בעתיד, ולכן המעבר לסטנדרטים החדשים הוא קריטי כבר עכשיו. אל תחכו להנחיות הרשמיות כדי להתחיל לעשות סדר בניהול המפתחות והזהויות שלכם.
+שיפור בפריון, זה שינוי תפיסתי עמוק שבו המפתח הופך מכותב קוד למנהל של תהליכי פיתוח.
 
-איך אתם מתכננים את המעבר הזה אצלכם בארגון?
+בוריס צ&#x27;רני מציין שהם אפילו ויתרו על תכנון מפת דרכים לטווח ארוך, כי הקצב שבו הסוכנים מייצרים ומשפרים את המוצר הפך את התכנון המסורתי ללא רלוונטי.
 
-#Cryptography #PostQuantum #IdentityManagement #SecurityArchitecture #CyberSecurity</pre>
+בתכלס, זה אומר שאנחנו צריכים להתחיל לחשוב על ה Security של הקוד שלנו בצורה שונה לגמרי.
+
+אם הסוכן כותב את הקוד, אנחנו צריכים להשקיע הרבה יותר ב Automated Review וב-Guardrails שמוודאים שה-Agent לא מכניס חולשות או לוגיקה לא תקינה.
+
+ה Code Review המסורתי הופך לצוואר בקבוק, והפתרון הוא לבנות אוטומציות שבודקות את ה Agent בזמן אמת.
+
+אנחנו נכנסים לעידן שבו ה Codebase הוא תוצר של אינטראקציה בין מודלים, והאבטחה צריכה לעקוב אחרי זה.</pre>
         <div class="btns" dir="ltr">
           <button type="button" id="btn-copy-post">Copy Post Text</button>
           <button type="button" class="ghost" id="btn-copy-comment">Copy 1st Comment Link</button>
         </div>
         <p style="font-size:12px; color:var(--ink2); margin:14px 0 4px;">תגובה ראשונה (לשמירה על חשיפה אורגנית):</p>
-        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך Google DeepMind:
-https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/</pre>
+        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך Simon Willison:
+https://simonwillison.net/2026/Dec/23/boris-cherny/</pre>
         <div id="pack-status" dir="ltr" style="font-size:13px; color:#5ec28f; min-height:20px; margin-top:8px;"></div>
       </section>
     </div>

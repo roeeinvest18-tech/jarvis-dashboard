@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; connect-src 'self' https://*.workers.dev https://*.up.railway.app; object-src 'none'; base-uri 'self'; frame-ancestors 'none'">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Global rate limiting architecture — Publish Pack</title>
+  <title>AI-powered attacks on network infrastructure — Publish Pack</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -22,20 +22,26 @@
 
       <section class="card" dir="rtl">
         <h2 style="margin:0 0 8px; font-size:1rem;">2. פוסט מוכן + תגובה ראשונה</h2>
-        <pre id="post-body">הגבלת תעבורה מבוססת IP היא כבר מזמן לא מספיקה כדי להגן על ה API שלכם. הבעיה היא שרוב מנגנוני ה Rate Limiting עובדים ברמת ה Data Center הבודד, מה שמשאיר פרצה רחבה למי שמפיץ את התקיפה שלו על פני כמה מוקדים גיאוגרפיים. קלאודפלייר השיקו השבוע מנגנון של Global Rate Limiting שסוף סוף מאחד את המונים מכל העולם לתוך חישוב אחד מרכזי.
+        <pre id="post-body">הדיווחים על תקיפות מבוססות AI הם כבר לא תיאוריה, הם הופכים לנתון יבש ב CISA KEV.
 
-בתכלס, זה אומר שאתם יכולים להגדיר מכסה קשיחה לכל ה API Key או ה Session ID שלכם, בלי לנחש כמה תעבורה כל שרת מקומי אמור לספוג. עבור צוותי הנדסה ו SOC, זה שינוי תפיסתי שמאפשר להגן על ה Origin בצורה הרבה יותר הדוקה מול תקיפות מבוזרות. זו הדרך הנכונה לבנות הגנה שמותאמת לארכיטקטורה של האינטרנט המודרני.
+דוח של InfraTrust מראה ש-15 חולשות שנוספו לאחרונה לקטלוג ה KEV נוצלו על ידי סוכני AI שסרקו וזיהו את הפרצות ללא התערבות אנושית משמעותית.
 
-מישהו כבר יצא לו לבחון את המנגנון הזה בסביבת הייצור?
+זה לא אומר שהעולם נגמר, אבל זה בהחלט אומר שקצב ה Exploitation הולך לעלות משמעותית ברגע שחולשה מתפרסמת.
 
-#CloudSecurity #API #Engineering #CyberSecurity #Cloudflare</pre>
+בתכלס, צוותי SOC חייבים להפסיק להסתמך על ה Patching המסורתי כקו הגנה ראשון.
+
+אם ה AI של התוקף מהיר יותר מה-Patch של הספק, אנחנו בבעיה.
+
+הדרך היחידה להתמודד היא להקדים את התוקפים עם Hardening מוקדם ולצמצם את ה Attack Surface של מכשירי רשת שחשופים לאינטרנט.
+
+אל תחכו לעדכון הגרסה הרשמי אם יש לכם דרך להקשיח את המערכת כבר היום.</pre>
         <div class="btns" dir="ltr">
           <button type="button" id="btn-copy-post">Copy Post Text</button>
           <button type="button" class="ghost" id="btn-copy-comment">Copy 1st Comment Link</button>
         </div>
         <p style="font-size:12px; color:var(--ink2); margin:14px 0 4px;">תגובה ראשונה (לשמירה על חשיפה אורגנית):</p>
-        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך Cloudflare Blog:
-https://blog.cloudflare.com/global-rate-limiting/</pre>
+        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:
+https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/</pre>
         <div id="pack-status" dir="ltr" style="font-size:13px; color:#5ec28f; min-height:20px; margin-top:8px;"></div>
       </section>
     </div>
