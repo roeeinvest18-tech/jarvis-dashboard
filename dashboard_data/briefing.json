@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T21:15:54.204331+00:00",
-  "date": "2026-12-22",
+  "generated_at": "2026-12-23T01:37:05.592447+00:00",
+  "date": "2026-12-23",
   "market": {
     "regime": "RISK-ON",
     "top3": [
@@ -8,7 +8,7 @@
         "ticker": "POOL",
         "price": 199.6199951171875,
         "pct_sma150": 3.5142191524585233,
-        "catalyst_label": "News catalyst"
+        "catalyst_label": "Clean setup"
       },
       {
         "ticker": "TREX",
