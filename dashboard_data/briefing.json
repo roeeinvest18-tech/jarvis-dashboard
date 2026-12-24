@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T13:36:39.523601+00:00",
+  "generated_at": "2026-12-24T14:47:04.980071+00:00",
   "date": "2026-12-24",
   "market": {
     "regime": "RISK-ON",
@@ -32,28 +32,28 @@
   },
   "jobs": [
     {
-      "id": "wwr-440688814",
-      "title": "M-Files: AI Solutions Engineer - US",
-      "platform": "WeWorkRemotely (Live Cloud)",
-      "match_score": 84,
-      "has_poc": false,
+      "id": "remoteok-1139453",
+      "title": "Implementation Engineer - Identity Threat Detection & Response (Remote, IND) (CrowdStrike)",
+      "platform": "RemoteOK (Live Cloud)",
+      "match_score": 89,
+      "has_poc": true,
       "poc_live_url": ""
     },
     {
-      "id": "arbeitnow-remote-ai-translation-quality-reviewer-french-ital",
-      "title": "AI Translation Quality Reviewer - French & Italian (Independent Contractor) (Cloudfactory)",
-      "platform": "Arbeitnow Remote (Live Cloud)",
-      "match_score": 81,
-      "has_poc": false,
+      "id": "jobicy-171125",
+      "title": "Product Design Manager, Growth and Engagement (Mural)",
+      "platform": "Jobicy (Live Cloud)",
+      "match_score": 86,
+      "has_poc": true,
       "poc_live_url": ""
     }
   ],
   "content": {
-    "id": "post-1-1798059950",
-    "topic": "TEPD disaggregation in LLM serving",
+    "id": "post-1-1798123623",
+    "topic": "Anthropic 222 Cryptography Research Results",
     "category": "cyber_soc",
-    "opening_hook": "כשמריצים מודלי שפה בסקייל, ה Bottleneck הוא כמעט אף פעם לא איפה שחשבתם.",
-    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798059950-tepd-disaggregation-i/"
+    "opening_hook": "תגים של הוכחה פורמלית הם הדבר הכי קל למכור היום, אבל במבחן הסיליקון הם שווים בדיוק כמו ההנחות שעומדות מאחוריהם.",
+    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798123623-anthropic-222-cryptog/"
   },
   "painpoint": {
     "title_en": "Subscription and Billing for WP Agencies",
@@ -64,31 +64,31 @@
   },
   "labs_builds": [
     {
-      "slug": "post-post-4-1798059950-claude-code-adoption",
+      "slug": "post-post-4-1798123623-cloudflare-realtime-u",
       "kind": "content_pack",
-      "title": "Claude Code adoption and coding agents",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1798059950-claude-code-adoption/",
+      "title": "Cloudflare Realtime UDP Flood Protection",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1798123623-cloudflare-realtime-u/",
       "status": "live"
     },
     {
-      "slug": "post-post-3-1798059950-ai-powered-attacks-on",
+      "slug": "post-post-3-1798123623-ai-agent-oversight-an",
       "kind": "content_pack",
-      "title": "AI-powered attacks on network infrastructure",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1798059950-ai-powered-attacks-on/",
+      "title": "AI Agent Oversight and Containment Failures",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1798123623-ai-agent-oversight-an/",
       "status": "live"
     },
     {
-      "slug": "post-post-2-1798059950-persistent-mode-in-gp",
+      "slug": "post-post-2-1798123623-papercut-ng-and-mf-se",
       "kind": "content_pack",
-      "title": "Persistent Mode in GPT-6.3 Astra",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1798059950-persistent-mode-in-gp/",
+      "title": "PaperCut NG and MF Servers AI-Assisted Zero-Day Attacks",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1798123623-papercut-ng-and-mf-se/",
       "status": "live"
     },
     {
-      "slug": "post-post-1-1798059950-tepd-disaggregation-i",
+      "slug": "post-post-1-1798123623-anthropic-222-cryptog",
       "kind": "content_pack",
-      "title": "TEPD disaggregation in LLM serving",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798059950-tepd-disaggregation-i/",
+      "title": "Anthropic 222 Cryptography Research Results",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798123623-anthropic-222-cryptog/",
       "status": "live"
     }
   ]
