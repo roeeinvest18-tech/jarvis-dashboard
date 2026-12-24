@@ -1,0 +1,33 @@
+{
+  "title": "AI-Powered Customer Support & Automated Delivery Resolution for POD",
+  "sandbox_only": true,
+  "no_external_shop_created": true,
+  "unit_economics": {
+    "retail_usd": 49,
+    "cogs_usd": 18,
+    "platform_fee_usd": 5,
+    "net_profit_usd": 26,
+    "gross_margin_pct": 63,
+    "max_cac_usd": 17,
+    "breakeven_roas": 1.88
+  },
+  "supplier_recommendation": "Printify / Gelato API",
+  "target_platforms": "Shopify, Meta Ads, TikTok Ads",
+  "ad_hooks_en": [
+    "Watch a raw memory turn into a custom AI-Powered Customer Support & Automated Delivery Resolution for POD in 15 seconds.",
+    "Why generic gifts get forgotten \u2014 and how custom AI-Powered Customer Support & Automated Delivery Resolution for POD stands out.",
+    "Preview your exact personalization live before it goes to print."
+  ],
+  "seo_keywords": [
+    "reliable pod store",
+    "custom made to order",
+    "personalized keepsake",
+    "instant preview gift"
+  ],
+  "supplier_setup_checklist": [
+    "Review prototype & unit economics manually (no store has been opened automatically).",
+    "Create draft SKU in Printify / Gelato API and order 1 sample or verify print DPI.",
+    "Upload 4 lifestyle mockups + 15-sec live-preview screen recording.",
+    "Set retail price at $49 (Max profitable CAC: $17)."
+  ]
+}
