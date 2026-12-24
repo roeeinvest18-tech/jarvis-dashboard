@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T20:35:05.426229+00:00",
+  "generated_at": "2026-12-24T21:02:28.359356+00:00",
   "date": "2026-12-24",
   "market": {
     "regime": "RISK-ON",
@@ -32,28 +32,28 @@
   },
   "jobs": [
     {
-      "id": "remoteok-1139453",
-      "title": "Implementation Engineer - Identity Threat Detection & Response (Remote, IND) (CrowdStrike)",
-      "platform": "RemoteOK (Live Cloud)",
-      "match_score": 89,
-      "has_poc": true,
+      "id": "arbeitnow-remote-lawyer-ai-expert-germany-25410",
+      "title": "Lawyer, AI Expert (Weekday 1)",
+      "platform": "Arbeitnow Remote (Live Cloud)",
+      "match_score": 81,
+      "has_poc": false,
       "poc_live_url": ""
     },
     {
-      "id": "jobicy-171125",
-      "title": "Product Design Manager, Growth and Engagement (Mural)",
-      "platform": "Jobicy (Live Cloud)",
-      "match_score": 86,
-      "has_poc": true,
+      "id": "remotive-2091138",
+      "title": "Senior React Full-stack Developer (Lemon.io)",
+      "platform": "Remotive (Live Cloud)",
+      "match_score": 79,
+      "has_poc": false,
       "poc_live_url": ""
     }
   ],
   "content": {
-    "id": "post-1-1798123623",
-    "topic": "Anthropic 222 Cryptography Research Results",
+    "id": "post-1-1798146147",
+    "topic": "Wireshark Process Metadata Capture",
     "category": "cyber_soc",
-    "opening_hook": "תגים של הוכחה פורמלית הם הדבר הכי קל למכור היום, אבל במבחן הסיליקון הם שווים בדיוק כמו ההנחות שעומדות מאחוריהם.",
-    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798123623-anthropic-222-cryptog/"
+    "opening_hook": "כמה פעמים מצאתם את עצמכם בוהים בבדיקת פאקטים בוויירשארק ומנסים לנחש איזה תהליך בדיוק פתח את החיבור החשוד החוצה?",
+    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798146147-wireshark-process-met/"
   },
   "painpoint": {
     "title_en": "Crypto Wallet Address Verification and Exchange QR Generation",
@@ -64,31 +64,31 @@
   },
   "labs_builds": [
     {
-      "slug": "ecom-ai-powered-customer-support-automated-d",
-      "kind": "ecom_kit",
-      "title": "AI-Powered Customer Support & Automated Delivery Resolution for POD",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-ai-powered-customer-support-automated-d/",
+      "slug": "post-post-4-1798146147-greptile-v6-and-code",
+      "kind": "content_pack",
+      "title": "Greptile v6 and Code Review Agents",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1798146147-greptile-v6-and-code/",
       "status": "live"
     },
     {
-      "slug": "post-post-4-1798123623-cloudflare-realtime-u",
+      "slug": "post-post-3-1798146147-cloudflare-1-1-1-1-dn",
       "kind": "content_pack",
-      "title": "Cloudflare Realtime UDP Flood Protection",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1798123623-cloudflare-realtime-u/",
+      "title": "Cloudflare 1.1.1.1 DNS Blocking in Belgium",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1798146147-cloudflare-1-1-1-1-dn/",
       "status": "live"
     },
     {
-      "slug": "post-post-3-1798123623-ai-agent-oversight-an",
+      "slug": "post-post-2-1798146147-papercut-unpatched-fl",
       "kind": "content_pack",
-      "title": "AI Agent Oversight and Containment Failures",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1798123623-ai-agent-oversight-an/",
+      "title": "PaperCut Unpatched Flaws and AI Generated Attacks",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1798146147-papercut-unpatched-fl/",
       "status": "live"
     },
     {
-      "slug": "post-post-2-1798123623-papercut-ng-and-mf-se",
+      "slug": "post-post-1-1798146147-wireshark-process-met",
       "kind": "content_pack",
-      "title": "PaperCut NG and MF Servers AI-Assisted Zero-Day Attacks",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1798123623-papercut-ng-and-mf-se/",
+      "title": "Wireshark Process Metadata Capture",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798146147-wireshark-process-met/",
       "status": "live"
     }
   ]

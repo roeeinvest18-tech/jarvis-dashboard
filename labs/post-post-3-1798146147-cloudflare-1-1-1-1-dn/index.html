@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; connect-src 'self' https://*.workers.dev https://*.up.railway.app; object-src 'none'; base-uri 'self'; frame-ancestors 'none'">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>חולשת Sandbox Escape בעורך הרשת של Lean דרך תצורת IPC — Publish Pack</title>
+  <title>Cloudflare 1.1.1.1 DNS Blocking in Belgium — Publish Pack</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -22,26 +22,26 @@
 
       <section class="card" dir="rtl">
         <h2 style="margin:0 0 8px; font-size:1rem;">2. פוסט מוכן + תגובה ראשונה</h2>
-        <pre id="post-body">שכחת דגל תצורה בודד בסביבת Bubblewrap מספיקה כדי להפיל את כל מנגנון הבידוד.
+        <pre id="post-body">ההחלטה לחסום כתובת IP ציבורית של שרת DNS מוכר מרגישה כמו פתרון משפטי נקודתי, אבל בפועל היא מייצרת כאב ראש ארכיטקטוני עצום למנהלי רשתות.
 
-חוקרי Trail of Bits חשפו השבוע פרצת בריחה ממרחב מוגן בעורך הרשת של Lean, שנוצרה בגלל היעדר דגל ההרצה unshare-ipc בקונפיגורציה.
+בעקבות פסיקת בית משפט בבלגיה, ספקיות ה DNS הציבוריות המובילות נדרשות לחסום תשובות לכתובות מקומיות, מה שמשפיע על אחוז ניכר מהגולשים ועל אינספור התקני קצה.
 
-מתחת למכסה המנוע, המשמעות היא שסביבות ריצה שונות יכלו לרשת את אותו מרחב IPC ולגשת לאובייקטים של משתמשים אחרים באותה תשתית משותפת.
+מה שמעניין במיוחד מניתוח לוגים של פיירוול הוא ההשפעה על רכיבי IoT ומערכות ביתיות שמגיעים עם כתובת DNS מקודדת מראש בקוד ואין להם ממשק נוח לעדכון.
 
-בפועל, מה זה אומר למפתחים ובונים של מערכות מבודדות?
+בתכלס, ברמת ה SOC וניהול הרשת, זה אומר שתעבורה שיוצאת לכתובות מוכרות כמו 1.1.1.1 עלולה להיחסם או ליצור שגיאות חיבור מוזרות במכשירים חכמים שלא מודעים לשינוי.
 
-שצריך להגדיר מראש אילו משאבים מותר לשיתוף בין סביבות ולהריץ סקריפטים של בדיקת חדירה לודא שאין זליגת מידע דרך תורים משותפים.
+מנהלי תשתיות שבודקים את הפיירוול שלהם השבוע גילו פתאום כמה רכיבים פנימיים תלויים לחלוטין בשירותים חיצוניים בלי גיבוי פנימי.
 
-בסופו של דבר, ארכיטקטורה בטוחה דורשת בדיקה קפדנית של כל פעימת קונפיגורציה ברמת מערכת ההפעלה.
+האם הרשת שלכם ערוכה לתרחיש שבו שרת DNS מרכזי מפסיק להגיב בלי התראה מוקדמת?
 
-#AppSec #Bubblewrap #CloudSecurity #DevSecOps #Sandboxing</pre>
+Networking, Firewall, DNS, CyberSecurity, Infrastructure</pre>
         <div class="btns" dir="ltr">
           <button type="button" id="btn-copy-post">Copy Post Text</button>
           <button type="button" class="ghost" id="btn-copy-comment">Copy 1st Comment Link</button>
         </div>
         <p style="font-size:12px; color:var(--ink2); margin:14px 0 4px;">תגובה ראשונה (לשמירה על חשיפה אורגנית):</p>
-        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך Trail of Bits:
-https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/</pre>
+        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך SANS ISC Handler Diaries:
+https://isc.sans.edu/diary/rss/33648</pre>
         <div id="pack-status" dir="ltr" style="font-size:13px; color:#5ec28f; min-height:20px; margin-top:8px;"></div>
       </section>
     </div>
