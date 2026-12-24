@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-23T21:05:51.125081+00:00",
-  "date": "2026-12-23",
+  "generated_at": "2026-12-24T01:50:24.677429+00:00",
+  "date": "2026-12-24",
   "market": {
     "regime": "RISK-ON",
     "top3": [
       {
         "ticker": "POOL",
-        "price": 199.6199951171875,
-        "pct_sma150": 3.5142191524585233,
+        "price": 197.4499969482422,
+        "pct_sma150": 2.3220621093010116,
         "catalyst_label": "Clean setup"
       },
       {
-        "ticker": "TREX",
-        "price": 48.54999923706055,
-        "pct_sma150": 3.2236371059782782,
-        "catalyst_label": "News catalyst"
+        "ticker": "FERG",
+        "price": 237.61000061035156,
+        "pct_sma150": 1.1224004170268453,
+        "catalyst_label": "Clean setup"
       },
       {
-        "ticker": "MAS",
-        "price": 77.23999786376953,
-        "pct_sma150": 2.081000648930194,
+        "ticker": "SBH",
+        "price": 16.8700008392334,
+        "pct_sma150": 5.306311267998388,
         "catalyst_label": "News catalyst"
       }
     ]
