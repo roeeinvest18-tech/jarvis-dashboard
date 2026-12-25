@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; connect-src 'self' https://*.workers.dev https://*.up.railway.app; object-src 'none'; base-uri 'self'; frame-ancestors 'none'">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Safety Cases for Research Workloads at OpenAI — Publish Pack</title>
+  <title>Granite Switch 4.1.2 decision adapter performance — Publish Pack</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -22,22 +22,24 @@
 
       <section class="card" dir="rtl">
         <h2 style="margin:0 0 8px; font-size:1rem;">2. פוסט מוכן + תגובה ראשונה</h2>
-        <pre id="post-body">OpenAI עברו למודל שבו כל הרצת מחקר חייבת לעבור Safety Case מאושר לפני שהיא יוצאת לפועל, וזה לקח חשוב לכל מי שבונה סוכני AI בארגון.
+        <pre id="post-body">העדכון האחרון של Granite Switch 4.1.2 מראה בדיוק למה כדאי להשקיע ב Decision adapters ייעודיים.
 
-הם משתמשים במערכת בשם Control Room כדי לאכוף את זה אוטומטית, מה שאומר שאי אפשר להריץ מודל בלי להוכיח שיש הגנה על ה Perimeter וניטור של התנהגות לא רצויה.
+במקום להריץ כל החלטה דרך מודל Frontier כבד שלוקח שניות ארוכות, הם הצליחו להגיע לשיפור משמעותי ב Jev Decision Index עם מודלים של 8B ו-30B.
 
-בתכלס, זה אומר שצוותי פיתוח צריכים להטמיע את ה Safety כחלק מה-Pipeline, לא כתוספת חיצונית.
+בתכלס, עבור מי שבונה סוכני AI ארגוניים, זה אומר שאפשר להשתמש במודל קטן ומהיר לניתוב משימות כמו פתיחת טיקטים או שליפת נתונים, ולשמור את הכוח של המודלים הגדולים רק למשימות מורכבות באמת.
 
-זה מאט את המהירות בהתחלה, אבל זה מונע את ה Egress הלא מבוקר של מודלים.
+היתרון הגדול הוא היכולת להשתמש ב cache-reuse ב vLLM, מה שחוסך זמן יקר בכל Turn של השיחה.
 
-איך אתם מוודאים שהסוכנים שלכם לא חורגים מהגדרות האבטחה שלהם בזמן ריצה?</pre>
+אם אתם בונים מערכות AI, תבדקו אם ה Router שלכם לא מבזבז לכם תקציב וזמן תגובה על מודל שלא באמת צריך את כל ה Compute הזה.
+
+#AI #LLM #Agents #Engineering #Automation</pre>
         <div class="btns" dir="ltr">
           <button type="button" id="btn-copy-post">Copy Post Text</button>
           <button type="button" class="ghost" id="btn-copy-comment">Copy 1st Comment Link</button>
         </div>
         <p style="font-size:12px; color:var(--ink2); margin:14px 0 4px;">תגובה ראשונה (לשמירה על חשיפה אורגנית):</p>
-        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך OpenAI:
-https://openai.com/index/openai-safety-cases-update</pre>
+        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך Hugging Face Blog:
+https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</pre>
         <div id="pack-status" dir="ltr" style="font-size:13px; color:#5ec28f; min-height:20px; margin-top:8px;"></div>
       </section>
     </div>

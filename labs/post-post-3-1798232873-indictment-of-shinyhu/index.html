@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; connect-src 'self' https://*.workers.dev https://*.up.railway.app; object-src 'none'; base-uri 'self'; frame-ancestors 'none'">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>TEPD disaggregation in LLM serving — Publish Pack</title>
+  <title>Indictment of ShinyHunters members — Publish Pack</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -22,24 +22,26 @@
 
       <section class="card" dir="rtl">
         <h2 style="margin:0 0 8px; font-size:1rem;">2. פוסט מוכן + תגובה ראשונה</h2>
-        <pre id="post-body">כשמריצים מודלי שפה בסקייל, ה Bottleneck הוא כמעט אף פעם לא איפה שחשבתם.
+        <pre id="post-body">הכתב אישום נגד חברי ShinyHunters שנחשף השבוע הוא תזכורת כואבת שסייבר הוא לא רק משחק של חתול ועכבר בין מפתחים.
 
-בדרך כלל אנחנו מסתכלים על ה Prefill וה-Decode, אבל Cloudflare הראו שדווקא שלבי ה Tokenization וה-Vision Encoding הם אלו שתוקעים את ה Time To First Token.
+אנחנו רגילים לנתח את ה TTPs ואת ה IOCs, אבל הסיפור כאן חושף רשת מבוזרת של פושעים שמשתמשים בפורומים כמו BreachForums כדי לגייס פרילנסרים ולמכור דאטה גנוב בהיקף של עשרות חברות.
 
-הפתרון שלהם היה להפריד את השלבים האלו לשירותים עצמאיים לחלוטין, מה שמאפשר להריץ את ה Tokenizer על ה CPU ולשמור את ה GPU רק למשימות הכבדות באמת.
+בתכלס, זה אומר שהאיום שאנחנו מתמודדים איתו ב SOC הוא לא רק טכני, אלא כלכלי וארגוני לכל דבר.
 
-בתכלס, זה אומר שאם אתם בונים מערכות AI, אתם חייבים להפסיק להתייחס ל Pipeline כאל יחידה אחת ולפרק אותו לרכיבים שניתן לסקייל בנפרד לפי צריכת המשאבים האמיתית שלהם.
+כשהקבוצות האלה עוברות מרמת האקר בודד לרמת ארגון פשיעה שמבצע murder-for-hire, זה משנה את כל תפיסת האיום שלנו.
 
-התוצאה היא שיפור של מעל 50 אחוז ב p95 TTFT, שזה מספר שאי אפשר להתעלם ממנו באפליקציות Real-time.
+אל תסתכלו רק על ה Payload, תסתכלו על האקו-סיסטם שמאפשר את הפעילות הזו.
 
-בסוף הנדסה טובה היא לא רק לבחור את המודל הנכון, אלא לדעת איפה להעביר את העומס כדי לא לחנוק את המערכת.</pre>
+הגיע הזמן להפסיק לראות בהם רק תוקפים טכניים ולהתחיל להתייחס אליהם כאל ארגוני פשיעה מתוחכמים.
+
+#CyberCrime #ThreatIntel #SOC #SecurityMindset #InfoSec</pre>
         <div class="btns" dir="ltr">
           <button type="button" id="btn-copy-post">Copy Post Text</button>
           <button type="button" class="ghost" id="btn-copy-comment">Copy 1st Comment Link</button>
         </div>
         <p style="font-size:12px; color:var(--ink2); margin:14px 0 4px;">תגובה ראשונה (לשמירה על חשיפה אורגנית):</p>
-        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך Cloudflare Blog:
-https://blog.cloudflare.com/tepd-disaggregation/</pre>
+        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך Krebs on Security:
+https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/</pre>
         <div id="pack-status" dir="ltr" style="font-size:13px; color:#5ec28f; min-height:20px; margin-top:8px;"></div>
       </section>
     </div>

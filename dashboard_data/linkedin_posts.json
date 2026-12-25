@@ -1,98 +1,98 @@
 {
-  "generated_at": "2026-12-25T14:38:47.955210+00:00",
+  "generated_at": "2026-12-25T21:07:53.712458+00:00",
   "stats": {
     "total_drafted": 4,
-    "cyber_count": 2,
-    "ai_count": 2
+    "cyber_count": 3,
+    "ai_count": 1
   },
   "posts": [
     {
-      "id": "post-1-1798209527",
-      "topic": "KFC Japan Data Breach via Third-Party Analytics",
+      "id": "post-1-1798232873",
+      "topic": "CVE-2026-126983 SMB vulnerability and nonce reuse",
       "category": "cyber_soc",
-      "source_url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+      "source_url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
       "source_platform": "BleepingComputer (Security & Incidents)",
       "posted_at": "Updated 2026-12-25 (Auto)",
       "credibility_score": "9/10",
-      "credibility_rationale": "Direct report from a reputable security news outlet detailing a specific incident with clear scope and response actions.",
+      "credibility_rationale": "Direct reporting on a Microsoft security advisory regarding a specific protocol vulnerability with clear technical details on the mechanism and mitigation trade-offs.",
       "key_takeaways": [
-        "Supply chain risk via third-party analytics services",
-        "Importance of isolating customer data from third-party vendors",
-        "Incident response speed during peak business periods"
+        "Nonce reuse in SMB 3.1.1 allows for forged signatures.",
+        "Attackers can read, modify, or delete files without credentials.",
+        "Mitigations like forcing AES-CMAC can cause system crashes on RDMA systems."
       ],
-      "post_angle": "SOC & Ops: Focusing on the reality of third-party risk management in the SOC.",
-      "opening_hook": "החוליה הכי חלשה בשרשרת האבטחה שלכם היא כנראה ספק חיצוני שמעולם לא פגשתם.",
-      "linkedin_post": "הפריצה לKFC יפן השבוע היא תזכורת כואבת למה שקורה כשספק חיצוני לניתוח נתונים הופך לנקודת כניסה.\n\nמדובר בחשיפה של עד 17.45 מיליון משתמשים, לא בגלל קוד זדוני בשרתי החברה, אלא בגלל גישה לא מורשית לשירות ענן צד שלישי ששאב מידע מהאפליקציה.\n\nבתכלס, זה אומר לצוותי הSOC שהניטור שלכם חייב להתרחב מעבר ל perimeter הארגוני.\n\nאם אתם לא מנטרים את הגישה של ספקים למידע שלכם בתוך הSIEM, אתם עיוורים לסיכון הכי גדול שלכם היום.\n\nאנחנו צריכים להפסיק להסתכל על ספקים כגוף חיצוני ולתת להם יחס של נכס קריטי בתוך הארגון.\n\nהאם הSOC שלכם יודע בדיוק איזה מידע יוצא לכל שירות ענן צד שלישי שאתם צורכים?\n\n#CyberSecurity #SOC #DataBreach #SupplyChainSecurity #CloudSecurity",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798209527-kfc-japan-data-breach/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798209527-kfc-japan-data-breach/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:\nhttps://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך BleepingComputer: Supply chain risk via third-party analytics services"
+      "post_angle": "SOC & Ops: Focus on the operational reality of managing unpatched vulnerabilities where the available mitigations carry significant risk to system stability.",
+      "opening_hook": "לפעמים התיקון לפרצה מסוכן יותר מהפרצה עצמה.",
+      "linkedin_post": "נתקלתי השבוע בפרסום על CVE-2026-126983, חולשת SMB 3.1.1 שמאפשרת לתוקף לזייף חתימות ולגשת לקבצים ללא הרשאות.\n\nהבעיה המרכזית כאן היא שימוש חוזר ב nonce בניהול הסשן, מה שמאפשר התקפות man-in-the-middle מורכבות.\n\nבתכלס, עבור צוותי ה SOC וה-IT, זה אומר שאנחנו תקועים בין הפטיש לסדן.\n\nמיקרוסופט מציעה mitigations כמו דרישת הצפנת SMB או מעבר ל AES-CMAC, אבל כל בחירה כזו עלולה לשבור legacy clients או לגרום ל Blue Screen בשרתי RDMA.\n\nבפועל, עד שיצא ה Patch, הפתרון הכי בטוח הוא פשוט להגביל תעבורת פורט 445 לסגמנטים מאובטחים בלבד.\n\nאל תמהרו להחיל הגדרות אגרסיביות בלי לבדוק השפעה על ה production שלכם.\n\nמה הגישה שלכם לניהול סיכונים כשהיצרן מציע פתרון שעלול להפיל את המערכת?\n\n#CyberSecurity #SOC #WindowsSecurity #InfoSec #NetworkSecurity",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798232873-cve-2026-126983-smb-v/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798232873-cve-2026-126983-smb-v/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:\nhttps://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך BleepingComputer: Nonce reuse in SMB 3.1.1 allows for forged signatures."
     },
     {
-      "id": "post-2-1798209527",
-      "topic": "Hardware-in-the-loop for AI Agents",
+      "id": "post-2-1798232873",
+      "topic": "Granite Switch 4.1.2 decision adapter performance",
       "category": "ai_agents",
-      "source_url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "source_url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
       "source_platform": "Hugging Face Blog (AI Models & Engineering)",
       "posted_at": "Updated 2026-12-25 (Auto)",
       "credibility_score": "10/10",
-      "credibility_rationale": "Technical documentation from NVIDIA and Hugging Face regarding robotics and agent simulation.",
+      "credibility_rationale": "Technical blog post from the creators detailing specific performance improvements and architectural integration for AI agents.",
       "key_takeaways": [
-        "Hardware-in-the-loop HIL testing for AI agents",
-        "Using NVIDIA Isaac Sim for agent validation",
-        "Consistency between simulation and physical deployment"
+        "Granite Switch 4.1.2 uses a new training objective for decision adapters.",
+        "Significant performance gains in the Jev Decision Index for both 8B and 30B models.",
+        "Integration with vLLM allows for efficient routing without custom readout code."
       ],
-      "post_angle": "לקח לבוני מערכות ואוטומציות: חיבור בין עולם הסימולציה לביצועים בעולם האמיתי.",
-      "opening_hook": "לבנות סוכן AI זה קל, לוודא שהוא לא יגרום לנזק פיזי זה האתגר האמיתי.",
-      "linkedin_post": "השבוע ראיתי את הגישה של NVIDIA לחיבור סוכני AI לרובוטים דרך Isaac Sim וזה שינה לי את התפיסה על פיתוח אוטומציות.\n\nבמקום לזרוק מודל לסביבת ייצור, הם משתמשים בגישת Hardware-in-the-loop שמאפשרת להריץ את אותו קוד על Jetson Orin Nano גם בסימולציה וגם על החומרה הפיזית.\n\nבתכלס, זה אומר למפתחים שסביבת פיתוח מבודדת היא לא מספיקה אם אתם בונים סוכנים שמשפיעים על העולם הפיזי.\n\nאתם חייבים שכבת סימולציה שמשקפת את המגבלות של החומרה שלכם לפני שהסוכן מקבל החלטה ראשונה.\n\nאל תבנו סוכנים שרצים על עיוור, תבנו סוכנים שמבינים את הסביבה שלהם דרך סימולציה מדויקת.\n\nאיך אתם בודקים את הסוכנים שלכם לפני שהם מקבלים הרשאות ביצוע?\n\n#AI #Robotics #NVIDIA #AgenticAI #Automation",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1798209527-hardware-in-the-loop/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1798209527-hardware-in-the-loop/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Hugging Face Blog:\nhttps://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Hugging Face Blog: Hardware-in-the-loop HIL testing for AI agents"
+      "post_angle": "לקח לבוני מערכות ואוטומציות: איך אופטימיזציה של מודלים קטנים יכולה להחליף מודלי ענק יקרים במשימות ניתוב Routing.",
+      "opening_hook": "לא כל החלטה של סוכן AI דורשת מודל ענק של 300 מיליארד פרמטרים.",
+      "linkedin_post": "העדכון האחרון של Granite Switch 4.1.2 מראה בדיוק למה כדאי להשקיע ב Decision adapters ייעודיים.\n\nבמקום להריץ כל החלטה דרך מודל Frontier כבד שלוקח שניות ארוכות, הם הצליחו להגיע לשיפור משמעותי ב Jev Decision Index עם מודלים של 8B ו-30B.\n\nבתכלס, עבור מי שבונה סוכני AI ארגוניים, זה אומר שאפשר להשתמש במודל קטן ומהיר לניתוב משימות כמו פתיחת טיקטים או שליפת נתונים, ולשמור את הכוח של המודלים הגדולים רק למשימות מורכבות באמת.\n\nהיתרון הגדול הוא היכולת להשתמש ב cache-reuse ב vLLM, מה שחוסך זמן יקר בכל Turn של השיחה.\n\nאם אתם בונים מערכות AI, תבדקו אם ה Router שלכם לא מבזבז לכם תקציב וזמן תגובה על מודל שלא באמת צריך את כל ה Compute הזה.\n\n#AI #LLM #Agents #Engineering #Automation",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1798232873-granite-switch-4-1-2/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1798232873-granite-switch-4-1-2/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Hugging Face Blog:\nhttps://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Hugging Face Blog: Granite Switch 4.1.2 uses a new training objective for decision adapters."
     },
     {
-      "id": "post-3-1798209527",
-      "topic": "Wireshark Distribution Statistics",
+      "id": "post-3-1798232873",
+      "topic": "Indictment of ShinyHunters members",
       "category": "cyber_soc",
-      "source_url": "https://isc.sans.edu/diary/rss/33652",
-      "source_platform": "SANS ISC Handler Diaries",
+      "source_url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+      "source_platform": "Krebs on Security (Threat Intelligence)",
       "posted_at": "Updated 2026-12-25 (Auto)",
       "credibility_score": "10/10",
-      "credibility_rationale": "Practical feature update from a trusted SANS security resource.",
+      "credibility_rationale": "High-quality investigative journalism from Brian Krebs, citing official DOJ indictments and court documents.",
       "key_takeaways": [
-        "New distribution statistics feature in Wireshark",
-        "Improved packet analysis workflow",
-        "Efficiency in identifying process-related traffic"
+        "ShinyHunters evolved from a small group to a decentralized network.",
+        "Founders were involved in BreachForums and extortion schemes.",
+        "Criminal operations included murder-for-hire plots against security researchers."
       ],
-      "post_angle": "פירוק מנגנון הנדסי: איך כלי ניתוח קלאסיים משתנים כדי להתמודד עם עומס נתונים.",
-      "opening_hook": "לפעמים הפיצ׳ר הכי משמעותי בכלי שאתם משתמשים בו כל יום הוא לא מה שחשבתם.",
-      "linkedin_post": "Wireshark הוסיפו השבוע פיצ׳ר של Distribution Statistics שמאפשר לראות התפלגות של שדות ספציפיים בלחיצת כפתור ימנית.\n\nזה נשמע קטן, אבל זה משנה את כל צורת העבודה של אנליסט בזמן חקירה של תעבורה חשודה.\n\nבמקום לעבור ידנית על אלפי פאקטים, אפשר עכשיו לקבל תמונה סטטיסטית מהירה על שדות כמו frame.process.name ולהבין מיד מה התהליך שיוצר את הרעש.\n\nבתכלס, זה אומר לאנליסטים בSOC שזמן הTriage שלכם הולך להתקצר משמעותית אם תלמדו לנצל את הכלים הקיימים לעומק.\n\nאל תסתפקו בסינון בסיסי, תתחילו להשתמש בסטטיסטיקה כדי למצוא חריגות בתעבורה.\n\nמה הכלי שאתם הכי אוהבים בStack שלכם שרוב האנשים לא מכירים לעומק?\n\n#Wireshark #SOC #NetworkSecurity #DFIR #CyberAnalysis",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1798209527-wireshark-distributio/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1798209527-wireshark-distributio/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך SANS ISC Handler Diaries:\nhttps://isc.sans.edu/diary/rss/33652",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך SANS ISC Handler Diaries: New distribution statistics feature in Wireshark"
+      "post_angle": "זווית סקפטית / Reality Check: ניפוץ האשליה שקבוצות תקיפה הן רק קוד ותחכום טכני, והבנת המבנה הארגוני האמיתי שלהן.",
+      "opening_hook": "מאחורי כל דאטה שנגנב יש רשת פשיעה הרבה יותר מלוכלכת ממה שחשבנו.",
+      "linkedin_post": "הכתב אישום נגד חברי ShinyHunters שנחשף השבוע הוא תזכורת כואבת שסייבר הוא לא רק משחק של חתול ועכבר בין מפתחים.\n\nאנחנו רגילים לנתח את ה TTPs ואת ה IOCs, אבל הסיפור כאן חושף רשת מבוזרת של פושעים שמשתמשים בפורומים כמו BreachForums כדי לגייס פרילנסרים ולמכור דאטה גנוב בהיקף של עשרות חברות.\n\nבתכלס, זה אומר שהאיום שאנחנו מתמודדים איתו ב SOC הוא לא רק טכני, אלא כלכלי וארגוני לכל דבר.\n\nכשהקבוצות האלה עוברות מרמת האקר בודד לרמת ארגון פשיעה שמבצע murder-for-hire, זה משנה את כל תפיסת האיום שלנו.\n\nאל תסתכלו רק על ה Payload, תסתכלו על האקו-סיסטם שמאפשר את הפעילות הזו.\n\nהגיע הזמן להפסיק לראות בהם רק תוקפים טכניים ולהתחיל להתייחס אליהם כאל ארגוני פשיעה מתוחכמים.\n\n#CyberCrime #ThreatIntel #SOC #SecurityMindset #InfoSec",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1798232873-indictment-of-shinyhu/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1798232873-indictment-of-shinyhu/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Krebs on Security:\nhttps://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Krebs on Security: ShinyHunters evolved from a small group to a decentralized network."
     },
     {
-      "id": "post-4-1798209527",
-      "topic": "GPT-6.3 Astra Financial Reasoning",
-      "category": "ai_agents",
-      "source_url": "https://openai.com/index/chatgpt-financial-services-updates",
-      "source_platform": "OpenAI (AI Releases & Research)",
+      "id": "post-4-1798232873",
+      "topic": "Anthropic's biology research grants",
+      "category": "cyber_soc",
+      "source_url": "https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html",
+      "source_platform": "Schneier on Security (Cryptography, Security & AI)",
       "posted_at": "Updated 2026-12-25 (Auto)",
-      "credibility_score": "8/10",
-      "credibility_rationale": "Official release notes from OpenAI detailing model performance and benchmarking.",
+      "credibility_score": "9/10",
+      "credibility_rationale": "Critical analysis by Bruce Schneier, a highly respected security expert, providing a balanced view on AI research funding models.",
       "key_takeaways": [
-        "Improved financial reasoning in GPT-6.3 Astra",
-        "Benchmarking against domain-specific tasks",
-        "Cost-efficiency in complex reasoning tasks"
+        "Anthropic is funding biology research where AI acts as the primary investigator.",
+        "There is a risk of researchers becoming mere lab hands for AI models.",
+        "The requirement to publish negative results may be a strategy to train future models."
       ],
-      "post_angle": "זווית סקפטית / Reality Check: האם מודלים גדולים באמת מבינים הקשר עסקי?",
-      "opening_hook": "ההייפ סביב מודלי שפה בפיננסים תמיד מתמקד בביצועים, אבל אף אחד לא מדבר על הדיוק בשיפוט.",
-      "linkedin_post": "OpenAI שחררו את GPT-6.3 Astra עם הבטחה לשיפור משמעותי בשיפוט פיננסי, והם מציגים תוצאות של 50.9 אחוז במשימות בנקאיות.\n\nזה נתון מעניין, אבל הוא מדגיש את הפער הגדול שעדיין קיים בין יכולת סינתזה של מידע לבין הבנה עמוקה של הקשר עסקי.\n\nבתכלס, זה אומר למפתחים שבונים סוכנים פיננסיים שהמודל הוא רק כלי עזר, לא מחליף לאנליסט אנושי.\n\nאם אתם מסתמכים על המודל לקבלת החלטות בלי וולידציה אנושית קפדנית, אתם לוקחים סיכון עסקי מיותר.\n\nהטכנולוגיה מתקדמת, אבל האחריות על התוצאות נשארת אצלנו.\n\nהאם אתם סומכים על LLM מספיק כדי לתת לו להריץ ניתוח פיננסי אוטומטי?\n\n#AI #LLM #FinTech #OpenAI #DataAnalysis",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1798209527-gpt-6-3-astra-financi/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1798209527-gpt-6-3-astra-financi/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך OpenAI:\nhttps://openai.com/index/chatgpt-financial-services-updates",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך OpenAI: Improved financial reasoning in GPT-6.3 Astra"
+      "post_angle": "פירוק מנגנון הנדסי: ניתוח המודל העסקי והמחקרי שבו ה AI הופך מ Tool ל Principal Investigator.",
+      "opening_hook": "האם ה AI הופך להיות החוקר הראשי במעבדה, או שאנחנו רק הופכים להיות כלי העבודה שלו?",
+      "linkedin_post": "היוזמה של Anthropic לממן מחקרים ביולוגיים מעלה שאלה הנדסית מרתקת על תפקיד ה AI במחקר.\n\nבמקום שהמדענים ישתמשו ב AI ככלי עזר, המודל מייצר השערות והחוקרים הופכים לזרוע הביצועית שבודקת אותן במעבדה.\n\nבתכלס, עבור מי שבונה סוכני AI, זו עליית מדרגה משמעותית ביכולת של המערכת להוביל תהליכים מורכבים.\n\nאבל יש כאן גם מלכוד, כשנדרשים לדווח גם על תוצאות שליליות, זה נראה כמו איסוף דאטה מאסיבי לאימון הדור הבא של המודלים.\n\nאנחנו בונים מערכות שאמורות לעזור לנו, אבל האם אנחנו שמים לב מתי המערכת מתחילה להגדיר את סדר היום המחקרי?\n\nכדאי שנשאל את עצמנו אם אנחנו בונים כלים או בונים את מי שיחליף אותנו.\n\n#AI #Research #Innovation #Ethics #TechStrategy",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1798232873-anthropic-s-biology-r/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1798232873-anthropic-s-biology-r/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Schneier on Security:\nhttps://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Schneier on Security: Anthropic is funding biology research where AI acts as the primary investigator."
     }
   ]
 }

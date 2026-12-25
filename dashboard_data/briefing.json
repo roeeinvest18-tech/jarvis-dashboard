@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T20:31:53.121915+00:00",
+  "generated_at": "2026-12-25T21:07:54.852321+00:00",
   "date": "2026-12-25",
   "market": {
     "regime": "RISK-ON",
@@ -32,28 +32,28 @@
   },
   "jobs": [
     {
-      "id": "remoteok-1139508",
-      "title": "AI/ML Engineer (Solvative)",
-      "platform": "RemoteOK (Live Cloud)",
-      "match_score": 84,
+      "id": "jobicy-171566",
+      "title": "AI Engineer (ShopFully)",
+      "platform": "Jobicy (Live Cloud)",
+      "match_score": 75,
       "has_poc": false,
       "poc_live_url": ""
     },
     {
-      "id": "remoteok-1139453",
-      "title": "Implementation Engineer - Identity Threat Detection & Response (Remote, IND) (CrowdStrike)",
-      "platform": "RemoteOK (Live Cloud)",
+      "id": "jobicy-171583",
+      "title": "Offensive Security Engineer (Nebius)",
+      "platform": "Jobicy (Live Cloud)",
       "match_score": 75,
       "has_poc": false,
       "poc_live_url": ""
     }
   ],
   "content": {
-    "id": "post-1-1798209527",
-    "topic": "KFC Japan Data Breach via Third-Party Analytics",
+    "id": "post-1-1798232873",
+    "topic": "CVE-2026-126983 SMB vulnerability and nonce reuse",
     "category": "cyber_soc",
-    "opening_hook": "החוליה הכי חלשה בשרשרת האבטחה שלכם היא כנראה ספק חיצוני שמעולם לא פגשתם.",
-    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798209527-kfc-japan-data-breach/"
+    "opening_hook": "לפעמים התיקון לפרצה מסוכן יותר מהפרצה עצמה.",
+    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798232873-cve-2026-126983-smb-v/"
   },
   "painpoint": {
     "title_en": "Automated Subscription and Billing Management for Freelance Agencies",
@@ -64,31 +64,31 @@
   },
   "labs_builds": [
     {
-      "slug": "post-post-4-1798209527-gpt-6-3-astra-financi",
+      "slug": "post-post-4-1798232873-anthropic-s-biology-r",
       "kind": "content_pack",
-      "title": "GPT-6.3 Astra Financial Reasoning",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1798209527-gpt-6-3-astra-financi/",
+      "title": "Anthropic's biology research grants",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1798232873-anthropic-s-biology-r/",
       "status": "live"
     },
     {
-      "slug": "post-post-3-1798209527-wireshark-distributio",
+      "slug": "post-post-3-1798232873-indictment-of-shinyhu",
       "kind": "content_pack",
-      "title": "Wireshark Distribution Statistics",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1798209527-wireshark-distributio/",
+      "title": "Indictment of ShinyHunters members",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1798232873-indictment-of-shinyhu/",
       "status": "live"
     },
     {
-      "slug": "post-post-2-1798209527-hardware-in-the-loop",
+      "slug": "post-post-2-1798232873-granite-switch-4-1-2",
       "kind": "content_pack",
-      "title": "Hardware-in-the-loop for AI Agents",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1798209527-hardware-in-the-loop/",
+      "title": "Granite Switch 4.1.2 decision adapter performance",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1798232873-granite-switch-4-1-2/",
       "status": "live"
     },
     {
-      "slug": "post-post-1-1798209527-kfc-japan-data-breach",
+      "slug": "post-post-1-1798232873-cve-2026-126983-smb-v",
       "kind": "content_pack",
-      "title": "KFC Japan Data Breach via Third-Party Analytics",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798209527-kfc-japan-data-breach/",
+      "title": "CVE-2026-126983 SMB vulnerability and nonce reuse",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798232873-cve-2026-126983-smb-v/",
       "status": "live"
     }
   ]
