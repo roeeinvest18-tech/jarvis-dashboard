@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-24T21:02:28.359356+00:00",
-  "date": "2026-12-24",
+  "generated_at": "2026-12-25T01:43:34.447982+00:00",
+  "date": "2026-12-25",
   "market": {
     "regime": "RISK-ON",
     "top3": [
       {
-        "ticker": "POOL",
-        "price": 197.4499969482422,
-        "pct_sma150": 2.3220621093010116,
+        "ticker": "SHO",
+        "price": 12.069999694824219,
+        "pct_sma150": 2.4751357397452414,
+        "catalyst_label": "News catalyst"
+      },
+      {
+        "ticker": "XHR",
+        "price": 20.030000686645508,
+        "pct_sma150": 1.4033490831991073,
         "catalyst_label": "Clean setup"
       },
       {
-        "ticker": "FERG",
-        "price": 237.61000061035156,
-        "pct_sma150": 1.1224004170268453,
-        "catalyst_label": "Clean setup"
-      },
-      {
-        "ticker": "SBH",
-        "price": 16.8700008392334,
-        "pct_sma150": 5.306311267998388,
+        "ticker": "RHP",
+        "price": 129.33999633789062,
+        "pct_sma150": 1.5392849911079367,
         "catalyst_label": "News catalyst"
       }
     ]
