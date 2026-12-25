@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T14:38:49.340659+00:00",
+  "generated_at": "2026-12-25T20:31:53.121915+00:00",
   "date": "2026-12-25",
   "market": {
     "regime": "RISK-ON",
@@ -56,11 +56,11 @@
     "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798209527-kfc-japan-data-breach/"
   },
   "painpoint": {
-    "title_en": "Personalized Wall Art Prints with Room Visualizer",
-    "title_he": "הדפסות קיר אמנותיות בעיצוב אישי עם ויזואליזטור חדרים",
-    "validation_score": 90,
-    "weekend_mvp_verdict_en": "Connect Shopify to Prodigi, embed an AI wall preview app, upload 10 design collections, and launch a $20/day Meta campaign.",
-    "mvp_live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-personalized-wall-art-prints-with-room/"
+    "title_en": "Automated Subscription and Billing Management for Freelance Agencies",
+    "title_he": "אוטומציה של ניהול מנויים וחיובים לסוכנויות פרילאנס",
+    "validation_score": 88,
+    "weekend_mvp_verdict_en": "Highly recommended for weekend build, massive demand and strong willingness to pay.",
+    "mvp_live_url": ""
   },
   "labs_builds": [
     {
