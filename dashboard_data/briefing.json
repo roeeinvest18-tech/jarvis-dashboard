@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T01:43:34.447982+00:00",
+  "generated_at": "2026-12-25T13:25:23.450326+00:00",
   "date": "2026-12-25",
   "market": {
     "regime": "RISK-ON",
@@ -56,13 +56,20 @@
     "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798146147-wireshark-process-met/"
   },
   "painpoint": {
-    "title_en": "Crypto Wallet Address Verification and Exchange QR Generation",
-    "title_he": "אוטומציית אימות כתובות ארנקי קריפטו והפקת מסכי QR לבורסות",
-    "validation_score": 88,
-    "weekend_mvp_verdict_en": "Build immediately - a simple product to implement with clear demand among a paying audience.",
-    "mvp_live_url": ""
+    "title_en": "Personalized Wall Art Prints with Room Visualizer",
+    "title_he": "הדפסות קיר אמנותיות בעיצוב אישי עם ויזואליזטור חדרים",
+    "validation_score": 90,
+    "weekend_mvp_verdict_en": "Connect Shopify to Prodigi, embed an AI wall preview app, upload 10 design collections, and launch a $20/day Meta campaign.",
+    "mvp_live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-personalized-wall-art-prints-with-room/"
   },
   "labs_builds": [
+    {
+      "slug": "ecom-personalized-wall-art-prints-with-room",
+      "kind": "ecom_kit",
+      "title": "Personalized Wall Art Prints with Room Visualizer",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-personalized-wall-art-prints-with-room/",
+      "status": "live"
+    },
     {
       "slug": "post-post-4-1798146147-greptile-v6-and-code",
       "kind": "content_pack",
@@ -82,13 +89,6 @@
       "kind": "content_pack",
       "title": "PaperCut Unpatched Flaws and AI Generated Attacks",
       "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1798146147-papercut-unpatched-fl/",
-      "status": "live"
-    },
-    {
-      "slug": "post-post-1-1798146147-wireshark-process-met",
-      "kind": "content_pack",
-      "title": "Wireshark Process Metadata Capture",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798146147-wireshark-process-met/",
       "status": "live"
     }
   ]

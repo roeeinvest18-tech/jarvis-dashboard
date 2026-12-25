@@ -1,0 +1,33 @@
+{
+  "title": "Personalized Wall Art Prints with Room Visualizer",
+  "sandbox_only": true,
+  "no_external_shop_created": true,
+  "unit_economics": {
+    "retail_usd": 150,
+    "cogs_usd": 45,
+    "platform_fee_usd": 16,
+    "net_profit_usd": 89,
+    "gross_margin_pct": 70,
+    "max_cac_usd": 58,
+    "breakeven_roas": 1.69
+  },
+  "supplier_recommendation": "Prodigi or Gelato for premium wood frames and canvas fulfillment via automated API.",
+  "target_platforms": "Shopify, Etsy + Paid Meta and TikTok ads",
+  "ad_hooks_en": [
+    "Watch a raw memory turn into a custom Personalized Wall Art Prints with Room Visualizer in 15 seconds.",
+    "Why generic gifts get forgotten \u2014 and how custom Personalized Wall Art Prints with Room Visualizer stands out.",
+    "Preview your exact personalization live before it goes to print."
+  ],
+  "seo_keywords": [
+    "custom framed canvas",
+    "custom made to order",
+    "personalized keepsake",
+    "instant preview gift"
+  ],
+  "supplier_setup_checklist": [
+    "Review prototype & unit economics manually (no store has been opened automatically).",
+    "Create draft SKU in Prodigi or Gelato for premium wood frames and canvas fulfillment via automated API. and order 1 sample or verify print DPI.",
+    "Upload 4 lifestyle mockups + 15-sec live-preview screen recording.",
+    "Set retail price at $150 (Max profitable CAC: $58)."
+  ]
+}

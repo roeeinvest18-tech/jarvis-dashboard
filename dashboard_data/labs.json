@@ -1,13 +1,29 @@
 {
-  "generated_at": "2026-12-24T21:02:28.184201+00:00",
+  "generated_at": "2026-12-25T13:25:23.303423+00:00",
   "stats": {
     "total_live": 21,
     "saas_mvp": 0,
-    "ecom_kit": 2,
+    "ecom_kit": 3,
     "job_poc": 0,
-    "content_pack": 19
+    "content_pack": 18
   },
   "builds": [
+    {
+      "id": "ecom-personalized-wall-art-prints-with-room",
+      "slug": "ecom-personalized-wall-art-prints-with-room",
+      "kind": "ecom_kit",
+      "track": "ecommerce",
+      "title": "Personalized Wall Art Prints with Room Visualizer",
+      "summary": "Retail $150 · 70% margin · Max CAC $58",
+      "score": 90,
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-personalized-wall-art-prints-with-room/",
+      "source_id": "pp-ecom-personalized-wall-art-prints-with-ro",
+      "status": "live",
+      "human_gate_required": true,
+      "files_count": 6,
+      "created_at": "2026-12-25T13:25:23.183990+00:00",
+      "updated_at": "2026-12-25T13:25:23.183990+00:00"
+    },
     {
       "id": "post-post-4-1798146147-greptile-v6-and-code",
       "slug": "post-post-4-1798146147-greptile-v6-and-code",
@@ -327,22 +343,6 @@
       "files_count": 5,
       "created_at": "2026-12-22T21:15:53.984037+00:00",
       "updated_at": "2026-12-22T21:15:53.984037+00:00"
-    },
-    {
-      "id": "post-post-2-1797974152-anthropic-s-new-restr",
-      "slug": "post-post-2-1797974152-anthropic-s-new-restr",
-      "kind": "content_pack",
-      "track": "ai_agents",
-      "title": "Anthropic's new restrictions on LLM pretraining research",
-      "summary": "האם בטיחות AI היא באמת הסיבה להגבלות החדשות של Anthropic, או שפשוט סוגרים את השערים מאחור?",
-      "score": 90,
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1797974152-anthropic-s-new-restr/",
-      "source_id": "post-2-1797974152",
-      "status": "live",
-      "human_gate_required": true,
-      "files_count": 5,
-      "created_at": "2026-12-22T21:15:53.949487+00:00",
-      "updated_at": "2026-12-22T21:15:53.949487+00:00"
     }
   ]
 }
