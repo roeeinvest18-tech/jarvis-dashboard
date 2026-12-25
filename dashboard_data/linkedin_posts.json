@@ -1,98 +1,98 @@
 {
-  "generated_at": "2026-12-24T21:02:27.018775+00:00",
+  "generated_at": "2026-12-25T14:38:47.955210+00:00",
   "stats": {
     "total_drafted": 4,
-    "cyber_count": 3,
-    "ai_count": 1
+    "cyber_count": 2,
+    "ai_count": 2
   },
   "posts": [
     {
-      "id": "post-1-1798146147",
-      "topic": "Wireshark Process Metadata Capture",
+      "id": "post-1-1798209527",
+      "topic": "KFC Japan Data Breach via Third-Party Analytics",
       "category": "cyber_soc",
-      "source_url": "https://isc.sans.edu/diary/rss/33650",
-      "source_platform": "SANS ISC Handler Diaries",
-      "posted_at": "Updated 2026-12-24 (Auto)",
-      "credibility_score": "9",
-      "credibility_rationale": "Published on SANS ISC Handler Diaries by senior handler Didier Stevens, providing precise technical documentation of a new Wireshark feature.",
+      "source_url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+      "source_platform": "BleepingComputer (Security & Incidents)",
+      "posted_at": "Updated 2026-12-25 (Auto)",
+      "credibility_score": "9/10",
+      "credibility_rationale": "Direct report from a reputable security news outlet detailing a specific incident with clear scope and response actions.",
       "key_takeaways": [
-        "Wireshark now automatically captures process metadata including process ID, thread ID, process name, and start time.",
-        "The feature maps network packets directly to operating system processes across major operating systems by default.",
-        "Analysts can configure metadata capture depth and add process name columns directly into the packet list pane."
+        "Supply chain risk via third-party analytics services",
+        "Importance of isolating customer data from third-party vendors",
+        "Incident response speed during peak business periods"
       ],
-      "post_angle": "מהשטח / SOC & Ops: נפתח בתרחיש מוכר של ניתוח תעבורה חשודה ומראה איך תכונה חדשה בוויירשארק חוסכת את הצורך בקישור ידני של פורטים ופידס.",
-      "opening_hook": "כמה פעמים מצאתם את עצמכם בוהים בבדיקת פאקטים בוויירשארק ומנסים לנחש איזה תהליך בדיוק פתח את החיבור החשוד החוצה?",
-      "linkedin_post": "כמה פעמים מצאתם את עצמכם בוהים בבדיקת פאקטים בוויירשארק ומנסים לנחש איזה תהליך בדיוק פתח את החיבור החשוד החוצה?\n\nבתחקור אירועי אבטחה, אחד השלבים הכי מתישים היה תמיד הצלבת הכתובות והפורטים עם ה PID הנכון במערכת ההפעלה.\n\nהעדכון האחרון של וויירשארק משנה את כל המשחק הזה ומציג יכולת מובנית של Process Metadata Capture שמזהה אוטומטית את שם התהליך, ה ID שלו ואת זמן ההפעלה ישירות מתוך פירוט הפאקט.\n\nבפועל, מה זה אומר לצוותי ה SOC ביום־יום?\nכשאתם מריצים פקודות כמו Curl או בודקים תעבורה חשודה, תוכלו להוסיף מיד את עמודת Process name לתוך רשימת הפאקטים ולראות במבט אחד בדיוק איזה קובץ הרעיל את הרשת.\n\nזה מייתר את הצורך בבדיקות לוג מקבילות ומאפשר סגירת מעגל מהירה פי כמה בזמן תחקור אירוע חי.\n\nאיזה עוד פיצ'ר הייתם רוצים לראות בכלי הניתוח שלכם שיחסוך לכם את ההצלבות הידניות?\n\nWireshark, SOC, IncidentResponse, CyberSecurity, NetworkAnalysis",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798146147-wireshark-process-met/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798146147-wireshark-process-met/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך SANS ISC Handler Diaries:\nhttps://isc.sans.edu/diary/rss/33650",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך SANS ISC Handler Diaries: Wireshark now automatically captures process metadata including process ID, thread ID, process name, and start"
+      "post_angle": "SOC & Ops: Focusing on the reality of third-party risk management in the SOC.",
+      "opening_hook": "החוליה הכי חלשה בשרשרת האבטחה שלכם היא כנראה ספק חיצוני שמעולם לא פגשתם.",
+      "linkedin_post": "הפריצה לKFC יפן השבוע היא תזכורת כואבת למה שקורה כשספק חיצוני לניתוח נתונים הופך לנקודת כניסה.\n\nמדובר בחשיפה של עד 17.45 מיליון משתמשים, לא בגלל קוד זדוני בשרתי החברה, אלא בגלל גישה לא מורשית לשירות ענן צד שלישי ששאב מידע מהאפליקציה.\n\nבתכלס, זה אומר לצוותי הSOC שהניטור שלכם חייב להתרחב מעבר ל perimeter הארגוני.\n\nאם אתם לא מנטרים את הגישה של ספקים למידע שלכם בתוך הSIEM, אתם עיוורים לסיכון הכי גדול שלכם היום.\n\nאנחנו צריכים להפסיק להסתכל על ספקים כגוף חיצוני ולתת להם יחס של נכס קריטי בתוך הארגון.\n\nהאם הSOC שלכם יודע בדיוק איזה מידע יוצא לכל שירות ענן צד שלישי שאתם צורכים?\n\n#CyberSecurity #SOC #DataBreach #SupplyChainSecurity #CloudSecurity",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798209527-kfc-japan-data-breach/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798209527-kfc-japan-data-breach/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:\nhttps://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך BleepingComputer: Supply chain risk via third-party analytics services"
     },
     {
-      "id": "post-2-1798146147",
-      "topic": "PaperCut Unpatched Flaws and AI Generated Attacks",
-      "category": "cyber_soc",
-      "source_url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
-      "source_platform": "The Hacker News (Cybersecurity & Threats)",
-      "posted_at": "Updated 2026-12-24 (Auto)",
-      "credibility_score": "9",
-      "credibility_rationale": "Reported by The Hacker News based on direct warnings from PaperCut and security intelligence briefings regarding active exploitation.",
-      "key_takeaways": [
-        "PaperCut warned of active exploitation of zero-day vulnerabilities in internet-facing NG/MF print servers.",
-        "Attacks were identified as multi-step exploit chains engineered with assistance from AI models like Claude in lab environments.",
-        "Mitigation steps include blocking public internet access and preparing to upgrade to upcoming patched versions."
-      ],
-      "post_angle": "פירוק מנגנון הנדסי: צולל ישר לפער הטכני שבו תוקפים משתמשים בכלי AI כדי לחבר שרשראות תקיפה מורכבות.",
-      "opening_hook": "היכולת של תוקפים לנצל מודלי שפה כדי להרכיב שרשראות תקיפה מורכבות היא כבר לא תיאוריה אקדמית אלא איום שמכה בשרתים החשופים ביותר ברשת.",
-      "linkedin_post": "היכולת של תוקפים לנצל מודלי שפה כדי להרכיב שרשראות תקיפה מורכבות היא כבר לא תיאוריה אקדמית אלא איום שמכה בשרתים החשופים ביותר ברשת.\n\nחברת PaperCut פרסמה אזהרה חמורה על ניצול פעיל של פגיעויות חדשות בשרתי הדפסה מבוססי NG ו MF החשופים לאינטרנט.\n\nלפי תחקירים של חוקרי אבטחה, התוקפים נעזרים במודלים כמו Claude כדי לאתר פרצות, לתכנן את צעדי החדירה ולשחזר את שרשרת ההתקפה בסביבת מעבדה לפני שהם פוגעים ביעדים אמיתיים.\n\nבתכלס, עבור צוותי האבטחה וה-SOC בארגונים, זה אומר שמתודולוגיות התקיפה מואצות בקצב שצוותי הגנה ידניים מתקשים לעמוד בו.\n\nההמלצה המיידית של היצרנית היא לחסום גישה ציבורית ישירה לשרתים דרך Reverse Proxies ולחפש חריגות כמו שינויים לא מוכרים בהרשאות מנהל או קבצי לוג חסרים.\n\nאיך מערכות הגנה אצלכם מתמודדות עם קצב יצירת האיומים האוטומטי הזה?\n\nCyberSecurity, SOC, ThreatIntelligence, VulnerabilityManagement, AI",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1798146147-papercut-unpatched-fl/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1798146147-papercut-unpatched-fl/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך The Hacker News:\nhttps://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך The Hacker News: PaperCut warned of active exploitation of zero-day vulnerabilities in internet-facing NG/MF print servers."
-    },
-    {
-      "id": "post-3-1798146147",
-      "topic": "Cloudflare 1.1.1.1 DNS Blocking in Belgium",
-      "category": "cyber_soc",
-      "source_url": "https://isc.sans.edu/diary/rss/33648",
-      "source_platform": "SANS ISC Handler Diaries",
-      "posted_at": "Updated 2026-12-24 (Auto)",
-      "credibility_score": "8",
-      "credibility_rationale": "Published on SANS Internet Storm Center by an active handler detailing real-world firewall logs and operational impact on IoT devices.",
-      "key_takeaways": [
-        "Cloudflare public resolver 1.1.1.1 will stop answering Belgian IP addresses due to a court order against illegal sports streaming.",
-        "The cutoff impacts around 9.4% of internet users and disrupts hardcoded DNS configurations in home and office IoT devices.",
-        "Network administrators must audit firewall logs and device configurations to handle hardcoded public resolver dependencies."
-      ],
-      "post_angle": "זווית סקפטית / Reality Check: מאתגר את ההנחה שאירועים משפטיים או חסימות ברמת ספק משפיעים רק על דפדפנים וגולשים קצה.",
-      "opening_hook": "ההחלטה לחסום כתובת IP ציבורית של שרת DNS מוכר מרגישה כמו פתרון משפטי נקודתי, אבל בפועל היא מייצרת כאב ראש ארכיטקטוני עצום למנהלי רשתות.",
-      "linkedin_post": "ההחלטה לחסום כתובת IP ציבורית של שרת DNS מוכר מרגישה כמו פתרון משפטי נקודתי, אבל בפועל היא מייצרת כאב ראש ארכיטקטוני עצום למנהלי רשתות.\n\nבעקבות פסיקת בית משפט בבלגיה, ספקיות ה DNS הציבוריות המובילות נדרשות לחסום תשובות לכתובות מקומיות, מה שמשפיע על אחוז ניכר מהגולשים ועל אינספור התקני קצה.\n\nמה שמעניין במיוחד מניתוח לוגים של פיירוול הוא ההשפעה על רכיבי IoT ומערכות ביתיות שמגיעים עם כתובת DNS מקודדת מראש בקוד ואין להם ממשק נוח לעדכון.\n\nבתכלס, ברמת ה SOC וניהול הרשת, זה אומר שתעבורה שיוצאת לכתובות מוכרות כמו 1.1.1.1 עלולה להיחסם או ליצור שגיאות חיבור מוזרות במכשירים חכמים שלא מודעים לשינוי.\n\nמנהלי תשתיות שבודקים את הפיירוול שלהם השבוע גילו פתאום כמה רכיבים פנימיים תלויים לחלוטין בשירותים חיצוניים בלי גיבוי פנימי.\n\nהאם הרשת שלכם ערוכה לתרחיש שבו שרת DNS מרכזי מפסיק להגיב בלי התראה מוקדמת?\n\nNetworking, Firewall, DNS, CyberSecurity, Infrastructure",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1798146147-cloudflare-1-1-1-1-dn/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1798146147-cloudflare-1-1-1-1-dn/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך SANS ISC Handler Diaries:\nhttps://isc.sans.edu/diary/rss/33648",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך SANS ISC Handler Diaries: Cloudflare public resolver 1.1.1.1 will stop answering Belgian IP addresses due to a court order against illeg"
-    },
-    {
-      "id": "post-4-1798146147",
-      "topic": "Greptile v6 and Code Review Agents",
+      "id": "post-2-1798209527",
+      "topic": "Hardware-in-the-loop for AI Agents",
       "category": "ai_agents",
-      "source_url": "https://latent.space/p/greptile/",
-      "source_platform": "Latent Space (AI Engineering & Agents)",
-      "posted_at": "Updated 2026-12-24 (Auto)",
-      "credibility_score": "9",
-      "credibility_rationale": "In-depth technical interview with Greptile CEO Daksh Gupta discussing agentic code review loops, benchmark validation, and precision costs.",
+      "source_url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "source_platform": "Hugging Face Blog (AI Models & Engineering)",
+      "posted_at": "Updated 2026-12-25 (Auto)",
+      "credibility_score": "10/10",
+      "credibility_rationale": "Technical documentation from NVIDIA and Hugging Face regarding robotics and agent simulation.",
       "key_takeaways": [
-        "Customers are wiring code review bots back into coding agents, creating self-fixing loops where agents push fixes based on review flags.",
-        "Evaluation metrics for code review agents rely heavily on precision, recall, and cost per task rather than generic chat benchmarks.",
-        "Advanced validation benchmarks show high detection rates for critical bugs when utilizing codebase context and semantic caches."
+        "Hardware-in-the-loop HIL testing for AI agents",
+        "Using NVIDIA Isaac Sim for agent validation",
+        "Consistency between simulation and physical deployment"
       ],
-      "post_angle": "לקח לבוני מערכות ואוטומציות: מחבר בין המעבר ללולאות ביקורת קוד אוטומטיות לבין שיקולי תכנון ארכיטקטוניים למפתחים.",
-      "opening_hook": "כשאנחנו נותנים לסוכני AI לא רק לכתוב קוד, ולבדוק ולאשר Pull Requests בעצמנו, אנחנו משנים לחלוטין את מבנה בקרת האיכות בפיתוח תוכנה.",
-      "linkedin_post": "כשאנחנו נותנים לסוכני AI לא רק לכתוב קוד, ולבדוק ולאשר Pull Requests בעצמנו, אנחנו משנים לחלוטין את מבנה בקרת האיכות בפיתוח תוכנה.\n\nבראיון מעמיק עם מנכ\"ל Greptile דקש גופטה פודקאסט Latent Space, עולה תמונה מרתקת על מעבר מבוטים פסיביים ללולאות עבודה שבהן סוכן אחד כותב תיקון, סוכן שני בודק אותו, והתהליך רץ בלופ עצמאי.\n\nבתכלס, עבור מפתחים ומהנדסי AI שבונים אוטומציות, האתגר הגדול ביותר הוא לא למצוא באגים אלא לשלוט בדיוק ובעלות של הבדיקה.\n\nאם סוכן ביקורת מתוחכם מדי דורש חישוב יקר או מייצר הערות סרק, המערכת מתחילה לשכתב קוד תקין לחינם במקום לאתר את הכשלים האמיתיים.\n\nבניית לולאות אמינות דורשת הקשר רחב של כל הבסיס קוד ומנגנוני מטמון סמנטיים חכמים.\n\nהאם הייתם סומכים על סוכן אוטומטי שיאשר מיזוג קוד לפרודקשן בלי מעורבות של בני אדם?\n\nAI, AIAgents, SoftwareEngineering, Automation, CodeReview",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1798146147-greptile-v6-and-code/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1798146147-greptile-v6-and-code/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Latent Space:\nhttps://latent.space/p/greptile/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Latent Space: Customers are wiring code review bots back into coding agents, creating self-fixing loops where agents push fi"
+      "post_angle": "לקח לבוני מערכות ואוטומציות: חיבור בין עולם הסימולציה לביצועים בעולם האמיתי.",
+      "opening_hook": "לבנות סוכן AI זה קל, לוודא שהוא לא יגרום לנזק פיזי זה האתגר האמיתי.",
+      "linkedin_post": "השבוע ראיתי את הגישה של NVIDIA לחיבור סוכני AI לרובוטים דרך Isaac Sim וזה שינה לי את התפיסה על פיתוח אוטומציות.\n\nבמקום לזרוק מודל לסביבת ייצור, הם משתמשים בגישת Hardware-in-the-loop שמאפשרת להריץ את אותו קוד על Jetson Orin Nano גם בסימולציה וגם על החומרה הפיזית.\n\nבתכלס, זה אומר למפתחים שסביבת פיתוח מבודדת היא לא מספיקה אם אתם בונים סוכנים שמשפיעים על העולם הפיזי.\n\nאתם חייבים שכבת סימולציה שמשקפת את המגבלות של החומרה שלכם לפני שהסוכן מקבל החלטה ראשונה.\n\nאל תבנו סוכנים שרצים על עיוור, תבנו סוכנים שמבינים את הסביבה שלהם דרך סימולציה מדויקת.\n\nאיך אתם בודקים את הסוכנים שלכם לפני שהם מקבלים הרשאות ביצוע?\n\n#AI #Robotics #NVIDIA #AgenticAI #Automation",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1798209527-hardware-in-the-loop/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1798209527-hardware-in-the-loop/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Hugging Face Blog:\nhttps://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Hugging Face Blog: Hardware-in-the-loop HIL testing for AI agents"
+    },
+    {
+      "id": "post-3-1798209527",
+      "topic": "Wireshark Distribution Statistics",
+      "category": "cyber_soc",
+      "source_url": "https://isc.sans.edu/diary/rss/33652",
+      "source_platform": "SANS ISC Handler Diaries",
+      "posted_at": "Updated 2026-12-25 (Auto)",
+      "credibility_score": "10/10",
+      "credibility_rationale": "Practical feature update from a trusted SANS security resource.",
+      "key_takeaways": [
+        "New distribution statistics feature in Wireshark",
+        "Improved packet analysis workflow",
+        "Efficiency in identifying process-related traffic"
+      ],
+      "post_angle": "פירוק מנגנון הנדסי: איך כלי ניתוח קלאסיים משתנים כדי להתמודד עם עומס נתונים.",
+      "opening_hook": "לפעמים הפיצ׳ר הכי משמעותי בכלי שאתם משתמשים בו כל יום הוא לא מה שחשבתם.",
+      "linkedin_post": "Wireshark הוסיפו השבוע פיצ׳ר של Distribution Statistics שמאפשר לראות התפלגות של שדות ספציפיים בלחיצת כפתור ימנית.\n\nזה נשמע קטן, אבל זה משנה את כל צורת העבודה של אנליסט בזמן חקירה של תעבורה חשודה.\n\nבמקום לעבור ידנית על אלפי פאקטים, אפשר עכשיו לקבל תמונה סטטיסטית מהירה על שדות כמו frame.process.name ולהבין מיד מה התהליך שיוצר את הרעש.\n\nבתכלס, זה אומר לאנליסטים בSOC שזמן הTriage שלכם הולך להתקצר משמעותית אם תלמדו לנצל את הכלים הקיימים לעומק.\n\nאל תסתפקו בסינון בסיסי, תתחילו להשתמש בסטטיסטיקה כדי למצוא חריגות בתעבורה.\n\nמה הכלי שאתם הכי אוהבים בStack שלכם שרוב האנשים לא מכירים לעומק?\n\n#Wireshark #SOC #NetworkSecurity #DFIR #CyberAnalysis",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1798209527-wireshark-distributio/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1798209527-wireshark-distributio/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך SANS ISC Handler Diaries:\nhttps://isc.sans.edu/diary/rss/33652",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך SANS ISC Handler Diaries: New distribution statistics feature in Wireshark"
+    },
+    {
+      "id": "post-4-1798209527",
+      "topic": "GPT-6.3 Astra Financial Reasoning",
+      "category": "ai_agents",
+      "source_url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source_platform": "OpenAI (AI Releases & Research)",
+      "posted_at": "Updated 2026-12-25 (Auto)",
+      "credibility_score": "8/10",
+      "credibility_rationale": "Official release notes from OpenAI detailing model performance and benchmarking.",
+      "key_takeaways": [
+        "Improved financial reasoning in GPT-6.3 Astra",
+        "Benchmarking against domain-specific tasks",
+        "Cost-efficiency in complex reasoning tasks"
+      ],
+      "post_angle": "זווית סקפטית / Reality Check: האם מודלים גדולים באמת מבינים הקשר עסקי?",
+      "opening_hook": "ההייפ סביב מודלי שפה בפיננסים תמיד מתמקד בביצועים, אבל אף אחד לא מדבר על הדיוק בשיפוט.",
+      "linkedin_post": "OpenAI שחררו את GPT-6.3 Astra עם הבטחה לשיפור משמעותי בשיפוט פיננסי, והם מציגים תוצאות של 50.9 אחוז במשימות בנקאיות.\n\nזה נתון מעניין, אבל הוא מדגיש את הפער הגדול שעדיין קיים בין יכולת סינתזה של מידע לבין הבנה עמוקה של הקשר עסקי.\n\nבתכלס, זה אומר למפתחים שבונים סוכנים פיננסיים שהמודל הוא רק כלי עזר, לא מחליף לאנליסט אנושי.\n\nאם אתם מסתמכים על המודל לקבלת החלטות בלי וולידציה אנושית קפדנית, אתם לוקחים סיכון עסקי מיותר.\n\nהטכנולוגיה מתקדמת, אבל האחריות על התוצאות נשארת אצלנו.\n\nהאם אתם סומכים על LLM מספיק כדי לתת לו להריץ ניתוח פיננסי אוטומטי?\n\n#AI #LLM #FinTech #OpenAI #DataAnalysis",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1798209527-gpt-6-3-astra-financi/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1798209527-gpt-6-3-astra-financi/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך OpenAI:\nhttps://openai.com/index/chatgpt-financial-services-updates",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך OpenAI: Improved financial reasoning in GPT-6.3 Astra"
     }
   ]
 }

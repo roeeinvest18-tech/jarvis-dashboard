@@ -1,74 +1,35 @@
 {
-  "generated_at": "2026-12-24T21:00:35.115007+00:00",
+  "generated_at": "2026-12-25T14:38:23.685483+00:00",
   "stats": {
-    "total_scanned": 16,
-    "matched_count": 13,
+    "total_scanned": 15,
+    "matched_count": 11,
     "ai_count": 6,
-    "cyber_count": 5,
+    "cyber_count": 4,
     "scraping_count": 0,
-    "web_count": 2
+    "web_count": 1
   },
   "jobs": [
     {
-      "id": "arbeitnow-remote-lawyer-ai-expert-germany-25410",
-      "title": "Lawyer, AI Expert (Weekday 1)",
-      "platform": "Arbeitnow Remote (Live Cloud)",
-      "track": "ai_automation",
-      "url": "https://www.arbeitnow.com/jobs/companies/weekday-1/remote-lawyer-ai-expert-germany-25410",
-      "posted_at": "Recent",
-      "budget": "Remote",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 81,
-      "skills": [
-        "Ai"
-      ],
-      "first_seen_at": "2026-12-24T21:00:35.115007+00:00",
-      "poc_blueprint": "",
-      "client_problem": "The client needs a qualified lawyer to evaluate and provide domain expertise for AI legal tech applications.",
-      "proposal_draft": "Hey. I saw you are looking for an AI expert with a legal background to help validate automated workflows. I regularly build custom Python pipelines and evaluate LLM outputs for technical compliance. Are you using a specific framework for the evaluation rubrics?\n\nBest,\nRoee"
-    },
-    {
-      "id": "remotive-2091138",
-      "title": "Senior React Full-stack Developer (Lemon.io)",
-      "platform": "Remotive (Live Cloud)",
-      "track": "web_dashboards",
-      "url": "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091138",
-      "posted_at": "2026-12-18",
-      "budget": "Remote / Contract",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 79,
-      "skills": [
-        "Ui/Ux",
-        "Next.Js",
-        "React",
-        "Shopify",
-        "Wordpress"
-      ],
-      "first_seen_at": "2026-12-20T13:09:37.403847+00:00",
-      "poc_blueprint": "",
-      "client_problem": "The client needs a senior React full-stack developer to build and scale web applications.",
-      "proposal_draft": "Hey. I build responsive web apps and interactive dashboards using React and Next.js. I usually set up state management with Tailwind and TypeScript for clean interfaces. Are you using a REST or GraphQL backend for this stack?\n\nBest,\nRoee"
-    },
-    {
-      "id": "remoteok-1139465",
-      "title": "Information Technology Services Support Specialist (PetVet Care Centers)",
+      "id": "remoteok-1139508",
+      "title": "AI/ML Engineer (Solvative)",
       "platform": "RemoteOK (Live Cloud)",
-      "track": "cyber_soc",
-      "url": "https://remoteOK.com/remote-jobs/remote-information-technology-services-support-specialist-petvet-care-centers-1139465",
-      "posted_at": "2026-12-23",
-      "budget": "$26-$32/yr",
+      "track": "ai_automation",
+      "url": "https://remoteOK.com/remote-jobs/remote-ai-ml-engineer-solvative-1139508",
+      "posted_at": "2026-12-24",
+      "budget": "Remote / Competitive",
       "budget_type": "remote",
-      "budget_val": 32,
-      "match_score": 75,
+      "budget_val": 0,
+      "match_score": 84,
       "skills": [
-        "Infosec"
+        "Ai",
+        "Ai App",
+        "Llm",
+        "Rag"
       ],
-      "first_seen_at": "2026-12-24T21:00:35.115007+00:00",
+      "first_seen_at": "2026-12-25T14:38:23.685483+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs an IT support specialist to assist veterinary hospital staff with technical issues.",
-      "proposal_draft": "Hey. I saw you need IT support to handle internal tooling and system troubleshooting. I have hands-on experience handling technical escalations and endpoint monitoring. What ticketing system do you currently use for tracking issues?\n\nBest,\nRoee"
+      "client_problem": "The company needs an AI/ML engineer to build and implement production-grade machine learning solutions and predictive models.",
+      "proposal_draft": "Saw you are scaling up production machine learning models for predictive analytics. I build custom AI pipelines using Python and Scikit-learn with a focus on reliable inference. Are you deploying these models via FastAPI endpoints or containerized services right now?\n\nBest,\nRoee"
     },
     {
       "id": "remoteok-1139453",
@@ -88,11 +49,30 @@
       ],
       "first_seen_at": "2026-12-24T14:44:58.388170+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs an implementation engineer to deploy identity threat detection and response solutions.",
-      "proposal_draft": "Hey. I read your opening for an implementation engineer focusing on security event processing. I have a background in SOC tier 1 analysis and endpoint telemetry monitoring. Are these deployments primarily cloud-native or hybrid environments?\n\nBest,\nRoee"
+      "client_problem": "The organization needs an implementation engineer to support identity threat detection and response across large-scale distributed systems.",
+      "proposal_draft": "Noticed you are expanding identity threat detection capabilities across distributed event streams. I handle SOC Tier 1 triage and security tooling integrations. How are you currently parsing high-volume log data for anomaly detection?\n\nBest,\nRoee"
     },
     {
-      "id": "wwr-754978454",
+      "id": "jobicy-171480",
+      "title": "Senior Full Stack Engineer - Nest.JS/Vue.JS (Remote Brazil) (Loadsmart)",
+      "platform": "Jobicy (Live Cloud)",
+      "track": "web_dashboards",
+      "url": "https://jobicy.com/jobs/171480-senior-full-stack-engineer-nest-js-vue-js-remote-brazil",
+      "posted_at": "2026-12-25",
+      "budget": "Remote / Contract",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 75,
+      "skills": [
+        "Full Stack"
+      ],
+      "first_seen_at": "2026-12-25T14:38:23.685483+00:00",
+      "poc_blueprint": "",
+      "client_problem": "The logistics tech company needs a senior full stack engineer experienced with Nest.js and Vue.js for freight platforms.",
+      "proposal_draft": "Your freight technology platform requires robust full stack engineering for logistics workflows. I build responsive web apps and dashboards using Next.js and backend integrations. Are you using REST or GraphQL for communication between your Nest backend and Vue frontend?\n\nBest,\nRoee"
+    },
+    {
+      "id": "wwr-522980750",
       "title": "NetworkTigers, Inc.: Senior PHP Developer, AI-assisted (part-time contract)",
       "platform": "WeWorkRemotely (Live Cloud)",
       "track": "ai_automation",
@@ -108,11 +88,11 @@
       ],
       "first_seen_at": "2026-12-22T14:53:08.098922+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs a senior PHP developer to maintain and enhance an in-house e-commerce and inventory system.",
-      "proposal_draft": "Hey. I saw you need help maintaining a custom PHP ERP platform handling inventory and shipping integrations. I can assist with refactoring modules and integrating lightweight automation scripts. Are you using native PHP or a specific framework for the backend?\n\nBest,\nRoee"
+      "client_problem": "The enterprise networking seller needs a senior PHP developer to work on an in-house custom system with AI assistance.",
+      "proposal_draft": "Saw you are enhancing an in-house PHP platform that manages inventory and multi-channel listings. I build backend automations and workflows that integrate smoothly with existing codebases. What specific AI features are you planning to layer into the Rastro system first?\n\nBest,\nRoee"
     },
     {
-      "id": "wwr-371107627",
+      "id": "wwr-651296950",
       "title": "M-Files: AI Solutions Engineer - US",
       "platform": "WeWorkRemotely (Live Cloud)",
       "track": "ai_automation",
@@ -129,30 +109,48 @@
       ],
       "first_seen_at": "2026-12-23T21:04:13.234087+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs an AI solutions engineer to build context-first document management and automation workflows.",
-      "proposal_draft": "Hey. I build custom AI agents and document processing workflows using Python and vector databases. I can help wire up secure document management integrations for enterprise use cases. What LLM provider are you currently prioritizing for the core pipelines?\n\nBest,\nRoee"
+      "client_problem": "The company needs an AI solutions engineer to build context-first document management and automated business workflows.",
+      "proposal_draft": "Your team is building context-first document management workflows and automated processing systems. I develop custom Python scripts and n8n workflows for automated document routing. Are you using vector databases for semantic search across your document repositories?\n\nBest,\nRoee"
     },
     {
-      "id": "remoteok-1139366",
-      "title": "Incident Response Analyst (UV Cyber)",
+      "id": "remoteok-1139506",
+      "title": "Senior Incident Response Technical Program Manager (NVIDIA)",
       "platform": "RemoteOK (Live Cloud)",
       "track": "cyber_soc",
-      "url": "https://remoteOK.com/remote-jobs/remote-incident-response-analyst-uv-cyber-1139366",
-      "posted_at": "2026-12-21",
-      "budget": "$120,000-$140,000/yr",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-incident-response-technical-program-manager-nvidia-1139506",
+      "posted_at": "2026-12-24",
+      "budget": "Remote / Competitive",
       "budget_type": "remote",
-      "budget_val": 140000,
-      "match_score": 70,
+      "budget_val": 0,
+      "match_score": 69,
       "skills": [
         "Incident Response",
-        "Soc",
         "Threat",
-        "Detection"
+        "Vulnerability"
       ],
-      "first_seen_at": "2026-12-22T21:14:27.103519+00:00",
+      "first_seen_at": "2026-12-25T14:38:23.685483+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs an incident response analyst to investigate and contain security threats across customer environments.",
-      "proposal_draft": "Hey. I saw you are expanding your threat intelligence and incident response coverage. As a SOC analyst, I am comfortable triaging endpoint alerts and analyzing cloud logs. Which SIEM tool is handling your primary log ingestion?\n\nBest,\nRoee"
+      "client_problem": "Nvidia needs a senior technical program manager to advance product incident response and vulnerability remediation.",
+      "proposal_draft": "Saw your VulnOps team is managing product security incidents and vulnerability remediation at scale. I bring hands-on SOC Tier 1 analytical experience combined with technical coordination. What ticketing and triage frameworks are you currently relying on?\n\nBest,\nRoee"
+    },
+    {
+      "id": "remoteok-1139465",
+      "title": "Information Technology Services Support Specialist (PetVet Care Centers)",
+      "platform": "RemoteOK (Live Cloud)",
+      "track": "cyber_soc",
+      "url": "https://remoteOK.com/remote-jobs/remote-information-technology-services-support-specialist-petvet-care-centers-1139465",
+      "posted_at": "2026-12-23",
+      "budget": "$26-$32/yr",
+      "budget_type": "remote",
+      "budget_val": 32,
+      "match_score": 61,
+      "skills": [
+        "Infosec"
+      ],
+      "first_seen_at": "2026-12-24T21:00:35.115007+00:00",
+      "poc_blueprint": "",
+      "client_problem": "The veterinary care provider needs an IT services support specialist to assist hospitals with technical issues.",
+      "proposal_draft": "Your network of veterinary hospitals requires dependable technical support and issue resolution. I handle infrastructure troubleshooting and system administration tasks efficiently. What ticketing system do your regional locations use for incoming IT requests?\n\nBest,\nRoee"
     },
     {
       "id": "remoteok-1139454",
@@ -170,8 +168,8 @@
       ],
       "first_seen_at": "2026-12-24T14:44:58.388170+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs a senior leader to oversee safety and reliability for large-scale AI systems.",
-      "proposal_draft": "Hey. I build and secure automated AI applications and understand the runtime risks associated with large deployments. I focus on implementing strict guardrails and input sanitization in my workflow designs. How are you currently measuring alignment and output safety?\n\nBest,\nRoee"
+      "client_problem": "CrowdStrike needs a vice president of AI safety to oversee AI-native security platforms and guardrails.",
+      "proposal_draft": "Noticed you are scaling up AI safety governance for large-scale security systems processing billions of daily events. I build secure agentic workflows with strict permissioning and guardrails. How are you currently evaluating model robustness against adversarial inputs?\n\nBest,\nRoee"
     },
     {
       "id": "remoteok-1139431",
@@ -189,8 +187,8 @@
       ],
       "first_seen_at": "2026-12-24T14:44:58.388170+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs an accounting AI specialist to translate audit expertise into functional AI platform requirements.",
-      "proposal_draft": "Hey. I saw you are building AI platforms for audit and accounting professionals and need domain input for product functionality. I can help bridge the gap between technical constraints and fiduciary requirements. Are you focusing on unstructured document extraction or calculation validation?\n\nBest,\nRoee"
+      "client_problem": "Thomson Reuters needs an audit and accounting AI solutions specialist to translate subject matter expertise into AI products.",
+      "proposal_draft": "Your team is developing fiduciary-grade AI platforms for tax and audit professionals. I build specialized AI applications and automated document analysis pipelines. What data sources are you prioritizing for your initial accounting evaluation benchmarks?\n\nBest,\nRoee"
     },
     {
       "id": "remoteok-1139421",
@@ -208,8 +206,8 @@
       ],
       "first_seen_at": "2026-12-23T21:04:13.234087+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs a technical manager to oversee legal document library integrations and cloud deployments.",
-      "proposal_draft": "Hey. I build secure integrations and manage cloud data connections with strict permission controls. I can help ensure your document library deployments maintain proper ethical walls. Are you standardizing on iManage Cloud APIs for these integrations?\n\nBest,\nRoee"
+      "client_problem": "Thomson Reuters needs an AI implementation manager to oversee firm library integrations on iManage Cloud with security permissions.",
+      "proposal_draft": "Saw you are managing firm library deployments and document integrations with strict ethical walls. I build secure data pipelines and role-based access interfaces. Are your current iManage integrations deployed via turnkey self-serve setups or custom scripts?\n\nBest,\nRoee"
     },
     {
       "id": "remoteok-1139406",
@@ -227,46 +225,8 @@
       ],
       "first_seen_at": "2026-12-23T14:44:47.680620+00:00",
       "poc_blueprint": "",
-      "client_problem": "The client needs a business finance manager to oversee operations and strategy for an enterprise AI platform company.",
-      "proposal_draft": "Hey. I saw your opening for a finance manager to support enterprise AI scaling. I understand the operational metrics and infrastructure costs tied to running agentic workflows. What financial modeling tool do you use for tracking cloud compute expenses?\n\nBest,\nRoee"
-    },
-    {
-      "id": "remoteok-1139386",
-      "title": "Salesforce Administrator (Absorb)",
-      "platform": "RemoteOK (Live Cloud)",
-      "track": "cyber_soc",
-      "url": "https://remoteOK.com/remote-jobs/remote-salesforce-administrator-absorb-1139386",
-      "posted_at": "2026-12-22",
-      "budget": "Remote / Competitive",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 61,
-      "skills": [
-        "Infosec"
-      ],
-      "first_seen_at": "2026-12-23T14:44:47.680620+00:00",
-      "poc_blueprint": "",
-      "client_problem": "The client needs a Salesforce administrator to manage and optimize CRM workflows for marketing operations.",
-      "proposal_draft": "Hey. I saw you need a Salesforce admin to streamline internal workflows and support marketing growth. I am experienced in configuring custom objects, automation rules, and data integrations. Are you utilizing Flow Builder for your primary automation logic?\n\nBest,\nRoee"
-    },
-    {
-      "id": "remoteok-1139369",
-      "title": "Frontend Engineer (Airalo)",
-      "platform": "RemoteOK (Live Cloud)",
-      "track": "web_dashboards",
-      "url": "https://remoteOK.com/remote-jobs/remote-frontend-engineer-airalo-1139369",
-      "posted_at": "2026-12-21",
-      "budget": "$72,400-$108,600/yr",
-      "budget_type": "remote",
-      "budget_val": 108600,
-      "match_score": 61,
-      "skills": [
-        "Frontend"
-      ],
-      "first_seen_at": "2026-12-22T21:14:27.103519+00:00",
-      "poc_blueprint": "",
-      "client_problem": "The client needs a frontend engineer to build user interfaces for a global travel and eSIM platform.",
-      "proposal_draft": "Hey. I build fast and responsive user interfaces using React, Next.js, and Tailwind CSS. I focus on clean component architectures and smooth user experiences for web applications. Are you using Next.js App Router for your frontend structure?\n\nBest,\nRoee"
+      "client_problem": "Lyzr needs a business finance manager to support operations within an enterprise AI and agent infrastructure platform company.",
+      "proposal_draft": "Your enterprise AI platform company is scaling agent infrastructure with strong controls around governance. I build custom analytics dashboards and financial tracking workflows. What tools are you currently using for tracking agent execution costs and resource utilization?\n\nBest,\nRoee"
     }
   ]
 }

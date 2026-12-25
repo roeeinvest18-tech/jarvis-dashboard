@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T13:25:23.450326+00:00",
+  "generated_at": "2026-12-25T14:38:49.340659+00:00",
   "date": "2026-12-25",
   "market": {
     "regime": "RISK-ON",
@@ -32,28 +32,28 @@
   },
   "jobs": [
     {
-      "id": "arbeitnow-remote-lawyer-ai-expert-germany-25410",
-      "title": "Lawyer, AI Expert (Weekday 1)",
-      "platform": "Arbeitnow Remote (Live Cloud)",
-      "match_score": 81,
+      "id": "remoteok-1139508",
+      "title": "AI/ML Engineer (Solvative)",
+      "platform": "RemoteOK (Live Cloud)",
+      "match_score": 84,
       "has_poc": false,
       "poc_live_url": ""
     },
     {
-      "id": "remotive-2091138",
-      "title": "Senior React Full-stack Developer (Lemon.io)",
-      "platform": "Remotive (Live Cloud)",
-      "match_score": 79,
+      "id": "remoteok-1139453",
+      "title": "Implementation Engineer - Identity Threat Detection & Response (Remote, IND) (CrowdStrike)",
+      "platform": "RemoteOK (Live Cloud)",
+      "match_score": 75,
       "has_poc": false,
       "poc_live_url": ""
     }
   ],
   "content": {
-    "id": "post-1-1798146147",
-    "topic": "Wireshark Process Metadata Capture",
+    "id": "post-1-1798209527",
+    "topic": "KFC Japan Data Breach via Third-Party Analytics",
     "category": "cyber_soc",
-    "opening_hook": "כמה פעמים מצאתם את עצמכם בוהים בבדיקת פאקטים בוויירשארק ומנסים לנחש איזה תהליך בדיוק פתח את החיבור החשוד החוצה?",
-    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798146147-wireshark-process-met/"
+    "opening_hook": "החוליה הכי חלשה בשרשרת האבטחה שלכם היא כנראה ספק חיצוני שמעולם לא פגשתם.",
+    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798209527-kfc-japan-data-breach/"
   },
   "painpoint": {
     "title_en": "Personalized Wall Art Prints with Room Visualizer",
@@ -64,31 +64,31 @@
   },
   "labs_builds": [
     {
-      "slug": "ecom-personalized-wall-art-prints-with-room",
-      "kind": "ecom_kit",
-      "title": "Personalized Wall Art Prints with Room Visualizer",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-personalized-wall-art-prints-with-room/",
+      "slug": "post-post-4-1798209527-gpt-6-3-astra-financi",
+      "kind": "content_pack",
+      "title": "GPT-6.3 Astra Financial Reasoning",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1798209527-gpt-6-3-astra-financi/",
       "status": "live"
     },
     {
-      "slug": "post-post-4-1798146147-greptile-v6-and-code",
+      "slug": "post-post-3-1798209527-wireshark-distributio",
       "kind": "content_pack",
-      "title": "Greptile v6 and Code Review Agents",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1798146147-greptile-v6-and-code/",
+      "title": "Wireshark Distribution Statistics",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1798209527-wireshark-distributio/",
       "status": "live"
     },
     {
-      "slug": "post-post-3-1798146147-cloudflare-1-1-1-1-dn",
+      "slug": "post-post-2-1798209527-hardware-in-the-loop",
       "kind": "content_pack",
-      "title": "Cloudflare 1.1.1.1 DNS Blocking in Belgium",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1798146147-cloudflare-1-1-1-1-dn/",
+      "title": "Hardware-in-the-loop for AI Agents",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1798209527-hardware-in-the-loop/",
       "status": "live"
     },
     {
-      "slug": "post-post-2-1798146147-papercut-unpatched-fl",
+      "slug": "post-post-1-1798209527-kfc-japan-data-breach",
       "kind": "content_pack",
-      "title": "PaperCut Unpatched Flaws and AI Generated Attacks",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1798146147-papercut-unpatched-fl/",
+      "title": "KFC Japan Data Breach via Third-Party Analytics",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798209527-kfc-japan-data-breach/",
       "status": "live"
     }
   ]
