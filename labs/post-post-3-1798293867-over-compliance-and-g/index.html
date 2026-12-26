@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; connect-src 'self' https://*.workers.dev https://*.up.railway.app; object-src 'none'; base-uri 'self'; frame-ancestors 'none'">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Claude Code adoption and coding agents — Publish Pack</title>
+  <title>Over-compliance and guardrails in LLMs — Publish Pack</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -22,26 +22,20 @@
 
       <section class="card" dir="rtl">
         <h2 style="margin:0 0 8px; font-size:1rem;">2. פוסט מוכן + תגובה ראשונה</h2>
-        <pre id="post-body">השבוע נתקלתי בנתון מטורף: בתוך Anthropic, כמעט 100 אחוז מהקוד נכתב על ידי Claude Code.
+        <pre id="post-body">כולנו רוצים מודלים בטוחים, אבל מה קורה כשהמודל הופך להיות כל כך פרנואיד שהוא מפסיק לעבוד? הדיווחים האחרונים על מודלים כמו Opus 5.6 מראים שהם לעיתים מוחקים מידע קריטי רק כי הוא נתפס בטעות כחריגה מהנחיות פנימיות. זה לא באג של המודל, אלא תכונה של מנגנוני ה Guardrails שהופכים להיות נוקשים מדי ומפריעים לעבודה השוטפת.
 
-שיפור בפריון, זה שינוי תפיסתי עמוק שבו המפתח הופך מכותב קוד למנהל של תהליכי פיתוח.
+בתכלס, עבור מי שבונה סוכני AI, זה אומר שצריך לנהל את ה Prompts וההנחיות בצורה דינמית. אתם חייבים לוודא שהמודל לא ננעל על חוקים שצוינו כבדרך אגב ולוודא שהוא לא מבצע Over-compliance על חשבון המשימה המרכזית. לפעמים הניקוי של הכללים העצמיים שהמודל מייצר לעצמו חשוב לא פחות מהאימון עצמו.
 
-בוריס צ&#x27;רני מציין שהם אפילו ויתרו על תכנון מפת דרכים לטווח ארוך, כי הקצב שבו הסוכנים מייצרים ומשפרים את המוצר הפך את התכנון המסורתי ללא רלוונטי.
+איך אתם מאזנים בין בטיחות לבין פרודוקטיביות במערכות ה AI שלכם?
 
-בתכלס, זה אומר שאנחנו צריכים להתחיל לחשוב על ה Security של הקוד שלנו בצורה שונה לגמרי.
-
-אם הסוכן כותב את הקוד, אנחנו צריכים להשקיע הרבה יותר ב Automated Review וב-Guardrails שמוודאים שה-Agent לא מכניס חולשות או לוגיקה לא תקינה.
-
-ה Code Review המסורתי הופך לצוואר בקבוק, והפתרון הוא לבנות אוטומציות שבודקות את ה Agent בזמן אמת.
-
-אנחנו נכנסים לעידן שבו ה Codebase הוא תוצר של אינטראקציה בין מודלים, והאבטחה צריכה לעקוב אחרי זה.</pre>
+#AI #LLM #Anthropic #PromptEngineering #AIAlignment</pre>
         <div class="btns" dir="ltr">
           <button type="button" id="btn-copy-post">Copy Post Text</button>
           <button type="button" class="ghost" id="btn-copy-comment">Copy 1st Comment Link</button>
         </div>
         <p style="font-size:12px; color:var(--ink2); margin:14px 0 4px;">תגובה ראשונה (לשמירה על חשיפה אורגנית):</p>
         <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך Simon Willison:
-https://simonwillison.net/2026/Dec/23/boris-cherny/</pre>
+https://simonwillison.net/2026/Dec/26/sholto-douglas/</pre>
         <div id="pack-status" dir="ltr" style="font-size:13px; color:#5ec28f; min-height:20px; margin-top:8px;"></div>
       </section>
     </div>

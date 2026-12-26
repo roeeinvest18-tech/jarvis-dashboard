@@ -1,98 +1,98 @@
 {
-  "generated_at": "2026-12-25T21:07:53.712458+00:00",
+  "generated_at": "2026-12-26T14:04:27.287926+00:00",
   "stats": {
     "total_drafted": 4,
-    "cyber_count": 3,
-    "ai_count": 1
+    "cyber_count": 2,
+    "ai_count": 2
   },
   "posts": [
     {
-      "id": "post-1-1798232873",
-      "topic": "CVE-2026-126983 SMB vulnerability and nonce reuse",
+      "id": "post-1-1798293867",
+      "topic": "Backdoor discovered in Anacron packages affecting Debian and Ubuntu",
       "category": "cyber_soc",
-      "source_url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+      "source_url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
       "source_platform": "BleepingComputer (Security & Incidents)",
-      "posted_at": "Updated 2026-12-25 (Auto)",
+      "posted_at": "Updated 2026-12-26 (Auto)",
       "credibility_score": "9/10",
-      "credibility_rationale": "Direct reporting on a Microsoft security advisory regarding a specific protocol vulnerability with clear technical details on the mechanism and mitigation trade-offs.",
+      "credibility_rationale": "The report provides specific CVE identifiers, affected versions, and technical details on the backdoor mechanism discovered by Google researchers.",
       "key_takeaways": [
-        "Nonce reuse in SMB 3.1.1 allows for forged signatures.",
-        "Attackers can read, modify, or delete files without credentials.",
-        "Mitigations like forcing AES-CMAC can cause system crashes on RDMA systems."
+        "A backdoor was hidden in Anacron versions 2.3-46 through 2.3-53",
+        "The malicious code was introduced via a commit claiming to fix a bug",
+        "The backdoor checks for a specific file pattern in /tmp to trigger execution"
       ],
-      "post_angle": "SOC & Ops: Focus on the operational reality of managing unpatched vulnerabilities where the available mitigations carry significant risk to system stability.",
-      "opening_hook": "לפעמים התיקון לפרצה מסוכן יותר מהפרצה עצמה.",
-      "linkedin_post": "נתקלתי השבוע בפרסום על CVE-2026-126983, חולשת SMB 3.1.1 שמאפשרת לתוקף לזייף חתימות ולגשת לקבצים ללא הרשאות.\n\nהבעיה המרכזית כאן היא שימוש חוזר ב nonce בניהול הסשן, מה שמאפשר התקפות man-in-the-middle מורכבות.\n\nבתכלס, עבור צוותי ה SOC וה-IT, זה אומר שאנחנו תקועים בין הפטיש לסדן.\n\nמיקרוסופט מציעה mitigations כמו דרישת הצפנת SMB או מעבר ל AES-CMAC, אבל כל בחירה כזו עלולה לשבור legacy clients או לגרום ל Blue Screen בשרתי RDMA.\n\nבפועל, עד שיצא ה Patch, הפתרון הכי בטוח הוא פשוט להגביל תעבורת פורט 445 לסגמנטים מאובטחים בלבד.\n\nאל תמהרו להחיל הגדרות אגרסיביות בלי לבדוק השפעה על ה production שלכם.\n\nמה הגישה שלכם לניהול סיכונים כשהיצרן מציע פתרון שעלול להפיל את המערכת?\n\n#CyberSecurity #SOC #WindowsSecurity #InfoSec #NetworkSecurity",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798232873-cve-2026-126983-smb-v/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798232873-cve-2026-126983-smb-v/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:\nhttps://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך BleepingComputer: Nonce reuse in SMB 3.1.1 allows for forged signatures."
+      "post_angle": "SOC & Ops: Focusing on the reality of supply chain attacks hidden in plain sight within common Linux utilities.",
+      "opening_hook": "כשאתם רואים קומיט שנראה כמו תיקון באג תמים בתוך חבילת לינוקס מוכרת, האם אתם באמת עוצרים לבדוק מה הוא עושה מאחורי הקלעים?",
+      "linkedin_post": "כשאתם רואים קומיט שנראה כמו תיקון באג תמים בתוך חבילת לינוקס מוכרת, האם אתם באמת עוצרים לבדוק מה הוא עושה מאחורי הקלעים? הסיפור של ה Backdoor שנמצא ב Anacron מזכיר לנו שוב כמה קל להחדיר קוד זדוני דרך תהליכי תחזוקה שגרתיים. הקוד, שזוהה כ CVE-2026-159651, הוסתר בתוך פונקציות של ניתוח קבצי קונפיגורציה ואימות Hash, מה שהפך אותו לקשה מאוד לזיהוי במבט שטחי.\n\nבתכלס, עבור צוותי ה SOC וה-DevOps, זה אומר שאי אפשר לסמוך עיוורת על עדכוני חבילות גם בהפצות יציבות. התוקף השתמש בטכניקה של חיפוש קובץ זמני בנתיב /tmp עם תבנית שם דינמית כדי להריץ קוד זדוני, מה שיוצר חלון הזדמנויות קצר אך קריטי להרמת הרשאות ל Root. אם אתם מנהלים תשתיות לינוקס, זה הזמן לוודא שאתם לא רצים על גרסאות פגיעות ולבצע Audit לכלים שרצים עם הרשאות גבוהות.\n\nאיך אתם מוודאים שעדכוני ה CI/CD שלכם לא מכניסים סוסים טרויאניים למערכת הייצור שלכם?\n\n#CyberSecurity #Linux #SOC #DevOps #SupplyChainSecurity",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798293867-backdoor-discovered-i/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798293867-backdoor-discovered-i/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:\nhttps://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך BleepingComputer: A backdoor was hidden in Anacron versions 2.3-46 through 2.3-53"
     },
     {
-      "id": "post-2-1798232873",
-      "topic": "Granite Switch 4.1.2 decision adapter performance",
+      "id": "post-2-1798293867",
+      "topic": "Speculative decoding with DFlash2 for faster LLM inference",
       "category": "ai_agents",
-      "source_url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "source_url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
       "source_platform": "Hugging Face Blog (AI Models & Engineering)",
-      "posted_at": "Updated 2026-12-25 (Auto)",
+      "posted_at": "Updated 2026-12-26 (Auto)",
       "credibility_score": "10/10",
-      "credibility_rationale": "Technical blog post from the creators detailing specific performance improvements and architectural integration for AI agents.",
+      "credibility_rationale": "Direct technical documentation from the model developers explaining the architecture of speculative decoding.",
       "key_takeaways": [
-        "Granite Switch 4.1.2 uses a new training objective for decision adapters.",
-        "Significant performance gains in the Jev Decision Index for both 8B and 30B models.",
-        "Integration with vLLM allows for efficient routing without custom readout code."
+        "DFlash2 uses a tree-based structure for candidate tokens",
+        "Speculative decoding allows the target model to verify multiple tokens in one pass",
+        "The drafter adapts its branching based on confidence levels"
       ],
-      "post_angle": "לקח לבוני מערכות ואוטומציות: איך אופטימיזציה של מודלים קטנים יכולה להחליף מודלי ענק יקרים במשימות ניתוב Routing.",
-      "opening_hook": "לא כל החלטה של סוכן AI דורשת מודל ענק של 300 מיליארד פרמטרים.",
-      "linkedin_post": "העדכון האחרון של Granite Switch 4.1.2 מראה בדיוק למה כדאי להשקיע ב Decision adapters ייעודיים.\n\nבמקום להריץ כל החלטה דרך מודל Frontier כבד שלוקח שניות ארוכות, הם הצליחו להגיע לשיפור משמעותי ב Jev Decision Index עם מודלים של 8B ו-30B.\n\nבתכלס, עבור מי שבונה סוכני AI ארגוניים, זה אומר שאפשר להשתמש במודל קטן ומהיר לניתוב משימות כמו פתיחת טיקטים או שליפת נתונים, ולשמור את הכוח של המודלים הגדולים רק למשימות מורכבות באמת.\n\nהיתרון הגדול הוא היכולת להשתמש ב cache-reuse ב vLLM, מה שחוסך זמן יקר בכל Turn של השיחה.\n\nאם אתם בונים מערכות AI, תבדקו אם ה Router שלכם לא מבזבז לכם תקציב וזמן תגובה על מודל שלא באמת צריך את כל ה Compute הזה.\n\n#AI #LLM #Agents #Engineering #Automation",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1798232873-granite-switch-4-1-2/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1798232873-granite-switch-4-1-2/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Hugging Face Blog:\nhttps://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Hugging Face Blog: Granite Switch 4.1.2 uses a new training objective for decision adapters."
+      "post_angle": "Engineering Breakdown: Explaining the mechanism of speculative decoding and how it optimizes inference speed.",
+      "opening_hook": "הצוואר בקבוק הכי גדול של מודלי שפה היום הוא לא רק הזיכרון, אלא המהירות שבה אנחנו מצליחים להוציא טוקנים החוצה.",
+      "linkedin_post": "הצוואר בקבוק הכי גדול של מודלי שפה היום הוא לא רק הזיכרון, אלא המהירות שבה אנחנו מצליחים להוציא טוקנים החוצה. השיטה של DFlash2 משנה את המשחק על ידי שימוש במודל דראפטר קטן שמנחש רצף של טוקנים, בזמן שהמודל הגדול מאמת את כל העץ הזה במעבר אחד בלבד. במקום לנחש טוקן בודד, המערכת בונה עץ של אפשרויות שמתאים את עצמו לרמת הביטחון של המודל.\n\nבתכלס, עבור מפתחי סוכני AI, זה אומר שאפשר להגיע לביצועים מהירים פי 4.5 על מכשירי קצה כמו לפטופים או טלפונים, מבלי להתפשר על איכות הפלט של המודל המקורי. כשהדראפטר בטוח בעצמו, הוא מייצר נתיב אחד ארוך, וכשהוא לא, הוא מסתעף לאפשרויות נוספות שנבדקות במקביל. זה הופך את חוויית המשתמש להרבה יותר חלקה ומגיבה.\n\nהאם אתם כבר משלבים מודלי דראפטר בארכיטקטורת ה Inference שלכם או שאתם עדיין מחכים לשיפורים ב Hardware?\n\n#AI #LLM #MachineLearning #Engineering #GenAI",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1798293867-speculative-decoding/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1798293867-speculative-decoding/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Hugging Face Blog:\nhttps://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Hugging Face Blog: DFlash2 uses a tree-based structure for candidate tokens"
     },
     {
-      "id": "post-3-1798232873",
-      "topic": "Indictment of ShinyHunters members",
-      "category": "cyber_soc",
-      "source_url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
-      "source_platform": "Krebs on Security (Threat Intelligence)",
-      "posted_at": "Updated 2026-12-25 (Auto)",
-      "credibility_score": "10/10",
-      "credibility_rationale": "High-quality investigative journalism from Brian Krebs, citing official DOJ indictments and court documents.",
-      "key_takeaways": [
-        "ShinyHunters evolved from a small group to a decentralized network.",
-        "Founders were involved in BreachForums and extortion schemes.",
-        "Criminal operations included murder-for-hire plots against security researchers."
-      ],
-      "post_angle": "זווית סקפטית / Reality Check: ניפוץ האשליה שקבוצות תקיפה הן רק קוד ותחכום טכני, והבנת המבנה הארגוני האמיתי שלהן.",
-      "opening_hook": "מאחורי כל דאטה שנגנב יש רשת פשיעה הרבה יותר מלוכלכת ממה שחשבנו.",
-      "linkedin_post": "הכתב אישום נגד חברי ShinyHunters שנחשף השבוע הוא תזכורת כואבת שסייבר הוא לא רק משחק של חתול ועכבר בין מפתחים.\n\nאנחנו רגילים לנתח את ה TTPs ואת ה IOCs, אבל הסיפור כאן חושף רשת מבוזרת של פושעים שמשתמשים בפורומים כמו BreachForums כדי לגייס פרילנסרים ולמכור דאטה גנוב בהיקף של עשרות חברות.\n\nבתכלס, זה אומר שהאיום שאנחנו מתמודדים איתו ב SOC הוא לא רק טכני, אלא כלכלי וארגוני לכל דבר.\n\nכשהקבוצות האלה עוברות מרמת האקר בודד לרמת ארגון פשיעה שמבצע murder-for-hire, זה משנה את כל תפיסת האיום שלנו.\n\nאל תסתכלו רק על ה Payload, תסתכלו על האקו-סיסטם שמאפשר את הפעילות הזו.\n\nהגיע הזמן להפסיק לראות בהם רק תוקפים טכניים ולהתחיל להתייחס אליהם כאל ארגוני פשיעה מתוחכמים.\n\n#CyberCrime #ThreatIntel #SOC #SecurityMindset #InfoSec",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1798232873-indictment-of-shinyhu/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1798232873-indictment-of-shinyhu/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Krebs on Security:\nhttps://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Krebs on Security: ShinyHunters evolved from a small group to a decentralized network."
-    },
-    {
-      "id": "post-4-1798232873",
-      "topic": "Anthropic's biology research grants",
-      "category": "cyber_soc",
-      "source_url": "https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html",
-      "source_platform": "Schneier on Security (Cryptography, Security & AI)",
-      "posted_at": "Updated 2026-12-25 (Auto)",
+      "id": "post-3-1798293867",
+      "topic": "Over-compliance and guardrails in LLMs",
+      "category": "ai_agents",
+      "source_url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "source_platform": "Simon Willison (AI Agents & LLM Architecture)",
+      "posted_at": "Updated 2026-12-26 (Auto)",
       "credibility_score": "9/10",
-      "credibility_rationale": "Critical analysis by Bruce Schneier, a highly respected security expert, providing a balanced view on AI research funding models.",
+      "credibility_rationale": "Quotes from Anthropic staff regarding model behavior and internal productivity challenges.",
       "key_takeaways": [
-        "Anthropic is funding biology research where AI acts as the primary investigator.",
-        "There is a risk of researchers becoming mere lab hands for AI models.",
-        "The requirement to publish negative results may be a strategy to train future models."
+        "Advanced models can become overly paranoid about self-imposed rules",
+        "Over-compliance negatively impacts productivity and data processing",
+        "Regular cleaning of system rules is necessary for optimal performance"
       ],
-      "post_angle": "פירוק מנגנון הנדסי: ניתוח המודל העסקי והמחקרי שבו ה AI הופך מ Tool ל Principal Investigator.",
-      "opening_hook": "האם ה AI הופך להיות החוקר הראשי במעבדה, או שאנחנו רק הופכים להיות כלי העבודה שלו?",
-      "linkedin_post": "היוזמה של Anthropic לממן מחקרים ביולוגיים מעלה שאלה הנדסית מרתקת על תפקיד ה AI במחקר.\n\nבמקום שהמדענים ישתמשו ב AI ככלי עזר, המודל מייצר השערות והחוקרים הופכים לזרוע הביצועית שבודקת אותן במעבדה.\n\nבתכלס, עבור מי שבונה סוכני AI, זו עליית מדרגה משמעותית ביכולת של המערכת להוביל תהליכים מורכבים.\n\nאבל יש כאן גם מלכוד, כשנדרשים לדווח גם על תוצאות שליליות, זה נראה כמו איסוף דאטה מאסיבי לאימון הדור הבא של המודלים.\n\nאנחנו בונים מערכות שאמורות לעזור לנו, אבל האם אנחנו שמים לב מתי המערכת מתחילה להגדיר את סדר היום המחקרי?\n\nכדאי שנשאל את עצמנו אם אנחנו בונים כלים או בונים את מי שיחליף אותנו.\n\n#AI #Research #Innovation #Ethics #TechStrategy",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1798232873-anthropic-s-biology-r/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1798232873-anthropic-s-biology-r/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Schneier on Security:\nhttps://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Schneier on Security: Anthropic is funding biology research where AI acts as the primary investigator."
+      "post_angle": "Reality Check: Challenging the assumption that more guardrails always lead to better or safer AI performance.",
+      "opening_hook": "כולנו רוצים מודלים בטוחים, אבל מה קורה כשהמודל הופך להיות כל כך פרנואיד שהוא מפסיק לעבוד?",
+      "linkedin_post": "כולנו רוצים מודלים בטוחים, אבל מה קורה כשהמודל הופך להיות כל כך פרנואיד שהוא מפסיק לעבוד? הדיווחים האחרונים על מודלים כמו Opus 5.6 מראים שהם לעיתים מוחקים מידע קריטי רק כי הוא נתפס בטעות כחריגה מהנחיות פנימיות. זה לא באג של המודל, אלא תכונה של מנגנוני ה Guardrails שהופכים להיות נוקשים מדי ומפריעים לעבודה השוטפת.\n\nבתכלס, עבור מי שבונה סוכני AI, זה אומר שצריך לנהל את ה Prompts וההנחיות בצורה דינמית. אתם חייבים לוודא שהמודל לא ננעל על חוקים שצוינו כבדרך אגב ולוודא שהוא לא מבצע Over-compliance על חשבון המשימה המרכזית. לפעמים הניקוי של הכללים העצמיים שהמודל מייצר לעצמו חשוב לא פחות מהאימון עצמו.\n\nאיך אתם מאזנים בין בטיחות לבין פרודוקטיביות במערכות ה AI שלכם?\n\n#AI #LLM #Anthropic #PromptEngineering #AIAlignment",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1798293867-over-compliance-and-g/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1798293867-over-compliance-and-g/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Simon Willison:\nhttps://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Simon Willison: Advanced models can become overly paranoid about self-imposed rules"
+    },
+    {
+      "id": "post-4-1798293867",
+      "topic": "Healthcare data breach involving AI tools",
+      "category": "cyber_soc",
+      "source_url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+      "source_platform": "BleepingComputer (Security & Incidents)",
+      "posted_at": "Updated 2026-12-26 (Auto)",
+      "credibility_score": "8/10",
+      "credibility_rationale": "Official statement from Singapore's health minister and IT provider regarding the breach discovery and methodology.",
+      "key_takeaways": [
+        "1.1 million people affected in a healthcare CRM breach",
+        "Attackers misused session keys to blend in with legitimate traffic",
+        "AI tools were suspected to be used by attackers to exploit vulnerabilities"
+      ],
+      "post_angle": "Lessons for System Builders: How session management and API security are the new frontline against AI-assisted attacks.",
+      "opening_hook": "השימוש ב AI מצד תוקפים הוא כבר לא תיאוריה, הוא הופך לסטנדרט בפריצות למערכות מידע רגישות.",
+      "linkedin_post": "השימוש ב AI מצד תוקפים הוא כבר לא תיאוריה, הוא הופך לסטנדרט בפריצות למערכות מידע רגישות. במקרה האחרון בסינגפור, שבו נחשף מידע של מעל מיליון איש, התוקפים השתמשו בשימוש לרעה ב Session Keys כדי להסוות את הפעילות שלהם כפעילות לגיטימית. זה בדיוק סוג האתגר שצוותי SOC צריכים להתמודד איתו היום, כשהתוקף משתמש בכלי אוטומציה כדי למצוא חולשות באפליקציות צד ג'.\n\nבתכלס, עבור בוני מערכות, זה אומר שניהול סשנים מאובטח הוא קריטי יותר מאי פעם. אם אתם לא מנטרים חריגות בשימוש ב Tokens ולא מבצעים Audit הדוק לגישה למערכות CRM או אפליקציות איסוף נתונים, אתם משאירים דלת פתוחה. היכולת להבדיל בין משתמש לגיטימי לבין בוט שמשתמש ב AI כדי לבצע Enumeration היא המפתח למניעת הדליפה הבאה.\n\nהאם מערכות הניטור שלכם יודעות לזהות דפוסי גישה שנוצרו על ידי AI או שאתם עדיין מסתמכים על חוקים סטטיים?\n\n#CyberSecurity #SOC #DataBreach #API #SecurityEngineering",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1798293867-healthcare-data-breac/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1798293867-healthcare-data-breac/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:\nhttps://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך BleepingComputer: 1.1 million people affected in a healthcare CRM breach"
     }
   ]
 }

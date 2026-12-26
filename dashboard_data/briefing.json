@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T12:43:35.831349+00:00",
+  "generated_at": "2026-12-26T14:04:28.611717+00:00",
   "date": "2026-12-26",
   "market": {
     "regime": "RISK-ON",
@@ -32,28 +32,28 @@
   },
   "jobs": [
     {
-      "id": "jobicy-171566",
-      "title": "AI Engineer (ShopFully)",
+      "id": "jobicy-171758",
+      "title": "Software Engineer, Marketing AI & Automation (TRM Labs)",
       "platform": "Jobicy (Live Cloud)",
-      "match_score": 75,
-      "has_poc": false,
+      "match_score": 89,
+      "has_poc": true,
       "poc_live_url": ""
     },
     {
-      "id": "jobicy-171583",
-      "title": "Offensive Security Engineer (Nebius)",
-      "platform": "Jobicy (Live Cloud)",
-      "match_score": 75,
-      "has_poc": false,
+      "id": "wwr-5683548",
+      "title": "Business Web Solutions: Full Stack Web Development Intern / Trainee - Remote",
+      "platform": "WeWorkRemotely (Live Cloud)",
+      "match_score": 87,
+      "has_poc": true,
       "poc_live_url": ""
     }
   ],
   "content": {
-    "id": "post-1-1798232873",
-    "topic": "CVE-2026-126983 SMB vulnerability and nonce reuse",
+    "id": "post-1-1798293867",
+    "topic": "Backdoor discovered in Anacron packages affecting Debian and Ubuntu",
     "category": "cyber_soc",
-    "opening_hook": "לפעמים התיקון לפרצה מסוכן יותר מהפרצה עצמה.",
-    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798232873-cve-2026-126983-smb-v/"
+    "opening_hook": "כשאתם רואים קומיט שנראה כמו תיקון באג תמים בתוך חבילת לינוקס מוכרת, האם אתם באמת עוצרים לבדוק מה הוא עושה מאחורי הקלעים?",
+    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798293867-backdoor-discovered-i/"
   },
   "painpoint": {
     "title_en": "Personalized Pet Memorial Gifts and Accessories with Visual Preview",
@@ -64,31 +64,31 @@
   },
   "labs_builds": [
     {
-      "slug": "ecom-personalized-pet-memorial-gifts-and-acc",
-      "kind": "ecom_kit",
-      "title": "Personalized Pet Memorial Gifts and Accessories with Visual Preview",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-personalized-pet-memorial-gifts-and-acc/",
+      "slug": "post-post-4-1798293867-healthcare-data-breac",
+      "kind": "content_pack",
+      "title": "Healthcare data breach involving AI tools",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1798293867-healthcare-data-breac/",
       "status": "live"
     },
     {
-      "slug": "post-post-4-1798232873-anthropic-s-biology-r",
+      "slug": "post-post-3-1798293867-over-compliance-and-g",
       "kind": "content_pack",
-      "title": "Anthropic's biology research grants",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1798232873-anthropic-s-biology-r/",
+      "title": "Over-compliance and guardrails in LLMs",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1798293867-over-compliance-and-g/",
       "status": "live"
     },
     {
-      "slug": "post-post-3-1798232873-indictment-of-shinyhu",
+      "slug": "post-post-2-1798293867-speculative-decoding",
       "kind": "content_pack",
-      "title": "Indictment of ShinyHunters members",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1798232873-indictment-of-shinyhu/",
+      "title": "Speculative decoding with DFlash2 for faster LLM inference",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1798293867-speculative-decoding/",
       "status": "live"
     },
     {
-      "slug": "post-post-2-1798232873-granite-switch-4-1-2",
+      "slug": "post-post-1-1798293867-backdoor-discovered-i",
       "kind": "content_pack",
-      "title": "Granite Switch 4.1.2 decision adapter performance",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1798232873-granite-switch-4-1-2/",
+      "title": "Backdoor discovered in Anacron packages affecting Debian and Ubuntu",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798293867-backdoor-discovered-i/",
       "status": "live"
     }
   ]

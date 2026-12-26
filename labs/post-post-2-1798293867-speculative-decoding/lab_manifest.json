@@ -1,0 +1,8 @@
+{
+  "slug": "post-post-2-1798293867-speculative-decoding",
+  "kind": "content_pack",
+  "track": "ai_agents",
+  "title": "Speculative decoding with DFlash2 for faster LLM inference",
+  "source_id": "post-2-1798293867",
+  "human_gate_required": true
+}

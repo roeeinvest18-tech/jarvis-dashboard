@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; connect-src 'self' https://*.workers.dev https://*.up.railway.app; object-src 'none'; base-uri 'self'; frame-ancestors 'none'">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>AI-powered attacks on network infrastructure — Publish Pack</title>
+  <title>Backdoor discovered in Anacron packages affecting Debian and Ubuntu — Publish Pack</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -22,26 +22,20 @@
 
       <section class="card" dir="rtl">
         <h2 style="margin:0 0 8px; font-size:1rem;">2. פוסט מוכן + תגובה ראשונה</h2>
-        <pre id="post-body">הדיווחים על תקיפות מבוססות AI הם כבר לא תיאוריה, הם הופכים לנתון יבש ב CISA KEV.
+        <pre id="post-body">כשאתם רואים קומיט שנראה כמו תיקון באג תמים בתוך חבילת לינוקס מוכרת, האם אתם באמת עוצרים לבדוק מה הוא עושה מאחורי הקלעים? הסיפור של ה Backdoor שנמצא ב Anacron מזכיר לנו שוב כמה קל להחדיר קוד זדוני דרך תהליכי תחזוקה שגרתיים. הקוד, שזוהה כ CVE-2026-159651, הוסתר בתוך פונקציות של ניתוח קבצי קונפיגורציה ואימות Hash, מה שהפך אותו לקשה מאוד לזיהוי במבט שטחי.
 
-דוח של InfraTrust מראה ש-15 חולשות שנוספו לאחרונה לקטלוג ה KEV נוצלו על ידי סוכני AI שסרקו וזיהו את הפרצות ללא התערבות אנושית משמעותית.
+בתכלס, עבור צוותי ה SOC וה-DevOps, זה אומר שאי אפשר לסמוך עיוורת על עדכוני חבילות גם בהפצות יציבות. התוקף השתמש בטכניקה של חיפוש קובץ זמני בנתיב /tmp עם תבנית שם דינמית כדי להריץ קוד זדוני, מה שיוצר חלון הזדמנויות קצר אך קריטי להרמת הרשאות ל Root. אם אתם מנהלים תשתיות לינוקס, זה הזמן לוודא שאתם לא רצים על גרסאות פגיעות ולבצע Audit לכלים שרצים עם הרשאות גבוהות.
 
-זה לא אומר שהעולם נגמר, אבל זה בהחלט אומר שקצב ה Exploitation הולך לעלות משמעותית ברגע שחולשה מתפרסמת.
+איך אתם מוודאים שעדכוני ה CI/CD שלכם לא מכניסים סוסים טרויאניים למערכת הייצור שלכם?
 
-בתכלס, צוותי SOC חייבים להפסיק להסתמך על ה Patching המסורתי כקו הגנה ראשון.
-
-אם ה AI של התוקף מהיר יותר מה-Patch של הספק, אנחנו בבעיה.
-
-הדרך היחידה להתמודד היא להקדים את התוקפים עם Hardening מוקדם ולצמצם את ה Attack Surface של מכשירי רשת שחשופים לאינטרנט.
-
-אל תחכו לעדכון הגרסה הרשמי אם יש לכם דרך להקשיח את המערכת כבר היום.</pre>
+#CyberSecurity #Linux #SOC #DevOps #SupplyChainSecurity</pre>
         <div class="btns" dir="ltr">
           <button type="button" id="btn-copy-post">Copy Post Text</button>
           <button type="button" class="ghost" id="btn-copy-comment">Copy 1st Comment Link</button>
         </div>
         <p style="font-size:12px; color:var(--ink2); margin:14px 0 4px;">תגובה ראשונה (לשמירה על חשיפה אורגנית):</p>
         <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:
-https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/</pre>
+https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/</pre>
         <div id="pack-status" dir="ltr" style="font-size:13px; color:#5ec28f; min-height:20px; margin-top:8px;"></div>
       </section>
     </div>
