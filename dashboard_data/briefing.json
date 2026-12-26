@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T01:28:54.255647+00:00",
+  "generated_at": "2026-12-26T12:43:35.831349+00:00",
   "date": "2026-12-26",
   "market": {
     "regime": "RISK-ON",
@@ -56,13 +56,20 @@
     "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798232873-cve-2026-126983-smb-v/"
   },
   "painpoint": {
-    "title_en": "Automated Subscription and Billing Management for Freelance Agencies",
-    "title_he": "אוטומציה של ניהול מנויים וחיובים לסוכנויות פרילאנס",
-    "validation_score": 88,
-    "weekend_mvp_verdict_en": "Highly recommended for weekend build, massive demand and strong willingness to pay.",
-    "mvp_live_url": ""
+    "title_en": "Personalized Pet Memorial Gifts and Accessories with Visual Preview",
+    "title_he": "מתנות זיכרון ואביזרים מותאמים אישית לחיות מחמד עם תצוגה מקדימה",
+    "validation_score": 86,
+    "weekend_mvp_verdict_en": "Open Shopify store, connect Printify supplier, embed pet illustration AI app, and launch paid campaign within two weeks.",
+    "mvp_live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-personalized-pet-memorial-gifts-and-acc/"
   },
   "labs_builds": [
+    {
+      "slug": "ecom-personalized-pet-memorial-gifts-and-acc",
+      "kind": "ecom_kit",
+      "title": "Personalized Pet Memorial Gifts and Accessories with Visual Preview",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-personalized-pet-memorial-gifts-and-acc/",
+      "status": "live"
+    },
     {
       "slug": "post-post-4-1798232873-anthropic-s-biology-r",
       "kind": "content_pack",
@@ -82,13 +89,6 @@
       "kind": "content_pack",
       "title": "Granite Switch 4.1.2 decision adapter performance",
       "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1798232873-granite-switch-4-1-2/",
-      "status": "live"
-    },
-    {
-      "slug": "post-post-1-1798232873-cve-2026-126983-smb-v",
-      "kind": "content_pack",
-      "title": "CVE-2026-126983 SMB vulnerability and nonce reuse",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798232873-cve-2026-126983-smb-v/",
       "status": "live"
     }
   ]
