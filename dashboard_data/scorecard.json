@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T01:43:33+00:00",
+  "generated_at": "2026-12-26T01:28:53+00:00",
   "min_sample": 20,
   "horizons_trading_days": [
     5,
@@ -15,7 +15,7 @@
     {
       "model_version": "lowcci-v1",
       "group": "all ranks",
-      "picks": 600,
+      "picks": 604,
       "sessions": 60,
       "first_session": "2026-09-22",
       "last_session": "2026-12-24",
@@ -43,7 +43,7 @@
     {
       "model_version": "lowcci-v1",
       "group": "rank 1-3",
-      "picks": 180,
+      "picks": 182,
       "sessions": 60,
       "first_session": "2026-09-22",
       "last_session": "2026-12-24",
@@ -71,7 +71,7 @@
     {
       "model_version": "lowcci-v1",
       "group": "rank 4-6",
-      "picks": 180,
+      "picks": 182,
       "sessions": 60,
       "first_session": "2026-09-22",
       "last_session": "2026-12-24",

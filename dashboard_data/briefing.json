@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-25T21:07:54.852321+00:00",
-  "date": "2026-12-25",
+  "generated_at": "2026-12-26T01:28:54.255647+00:00",
+  "date": "2026-12-26",
   "market": {
     "regime": "RISK-ON",
     "top3": [
       {
-        "ticker": "SHO",
-        "price": 12.069999694824219,
-        "pct_sma150": 2.4751357397452414,
+        "ticker": "HST",
+        "price": 23.989999771118164,
+        "pct_sma150": 0.4118593372497225,
         "catalyst_label": "News catalyst"
       },
       {
-        "ticker": "XHR",
-        "price": 20.030000686645508,
-        "pct_sma150": 1.4033490831991073,
+        "ticker": "HAYW",
+        "price": 15.0600004196167,
+        "pct_sma150": 2.620714785281801,
+        "catalyst_label": "News catalyst"
+      },
+      {
+        "ticker": "POOL",
+        "price": 200.7100067138672,
+        "pct_sma150": 3.883689629970983,
         "catalyst_label": "Clean setup"
-      },
-      {
-        "ticker": "RHP",
-        "price": 129.33999633789062,
-        "pct_sma150": 1.5392849911079367,
-        "catalyst_label": "News catalyst"
       }
     ]
   },
   "paper_audit": {
-    "best_strategy": "mean_rev",
-    "win_rate_pct": 100.0,
-    "expectancy_r": 1.32,
+    "best_strategy": "overall",
+    "win_rate_pct": 75.0,
+    "expectancy_r": 1.84,
     "live_trades": 15
   },
   "jobs": [
