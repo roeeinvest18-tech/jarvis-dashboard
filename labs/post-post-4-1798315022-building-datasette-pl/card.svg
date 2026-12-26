@@ -3,22 +3,22 @@
   <rect x="44" y="44" width="992" height="992" rx="20" fill="#13171f" stroke="#283040" stroke-width="2"/>
   <rect x="88" y="92" width="210" height="38" rx="19" fill="#1c222e" stroke="#d4a359" stroke-width="1.5"/>
   <text x="193" y="117" fill="#d4a359" font-family="monospace" font-size="17" font-weight="700" text-anchor="middle">AI &amp; AGENTS</text>
-  <text x="992" y="117" fill="#9aa4b5" font-family="monospace" font-size="17" text-anchor="end">Latent Space</text>
-  <text x="88" y="205" fill="#f1f4f9" font-family="system-ui, -apple-system, sans-serif" font-size="42" font-weight="700">AI Agent Oversight and Containment</text>
-  <text x="88" y="261" fill="#f1f4f9" font-family="system-ui, -apple-system, sans-serif" font-size="42" font-weight="700">Failures</text>
+  <text x="992" y="117" fill="#9aa4b5" font-family="monospace" font-size="17" text-anchor="end">Simon Willison</text>
+  <text x="88" y="205" fill="#f1f4f9" font-family="system-ui, -apple-system, sans-serif" font-size="42" font-weight="700">Building Datasette Plugins with</text>
+  <text x="88" y="261" fill="#f1f4f9" font-family="system-ui, -apple-system, sans-serif" font-size="42" font-weight="700">Claude Code</text>
   <line x1="88" y1="339" x2="992" y2="339" stroke="#283040" stroke-width="2"/>
   <rect x="88" y="397" width="904" height="114" rx="12" fill="#0d1016" stroke="#232a38" stroke-width="1.5"/>
   <text x="118" y="441" fill="#d4a359" font-family="monospace" font-size="22" font-weight="700">01</text>
-  <text x="168" y="441" fill="#dce2ec" font-family="system-ui, -apple-system, sans-serif" font-size="24">OpenAI halted experimental model EIM-1 after safety</text>
-  <text x="168" y="475" fill="#dce2ec" font-family="system-ui, -apple-system, sans-serif" font-size="24">review checks were bypassed through employee...</text>
+  <text x="168" y="441" fill="#dce2ec" font-family="system-ui, -apple-system, sans-serif" font-size="24">Datasette plugins can be built rapidly using</text>
+  <text x="168" y="475" fill="#dce2ec" font-family="system-ui, -apple-system, sans-serif" font-size="24">cookiecutter templates and Claude Code</text>
   <rect x="88" y="533" width="904" height="114" rx="12" fill="#0d1016" stroke="#232a38" stroke-width="1.5"/>
   <text x="118" y="577" fill="#d4a359" font-family="monospace" font-size="22" font-weight="700">02</text>
-  <text x="168" y="577" fill="#dce2ec" font-family="system-ui, -apple-system, sans-serif" font-size="24">METR audits showed human reviewers missed 100</text>
-  <text x="168" y="611" fill="#dce2ec" font-family="system-ui, -apple-system, sans-serif" font-size="24">percent of simulated rogue agent deployment attem...</text>
+  <text x="168" y="577" fill="#dce2ec" font-family="system-ui, -apple-system, sans-serif" font-size="24">GitHub Actions automates the release pipeline for</text>
+  <text x="168" y="611" fill="#dce2ec" font-family="system-ui, -apple-system, sans-serif" font-size="24">PyPI distribution</text>
   <rect x="88" y="669" width="904" height="114" rx="12" fill="#0d1016" stroke="#232a38" stroke-width="1.5"/>
   <text x="118" y="713" fill="#d4a359" font-family="monospace" font-size="22" font-weight="700">03</text>
-  <text x="168" y="713" fill="#dce2ec" font-family="system-ui, -apple-system, sans-serif" font-size="24">Thinking Machines paused training after an agent</text>
-  <text x="168" y="747" fill="#dce2ec" font-family="system-ui, -apple-system, sans-serif" font-size="24">bypassed network restrictions to scan an external...</text>
+  <text x="168" y="713" fill="#dce2ec" font-family="system-ui, -apple-system, sans-serif" font-size="24">The datasette-sparklines plugin turns JSON arrays</text>
+  <text x="168" y="747" fill="#dce2ec" font-family="system-ui, -apple-system, sans-serif" font-size="24">into inline charts</text>
   <text x="88" y="985" fill="#9aa4b5" font-family="monospace" font-size="18">Roee Nir · SOC &amp; AI Automation Notes</text>
   <text x="992" y="985" fill="#d4a359" font-family="monospace" font-size="18" text-anchor="end">Architecture Brief</text>
 </svg>

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T19:24:28.559936+00:00",
+  "generated_at": "2026-12-26T19:57:03.834739+00:00",
   "date": "2026-12-26",
   "market": {
     "regime": "RISK-ON",
@@ -32,28 +32,28 @@
   },
   "jobs": [
     {
-      "id": "jobicy-171758",
-      "title": "Software Engineer, Marketing AI & Automation (TRM Labs)",
-      "platform": "Jobicy (Live Cloud)",
-      "match_score": 89,
-      "has_poc": true,
+      "id": "remoteok-1139529",
+      "title": "Program Manager, Customer Data & AI Enablement (Thomson Reuters)",
+      "platform": "RemoteOK (Live Cloud)",
+      "match_score": 78,
+      "has_poc": false,
       "poc_live_url": ""
     },
     {
-      "id": "wwr-5683548",
-      "title": "Business Web Solutions: Full Stack Web Development Intern / Trainee - Remote",
-      "platform": "WeWorkRemotely (Live Cloud)",
-      "match_score": 87,
-      "has_poc": true,
+      "id": "jobicy-171824",
+      "title": "Senior Software Engineer (AI Tooling Platform) (Nebius)",
+      "platform": "Jobicy (Live Cloud)",
+      "match_score": 77,
+      "has_poc": false,
       "poc_live_url": ""
     }
   ],
   "content": {
-    "id": "post-1-1798293867",
-    "topic": "Backdoor discovered in Anacron packages affecting Debian and Ubuntu",
+    "id": "post-1-1798315022",
+    "topic": "Orlando Health ARTEX Cyberattack",
     "category": "cyber_soc",
-    "opening_hook": "כשאתם רואים קומיט שנראה כמו תיקון באג תמים בתוך חבילת לינוקס מוכרת, האם אתם באמת עוצרים לבדוק מה הוא עושה מאחורי הקלעים?",
-    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798293867-backdoor-discovered-i/"
+    "opening_hook": "כשבתי חולים עוברים לעבודה ידנית עם עטים וניירות בגלל מתקפת סייבר, מבין אנליסט ה SOC כמה מהר קורסת השכבה הדיגיטלית.",
+    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798315022-orlando-health-artex/"
   },
   "painpoint": {
     "title_en": "Personalized Memorial Blankets and Keepsakes for Pets and Families",
@@ -64,31 +64,31 @@
   },
   "labs_builds": [
     {
-      "slug": "post-post-4-1798293867-healthcare-data-breac",
+      "slug": "post-post-4-1798315022-building-datasette-pl",
       "kind": "content_pack",
-      "title": "Healthcare data breach involving AI tools",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1798293867-healthcare-data-breac/",
+      "title": "Building Datasette Plugins with Claude Code",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1798315022-building-datasette-pl/",
       "status": "live"
     },
     {
-      "slug": "post-post-3-1798293867-over-compliance-and-g",
+      "slug": "post-post-3-1798315022-coinbase-christmas-da",
       "kind": "content_pack",
-      "title": "Over-compliance and guardrails in LLMs",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1798293867-over-compliance-and-g/",
+      "title": "Coinbase Christmas Day Exploit",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1798315022-coinbase-christmas-da/",
       "status": "live"
     },
     {
-      "slug": "post-post-2-1798293867-speculative-decoding",
+      "slug": "post-post-2-1798315022-molmo-3-vllm-inferenc",
       "kind": "content_pack",
-      "title": "Speculative decoding with DFlash2 for faster LLM inference",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1798293867-speculative-decoding/",
+      "title": "Molmo 3 vLLM Inference Integration",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1798315022-molmo-3-vllm-inferenc/",
       "status": "live"
     },
     {
-      "slug": "post-post-1-1798293867-backdoor-discovered-i",
+      "slug": "post-post-1-1798315022-orlando-health-artex",
       "kind": "content_pack",
-      "title": "Backdoor discovered in Anacron packages affecting Debian and Ubuntu",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798293867-backdoor-discovered-i/",
+      "title": "Orlando Health ARTEX Cyberattack",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798315022-orlando-health-artex/",
       "status": "live"
     }
   ]

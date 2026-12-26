@@ -3,21 +3,21 @@
   <rect x="44" y="44" width="992" height="992" rx="20" fill="#13171f" stroke="#283040" stroke-width="2"/>
   <rect x="88" y="92" width="210" height="38" rx="19" fill="#1c222e" stroke="#d4a359" stroke-width="1.5"/>
   <text x="193" y="117" fill="#d4a359" font-family="monospace" font-size="17" font-weight="700" text-anchor="middle">CYBER &amp; SOC</text>
-  <text x="992" y="117" fill="#9aa4b5" font-family="monospace" font-size="17" text-anchor="end">SANS ISC Handler Diaries</text>
-  <text x="88" y="205" fill="#f1f4f9" font-family="system-ui, -apple-system, sans-serif" font-size="42" font-weight="700">Wireshark Process Metadata Capture</text>
+  <text x="992" y="117" fill="#9aa4b5" font-family="monospace" font-size="17" text-anchor="end">BleepingComputer</text>
+  <text x="88" y="205" fill="#f1f4f9" font-family="system-ui, -apple-system, sans-serif" font-size="42" font-weight="700">Coinbase Christmas Day Exploit</text>
   <line x1="88" y1="283" x2="992" y2="283" stroke="#283040" stroke-width="2"/>
   <rect x="88" y="341" width="904" height="114" rx="12" fill="#0d1016" stroke="#232a38" stroke-width="1.5"/>
   <text x="118" y="385" fill="#d4a359" font-family="monospace" font-size="22" font-weight="700">01</text>
-  <text x="168" y="385" fill="#dce2ec" font-family="system-ui, -apple-system, sans-serif" font-size="24">Wireshark now automatically captures process</text>
-  <text x="168" y="419" fill="#dce2ec" font-family="system-ui, -apple-system, sans-serif" font-size="24">metadata including process ID, thread ID, process...</text>
+  <text x="168" y="385" fill="#dce2ec" font-family="system-ui, -apple-system, sans-serif" font-size="24">Coinbase confirmed a deposit processing bug</text>
+  <text x="168" y="419" fill="#dce2ec" font-family="system-ui, -apple-system, sans-serif" font-size="24">exploited on Christmas Day</text>
   <rect x="88" y="477" width="904" height="114" rx="12" fill="#0d1016" stroke="#232a38" stroke-width="1.5"/>
   <text x="118" y="521" fill="#d4a359" font-family="monospace" font-size="22" font-weight="700">02</text>
-  <text x="168" y="521" fill="#dce2ec" font-family="system-ui, -apple-system, sans-serif" font-size="24">The feature maps network packets directly to</text>
-  <text x="168" y="555" fill="#dce2ec" font-family="system-ui, -apple-system, sans-serif" font-size="24">operating system processes across major operating...</text>
+  <text x="168" y="521" fill="#dce2ec" font-family="system-ui, -apple-system, sans-serif" font-size="24">Over 80 million dollars in crypto withdrawals were</text>
+  <text x="168" y="555" fill="#dce2ec" font-family="system-ui, -apple-system, sans-serif" font-size="24">monitored by blockchain researchers</text>
   <rect x="88" y="613" width="904" height="114" rx="12" fill="#0d1016" stroke="#232a38" stroke-width="1.5"/>
   <text x="118" y="657" fill="#d4a359" font-family="monospace" font-size="22" font-weight="700">03</text>
-  <text x="168" y="657" fill="#dce2ec" font-family="system-ui, -apple-system, sans-serif" font-size="24">Analysts can configure metadata capture depth and</text>
-  <text x="168" y="691" fill="#dce2ec" font-family="system-ui, -apple-system, sans-serif" font-size="24">add process name columns directly into the packet...</text>
+  <text x="168" y="657" fill="#dce2ec" font-family="system-ui, -apple-system, sans-serif" font-size="24">The vulnerability was patched and corporate cash was</text>
+  <text x="168" y="691" fill="#dce2ec" font-family="system-ui, -apple-system, sans-serif" font-size="24">impacted without customer fund loss</text>
   <text x="88" y="985" fill="#9aa4b5" font-family="monospace" font-size="18">Roee Nir · SOC &amp; AI Automation Notes</text>
   <text x="992" y="985" fill="#d4a359" font-family="monospace" font-size="18" text-anchor="end">Architecture Brief</text>
 </svg>

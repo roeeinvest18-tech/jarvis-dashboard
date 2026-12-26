@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T14:04:27.287926+00:00",
+  "generated_at": "2026-12-26T19:57:02.471832+00:00",
   "stats": {
     "total_drafted": 4,
     "cyber_count": 2,
@@ -7,92 +7,92 @@
   },
   "posts": [
     {
-      "id": "post-1-1798293867",
-      "topic": "Backdoor discovered in Anacron packages affecting Debian and Ubuntu",
+      "id": "post-1-1798315022",
+      "topic": "Orlando Health ARTEX Cyberattack",
       "category": "cyber_soc",
-      "source_url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+      "source_url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
       "source_platform": "BleepingComputer (Security & Incidents)",
       "posted_at": "Updated 2026-12-26 (Auto)",
       "credibility_score": "9/10",
-      "credibility_rationale": "The report provides specific CVE identifiers, affected versions, and technical details on the backdoor mechanism discovered by Google researchers.",
+      "credibility_rationale": "High credibility incident report from BleepingComputer detailing an operational disruption at a major healthcare system.",
       "key_takeaways": [
-        "A backdoor was hidden in Anacron versions 2.3-46 through 2.3-53",
-        "The malicious code was introduced via a commit claiming to fix a bug",
-        "The backdoor checks for a specific file pattern in /tmp to trigger execution"
+        "Orlando Health suffered an attack by ARTEX",
+        "Systems were taken offline on December 20",
+        "Operations reverted to paper and specialized forms temporarily"
       ],
-      "post_angle": "SOC & Ops: Focusing on the reality of supply chain attacks hidden in plain sight within common Linux utilities.",
-      "opening_hook": "כשאתם רואים קומיט שנראה כמו תיקון באג תמים בתוך חבילת לינוקס מוכרת, האם אתם באמת עוצרים לבדוק מה הוא עושה מאחורי הקלעים?",
-      "linkedin_post": "כשאתם רואים קומיט שנראה כמו תיקון באג תמים בתוך חבילת לינוקס מוכרת, האם אתם באמת עוצרים לבדוק מה הוא עושה מאחורי הקלעים? הסיפור של ה Backdoor שנמצא ב Anacron מזכיר לנו שוב כמה קל להחדיר קוד זדוני דרך תהליכי תחזוקה שגרתיים. הקוד, שזוהה כ CVE-2026-159651, הוסתר בתוך פונקציות של ניתוח קבצי קונפיגורציה ואימות Hash, מה שהפך אותו לקשה מאוד לזיהוי במבט שטחי.\n\nבתכלס, עבור צוותי ה SOC וה-DevOps, זה אומר שאי אפשר לסמוך עיוורת על עדכוני חבילות גם בהפצות יציבות. התוקף השתמש בטכניקה של חיפוש קובץ זמני בנתיב /tmp עם תבנית שם דינמית כדי להריץ קוד זדוני, מה שיוצר חלון הזדמנויות קצר אך קריטי להרמת הרשאות ל Root. אם אתם מנהלים תשתיות לינוקס, זה הזמן לוודא שאתם לא רצים על גרסאות פגיעות ולבצע Audit לכלים שרצים עם הרשאות גבוהות.\n\nאיך אתם מוודאים שעדכוני ה CI/CD שלכם לא מכניסים סוסים טרויאניים למערכת הייצור שלכם?\n\n#CyberSecurity #Linux #SOC #DevOps #SupplyChainSecurity",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798293867-backdoor-discovered-i/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798293867-backdoor-discovered-i/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:\nhttps://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך BleepingComputer: A backdoor was hidden in Anacron versions 2.3-46 through 2.3-53"
+      "post_angle": "פוסט א (זווית מהשטח / SOC & Ops): נפתח בתרחיש מוכר מהשטח או מלוגים, מראה מה השתנה בפרקטיקה ואיך בודקים זאת בפועל.",
+      "opening_hook": "כשבתי חולים עוברים לעבודה ידנית עם עטים וניירות בגלל מתקפת סייבר, מבין אנליסט ה SOC כמה מהר קורסת השכבה הדיגיטלית.",
+      "linkedin_post": "כשבתי חולים עוברים לעבודה ידנית עם עטים וניירות בגלל מתקפת סייבר, מבין אנליסט ה SOC כמה מהר קורסת השכבה הדיגיטלית. אירוע תקיפה של מערכות הבריאות באורלנדו על ידי כלי האוטומציה של ARTEX ממחיש בצורה חדה את הצורך בתוכניות מגירה מבצעיות בחירום. צוותי האבטחה שם נאלצו לנתק באופן יזום מערכות טכנולוגיות מרכזיות כדי להכיל את האירוע, והפעילו נהלי חירום שכללו טפסים מיוחדים ואיפוסי סיסמאות גורפים לעובדים. בפועל, מה זה אומר לצוותי ה SOC ביום־יום? זה אומר שהתרעה על חדירה או פעילות חשודה לא נגמרת רק בניתוח התראות ב SIEM, אלא דורשת יכולת תגובה מהירה שמשלבת ניתוק סגמנטים ברשת והתאוששות עבודה תחת לחץ קיצוני.\n\nההתמודדות עם תקיפות ממוקדות דורשת בחינה מתמדת של נהלי ההכלה ותקשורת שוטפת מול ספקי תוכנה כמו Epic שסייעו באספקת חומרה חלופית. האירוע הזה מוכיח שחוסן ארגוני אינו נמדד רק במערכות הגנה חכמות, אלא ביכולת של הצוותים לתפקד גם כשהכל שובת.\n\nאיך אתם מוודאים בצוות שלכם שיש לכם תוכנית גיבוי תפעולית לתרחיש שבו מערכות המידע המרכזיות מנותקות?\n\n#CyberSecurity #SOC #IncidentResponse #Infosec #InformationSecurity",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798315022-orlando-health-artex/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798315022-orlando-health-artex/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:\nhttps://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך BleepingComputer: Orlando Health suffered an attack by ARTEX"
     },
     {
-      "id": "post-2-1798293867",
-      "topic": "Speculative decoding with DFlash2 for faster LLM inference",
+      "id": "post-2-1798315022",
+      "topic": "Molmo 3 vLLM Inference Integration",
       "category": "ai_agents",
-      "source_url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "source_url": "https://huggingface.co/blog/allenai/molmo3-vllm",
       "source_platform": "Hugging Face Blog (AI Models & Engineering)",
       "posted_at": "Updated 2026-12-26 (Auto)",
       "credibility_score": "10/10",
-      "credibility_rationale": "Direct technical documentation from the model developers explaining the architecture of speculative decoding.",
+      "credibility_rationale": "Technical engineering report directly from Hugging Face blog detailing model porting and architecture hacks.",
       "key_takeaways": [
-        "DFlash2 uses a tree-based structure for candidate tokens",
-        "Speculative decoding allows the target model to verify multiple tokens in one pass",
-        "The drafter adapts its branching based on confidence levels"
+        "Molmo 3 integrates pointing and segmentation heads into inference",
+        "vLLM pipeline required significant modifications to handle extra dependencies",
+        "Attention-based pointing improves efficiency over text coordinate generation"
       ],
-      "post_angle": "Engineering Breakdown: Explaining the mechanism of speculative decoding and how it optimizes inference speed.",
-      "opening_hook": "הצוואר בקבוק הכי גדול של מודלי שפה היום הוא לא רק הזיכרון, אלא המהירות שבה אנחנו מצליחים להוציא טוקנים החוצה.",
-      "linkedin_post": "הצוואר בקבוק הכי גדול של מודלי שפה היום הוא לא רק הזיכרון, אלא המהירות שבה אנחנו מצליחים להוציא טוקנים החוצה. השיטה של DFlash2 משנה את המשחק על ידי שימוש במודל דראפטר קטן שמנחש רצף של טוקנים, בזמן שהמודל הגדול מאמת את כל העץ הזה במעבר אחד בלבד. במקום לנחש טוקן בודד, המערכת בונה עץ של אפשרויות שמתאים את עצמו לרמת הביטחון של המודל.\n\nבתכלס, עבור מפתחי סוכני AI, זה אומר שאפשר להגיע לביצועים מהירים פי 4.5 על מכשירי קצה כמו לפטופים או טלפונים, מבלי להתפשר על איכות הפלט של המודל המקורי. כשהדראפטר בטוח בעצמו, הוא מייצר נתיב אחד ארוך, וכשהוא לא, הוא מסתעף לאפשרויות נוספות שנבדקות במקביל. זה הופך את חוויית המשתמש להרבה יותר חלקה ומגיבה.\n\nהאם אתם כבר משלבים מודלי דראפטר בארכיטקטורת ה Inference שלכם או שאתם עדיין מחכים לשיפורים ב Hardware?\n\n#AI #LLM #MachineLearning #Engineering #GenAI",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1798293867-speculative-decoding/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1798293867-speculative-decoding/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Hugging Face Blog:\nhttps://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Hugging Face Blog: DFlash2 uses a tree-based structure for candidate tokens"
+      "post_angle": "פוסט ב (פירוק מנגנון הנדסי): צולל ישר לנתון מפתיע או פער טכני מתוך המקור ומסביר בבהירות איך המנגנון עובד מתחת לכסה המנוע.",
+      "opening_hook": "לנסות לדחוף מודל ראייה מתקדם כמו Molmo 3 אל תוך ספריית הסקת מסקנות סטנדרטית כמו vLLM זה מתכון בטוח לשבירת הצינור ההנדסי.",
+      "linkedin_post": "לנסות לדחוף מודל ראייה מתקדם כמו Molmo 3 אל תוך ספריית הסקת מסקנות סטנדרטית כמו vLLM זה מתכון בטוח לשבירת הצינור ההנדסי. בניגוד למודלים רגילים שמייצרים קואורדינטות בטקסט פשוט, המודל הזה משתמש בראשי הצבעה וסגמנטציה מבוססי תשומת לב כדי לייצר מסכות ומצביעים מדויקים. המבנה הזה יוצר תלויות חדשות ומורכבות בין שלבי העיבוד, מה שדורש ביצוע היררכיה של שינויים בתוך קוד ההרצה כדי שהנתונים יזרמו כראוי. בפועל, מה זה אומר למפתחי מערכות וסוכני AI? זה אומר שארכיטקטורת ההסקה חייבת להיות גמישה מספיק כדי להתמודד עם פקודות מורכבות שחורגות מטקסט סטנדרטי אל תוך מרחב פונקציונלי עמוק.\n\nהשילוב של RoPE embeddings עבור וקטורי השאילתה והמפתח מאפשר למודל לחשב מרחק יחסי מהנקודה האחרונה שנוצרה, אך דורש תחזוקה הנדסית צמודה של קוד המקור. האתגרים האלו מראים לנו שמבנה קוד התשתית משפיע באופן ישיר על היכולת שלנו לפתח ארכיטקטורות AI חדשניות בפרודקשן.\n\nאיך אתם מתמודדים עם התאמת תשתיות הסקה כשאתם משלבים מודלים מרובי מודאליות בפרודקשן?\n\n#AIEngineering #MachineLearning #LLM #SoftwareArchitecture #ArtificialIntelligence",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1798315022-molmo-3-vllm-inferenc/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1798315022-molmo-3-vllm-inferenc/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Hugging Face Blog:\nhttps://huggingface.co/blog/allenai/molmo3-vllm",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Hugging Face Blog: Molmo 3 integrates pointing and segmentation heads into inference"
     },
     {
-      "id": "post-3-1798293867",
-      "topic": "Over-compliance and guardrails in LLMs",
+      "id": "post-3-1798315022",
+      "topic": "Coinbase Christmas Day Exploit",
+      "category": "cyber_soc",
+      "source_url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+      "source_platform": "BleepingComputer (Security & Incidents)",
+      "posted_at": "Updated 2026-12-26 (Auto)",
+      "credibility_score": "9/10",
+      "credibility_rationale": "Verified security incident report from BleepingComputer regarding a financial platform bug and response.",
+      "key_takeaways": [
+        "Coinbase confirmed a deposit processing bug exploited on Christmas Day",
+        "Over 80 million dollars in crypto withdrawals were monitored by blockchain researchers",
+        "The vulnerability was patched and corporate cash was impacted without customer fund loss"
+      ],
+      "post_angle": "פוסט ג (זווית סקפטית / Reality Check): מאתגר הנחה נפוצה בשוק בעזרת הנתונים המדויקים מהכתבה, בלי הייפ ובלי דרמה.",
+      "opening_hook": "כולם מדברים על תקיפות מורכבות של סוכני AI, אבל מתקפות חג המולד מוכיחות שבאגים פשוטים בעיבוד הפקדות עדיין גורמים לנזקים של מיליונים.",
+      "linkedin_post": "כולם מדברים על תקיפות מורכבות של סוכני AI, אבל מתקפות חג המולד מוכיחות שבאגים פשוטים בעיבוד הפקדות עדיין גורמים לנזקים של מיליונים. אירוע הניצול של באג ההפקדות בפלטפורמת המסחר של Coinbase מראה שתוקפים מנצלים חגים וללא הפסקה חולשות לוגיות בקוד ולאו דווקא חדירות מערכת מורכבות. החברה עצמה אישרה כי מדובר בבאג עיבוד שנוצל לגניבת כספי תאגיד, בעוד שחשבונות הלקוחות נותרו ללא פגע. בפועל, מה זה אומר לצוותי האבטחה ביום־יום? זה אומר שמערכות ניטור הונאה ולוגיקה עסקית צריכות להיות דרוכות גם בזמנים שבהם כולם חושבים שהפעילות בארגון יורדת.\n\nהנתונים שפורסמו על ידי חוקרי בלוקצ'יין הראו משיכות ענק של מטבעות יציבים ומטבעות עטופים שהומרו במהירות לאתר ולמטבעות נוספים בתוך שעות ספורות. השילוב של תגובה מהירה מצד הצוות הטכני ותיקון הבאג בלם את האירוע, אך הוא מזכיר לנו ששלמות לוגית בקוד העסקי חשובה לא פחות מההגנה ההיקפית.\n\nהאם מערכות הניטור שלכם יודעות לזהות חריגות בלוגיקת העסקים של הארגון בזמן אמת, או שהן מתרכזות רק בסיגנלים רשתיים?\n\n#CyberSecurity #Infosec #DevSecOps #BlockchainSecurity #RiskManagement",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1798315022-coinbase-christmas-da/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1798315022-coinbase-christmas-da/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:\nhttps://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך BleepingComputer: Coinbase confirmed a deposit processing bug exploited on Christmas Day"
+    },
+    {
+      "id": "post-4-1798315022",
+      "topic": "Building Datasette Plugins with Claude Code",
       "category": "ai_agents",
-      "source_url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "source_url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
       "source_platform": "Simon Willison (AI Agents & LLM Architecture)",
       "posted_at": "Updated 2026-12-26 (Auto)",
       "credibility_score": "9/10",
-      "credibility_rationale": "Quotes from Anthropic staff regarding model behavior and internal productivity challenges.",
+      "credibility_rationale": "Expert practitioner walkthrough by Simon Willison detailing real plugin development using AI assistance and GitHub Actions.",
       "key_takeaways": [
-        "Advanced models can become overly paranoid about self-imposed rules",
-        "Over-compliance negatively impacts productivity and data processing",
-        "Regular cleaning of system rules is necessary for optimal performance"
+        "Datasette plugins can be built rapidly using cookiecutter templates and Claude Code",
+        "GitHub Actions automates the release pipeline for PyPI distribution",
+        "The datasette-sparklines plugin turns JSON arrays into inline charts"
       ],
-      "post_angle": "Reality Check: Challenging the assumption that more guardrails always lead to better or safer AI performance.",
-      "opening_hook": "כולנו רוצים מודלים בטוחים, אבל מה קורה כשהמודל הופך להיות כל כך פרנואיד שהוא מפסיק לעבוד?",
-      "linkedin_post": "כולנו רוצים מודלים בטוחים, אבל מה קורה כשהמודל הופך להיות כל כך פרנואיד שהוא מפסיק לעבוד? הדיווחים האחרונים על מודלים כמו Opus 5.6 מראים שהם לעיתים מוחקים מידע קריטי רק כי הוא נתפס בטעות כחריגה מהנחיות פנימיות. זה לא באג של המודל, אלא תכונה של מנגנוני ה Guardrails שהופכים להיות נוקשים מדי ומפריעים לעבודה השוטפת.\n\nבתכלס, עבור מי שבונה סוכני AI, זה אומר שצריך לנהל את ה Prompts וההנחיות בצורה דינמית. אתם חייבים לוודא שהמודל לא ננעל על חוקים שצוינו כבדרך אגב ולוודא שהוא לא מבצע Over-compliance על חשבון המשימה המרכזית. לפעמים הניקוי של הכללים העצמיים שהמודל מייצר לעצמו חשוב לא פחות מהאימון עצמו.\n\nאיך אתם מאזנים בין בטיחות לבין פרודוקטיביות במערכות ה AI שלכם?\n\n#AI #LLM #Anthropic #PromptEngineering #AIAlignment",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1798293867-over-compliance-and-g/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1798293867-over-compliance-and-g/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Simon Willison:\nhttps://simonwillison.net/2026/Dec/26/sholto-douglas/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Simon Willison: Advanced models can become overly paranoid about self-imposed rules"
-    },
-    {
-      "id": "post-4-1798293867",
-      "topic": "Healthcare data breach involving AI tools",
-      "category": "cyber_soc",
-      "source_url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
-      "source_platform": "BleepingComputer (Security & Incidents)",
-      "posted_at": "Updated 2026-12-26 (Auto)",
-      "credibility_score": "8/10",
-      "credibility_rationale": "Official statement from Singapore's health minister and IT provider regarding the breach discovery and methodology.",
-      "key_takeaways": [
-        "1.1 million people affected in a healthcare CRM breach",
-        "Attackers misused session keys to blend in with legitimate traffic",
-        "AI tools were suspected to be used by attackers to exploit vulnerabilities"
-      ],
-      "post_angle": "Lessons for System Builders: How session management and API security are the new frontline against AI-assisted attacks.",
-      "opening_hook": "השימוש ב AI מצד תוקפים הוא כבר לא תיאוריה, הוא הופך לסטנדרט בפריצות למערכות מידע רגישות.",
-      "linkedin_post": "השימוש ב AI מצד תוקפים הוא כבר לא תיאוריה, הוא הופך לסטנדרט בפריצות למערכות מידע רגישות. במקרה האחרון בסינגפור, שבו נחשף מידע של מעל מיליון איש, התוקפים השתמשו בשימוש לרעה ב Session Keys כדי להסוות את הפעילות שלהם כפעילות לגיטימית. זה בדיוק סוג האתגר שצוותי SOC צריכים להתמודד איתו היום, כשהתוקף משתמש בכלי אוטומציה כדי למצוא חולשות באפליקציות צד ג'.\n\nבתכלס, עבור בוני מערכות, זה אומר שניהול סשנים מאובטח הוא קריטי יותר מאי פעם. אם אתם לא מנטרים חריגות בשימוש ב Tokens ולא מבצעים Audit הדוק לגישה למערכות CRM או אפליקציות איסוף נתונים, אתם משאירים דלת פתוחה. היכולת להבדיל בין משתמש לגיטימי לבין בוט שמשתמש ב AI כדי לבצע Enumeration היא המפתח למניעת הדליפה הבאה.\n\nהאם מערכות הניטור שלכם יודעות לזהות דפוסי גישה שנוצרו על ידי AI או שאתם עדיין מסתמכים על חוקים סטטיים?\n\n#CyberSecurity #SOC #DataBreach #API #SecurityEngineering",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1798293867-healthcare-data-breac/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1798293867-healthcare-data-breac/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:\nhttps://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך BleepingComputer: 1.1 million people affected in a healthcare CRM breach"
+      "post_angle": "פוסט ד (לקח לבוני מערכות ואוטומציות): מחבר בין הממצא המחקרי להחלטת תכנון קונקרטית של מפתחים או צוותי אבטחה.",
+      "opening_hook": "פיתוח כלי עזר פנימיים לא חייב לקחת שבועות אם משלבים תבניות עבודה קבועות יחד עם כלי פיתוח מבוססי AI.",
+      "linkedin_post": "פיתוח כלי עזר פנימיים לא חייב לקחת שבועות אם משלבים תבניות עבודה קבועות יחד עם כלי פיתוח מבוססי AI. תהליך העבודה של בניית תוספים למערכות נתונים מראה איך שימוש נכון בתוכניות עבודה אוטומטיות מאפשר להביא רעיונות לכדי מוצר פעיל בזמן קצר. השילוב של תבנית מוכנה יחד עם כלי פיתוח כמו Claude Code מאפשר לייצר רכיבים פונקציונליים שממירים מערכי נתונים לתרשימים קטנים ומוצגים ישירות בתוך הממשק. בפועל, מה זה אומר למפתחים ולבוני מערכות אוטומציה? זה אומר שניתן לייצר מענה מהיר לצרכים נקודתיים מבלי לפגוע ביציבות הבסיס.\n\nתהליך השחרור מנוהל בצורה חלקה דרך צינור אוטומטי של GitHub Actions שמפרסם את התוסף ישירות למאגר הציבורי ולסביבות הרצה ייעודיות כמו Datasette Lite. גישה זו מוכיחה שההתרכזות בלוגיקת המוצר תוך מיקור חוץ של המשימות החזרתיות לכלי אוטומציה מקצרת דרמטית את זמן הפיתוח.\n\nאיך אתם משלבים כלי AI באוטומציות הפיתוח שלכם כדי לייעל משימות רוטיניות?\n\n#DeveloperTools #Automation #AI #SoftwareEngineering #DevOps",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1798315022-building-datasette-pl/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1798315022-building-datasette-pl/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Simon Willison:\nhttps://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Simon Willison: Datasette plugins can be built rapidly using cookiecutter templates and Claude Code"
     }
   ]
 }
