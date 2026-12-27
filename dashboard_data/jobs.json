@@ -1,93 +1,33 @@
 {
-  "generated_at": "2026-12-27T14:21:16.203894+00:00",
+  "generated_at": "2026-12-27T20:21:23.451202+00:00",
   "stats": {
     "total_scanned": 20,
     "matched_count": 14,
     "ai_count": 7,
-    "cyber_count": 5,
+    "cyber_count": 4,
     "scraping_count": 0,
-    "web_count": 2
+    "web_count": 3
   },
   "jobs": [
     {
-      "id": "remoteok-1139530",
-      "title": "Full Stack Software Engineer (SkyCell AG)",
-      "platform": "RemoteOK (Live Cloud)",
-      "track": "web_dashboards",
-      "url": "https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530",
-      "posted_at": "2026-12-26",
-      "budget": "Remote / Competitive",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 89,
-      "skills": [
-        "React",
-        "Full Stack",
-        "Frontend"
-      ],
-      "first_seen_at": "2026-12-27T14:21:16.203894+00:00",
-      "poc_blueprint": "Architecture: React and TypeScript frontend communicating with a scalable Java Spring Boot backend via REST/WebSockets.\n3-Step MVP: 1. Set up the core Java telemetry ingestion API. 2. Build the TypeScript interface for real-time tracking views. 3. Integrate end-to-end testing for regulated environment compliance.\nFlow: Sensor Data Input -> Java API Validation and Storage -> TypeScript Live Tracking UI Output",
-      "client_problem": "The company needs a full-stack software engineer to build and scale production-grade features in TypeScript and Java for pharma cold-chain visibility and ULD tracking.",
-      "proposal_draft": "I saw you are looking for a full-stack engineer to build out your tracking and visibility software using Java and TypeScript. I regularly build robust full-stack applications with clean React frontends and reliable backend services. How are you currently handling state management and real-time telemetry updates in your cold-chain tracking pipeline?\nBest,\nRoee"
-    },
-    {
-      "id": "jobicy-172109",
-      "title": "Security Engineer, Offensive Security (Dropbox)",
-      "platform": "Jobicy (Live Cloud)",
-      "track": "cyber_soc",
-      "url": "https://jobicy.com/jobs/172109-security-engineer-offensive-security-3",
-      "posted_at": "2026-12-27",
-      "budget": "Remote / Contract",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 81,
-      "skills": [
-        "Cybersecurity",
-        "Threat",
-        "Detection"
-      ],
-      "first_seen_at": "2026-12-27T14:21:16.203894+00:00",
-      "poc_blueprint": "",
-      "client_problem": "Dropbox needs an offensive security engineer to investigate attack paths, test AI-enabled applications, and improve defensive controls.",
-      "proposal_draft": "I saw you are expanding your offensive security efforts to cover AI-enabled applications and agentic systems. Coming from a SOC background, I understand how attackers probe complex workflows and how to secure underlying infrastructure. What specific attack surfaces on your agentic systems are you prioritizing for the next assessment?\nBest,\nRoee"
-    },
-    {
-      "id": "remoteok-1139534",
-      "title": "Professional Services Technical Operations Engineer- Agentic AI (Remote) (CrowdStrike)",
-      "platform": "RemoteOK (Live Cloud)",
+      "id": "arbeitnow-remote-senior-management-technology-consultant-ai-focus-polizei-bundeswehr-205293",
+      "title": "Senior Management & Technology Consultant (AI-focus) - Polizei / Bundeswehr (celonis)",
+      "platform": "Arbeitnow Remote (Live Cloud)",
       "track": "ai_automation",
-      "url": "https://remoteOK.com/remote-jobs/remote-professional-services-technical-operations-engineer-agentic-ai-remote-crowdstrike-1139534",
-      "posted_at": "2026-12-26",
-      "budget": "Remote / Competitive",
+      "url": "https://www.arbeitnow.com/jobs/companies/celonis/remote-senior-management-technology-consultant-ai-focus-polizei-bundeswehr-205293",
+      "posted_at": "Recent",
+      "budget": "Remote",
       "budget_type": "remote",
       "budget_val": 0,
-      "match_score": 75,
+      "match_score": 84,
       "skills": [
-        "Ai"
+        "Ai",
+        "Ai Agent"
       ],
-      "first_seen_at": "2026-12-27T14:21:16.203894+00:00",
+      "first_seen_at": "2026-12-27T20:21:23.451202+00:00",
       "poc_blueprint": "",
-      "client_problem": "CrowdStrike requires a technical operations engineer to support large-scale distributed systems and agentic AI platforms.",
-      "proposal_draft": "I saw your team is scaling support for large-scale distributed systems and advanced AI-native security platforms. I build custom automation workflows and work comfortably with high-throughput event processing pipelines. How are you currently handling incident alerting triage across your distributed telemetry streams?\nBest,\nRoee"
-    },
-    {
-      "id": "jobicy-172114",
-      "title": "Incident Escalations Manager (Ping Identity)",
-      "platform": "Jobicy (Live Cloud)",
-      "track": "cyber_soc",
-      "url": "https://jobicy.com/jobs/172114-incident-escalations-manager-2",
-      "posted_at": "2026-12-27",
-      "budget": "Remote / Contract",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 75,
-      "skills": [
-        "Cybersecurity"
-      ],
-      "first_seen_at": "2026-12-27T14:21:16.203894+00:00",
-      "poc_blueprint": "",
-      "client_problem": "Ping Identity needs an incident escalations manager to streamline digital identity security incidents and maintain seamless user experiences.",
-      "proposal_draft": "I read that you are looking for an escalations manager to handle complex security events within your cloud identity platform. My background in security operations gives me a strong grasp of incident lifecycle management and triage workflows. How do you currently categorize and route high-severity identity escalation tickets?\nBest,\nRoee"
+      "client_problem": "The organization needs a senior management and technology consultant to integrate enterprise AI and process intelligence models.",
+      "proposal_draft": "Hey. I saw you are scaling AI implementations and process automation workflows using platforms like Celonis. I build custom AI automation agents and data processing pipelines using Python and n8n. What specific data sources are you currently using to feed your enterprise AI models?\n\nBest,\nRoee"
     },
     {
       "id": "remoteok-1139453",
@@ -107,30 +47,89 @@
       ],
       "first_seen_at": "2026-12-24T14:44:58.388170+00:00",
       "poc_blueprint": "",
-      "client_problem": "CrowdStrike needs an implementation engineer to deploy identity threat detection and response solutions globally.",
-      "proposal_draft": "I noticed you need an implementation engineer to roll out identity threat detection solutions across distributed client environments. I have hands-on experience configuring security workflows and deploying technical integrations. What does your current client onboarding and configuration pipeline look like?\nBest,\nRoee"
+      "client_problem": "The security team needs an implementation engineer to deploy identity threat detection and response systems.",
+      "proposal_draft": "Hey. I read your requirements for deploying identity threat detection and response tooling across distributed systems. As a SOC Tier 1 analyst, I routinely configure security monitoring pipelines and threat detection rules. Are you deploying these agents primarily via automated scripts or an orchestration platform?\n\nBest,\nRoee"
     },
     {
-      "id": "jobicy-172145",
-      "title": "Analyst - FRENCH speaking (Cision)",
+      "id": "arbeitnow-remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-62562",
+      "title": "Cloud DevSecOps Engineer – Software Supply Chain Security (m/w/d) (virtual7 GmbH)",
+      "platform": "Arbeitnow Remote (Live Cloud)",
+      "track": "cyber_soc",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-62562",
+      "posted_at": "Recent",
+      "budget": "Remote",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 75,
+      "skills": [
+        "Devsecops"
+      ],
+      "first_seen_at": "2026-12-27T20:21:23.451202+00:00",
+      "poc_blueprint": "",
+      "client_problem": "The public sector partner needs a cloud devsecops engineer to secure the software supply chain.",
+      "proposal_draft": "Hey. I saw you are looking for a cloud DevSecOps engineer to harden software supply chain security for public administration projects. I build secure CI/CD pipelines and implement automated vulnerability scanning workflows. Which container registry and pipeline tools are currently standard in your stack?\n\nBest,\nRoee"
+    },
+    {
+      "id": "jobicy-172207",
+      "title": "Full Stack Engineer (3Y Health)",
       "platform": "Jobicy (Live Cloud)",
       "track": "web_dashboards",
-      "url": "https://jobicy.com/jobs/172145-analyst-french-speaking-2",
+      "url": "https://jobicy.com/jobs/172207-full-stack-engineer-16",
       "posted_at": "2026-12-27",
       "budget": "Remote / Contract",
       "budget_type": "remote",
       "budget_val": 0,
       "match_score": 75,
       "skills": [
-        "Analytics"
+        "Full Stack"
+      ],
+      "first_seen_at": "2026-12-27T20:21:23.451202+00:00",
+      "poc_blueprint": "",
+      "client_problem": "The healthcare platform needs a full stack engineer to build AI-native software for practice management and operations.",
+      "proposal_draft": "Hey. I saw you are scaling an AI-native operating system for healthcare practices and clinic management. I build full-stack web applications using Next.js, TypeScript, and integrated backend APIs. Are you building your frontend components on top of a specific component library or custom Tailwind setup?\n\nBest,\nRoee"
+    },
+    {
+      "id": "remoteok-1139530",
+      "title": "Full Stack Software Engineer (SkyCell AG)",
+      "platform": "RemoteOK (Live Cloud)",
+      "track": "web_dashboards",
+      "url": "https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530",
+      "posted_at": "2026-12-26",
+      "budget": "Remote / Competitive",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 75,
+      "skills": [
+        "React",
+        "Full Stack",
+        "Frontend"
       ],
       "first_seen_at": "2026-12-27T14:21:16.203894+00:00",
       "poc_blueprint": "",
-      "client_problem": "Cision is looking for a French-speaking analyst to support global communication insights and data collection.",
-      "proposal_draft": "I saw you are seeking a French-speaking analyst to join your global communications team and drive insights. I work comfortably with data analysis and structured reporting workflows. How are you currently processing and filtering multilingual data inputs?\nBest,\nRoee"
+      "client_problem": "The cold-chain logistics provider needs a full-stack engineer to build tracking and monitoring software.",
+      "proposal_draft": "Hey. I read your opening for a full-stack software engineer to build pharma cold-chain visibility and tracking features. I develop robust full-stack applications with React, TypeScript, and Java backends. How are you currently handling real-time telemetry streaming from your sensor devices?\n\nBest,\nRoee"
     },
     {
-      "id": "wwr-963908833",
+      "id": "arbeitnow-remote-data-analytics-engineer-bonn-203956",
+      "title": "Data Analytics Engineer (m/w/d) (virtual7 GmbH)",
+      "platform": "Arbeitnow Remote (Live Cloud)",
+      "track": "web_dashboards",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-data-analytics-engineer-bonn-203956",
+      "posted_at": "Recent",
+      "budget": "Remote",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 75,
+      "skills": [
+        "Analytics"
+      ],
+      "first_seen_at": "2026-12-27T20:21:23.451202+00:00",
+      "poc_blueprint": "",
+      "client_problem": "The public administration partner needs a data analytics engineer to build reporting and analytics solutions.",
+      "proposal_draft": "Hey. I saw you need a data analytics engineer to build reporting solutions for public sector frameworks. I design custom analytics dashboards and data transformation workflows using Python and SQL. What database or data warehouse engines are you querying from?\n\nBest,\nRoee"
+    },
+    {
+      "id": "wwr-906920963",
       "title": "NetworkTigers, Inc.: Senior PHP Developer, AI-assisted (part-time contract)",
       "platform": "WeWorkRemotely (Live Cloud)",
       "track": "ai_automation",
@@ -146,11 +145,11 @@
       ],
       "first_seen_at": "2026-12-22T14:53:08.098922+00:00",
       "poc_blueprint": "",
-      "client_problem": "NetworkTigers needs a PHP developer to maintain and enhance their in-house enterprise inventory and e-commerce system using AI assistance.",
-      "proposal_draft": "I saw you are looking for a PHP developer to help maintain and scale your custom enterprise inventory system, Rastro. I build custom web applications and streamline backend workflows with clean code. What PHP framework or custom routing setup is your core inventory system built on?\nBest,\nRoee"
+      "client_problem": "The networking equipment seller needs a part-time PHP developer to enhance an in-house inventory and ERP system with AI assistance.",
+      "proposal_draft": "Hey. I saw you need a PHP developer to work on your in-house Rastro system handling inventory and e-commerce listings. I build custom web backends and integrate AI APIs into existing legacy codebases. Are you looking to add AI generation directly inside the native PHP app or via an external microservice?\n\nBest,\nRoee"
     },
     {
-      "id": "wwr-819355115",
+      "id": "wwr-531064308",
       "title": "Mindrift: Health Insurance Card Holder - Freelance AI Data Contributor",
       "platform": "WeWorkRemotely (Live Cloud)",
       "track": "ai_automation",
@@ -165,11 +164,11 @@
       ],
       "first_seen_at": "2026-12-26T14:02:53.238988+00:00",
       "poc_blueprint": "",
-      "client_problem": "Mindrift needs US-based AI data contributors to evaluate and test machine learning systems using specialized document images.",
-      "proposal_draft": "I noticed you are looking for specialists to evaluate and improve AI system outputs using structured document samples. I regularly test and fine-tune AI models and automation pipelines. What evaluation metrics are you primarily using to score model accuracy on these documents?\nBest,\nRoee"
+      "client_problem": "The AI training platform needs freelance contributors to share redacted health insurance card data for testing AI systems.",
+      "proposal_draft": "Hey. I saw you are sourcing specialized data contributors to evaluate and test insurance document processing AI systems. I regularly parse structured documents and train extraction workflows using Python. What specific format requirements do you have for the redacted document submissions?\n\nBest,\nRoee"
     },
     {
-      "id": "wwr-402098302",
+      "id": "wwr-776364672",
       "title": "M-Files: AI Solutions Engineer - US",
       "platform": "WeWorkRemotely (Live Cloud)",
       "track": "ai_automation",
@@ -186,8 +185,8 @@
       ],
       "first_seen_at": "2026-12-26T19:55:41.553735+00:00",
       "poc_blueprint": "",
-      "client_problem": "M-Files needs an AI solutions engineer to build context-first document management workflows and business automations.",
-      "proposal_draft": "I saw you are hiring an AI solutions engineer to build context-first document workflows and process automations. I specialize in building custom AI apps and integrating intelligent processing pipelines. What vector database or retrieval strategy are you using for context management?\nBest,\nRoee"
+      "client_problem": "The document management company needs an AI solutions engineer to build context-first workflows.",
+      "proposal_draft": "Hey. I saw you are expanding AI-driven document management and automated business workflows. I build custom document parsing agents and automated backend workflows using Python and n8n. What vector database or search backend are you using for context retrieval?\n\nBest,\nRoee"
     },
     {
       "id": "remoteok-1139508",
@@ -208,29 +207,8 @@
       ],
       "first_seen_at": "2026-12-25T14:38:23.685483+00:00",
       "poc_blueprint": "",
-      "client_problem": "Solvative is seeking a remote AI/ML engineer with classification and predictive analytics experience to build production solutions.",
-      "proposal_draft": "I noticed you need a hands-on AI/ML engineer to build production-grade predictive and classification models. I develop custom Python workflows and integrate machine learning pipelines into live applications. Which Python frameworks do you primarily rely on for model training and deployment?\nBest,\nRoee"
-    },
-    {
-      "id": "jobicy-172146",
-      "title": "Senior Automation & Process Specialist (pooling) (Thumbtack)",
-      "platform": "Jobicy (Live Cloud)",
-      "track": "ai_automation",
-      "url": "https://jobicy.com/jobs/172146-senior-automation-process-specialist-pooling",
-      "posted_at": "2026-12-27",
-      "budget": "Remote / Contract",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 69,
-      "skills": [
-        "Automation",
-        "Ai",
-        "Ai Tool"
-      ],
-      "first_seen_at": "2026-12-27T14:21:16.203894+00:00",
-      "poc_blueprint": "",
-      "client_problem": "Thumbtack needs a senior automation specialist to build internal process workflows and user-facing AI tools.",
-      "proposal_draft": "I saw you are looking for an automation specialist to build efficient operational processes and home care tools. I design custom automation workflows using Python and n8n to connect disparate services. What is the biggest bottleneck in your current operational workflow automation?\nBest,\nRoee"
+      "client_problem": "The software firm needs an AI/ML engineer to develop production-grade predictive analytics and machine learning solutions.",
+      "proposal_draft": "Hey. I saw you are hiring a hands-on AI/ML engineer to build production predictive analytics and classification solutions. I develop and deploy machine learning pipelines and custom Python inference APIs. Which cloud provider are you using to host your production ML models?\n\nBest,\nRoee"
     },
     {
       "id": "remoteok-1139529",
@@ -249,8 +227,8 @@
       ],
       "first_seen_at": "2026-12-26T19:55:41.553735+00:00",
       "poc_blueprint": "",
-      "client_problem": "Job Description: The Program Manager, Customer Data & AI Enablement will focus on marketing technology, marketing automation and marketing operations strategy, planning, development and support to enhance customer experi",
-      "proposal_draft": "Hi,\n\nI read the brief for Program Manager, Customer Data & AI Enablement (Thomson Reuters). I design and build custom dashboards, clean web interfaces, and Ai, Automation systems, and can scope a clear first milestone from your existing setup. What is the main screen, workflow, or manual bottleneck you want shipped first?\n\nBest,\nRoee"
+      "client_problem": "The enterprise firm needs a program manager to own the customer data and AI enablement marketing technology roadmap.",
+      "proposal_draft": "Hey. I saw you are looking for a program manager to drive marketing technology and customer data AI enablement strategies. I build automated marketing data workflows and track performance metrics via custom dashboards. What tools are central to your current customer data stack?\n\nBest,\nRoee"
     },
     {
       "id": "remoteok-1139525",
@@ -269,8 +247,27 @@
       ],
       "first_seen_at": "2026-12-26T14:02:53.238988+00:00",
       "poc_blueprint": "",
-      "client_problem": "CrowdStrike needs a subcontractor manager to oversee incident response services and vendor relationships.",
-      "proposal_draft": "I saw you are looking for a manager to coordinate incident response subcontractors and technical service delivery. I am familiar with incident response procedures and operational coordination in tech environments. How do you currently track SLAs and performance metrics for your external partners?\nBest,\nRoee"
+      "client_problem": "The cybersecurity organization needs a subcontractor manager to oversee incident response services.",
+      "proposal_draft": "Hey. I saw you are managing subcontractor operations for enterprise incident response services. As a SOC analyst familiar with security operations, I understand triage workflows and incident escalation. How many active vendor queues do your managers oversee daily?\n\nBest,\nRoee"
+    },
+    {
+      "id": "remoteok-1139534",
+      "title": "Professional Services Technical Operations Engineer- Agentic AI (Remote) (CrowdStrike)",
+      "platform": "RemoteOK (Live Cloud)",
+      "track": "ai_automation",
+      "url": "https://remoteOK.com/remote-jobs/remote-professional-services-technical-operations-engineer-agentic-ai-remote-crowdstrike-1139534",
+      "posted_at": "2026-12-26",
+      "budget": "Remote / Competitive",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 61,
+      "skills": [
+        "Ai"
+      ],
+      "first_seen_at": "2026-12-27T14:21:16.203894+00:00",
+      "poc_blueprint": "",
+      "client_problem": "The cybersecurity firm needs a technical operations engineer to support agentic AI professional services.",
+      "proposal_draft": "Hey. I read your opening for a technical operations engineer focused on agentic AI professional services. I deploy automation pipelines and integrate security event workflows using Python and APIs. Are these agentic workflows designed to run locally or on cloud infrastructure?\n\nBest,\nRoee"
     },
     {
       "id": "remoteok-1139465",
@@ -288,8 +285,8 @@
       ],
       "first_seen_at": "2026-12-24T21:00:35.115007+00:00",
       "poc_blueprint": "",
-      "client_problem": "PetVet Care Centers requires an IT support specialist to handle technical service requests across veterinary hospitals.",
-      "proposal_draft": "I noticed you need an IT support specialist to help maintain smooth technology operations across your hospital network. I have a strong background in technical troubleshooting, systems support, and security fundamentals. What ticketing system do you use for tracking and prioritizing incoming IT requests?\nBest,\nRoee"
+      "client_problem": "The veterinary care provider needs an IT support specialist to help manage internal technical infrastructure.",
+      "proposal_draft": "Hey. I saw you are looking for an IT support specialist to maintain technical operations across veterinary hospitals. I provide technical troubleshooting, system monitoring, and endpoint administration. What ticketing system do you use for tracking support requests?\n\nBest,\nRoee"
     }
   ]
 }

@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; connect-src 'self' https://*.workers.dev https://*.up.railway.app; object-src 'none'; base-uri 'self'; frame-ancestors 'none'">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Wireshark Distribution Statistics — Publish Pack</title>
+  <title>Wireshark 5.0.1 vulnerabilities — Publish Pack</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -22,26 +22,24 @@
 
       <section class="card" dir="rtl">
         <h2 style="margin:0 0 8px; font-size:1rem;">2. פוסט מוכן + תגובה ראשונה</h2>
-        <pre id="post-body">Wireshark הוסיפו השבוע פיצ׳ר של Distribution Statistics שמאפשר לראות התפלגות של שדות ספציפיים בלחיצת כפתור ימנית.
+        <pre id="post-body">אנחנו רגילים להשתמש ב Wireshark כדי לחקור תקיפות, אבל מה קורה כשהכלי עצמו הוא זה שצריך Patch דחוף?
 
-זה נשמע קטן, אבל זה משנה את כל צורת העבודה של אנליסט בזמן חקירה של תעבורה חשודה.
+הגרסה החדשה, 5.0.1, סוגרת לא פחות מ 17 פגיעויות שונות.
 
-במקום לעבור ידנית על אלפי פאקטים, אפשר עכשיו לקבל תמונה סטטיסטית מהירה על שדות כמו frame.process.name ולהבין מיד מה התהליך שיוצר את הרעש.
+זה תזכורת מצוינת לכך שכל כלי ניתוח מורכב, גם כזה שנחשב לסטנדרט בתעשייה, הוא בסופו של דבר תוכנה עם באגים שיכולים להפוך לוקטור תקיפה אם אנחנו מנתחים תעבורה זדונית בצורה לא מוגנת.
 
-בתכלס, זה אומר לאנליסטים בSOC שזמן הTriage שלכם הולך להתקצר משמעותית אם תלמדו לנצל את הכלים הקיימים לעומק.
+בתכלס, ב SOC אנחנו חייבים להתייחס לכלים שלנו כחלק מה Attack Surface, ולא רק ככלי עזר.
 
-אל תסתפקו בסינון בסיסי, תתחילו להשתמש בסטטיסטיקה כדי למצוא חריגות בתעבורה.
+תעדכנו את הכלים שלכם לפני שאתם צוללים לניתוח הבא, כי הניתוח הכי מסוכן הוא זה שבו הכלי שלכם נפרץ.
 
-מה הכלי שאתם הכי אוהבים בStack שלכם שרוב האנשים לא מכירים לעומק?
-
-#Wireshark #SOC #NetworkSecurity #DFIR #CyberAnalysis</pre>
+#CyberSecurity #SOC #Wireshark #NetworkSecurity #VulnerabilityManagement</pre>
         <div class="btns" dir="ltr">
           <button type="button" id="btn-copy-post">Copy Post Text</button>
           <button type="button" class="ghost" id="btn-copy-comment">Copy 1st Comment Link</button>
         </div>
         <p style="font-size:12px; color:var(--ink2); margin:14px 0 4px;">תגובה ראשונה (לשמירה על חשיפה אורגנית):</p>
         <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך SANS ISC Handler Diaries:
-https://isc.sans.edu/diary/rss/33652</pre>
+https://isc.sans.edu/diary/rss/33656</pre>
         <div id="pack-status" dir="ltr" style="font-size:13px; color:#5ec28f; min-height:20px; margin-top:8px;"></div>
       </section>
     </div>
