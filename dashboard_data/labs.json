@@ -1,13 +1,45 @@
 {
-  "generated_at": "2026-12-26T19:57:03.713473+00:00",
+  "generated_at": "2026-12-27T12:58:15.775020+00:00",
   "stats": {
     "total_live": 21,
-    "saas_mvp": 0,
-    "ecom_kit": 2,
+    "saas_mvp": 1,
+    "ecom_kit": 3,
     "job_poc": 0,
-    "content_pack": 19
+    "content_pack": 17
   },
   "builds": [
+    {
+      "id": "ecom-personalized-pet-portraits-custom-memor",
+      "slug": "ecom-personalized-pet-portraits-custom-memor",
+      "kind": "ecom_kit",
+      "track": "ecommerce",
+      "title": "Personalized Pet Portraits & Custom Memorial Keepsakes",
+      "summary": "Retail $70 · 66% margin · Max CAC $25",
+      "score": 92,
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-personalized-pet-portraits-custom-memor/",
+      "source_id": "pp-ecom-personalized-pet-portraits-custom-me",
+      "status": "live",
+      "human_gate_required": true,
+      "files_count": 6,
+      "created_at": "2026-12-27T12:58:15.753383+00:00",
+      "updated_at": "2026-12-27T12:58:15.753383+00:00"
+    },
+    {
+      "id": "mvp-interactive-hyperlink-and-shortcut-injec",
+      "slug": "mvp-interactive-hyperlink-and-shortcut-injec",
+      "kind": "saas_mvp",
+      "track": "saas",
+      "title": "Interactive Hyperlink and Shortcut Injector for Digital Planners",
+      "summary": "A specialized web app that automatically injects clickable cross-page hyperlinks and interactive shortcuts into exported PDF planner files.",
+      "score": 85,
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/mvp-interactive-hyperlink-and-shortcut-injec/",
+      "source_id": "pp-saas-interactive-hyperlink-and-shortcut-i",
+      "status": "live",
+      "human_gate_required": true,
+      "files_count": 5,
+      "created_at": "2026-12-27T12:58:15.705600+00:00",
+      "updated_at": "2026-12-27T12:58:15.705600+00:00"
+    },
     {
       "id": "post-post-4-1798315022-building-datasette-pl",
       "slug": "post-post-4-1798315022-building-datasette-pl",
@@ -311,38 +343,6 @@
       "files_count": 5,
       "created_at": "2026-12-24T21:02:28.165532+00:00",
       "updated_at": "2026-12-24T21:02:28.165532+00:00"
-    },
-    {
-      "id": "post-post-3-1798146147-cloudflare-1-1-1-1-dn",
-      "slug": "post-post-3-1798146147-cloudflare-1-1-1-1-dn",
-      "kind": "content_pack",
-      "track": "cyber_soc",
-      "title": "Cloudflare 1.1.1.1 DNS Blocking in Belgium",
-      "summary": "ההחלטה לחסום כתובת IP ציבורית של שרת DNS מוכר מרגישה כמו פתרון משפטי נקודתי, אבל בפועל היא מייצרת כאב ראש ארכיטקטוני עצום למנהלי רשתות.",
-      "score": 90,
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1798146147-cloudflare-1-1-1-1-dn/",
-      "source_id": "post-3-1798146147",
-      "status": "live",
-      "human_gate_required": true,
-      "files_count": 5,
-      "created_at": "2026-12-24T21:02:28.127557+00:00",
-      "updated_at": "2026-12-24T21:02:28.127557+00:00"
-    },
-    {
-      "id": "post-post-2-1798146147-papercut-unpatched-fl",
-      "slug": "post-post-2-1798146147-papercut-unpatched-fl",
-      "kind": "content_pack",
-      "track": "cyber_soc",
-      "title": "PaperCut Unpatched Flaws and AI Generated Attacks",
-      "summary": "היכולת של תוקפים לנצל מודלי שפה כדי להרכיב שרשראות תקיפה מורכבות היא כבר לא תיאוריה אקדמית אלא איום שמכה בשרתים החשופים ביותר ברשת.",
-      "score": 90,
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1798146147-papercut-unpatched-fl/",
-      "source_id": "post-2-1798146147",
-      "status": "live",
-      "human_gate_required": true,
-      "files_count": 5,
-      "created_at": "2026-12-24T21:02:28.087719+00:00",
-      "updated_at": "2026-12-24T21:02:28.087719+00:00"
     }
   ]
 }
