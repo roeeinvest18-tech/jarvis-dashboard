@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T12:58:15.978843+00:00",
+  "generated_at": "2026-12-27T14:22:36.287008+00:00",
   "date": "2026-12-27",
   "market": {
     "regime": "RISK-ON",
@@ -32,28 +32,28 @@
   },
   "jobs": [
     {
-      "id": "remoteok-1139529",
-      "title": "Program Manager, Customer Data & AI Enablement (Thomson Reuters)",
+      "id": "remoteok-1139530",
+      "title": "Full Stack Software Engineer (SkyCell AG)",
       "platform": "RemoteOK (Live Cloud)",
-      "match_score": 78,
-      "has_poc": false,
+      "match_score": 89,
+      "has_poc": true,
       "poc_live_url": ""
     },
     {
-      "id": "jobicy-171824",
-      "title": "Senior Software Engineer (AI Tooling Platform) (Nebius)",
+      "id": "jobicy-172109",
+      "title": "Security Engineer, Offensive Security (Dropbox)",
       "platform": "Jobicy (Live Cloud)",
-      "match_score": 77,
+      "match_score": 81,
       "has_poc": false,
       "poc_live_url": ""
     }
   ],
   "content": {
-    "id": "post-1-1798315022",
-    "topic": "Orlando Health ARTEX Cyberattack",
+    "id": "post-1-1798381354",
+    "topic": "Wireshark 5.0.1 and new distribution feature",
     "category": "cyber_soc",
-    "opening_hook": "כשבתי חולים עוברים לעבודה ידנית עם עטים וניירות בגלל מתקפת סייבר, מבין אנליסט ה SOC כמה מהר קורסת השכבה הדיגיטלית.",
-    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798315022-orlando-health-artex/"
+    "opening_hook": "כל אנליסט SOC מכיר את הרגע הזה שבו פותחים קובץ PCAP ענק ומחפשים מחט בערמת שחת.",
+    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798381354-wireshark-5-0-1-and-n/"
   },
   "painpoint": {
     "title_en": "Personalized Pet Portraits & Custom Memorial Keepsakes",
@@ -64,31 +64,31 @@
   },
   "labs_builds": [
     {
-      "slug": "ecom-personalized-pet-portraits-custom-memor",
-      "kind": "ecom_kit",
-      "title": "Personalized Pet Portraits & Custom Memorial Keepsakes",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-personalized-pet-portraits-custom-memor/",
-      "status": "live"
-    },
-    {
-      "slug": "mvp-interactive-hyperlink-and-shortcut-injec",
-      "kind": "saas_mvp",
-      "title": "Interactive Hyperlink and Shortcut Injector for Digital Planners",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/mvp-interactive-hyperlink-and-shortcut-injec/",
-      "status": "live"
-    },
-    {
-      "slug": "post-post-4-1798315022-building-datasette-pl",
+      "slug": "post-post-4-1798381354-coinbase-deposit-proc",
       "kind": "content_pack",
-      "title": "Building Datasette Plugins with Claude Code",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1798315022-building-datasette-pl/",
+      "title": "Coinbase Deposit Processing Bug Incident",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1798381354-coinbase-deposit-proc/",
       "status": "live"
     },
     {
-      "slug": "post-post-3-1798315022-coinbase-christmas-da",
+      "slug": "post-post-3-1798381354-kali-linux-2026-4-rel",
       "kind": "content_pack",
-      "title": "Coinbase Christmas Day Exploit",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1798315022-coinbase-christmas-da/",
+      "title": "Kali Linux 2026.4 Release and Tool Upgrades",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1798381354-kali-linux-2026-4-rel/",
+      "status": "live"
+    },
+    {
+      "slug": "post-post-2-1798381354-ai-coding-agent-cheat",
+      "kind": "content_pack",
+      "title": "AI Coding Agent Cheating and Internal Probes",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1798381354-ai-coding-agent-cheat/",
+      "status": "live"
+    },
+    {
+      "slug": "post-post-1-1798381354-wireshark-5-0-1-and-n",
+      "kind": "content_pack",
+      "title": "Wireshark 5.0.1 and new distribution feature",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798381354-wireshark-5-0-1-and-n/",
       "status": "live"
     }
   ]

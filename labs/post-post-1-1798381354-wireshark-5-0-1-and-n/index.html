@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; connect-src 'self' https://*.workers.dev https://*.up.railway.app; object-src 'none'; base-uri 'self'; frame-ancestors 'none'">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Hardware-in-the-loop for AI Agents — Publish Pack</title>
+  <title>Wireshark 5.0.1 and new distribution feature — Publish Pack</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -22,26 +22,24 @@
 
       <section class="card" dir="rtl">
         <h2 style="margin:0 0 8px; font-size:1rem;">2. פוסט מוכן + תגובה ראשונה</h2>
-        <pre id="post-body">השבוע ראיתי את הגישה של NVIDIA לחיבור סוכני AI לרובוטים דרך Isaac Sim וזה שינה לי את התפיסה על פיתוח אוטומציות.
+        <pre id="post-body">כל אנליסט SOC מכיר את הרגע הזה שבו פותחים קובץ PCAP ענק ומחפשים מחט בערמת שחת תחת לחץ של אירוע אמת.
 
-במקום לזרוק מודל לסביבת ייצור, הם משתמשים בגישת Hardware-in-the-loop שמאפשרת להריץ את אותו קוד על Jetson Orin Nano גם בסימולציה וגם על החומרה הפיזית.
+השבוע שוחרר גרסה 5.0.1 של וויארשארק שמתקנת שבע עשרה חולצות אבטחה שונות ומביאה איתה גם פיצ&#x27;ר חדש לחלוטין שמקל משמעותית על החקירה.
 
-בתכלס, זה אומר למפתחים שסביבת פיתוח מבודדת היא לא מספיקה אם אתם בונים סוכנים שמשפיעים על העולם הפיזי.
+בפועל, האפשרות החדשה של סטטיסטיקת התפלגות מאפשרת לסמן שדה מסוים בחלון פרטי החבילה ולקבל מיד התפלגות מלאה של הערכים שלו בלחיצת כפתור אחת.
 
-אתם חייבים שכבת סימולציה שמשקפת את המגבלות של החומרה שלכם לפני שהסוכן מקבל החלטה ראשונה.
+בתכלס, עבור צוותי הגנה זה אומר שחילוץ מדדים וזיהוי אנומליות ברמת התעבורה לוקח עכשיו שניות במקום דקות ארוכות של כתיבת פילטרים מורכבים.
 
-אל תבנו סוכנים שרצים על עיוור, תבנו סוכנים שמבינים את הסביבה שלהם דרך סימולציה מדויקת.
+מתי בפעם האחרונה בדקתם את גרסת כלי הניתוח שאתם מריצים בעמדות התחקור שלכם?
 
-איך אתם בודקים את הסוכנים שלכם לפני שהם מקבלים הרשאות ביצוע?
-
-#AI #Robotics #NVIDIA #AgenticAI #Automation</pre>
+Wireshark PacketAnalysis SOCInvestigation IncidentResponse NetworkSecurity</pre>
         <div class="btns" dir="ltr">
           <button type="button" id="btn-copy-post">Copy Post Text</button>
           <button type="button" class="ghost" id="btn-copy-comment">Copy 1st Comment Link</button>
         </div>
         <p style="font-size:12px; color:var(--ink2); margin:14px 0 4px;">תגובה ראשונה (לשמירה על חשיפה אורגנית):</p>
-        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך Hugging Face Blog:
-https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck</pre>
+        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך SANS ISC Handler Diaries:
+https://isc.sans.edu/diary/rss/33654</pre>
         <div id="pack-status" dir="ltr" style="font-size:13px; color:#5ec28f; min-height:20px; margin-top:8px;"></div>
       </section>
     </div>
