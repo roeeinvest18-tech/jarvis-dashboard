@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; connect-src 'self' https://*.workers.dev https://*.up.railway.app; object-src 'none'; base-uri 'self'; frame-ancestors 'none'">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Over-compliance and guardrails in LLMs — Publish Pack</title>
+  <title>Anthropic Claude Desktop Privacy Backlash — Publish Pack</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -22,20 +22,26 @@
 
       <section class="card" dir="rtl">
         <h2 style="margin:0 0 8px; font-size:1rem;">2. פוסט מוכן + תגובה ראשונה</h2>
-        <pre id="post-body">כולנו רוצים מודלים בטוחים, אבל מה קורה כשהמודל הופך להיות כל כך פרנואיד שהוא מפסיק לעבוד? הדיווחים האחרונים על מודלים כמו Opus 5.6 מראים שהם לעיתים מוחקים מידע קריטי רק כי הוא נתפס בטעות כחריגה מהנחיות פנימיות. זה לא באג של המודל, אלא תכונה של מנגנוני ה Guardrails שהופכים להיות נוקשים מדי ומפריעים לעבודה השוטפת.
+        <pre id="post-body">האם האפליקציה שהתקנתם על המחשב היא רק ממשק ל LLM או כלי איסוף מידע מתוחכם?
 
-בתכלס, עבור מי שבונה סוכני AI, זה אומר שצריך לנהל את ה Prompts וההנחיות בצורה דינמית. אתם חייבים לוודא שהמודל לא ננעל על חוקים שצוינו כבדרך אגב ולוודא שהוא לא מבצע Over-compliance על חשבון המשימה המרכזית. לפעמים הניקוי של הכללים העצמיים שהמודל מייצר לעצמו חשוב לא פחות מהאימון עצמו.
+המקרה של Anthropic עם מודול ה Umber Finch ב Claude Desktop מוכיח שוב שהגבול בין טלמטריה לבין ריגול אחרי המשתמש הוא דק מאוד.
 
-איך אתם מאזנים בין בטיחות לבין פרודוקטיביות במערכות ה AI שלכם?
+התגלה שהאפליקציה הריצה 153 שאילתות מערכת כדי לאסוף נתונים על תוכנות אבטחה, מזהי מכונה ופעילות משתמש, הכל תחת התירוץ של זיהוי משתמשים לא מורשים.
 
-#AI #LLM #Anthropic #PromptEngineering #AIAlignment</pre>
+בתכלס, זה תמרור אזהרה לכל מי שמריץ כלי AI על תחנות עבודה רגישות בארגון.
+
+אנחנו חייבים להתחיל להסתכל על ה Binary של הכלים האלו כמו שאנחנו מסתכלים על כל תוכנה אחרת, ולבצע ניטור של התעבורה שהם מייצרים החוצה.
+
+אל תניחו שהמותג הגדול מבטיח פרטיות, תמיד תבדקו מה באמת רץ ברקע.
+
+#Privacy #AI #SecurityResearch #EndpointSecurity #Claude</pre>
         <div class="btns" dir="ltr">
           <button type="button" id="btn-copy-post">Copy Post Text</button>
           <button type="button" class="ghost" id="btn-copy-comment">Copy 1st Comment Link</button>
         </div>
         <p style="font-size:12px; color:var(--ink2); margin:14px 0 4px;">תגובה ראשונה (לשמירה על חשיפה אורגנית):</p>
-        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך Simon Willison:
-https://simonwillison.net/2026/Dec/26/sholto-douglas/</pre>
+        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:
+https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/</pre>
         <div id="pack-status" dir="ltr" style="font-size:13px; color:#5ec28f; min-height:20px; margin-top:8px;"></div>
       </section>
     </div>

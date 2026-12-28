@@ -1,98 +1,98 @@
 {
-  "generated_at": "2026-12-27T20:22:17.481074+00:00",
+  "generated_at": "2026-12-28T17:39:36.498564+00:00",
   "stats": {
     "total_drafted": 4,
-    "cyber_count": 2,
-    "ai_count": 2
+    "cyber_count": 4,
+    "ai_count": 0
   },
   "posts": [
     {
-      "id": "post-1-1798402937",
-      "topic": "Nexi payment data breach analysis",
+      "id": "post-1-1798479576",
+      "topic": "Backdoor in Debian Linux",
       "category": "cyber_soc",
-      "source_url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
-      "source_platform": "The Hacker News (Cybersecurity & Threats)",
-      "posted_at": "Updated 2026-12-27 (Auto)",
+      "source_url": "https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html",
+      "source_platform": "Schneier on Security (Cryptography, Security & AI)",
+      "posted_at": "Updated 2026-12-28 (Auto)",
       "credibility_score": "9/10",
-      "credibility_rationale": "Direct disclosure from the company regarding a specific security incident with quantified impact metrics.",
+      "credibility_rationale": "Reported by Bruce Schneier citing Google security audit findings regarding a specific package vulnerability.",
       "key_takeaways": [
-        "Unauthorized access to 42,000 transaction records",
-        "Exposure included CVV numbers in a limited number of cases",
-        "Strong authentication protocols mitigated the risk of fraudulent transactions"
+        "Backdoor discovered in anacron package versions 2.3-46 through 2.3-53",
+        "The malicious code was hidden within a commit intended to fix a bug",
+        "It took one year to discover the backdoor, highlighting supply chain risks"
       ],
-      "post_angle": "SOC & Ops: Focusing on the reality of incident response when payment data is involved and why authentication protocols are the final line of defense.",
-      "opening_hook": "כשחברות תשלומים גדולות מדווחות על פריצה, הנתון המעניין הוא לא רק מה נגנב, אלא מה מנע את האסון הבא.",
-      "linkedin_post": "כשחברות תשלומים גדולות מדווחות על פריצה, הנתון המעניין הוא לא רק מה נגנב, אלא מה מנע את האסון הבא.\n\nבמקרה של Nexi, התוקפים הצליחו להגיע לנתוני כרטיסים ואפילו ל CVV של כ 42,000 עסקאות, אבל בפועל הנזק המיידי נבלם.\n\nזה לא בגלל שהנתונים היו מוצפנים בצורה קסומה, אלא בזכות שכבות אימות חזקות כמו ביומטריה והתראות באפליקציות שדרשו אישור אקטיבי לכל פעולה.\n\nבתכלס, זה מזכיר לנו ב SOC שגם כשההגנה ההיקפית נפרצת, ארכיטקטורת אימות חזקה היא מה שמפריד בין דליפת מידע לבין קריסה פיננסית של לקוחות.\n\nאל תסמכו רק על ה Perimeter, תבדקו איך ה Auth שלכם מתפקד כשהתוקף כבר בפנים.\n\n#CyberSecurity #SOC #PaymentSecurity #IncidentResponse #InfoSec",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798402937-nexi-payment-data-bre/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798402937-nexi-payment-data-bre/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך The Hacker News:\nhttps://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך The Hacker News: Unauthorized access to 42,000 transaction records"
+      "post_angle": "SOC & Ops: Focusing on the reality of supply chain attacks and the difficulty of detecting malicious code hidden in legitimate bug fixes.",
+      "opening_hook": "לפעמים התיקון הכי תמים לקוד הוא בדיוק המקום שבו מסתתרת הסכנה הכי גדולה.",
+      "linkedin_post": "לפעמים התיקון הכי תמים לקוד הוא בדיוק המקום שבו מסתתרת הסכנה הכי גדולה.\n\nגוגל חשפה לאחרונה דלת אחורית בחבילת anacron של דביאן, שהתחבאה בתוך קומיט שאמור היה לפתור באג פשוט.\n\nהמנגנון אפשר לתוקף להריץ פיילוט של 4KB עם הרשאות root, וזה עבר מתחת לרדאר במשך שנה שלמה עד שהתגלה בביקורת אבטחה.\n\nבתכלס, זה אומר שגם אם יש לנו תהליכי CI/CD מוקפדים, אנחנו חייבים להבין שקוד צד שלישי הוא נקודת תורפה משמעותית שדורשת ניטור מעמיק ולא רק סריקות אוטומטיות.\n\nהלקח המרכזי כאן הוא שצריך לבחון גם את השינויים שנראים כמו תחזוקה שגרתית, כי שם בדיוק נמצא הפער שמאפשר לתוקפים להיכנס למערכת.\n\nהאם אנחנו באמת בודקים את ה Diffs של העדכונים שלנו או רק סומכים על ה Package Manager?\n\n#CyberSecurity #SupplyChainSecurity #Linux #SOC #DevSecOps",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798479576-backdoor-in-debian-li/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798479576-backdoor-in-debian-li/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Schneier on Security:\nhttps://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Schneier on Security: Backdoor discovered in anacron package versions 2.3-46 through 2.3-53"
     },
     {
-      "id": "post-2-1798402937",
-      "topic": "Technical debt and AI agent development",
-      "category": "ai_agents",
-      "source_url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
-      "source_platform": "Simon Willison (AI Agents & LLM Architecture)",
-      "posted_at": "Updated 2026-12-27 (Auto)",
-      "credibility_score": "8/10",
-      "credibility_rationale": "Expert commentary from a recognized figure in the AI engineering space regarding practical development workflows.",
-      "key_takeaways": [
-        "AI agents reduce the friction of addressing technical debt",
-        "Refactoring can be treated as a background side quest for agents",
-        "Developer tolerance for technical debt decreases with agentic assistance"
-      ],
-      "post_angle": "לקח לבוני מערכות ואוטומציות: איך השימוש בסוכני AI משנה את הגישה לניהול חוב טכני ואיכות קוד.",
-      "opening_hook": "הפעם הראשונה שבה הרגשתי שהחוב הטכני שלי הופך לבעיה משנית היא כשהתחלתי להריץ סוכני AI על ה CI/CD.",
-      "linkedin_post": "הפעם הראשונה שבה הרגשתי שהחוב הטכני שלי הופך לבעיה משנית היא כשהתחלתי להריץ סוכני AI על ה CI/CD.\n\nבעבר, ארגון מחדש של מחלקות או עדכון טסטים היה דורש ממני שעות של עבודה סיזיפית, מה שהוביל אותי לדחות את הטיפול בזה שוב ושוב.\n\nהיום, אני פשוט מגדיר לסוכן משימה לבצע Refactor למתודה מסוימת, לעדכן את התיעוד ולהריץ את הטסטים כסוג של משימת רקע בזמן שאני ממשיך לעבוד על הפיצ'ר הבא.\n\nבתכלס, זה אומר שמפתחים יכולים להשקיע הרבה פחות זמן בניהול ידני של קוד ישן ויותר זמן בארכיטקטורה חדשה.\n\nאם אתם עדיין נמנעים מניקוי קוד בגלל העומס, הגיע הזמן להכניס סוכנים לתהליך ה Review שלכם.\n\n#AIAgents #SoftwareEngineering #DevOps #Automation #Coding",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1798402937-technical-debt-and-ai/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1798402937-technical-debt-and-ai/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Simon Willison:\nhttps://simonwillison.net/2026/Dec/27/hn-51072289/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Simon Willison: AI agents reduce the friction of addressing technical debt"
-    },
-    {
-      "id": "post-3-1798402937",
-      "topic": "Gemini cryptanalysis safeguards",
-      "category": "ai_agents",
-      "source_url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "source_platform": "Google DeepMind (Frontier AI & Research)",
-      "posted_at": "Updated 2026-12-27 (Auto)",
-      "credibility_score": "10/10",
-      "credibility_rationale": "Official announcement from the model provider detailing specific policy and technical guardrails.",
-      "key_takeaways": [
-        "New safeguards implemented to prevent Gemini from breaking cryptographic schemes",
-        "Focus on preventing misuse of AI in cryptanalysis",
-        "Defensive security and educational use cases remain supported"
-      ],
-      "post_angle": "פירוק מנגנון הנדסי: איך בונים גבולות גזרה למודלי שפה בתחום רגיש כמו קריפטוגרפיה.",
-      "opening_hook": "הדיון על בטיחות של מודלי שפה עבר מזיהוי הזיות לניסיון למנוע מהם להפוך לכלי קריפטאנליזה עוצמתיים.",
-      "linkedin_post": "הדיון על בטיחות של מודלי שפה עבר מזיהוי הזיות לניסיון למנוע מהם להפוך לכלי קריפטאנליזה עוצמתיים.\n\nב DeepMind החליטו להטמיע Safeguards ספציפיים ב Gemini כדי למנוע מהמודל לסייע בפיצוח אלגוריתמים קריפטוגרפיים או בהחלשת הנחות יסוד מתמטיות.\n\nהמנגנון הזה מנסה לאזן בין מניעת שימוש זדוני לבין שמירה על יכולת של חוקרי אבטחה להשתמש במודל למטרות הגנה ומיגרציה ל Post-Quantum Cryptography.\n\nבתכלס, זה אומר שהמודלים הופכים למודעים להקשר של השאילתה, מה שמחייב אותנו כמתכנני מערכות להבין איך ה Guardrails האלו משפיעים על ה Prompt Engineering שלנו.\n\nאם אתם בונים סוכנים שנוגעים בתשתיות אבטחה, כדאי להכיר את המגבלות האלו לעומק.\n\n#AI #Cryptography #DeepMind #CyberSecurity #LLM",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1798402937-gemini-cryptanalysis/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1798402937-gemini-cryptanalysis/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Google DeepMind:\nhttps://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Google DeepMind: New safeguards implemented to prevent Gemini from breaking cryptographic schemes"
-    },
-    {
-      "id": "post-4-1798402937",
-      "topic": "Wireshark 5.0.1 vulnerabilities",
+      "id": "post-2-1798479576",
+      "topic": "Anthropic Claude Desktop Privacy Backlash",
       "category": "cyber_soc",
-      "source_url": "https://isc.sans.edu/diary/rss/33656",
-      "source_platform": "SANS ISC Handler Diaries",
-      "posted_at": "Updated 2026-12-27 (Auto)",
-      "credibility_score": "10/10",
-      "credibility_rationale": "Technical report from a highly reputable security research organization.",
+      "source_url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+      "source_platform": "BleepingComputer (Security & Incidents)",
+      "posted_at": "Updated 2026-12-28 (Auto)",
+      "credibility_score": "9/10",
+      "credibility_rationale": "Detailed report from BleepingComputer confirming technical findings by researchers regarding the Umber Finch module.",
       "key_takeaways": [
-        "Wireshark 5.0.1 addresses 17 vulnerabilities and 8 bugs",
-        "Critical update for network analysis tools",
-        "Standard maintenance cycle for complex protocol dissectors"
+        "Claude Desktop included an undocumented system scanner called Umber Finch",
+        "The module performed 153 native system queries to collect sensitive data",
+        "Anthropic confirmed it was part of an experiment to identify account resellers"
       ],
-      "post_angle": "זווית סקפטית: למה כלים שאנחנו סומכים עליהם ב SOC הם לעיתים נקודת התורפה הכי גדולה שלנו.",
-      "opening_hook": "אנחנו רגילים להשתמש ב Wireshark כדי לחקור תקיפות, אבל מה קורה כשהכלי עצמו הוא זה שצריך Patch דחוף?",
-      "linkedin_post": "אנחנו רגילים להשתמש ב Wireshark כדי לחקור תקיפות, אבל מה קורה כשהכלי עצמו הוא זה שצריך Patch דחוף?\n\nהגרסה החדשה, 5.0.1, סוגרת לא פחות מ 17 פגיעויות שונות.\n\nזה תזכורת מצוינת לכך שכל כלי ניתוח מורכב, גם כזה שנחשב לסטנדרט בתעשייה, הוא בסופו של דבר תוכנה עם באגים שיכולים להפוך לוקטור תקיפה אם אנחנו מנתחים תעבורה זדונית בצורה לא מוגנת.\n\nבתכלס, ב SOC אנחנו חייבים להתייחס לכלים שלנו כחלק מה Attack Surface, ולא רק ככלי עזר.\n\nתעדכנו את הכלים שלכם לפני שאתם צוללים לניתוח הבא, כי הניתוח הכי מסוכן הוא זה שבו הכלי שלכם נפרץ.\n\n#CyberSecurity #SOC #Wireshark #NetworkSecurity #VulnerabilityManagement",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1798402937-wireshark-5-0-1-vulne/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1798402937-wireshark-5-0-1-vulne/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך SANS ISC Handler Diaries:\nhttps://isc.sans.edu/diary/rss/33656",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך SANS ISC Handler Diaries: Wireshark 5.0.1 addresses 17 vulnerabilities and 8 bugs"
+      "post_angle": "Reality Check: Challenging the assumption that desktop AI applications are just wrappers, highlighting the privacy and security implications of hidden telemetry.",
+      "opening_hook": "האם האפליקציה שהתקנתם על המחשב היא רק ממשק ל LLM או כלי איסוף מידע מתוחכם?",
+      "linkedin_post": "האם האפליקציה שהתקנתם על המחשב היא רק ממשק ל LLM או כלי איסוף מידע מתוחכם?\n\nהמקרה של Anthropic עם מודול ה Umber Finch ב Claude Desktop מוכיח שוב שהגבול בין טלמטריה לבין ריגול אחרי המשתמש הוא דק מאוד.\n\nהתגלה שהאפליקציה הריצה 153 שאילתות מערכת כדי לאסוף נתונים על תוכנות אבטחה, מזהי מכונה ופעילות משתמש, הכל תחת התירוץ של זיהוי משתמשים לא מורשים.\n\nבתכלס, זה תמרור אזהרה לכל מי שמריץ כלי AI על תחנות עבודה רגישות בארגון.\n\nאנחנו חייבים להתחיל להסתכל על ה Binary של הכלים האלו כמו שאנחנו מסתכלים על כל תוכנה אחרת, ולבצע ניטור של התעבורה שהם מייצרים החוצה.\n\nאל תניחו שהמותג הגדול מבטיח פרטיות, תמיד תבדקו מה באמת רץ ברקע.\n\n#Privacy #AI #SecurityResearch #EndpointSecurity #Claude",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1798479576-anthropic-claude-desk/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1798479576-anthropic-claude-desk/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:\nhttps://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך BleepingComputer: Claude Desktop included an undocumented system scanner called Umber Finch"
+    },
+    {
+      "id": "post-3-1798479576",
+      "topic": "Mistral AI Breach",
+      "category": "cyber_soc",
+      "source_url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "source_platform": "BleepingComputer (Security & Incidents)",
+      "posted_at": "Updated 2026-12-28 (Auto)",
+      "credibility_score": "9/10",
+      "credibility_rationale": "Direct disclosure from the company and reporting by BleepingComputer on the Vibe sandbox incident.",
+      "key_takeaways": [
+        "Unauthorized access to Vibe sandboxes occurred in early November",
+        "Attackers potentially accessed source code, files, and session histories",
+        "Users were advised to rotate credentials stored in these environments"
+      ],
+      "post_angle": "Engineering Lesson: The danger of storing secrets in ephemeral or sandbox environments and the importance of credential hygiene.",
+      "opening_hook": "הסביבה הזמנית שפתחתם כדי להריץ קוד היא לא כספת, והיא עלולה להפוך לנקודת הכניסה של התוקף הבא.",
+      "linkedin_post": "הסביבה הזמנית שפתחתם כדי להריץ קוד היא לא כספת, והיא עלולה להפוך לנקודת הכניסה של התוקף הבא.\n\nהמקרה של Mistral AI, שבו תוקפים השיגו גישה ל Vibe sandboxes, הוא תזכורת כואבת לכך שסביבות פיתוח מבודדות הן עדיין יעד אטרקטיבי.\n\nברגע שהתוקף בפנים, הוא יכול לגשת לקוד מקור, קבצים שהועלו, והיסטוריית סשנים שעלולה להכיל מפתחות גישה וסודות.\n\nבתכלס, אם אתם עובדים עם סביבות ענן או Sandbox, לעולם אל תשמרו בהן Credentials קבועים או Secrets רגישים.\n\nתמיד תשתמשו ב Secrets Management ייעודי ותניחו שהסביבה הזו יכולה להיפרץ בכל רגע.\n\nאבטחה היא לא רק בייצור, היא מתחילה כבר בשורת הקוד הראשונה ב Sandbox.\n\n#CloudSecurity #DevOps #MistralAI #CredentialManagement #Security",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1798479576-mistral-ai-breach/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1798479576-mistral-ai-breach/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:\nhttps://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך BleepingComputer: Unauthorized access to Vibe sandboxes occurred in early November"
+    },
+    {
+      "id": "post-4-1798479576",
+      "topic": "LiteLLM Proxy Attacks Mooncrack",
+      "category": "cyber_soc",
+      "source_url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+      "source_platform": "The Hacker News (Cybersecurity & Threats)",
+      "posted_at": "Updated 2026-12-28 (Auto)",
+      "credibility_score": "8/10",
+      "credibility_rationale": "Based on research from Broadcom cybersecurity division regarding specific campaign activity.",
+      "key_takeaways": [
+        "Attackers targeted LiteLLM proxies and MCP interfaces",
+        "Methods included key management endpoint spraying and .git/config requests",
+        "AI gateways are increasingly becoming high-value targets for attackers"
+      ],
+      "post_angle": "Developer/Architect: Connecting the research to the design of AI gateways and the necessity of securing LLM infrastructure.",
+      "opening_hook": "ה AI Gateway שלכם הוא לא רק צינור ל LLM, הוא שער כניסה לכל התשתית הארגונית שלכם.",
+      "linkedin_post": "ה AI Gateway שלכם הוא לא רק צינור ל LLM, הוא שער כניסה לכל התשתית הארגונית שלכם.\n\nהקמפיין שזוהה נגד LiteLLM proxy מראה שהתוקפים כבר לא מחפשים רק את המודל, הם מחפשים את ה Bearer tokens ואת ה Configuration files שחשופים בטעות.\n\nהם מריצים סריקות על נקודות קצה של ניהול מפתחות ומנסים להוציא מידע מתוך ה git/config כדי להבין איך המערכת בנויה.\n\nבתכלס, אם אתם בונים סוכני AI, אתם חייבים להגן על ה Gateway שלכם עם אימות קפדני, להגביל הרשאות ל Endpoints של הניהול, ולוודא ששום קובץ קונפיגורציה לא נגיש מהאינטרנט.\n\nאל תתנו למערכת ה AI שלכם להפוך לנקודת התורפה הכי גדולה ב Stack שלכם.\n\n#AI #LLM #SecurityArchitecture #CyberSecurity #LiteLLM",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1798479576-litellm-proxy-attacks/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1798479576-litellm-proxy-attacks/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך The Hacker News:\nhttps://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך The Hacker News: Attackers targeted LiteLLM proxies and MCP interfaces"
     }
   ]
 }

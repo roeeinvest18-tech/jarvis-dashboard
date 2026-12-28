@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; connect-src 'self' https://*.workers.dev https://*.up.railway.app; object-src 'none'; base-uri 'self'; frame-ancestors 'none'">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Backdoor discovered in Anacron packages affecting Debian and Ubuntu — Publish Pack</title>
+  <title>Mistral AI Breach — Publish Pack</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -22,20 +22,26 @@
 
       <section class="card" dir="rtl">
         <h2 style="margin:0 0 8px; font-size:1rem;">2. פוסט מוכן + תגובה ראשונה</h2>
-        <pre id="post-body">כשאתם רואים קומיט שנראה כמו תיקון באג תמים בתוך חבילת לינוקס מוכרת, האם אתם באמת עוצרים לבדוק מה הוא עושה מאחורי הקלעים? הסיפור של ה Backdoor שנמצא ב Anacron מזכיר לנו שוב כמה קל להחדיר קוד זדוני דרך תהליכי תחזוקה שגרתיים. הקוד, שזוהה כ CVE-2026-159651, הוסתר בתוך פונקציות של ניתוח קבצי קונפיגורציה ואימות Hash, מה שהפך אותו לקשה מאוד לזיהוי במבט שטחי.
+        <pre id="post-body">הסביבה הזמנית שפתחתם כדי להריץ קוד היא לא כספת, והיא עלולה להפוך לנקודת הכניסה של התוקף הבא.
 
-בתכלס, עבור צוותי ה SOC וה-DevOps, זה אומר שאי אפשר לסמוך עיוורת על עדכוני חבילות גם בהפצות יציבות. התוקף השתמש בטכניקה של חיפוש קובץ זמני בנתיב /tmp עם תבנית שם דינמית כדי להריץ קוד זדוני, מה שיוצר חלון הזדמנויות קצר אך קריטי להרמת הרשאות ל Root. אם אתם מנהלים תשתיות לינוקס, זה הזמן לוודא שאתם לא רצים על גרסאות פגיעות ולבצע Audit לכלים שרצים עם הרשאות גבוהות.
+המקרה של Mistral AI, שבו תוקפים השיגו גישה ל Vibe sandboxes, הוא תזכורת כואבת לכך שסביבות פיתוח מבודדות הן עדיין יעד אטרקטיבי.
 
-איך אתם מוודאים שעדכוני ה CI/CD שלכם לא מכניסים סוסים טרויאניים למערכת הייצור שלכם?
+ברגע שהתוקף בפנים, הוא יכול לגשת לקוד מקור, קבצים שהועלו, והיסטוריית סשנים שעלולה להכיל מפתחות גישה וסודות.
 
-#CyberSecurity #Linux #SOC #DevOps #SupplyChainSecurity</pre>
+בתכלס, אם אתם עובדים עם סביבות ענן או Sandbox, לעולם אל תשמרו בהן Credentials קבועים או Secrets רגישים.
+
+תמיד תשתמשו ב Secrets Management ייעודי ותניחו שהסביבה הזו יכולה להיפרץ בכל רגע.
+
+אבטחה היא לא רק בייצור, היא מתחילה כבר בשורת הקוד הראשונה ב Sandbox.
+
+#CloudSecurity #DevOps #MistralAI #CredentialManagement #Security</pre>
         <div class="btns" dir="ltr">
           <button type="button" id="btn-copy-post">Copy Post Text</button>
           <button type="button" class="ghost" id="btn-copy-comment">Copy 1st Comment Link</button>
         </div>
         <p style="font-size:12px; color:var(--ink2); margin:14px 0 4px;">תגובה ראשונה (לשמירה על חשיפה אורגנית):</p>
         <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:
-https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/</pre>
+https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/</pre>
         <div id="pack-status" dir="ltr" style="font-size:13px; color:#5ec28f; min-height:20px; margin-top:8px;"></div>
       </section>
     </div>
