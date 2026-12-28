@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T20:22:18.838156+00:00",
-  "date": "2026-12-27",
+  "generated_at": "2026-12-28T16:01:41.790207+00:00",
+  "date": "2026-12-28",
   "market": {
     "regime": "RISK-ON",
     "top3": [
@@ -56,13 +56,20 @@
     "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798402937-nexi-payment-data-bre/"
   },
   "painpoint": {
-    "title_en": "Customer Discovery and Lead Gen for AI App Builders",
-    "title_he": "איתור משתמשים ולקוחות משלמים לבוני אפליקציות AI",
-    "validation_score": 92,
-    "weekend_mvp_verdict_en": "Go - directly solves the single biggest pain point for indie developers today.",
-    "mvp_live_url": ""
+    "title_en": "Custom Pet Portrait Keepsakes",
+    "title_he": "דיוקנאות חיות מחמד מותאמים אישית",
+    "validation_score": 86,
+    "weekend_mvp_verdict_en": "Day 1-5: Shopify & Printful setup. Day 6-10: AI model training. Day 11-14: Launch TikTok ads.",
+    "mvp_live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-custom-pet-portrait-keepsakes/"
   },
   "labs_builds": [
+    {
+      "slug": "ecom-custom-pet-portrait-keepsakes",
+      "kind": "ecom_kit",
+      "title": "Custom Pet Portrait Keepsakes",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-custom-pet-portrait-keepsakes/",
+      "status": "live"
+    },
     {
       "slug": "post-post-4-1798402937-wireshark-5-0-1-vulne",
       "kind": "content_pack",
@@ -82,13 +89,6 @@
       "kind": "content_pack",
       "title": "Technical debt and AI agent development",
       "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1798402937-technical-debt-and-ai/",
-      "status": "live"
-    },
-    {
-      "slug": "post-post-1-1798402937-nexi-payment-data-bre",
-      "kind": "content_pack",
-      "title": "Nexi payment data breach analysis",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798402937-nexi-payment-data-bre/",
       "status": "live"
     }
   ]
