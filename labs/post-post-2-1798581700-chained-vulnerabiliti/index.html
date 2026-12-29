@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; connect-src 'self' https://*.workers.dev https://*.up.railway.app; object-src 'none'; base-uri 'self'; frame-ancestors 'none'">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Wireshark 5.0.1 vulnerabilities — Publish Pack</title>
+  <title>Chained vulnerabilities in PaperCut software — Publish Pack</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -22,24 +22,26 @@
 
       <section class="card" dir="rtl">
         <h2 style="margin:0 0 8px; font-size:1rem;">2. פוסט מוכן + תגובה ראשונה</h2>
-        <pre id="post-body">אנחנו רגילים להשתמש ב Wireshark כדי לחקור תקיפות, אבל מה קורה כשהכלי עצמו הוא זה שצריך Patch דחוף?
+        <pre id="post-body">הדיווח האחרון על PaperCut מראה בדיוק איך נראית מתקפה מודרנית מתוחכמת.
 
-הגרסה החדשה, 5.0.1, סוגרת לא פחות מ 17 פגיעויות שונות.
+תוקפים הצליחו לשרשר עד ארבע פגיעויות שונות כדי להגיע להרצת פקודות מרחוק, במה שהוגדר כמתקפה שנעזרה ביכולות AI כדי לזהות ולנצל את החולשות האלו.
 
-זה תזכורת מצוינת לכך שכל כלי ניתוח מורכב, גם כזה שנחשב לסטנדרט בתעשייה, הוא בסופו של דבר תוכנה עם באגים שיכולים להפוך לוקטור תקיפה אם אנחנו מנתחים תעבורה זדונית בצורה לא מוגנת.
+בתכלס, עבור צוותי ה SOC, זה אומר שהניטור שלנו חייב להסתכל על רצף של אירועים ולא רק על התראה בודדת.
 
-בתכלס, ב SOC אנחנו חייבים להתייחס לכלים שלנו כחלק מה Attack Surface, ולא רק ככלי עזר.
+אם אתם רואים ניסיונות גישה לא מוסברים או שינויים בקבצי JAR בשרת, אל תחכו לניתוח מעמיק של כל פגיעות בנפרד, תניחו שמישהו כבר בתוך המערכת.
 
-תעדכנו את הכלים שלכם לפני שאתם צוללים לניתוח הבא, כי הניתוח הכי מסוכן הוא זה שבו הכלי שלכם נפרץ.
+הלקח ההנדסי כאן הוא שגם אם כל פגיעות בנפרד נראית לא קריטית, הצירוף שלהן הוא מה שפותח את הדלת לשרתים שלכם.
 
-#CyberSecurity #SOC #Wireshark #NetworkSecurity #VulnerabilityManagement</pre>
+תעדכנו גרסאות ל 26.0.8 או 25.0.15 בהקדם ותחסמו גישה חיצונית לשרתים עד שתוודאו שהם נקיים.
+
+#CyberSecurity #PaperCut #ZeroDay #SOC #IncidentResponse</pre>
         <div class="btns" dir="ltr">
           <button type="button" id="btn-copy-post">Copy Post Text</button>
           <button type="button" class="ghost" id="btn-copy-comment">Copy 1st Comment Link</button>
         </div>
         <p style="font-size:12px; color:var(--ink2); margin:14px 0 4px;">תגובה ראשונה (לשמירה על חשיפה אורגנית):</p>
-        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך SANS ISC Handler Diaries:
-https://isc.sans.edu/diary/rss/33656</pre>
+        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:
+https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/</pre>
         <div id="pack-status" dir="ltr" style="font-size:13px; color:#5ec28f; min-height:20px; margin-top:8px;"></div>
       </section>
     </div>

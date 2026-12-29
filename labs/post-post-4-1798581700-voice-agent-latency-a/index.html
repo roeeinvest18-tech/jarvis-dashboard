@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; connect-src 'self' https://*.workers.dev https://*.up.railway.app; object-src 'none'; base-uri 'self'; frame-ancestors 'none'">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Technical debt and AI agent development — Publish Pack</title>
+  <title>Voice agent latency and software primitives — Publish Pack</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -22,24 +22,28 @@
 
       <section class="card" dir="rtl">
         <h2 style="margin:0 0 8px; font-size:1rem;">2. פוסט מוכן + תגובה ראשונה</h2>
-        <pre id="post-body">הפעם הראשונה שבה הרגשתי שהחוב הטכני שלי הופך לבעיה משנית היא כשהתחלתי להריץ סוכני AI על ה CI/CD.
+        <pre id="post-body">השיחה האחרונה ב Latent Space על סוכני קול הדגישה משהו שרוב המפתחים מפספסים: זמן התגובה הוא הפיצ&#x27;ר הכי חשוב.
 
-בעבר, ארגון מחדש של מחלקות או עדכון טסטים היה דורש ממני שעות של עבודה סיזיפית, מה שהוביל אותי לדחות את הטיפול בזה שוב ושוב.
+אם המשתמש מחכה יותר מ 1.5 שניות לתשובה הראשונה, הוא כבר איבד עניין.
 
-היום, אני פשוט מגדיר לסוכן משימה לבצע Refactor למתודה מסוימת, לעדכן את התיעוד ולהריץ את הטסטים כסוג של משימת רקע בזמן שאני ממשיך לעבוד על הפיצ&#x27;ר הבא.
+בתכלס, זה מחייב אותנו לחשוב מחדש על הארכיטקטורה של הסוכנים שלנו.
 
-בתכלס, זה אומר שמפתחים יכולים להשקיע הרבה פחות זמן בניהול ידני של קוד ישן ויותר זמן בארכיטקטורה חדשה.
+אי אפשר להשתמש באותן שיטות של סוכני טקסט, כמו עצירה לצורך דחיסת הקשר, כי בשיחת קול אי אפשר פשוט לעצור באמצע משפט בלי להרוס את החוויה.
 
-אם אתם עדיין נמנעים מניקוי קוד בגלל העומס, הגיע הזמן להכניס סוכנים לתהליך ה Review שלכם.
+כבוני מערכות, אנחנו צריכים להכיר את הפרימיטיבים של התקשורת הקולית ולבנות פייפליין שמותאם לזמן אמת.
 
-#AIAgents #SoftwareEngineering #DevOps #Automation #Coding</pre>
+אם אתם בונים סוכני AI, תתחילו למדוד את ה latency שלכם ב 95th percentile ולא רק בממוצע.
+
+זה ההבדל בין מוצר שעובד למוצר שאף אחד לא רוצה לדבר איתו.
+
+#AI #VoiceAgents #Engineering #Latency #LLM #TechArchitecture</pre>
         <div class="btns" dir="ltr">
           <button type="button" id="btn-copy-post">Copy Post Text</button>
           <button type="button" class="ghost" id="btn-copy-comment">Copy 1st Comment Link</button>
         </div>
         <p style="font-size:12px; color:var(--ink2); margin:14px 0 4px;">תגובה ראשונה (לשמירה על חשיפה אורגנית):</p>
-        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך Simon Willison:
-https://simonwillison.net/2026/Dec/27/hn-51072289/</pre>
+        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך Latent Space:
+https://latent.space/p/the_future_of_computing_is_a_conversation_kwindla_hultman_kramer_deepgram/</pre>
         <div id="pack-status" dir="ltr" style="font-size:13px; color:#5ec28f; min-height:20px; margin-top:8px;"></div>
       </section>
     </div>

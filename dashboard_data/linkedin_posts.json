@@ -1,98 +1,98 @@
 {
-  "generated_at": "2026-12-29T15:43:22.916342+00:00",
+  "generated_at": "2026-12-29T22:01:40.993843+00:00",
   "stats": {
     "total_drafted": 4,
-    "cyber_count": 4,
-    "ai_count": 0
+    "cyber_count": 3,
+    "ai_count": 1
   },
   "posts": [
     {
-      "id": "post-1-1798559002",
-      "topic": "Exploitation of UI-TARS vulnerability in npm packages",
+      "id": "post-1-1798581700",
+      "topic": "Critical RCE vulnerability in ByteDance UI-TARS AI agent",
       "category": "cyber_soc",
-      "source_url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+      "source_url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+      "source_platform": "BleepingComputer (Security & Incidents)",
+      "posted_at": "Updated 2026-12-29 (Auto)",
+      "credibility_score": "9/10",
+      "credibility_rationale": "Reported by BleepingComputer with specific CVE identifiers and technical details regarding MCP server misconfigurations.",
+      "key_takeaways": [
+        "MCP servers in UI-TARS bind to all interfaces instead of localhost",
+        "Lack of authentication allows arbitrary command execution",
+        "Patching the source code on GitHub does not automatically update the npm package"
+      ],
+      "post_angle": "SOC & Ops: The danger of assuming default security configurations in AI agent frameworks.",
+      "opening_hook": "לפעמים האוטומציה הכי חכמה בצוות היא גם הדלת הכי פתוחה בשרת.",
+      "linkedin_post": "נתקלתי בפרטים על CVE-2026-81735 שפוגע ב UI-TARS, פרויקט סוכני ה AI של ByteDance, וזה שיעור חשוב לכל מי שמריץ סוכנים בסביבת הייצור.\n\nמסתבר ששרתי MCP במערכת הזו מאזינים כברירת מחדל לכל הממשקים ברשת במקום רק ל localhost, מה שמאפשר לתוקפים להריץ פקודות shell מרחוק ללא שום אימות.\n\nבתכלס, אם אתם מריצים סוכני AI שמבצעים פעולות על המחשב, אל תסמכו על התיעוד שאומר שהם סגורים לעצמם.\n\nתמיד תבצעו וולידציה לחיבורים ברמת הרשת ותוודאו שאין גישה חיצונית לשרת ה MCP שלכם.\n\nהלקח הכואב כאן הוא שהתיקון שפורסם ב GitHub לא הגיע לחבילת ה npm, מה שהשאיר אלפי התקנות חשופות גם אחרי שהקוד תוקן.\n\nתבדקו את הגרסאות שלכם ידנית ואל תניחו שעדכון אוטומטי סגר את הפרצה.\n\n#CyberSecurity #SOC #AI #DevSecOps #Infosec",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798581700-critical-rce-vulnerab/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798581700-critical-rce-vulnerab/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:\nhttps://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך BleepingComputer: MCP servers in UI-TARS bind to all interfaces instead of localhost"
+    },
+    {
+      "id": "post-2-1798581700",
+      "topic": "Chained vulnerabilities in PaperCut software",
+      "category": "cyber_soc",
+      "source_url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+      "source_platform": "BleepingComputer (Security & Incidents)",
+      "posted_at": "Updated 2026-12-29 (Auto)",
+      "credibility_score": "9/10",
+      "credibility_rationale": "Detailed report on zero-day exploitation and vendor-confirmed vulnerability chaining.",
+      "key_takeaways": [
+        "Attackers chained up to four vulnerabilities to achieve RCE",
+        "Attacks were AI-assisted according to the vendor",
+        "Immediate patching is required for internet-facing servers"
+      ],
+      "post_angle": "פירוק מנגנון הנדסי: איך שרשרת של פגיעויות קטנות מובילה לפריצה מלאה.",
+      "opening_hook": "אף פעם אל תזלזלו בפגיעות אחת קטנה, כי תוקפים בדרך כלל לא צריכים רק אחת.",
+      "linkedin_post": "הדיווח האחרון על PaperCut מראה בדיוק איך נראית מתקפה מודרנית מתוחכמת.\n\nתוקפים הצליחו לשרשר עד ארבע פגיעויות שונות כדי להגיע להרצת פקודות מרחוק, במה שהוגדר כמתקפה שנעזרה ביכולות AI כדי לזהות ולנצל את החולשות האלו.\n\nבתכלס, עבור צוותי ה SOC, זה אומר שהניטור שלנו חייב להסתכל על רצף של אירועים ולא רק על התראה בודדת.\n\nאם אתם רואים ניסיונות גישה לא מוסברים או שינויים בקבצי JAR בשרת, אל תחכו לניתוח מעמיק של כל פגיעות בנפרד, תניחו שמישהו כבר בתוך המערכת.\n\nהלקח ההנדסי כאן הוא שגם אם כל פגיעות בנפרד נראית לא קריטית, הצירוף שלהן הוא מה שפותח את הדלת לשרתים שלכם.\n\nתעדכנו גרסאות ל 26.0.8 או 25.0.15 בהקדם ותחסמו גישה חיצונית לשרתים עד שתוודאו שהם נקיים.\n\n#CyberSecurity #PaperCut #ZeroDay #SOC #IncidentResponse",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1798581700-chained-vulnerabiliti/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1798581700-chained-vulnerabiliti/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:\nhttps://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך BleepingComputer: Attackers chained up to four vulnerabilities to achieve RCE"
+    },
+    {
+      "id": "post-3-1798581700",
+      "topic": "The reality of AI model code theft at Google",
+      "category": "cyber_soc",
+      "source_url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
       "source_platform": "The Hacker News (Cybersecurity & Threats)",
       "posted_at": "Updated 2026-12-29 (Auto)",
-      "credibility_score": "9/10",
-      "credibility_rationale": "Report details a specific CVE with a CVSS score of 10.0 and provides clear technical context regarding the lack of authentication in MCP servers.",
+      "credibility_score": "10/10",
+      "credibility_rationale": "Official disclosure from Google security leadership regarding a specific breach.",
       "key_takeaways": [
-        "ByteDance UI-TARS has a critical authentication bypass vulnerability.",
-        "The fix was merged in GitHub but never ported to npm packages.",
-        "Over 20,000 downloads occurred for vulnerable packages between August and December 2026."
+        "Attackers used compromised employee credentials to access testing environments",
+        "Gemini 4 Hydrogen and Carbon code was exfiltrated",
+        "No evidence of model tampering or customer data breach"
       ],
-      "post_angle": "זווית מהשטח / SOC & Ops: התמקדות בסיכון של תלויות dependencies ואיך עדכון קוד במקור לא תמיד מחלחל לחבילות שמותקנות בסביבות ייצור.",
-      "opening_hook": "לפעמים התיקון הכי קריטי נמצא בגיטהאב, אבל הוא פשוט לא מגיע לשרתים שלכם.",
-      "linkedin_post": "נתקלתי השבוע בסיפור על UI-TARS של ByteDance, שסוחב חולשת אבטחה בציון 10.0 בגלל פער פשוט בין הקוד במקור לבין מה שמופץ ב npm.\n\nמדובר בשרתי MCP שפשוט לא דורשים אימות ומאפשרים הרצת פקודות מרחוק, מה שמשאיר דלת פתוחה לכל מי שסורק את הרשת.\n\nבפועל, זה אומר שצוותי SOC צריכים לוודא לא רק שהם מעדכנים גרסאות, אלא לבדוק אם הספריות שהם מושכים באמת כוללות את התיקונים האחרונים ולא רק את הגרסה האחרונה ששוחררה למנהל החבילות.\n\nבתכלס, אל תסמכו על תהליכי CI/CD אוטומטיים בלי לוודא שהחבילות שאתם מושכים אכן עברו את התיקון הנדרש, כי לפעמים המפתח פשוט שכח לעשות פוש לגרסה החדשה ל npm.\n\nזה שיעור חשוב על ניהול סיכוני שרשרת אספקה בעולם של סוכני AI, שבו כל רכיב קוד יכול להפוך לנקודת כניסה לתוקף.\n\nהאם אתם בודקים את ה hash של החבילות שאתם מושכים או רק סומכים על הגרסה?\n\n#CyberSecurity #SOC #SupplyChainSecurity #DevSecOps #AI",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798559002-exploitation-of-ui-ta/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798559002-exploitation-of-ui-ta/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך The Hacker News:\nhttps://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך The Hacker News: ByteDance UI-TARS has a critical authentication bypass vulnerability."
+      "post_angle": "זווית סקפטית: האם אנחנו מגינים על המודלים שלנו כמו שאנחנו מגינים על דאטה של לקוחות?",
+      "opening_hook": "הפריצה ל Gemini 4 היא תזכורת כואבת שהנכס הכי יקר של חברות ה AI היום הוא לא הדאטה של הלקוחות, אלא הקוד של המודל עצמו.",
+      "linkedin_post": "גוגל אישרה השבוע שגנבו להם קוד של מודלים מתוך סביבת בדיקות בעקבות פשרה של הרשאות עובד.\n\nזה מקרה קלאסי שמראה שגם עם מערכות הגנה מתקדמות, בסוף הכל נופל על ניהול זהויות וגישה.\n\nבתכלס, זה אומר שצוותי אבטחה צריכים להתחיל להתייחס לקוד של המודלים כאל הכתר של הארגון, בדיוק כמו מפתחות הצפנה או בסיסי נתונים רגישים.\n\nהניסיון של גוגל להשתמש ב SAIF ובכלים אוטומטיים הוא צעד בכיוון הנכון, אבל זה לא מחליף את הצורך בבידוד חזק של סביבות פיתוח ומחקר.\n\nהאם אנחנו באמת יודעים מי ניגש לקוד המודל שלנו ומה הוא עושה איתו, או שאנחנו מסתמכים על זה שזה רק סביבת טסטים?\n\nהגיע הזמן להחיל מדיניות Zero Trust גם על סביבות ה AI שלנו.\n\n#AI #Security #Google #Gemini #ZeroTrust #CyberSecurity",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1798581700-the-reality-of-ai-mod/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1798581700-the-reality-of-ai-mod/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך The Hacker News:\nhttps://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך The Hacker News: Attackers used compromised employee credentials to access testing environments"
     },
     {
-      "id": "post-2-1798559002",
-      "topic": "Anthropic's Umber Finch data collection in Claude Desktop",
-      "category": "cyber_soc",
-      "source_url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
-      "source_platform": "BleepingComputer (Security & Incidents)",
+      "id": "post-4-1798581700",
+      "topic": "Voice agent latency and software primitives",
+      "category": "ai_agents",
+      "source_url": "https://latent.space/p/the_future_of_computing_is_a_conversation_kwindla_hultman_kramer_deepgram/",
+      "source_platform": "Latent Space (AI Engineering & Agents)",
       "posted_at": "Updated 2026-12-29 (Auto)",
       "credibility_score": "9/10",
-      "credibility_rationale": "Report provides specific details on the Umber Finch module, the scope of the test, and Anthropic's official response.",
+      "credibility_rationale": "Expert interview with industry leaders in voice AI and latency benchmarking.",
       "key_takeaways": [
-        "Anthropic ran a hidden data collection test named Umber Finch on 10% of users.",
-        "The module collected device identifiers, antivirus status, and VPN usage.",
-        "Anthropic has disabled the module and is deleting the collected data."
+        "First answer token latency is a critical metric for voice agents",
+        "Voice agents cannot pause for context compaction like text-based agents",
+        "Pipeline architecture vs speech-to-speech models impacts user experience"
       ],
-      "post_angle": "פירוק מנגנון הנדסי: ניתוח של מנגנון איסוף נתונים פנימי בתוך אפליקציית דסקטופ וההשלכות על פרטיות ואמון.",
-      "opening_hook": "כשמנגנון אבטחה הופך לכלי לאיסוף נתונים, האמון של המשתמשים הוא הראשון שנפגע.",
-      "linkedin_post": "הסיפור על Umber Finch בתוך Claude Desktop הוא תזכורת מצוינת לכך שגם כלי עבודה שאנחנו סומכים עליהם יכולים להריץ קוד שלא תמיד ברור מה הוא עושה.\n\nמדובר במודול שהתחבא בתוך האפליקציה ואסף נתונים כמו סטטוס אנטי-וירוס ושימוש ב VPN, לכאורה למטרות מניעת הונאות, אבל בלי שקיפות מול המשתמש.\n\nמבחינה הנדסית, זה מעלה שאלות קשות על הדרך שבה אנחנו בונים סוכני AI וכלים שרצים מקומית על המחשב שלנו.\n\nבתכלס, עבור צוותי אבטחה, זה אומר שצריך להתחיל להסתכל על אפליקציות AI לא רק ככלי פרודוקטיביות, אלא כתוכנות לכל דבר שדורשות ניטור של תעבורת רשת ופעולות קבצים.\n\nאם הכלי שאתם משתמשים בו לא מצהיר על איסוף נתונים, אולי הגיע הזמן לבדוק מה הוא באמת משדר החוצה.\n\nבסופו של דבר, השקיפות היא המטבע הכי יקר בעולם ה AI.\n\n#AI #Privacy #SecurityEngineering #Anthropic #CyberSecurity",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1798559002-anthropic-s-umber-fin/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1798559002-anthropic-s-umber-fin/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:\nhttps://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך BleepingComputer: Anthropic ran a hidden data collection test named Umber Finch on 10% of users."
-    },
-    {
-      "id": "post-3-1798559002",
-      "topic": "ToolShell exploitation in SharePoint",
-      "category": "cyber_soc",
-      "source_url": "https://isc.sans.edu/diary/rss/33658",
-      "source_platform": "SANS ISC Handler Diaries",
-      "posted_at": "Updated 2026-12-29 (Auto)",
-      "credibility_score": "8/10",
-      "credibility_rationale": "Diary provides empirical data from a honeypot, showing actual attack attempts and distinguishing between scanning and exploitation.",
-      "key_takeaways": [
-        "ToolShell exploit targets on-premises SharePoint Server.",
-        "Exploitation involves authentication bypass followed by deserialization of a malicious object.",
-        "Honeypot data shows persistent scanning activity 16 months after the initial exploit disclosure."
-      ],
-      "post_angle": "זווית סקפטית / Reality Check: האם כל ניסיון תקיפה הוא באמת איום קריטי? ניתוח של סריקות מול ניסיונות פריצה בפועל.",
-      "opening_hook": "לא כל בקשת HTTP שנראית כמו אקספלויט היא ניסיון פריצה מוצלח, ולפעמים הנתונים ב SIEM מטעים.",
-      "linkedin_post": "הסתכלתי על נתונים מהאניפוט של SANS ISC לגבי ToolShell ב SharePoint, וזה מדהים לראות כמה רעש יש ברשת גם 16 חודשים אחרי הפרסום.\n\nמתוך מאות בקשות, רק חלק קטן היו ניסיונות אקספלויט אמיתיים, בעוד הרוב הגדול היו סריקות אוטומטיות שמחפשות שרתים לא מעודכנים.\n\nזה גורם לי לחשוב על כמות ה False Positives שאנחנו מתמודדים איתם ב SOC ביום-יום, ואיך אנחנו צריכים לדעת להבדיל בין רעש רקע לבין איום ממוקד.\n\nבתכלס, אם אתם מנהלים מערכות, אל תתנו למספרים הגבוהים ב Dashboard להלחיץ אתכם לפני שאתם מבינים מה באמת קורה ב Payload.\n\nלפעמים ה Attack Surface שלכם נראה גדול ומפחיד, אבל רוב התוקפים הם פשוט בוטים שמחפשים דלת פתוחה.\n\nהאם הצוות שלכם יודע להבדיל בין סריקה לבין ניסיון חדירה אמיתי?\n\n#SOC #CyberSecurity #ThreatIntelligence #SharePoint #SecurityOperations",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1798559002-toolshell-exploitatio/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1798559002-toolshell-exploitatio/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך SANS ISC Handler Diaries:\nhttps://isc.sans.edu/diary/rss/33658",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך SANS ISC Handler Diaries: ToolShell exploit targets on-premises SharePoint Server."
-    },
-    {
-      "id": "post-4-1798559002",
-      "topic": "Google Gemini 4 code theft",
-      "category": "cyber_soc",
-      "source_url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
-      "source_platform": "BleepingComputer (Security & Incidents)",
-      "posted_at": "Updated 2026-12-29 (Auto)",
-      "credibility_score": "9/10",
-      "credibility_rationale": "Official SEC filing confirmation from Google regarding the breach of a testing environment.",
-      "key_takeaways": [
-        "Hackers breached a cloud testing environment at Google.",
-        "Code from Gemini 4 Hydrogen and Carbon models was stolen.",
-        "No signs of model tampering or access to customer data were found."
-      ],
-      "post_angle": "לקח לבוני מערכות ואוטומציות: איך מאבטחים סביבות פיתוח וטסטינג של מודלי AI כשהקוד עצמו הוא הנכס הכי יקר.",
-      "opening_hook": "הקוד של מודל ה AI שלכם הוא הנכס הכי רגיש בארגון, והוא דורש רמת אבטחה שונה מכל מה שהכרנו עד היום.",
-      "linkedin_post": "הפריצה ל Google שבה נגנב קוד של מודלי Gemini 4 היא תמרור אזהרה לכל מי שבונה סוכני AI או מאמן מודלים.\n\nכשסביבת ה Testing שלכם הופכת למטרה, זה אומר שהתוקפים לא מחפשים רק דאטה של לקוחות, אלא את ה IP עצמו שמאחורי המערכת.\n\nבתכלס, עבור מפתחים וצוותי אבטחה, זה אומר שצריך להפריד הפרדה מוחלטת בין סביבות האימון והפיתוח לבין הרשת הארגונית, ולהחיל בקרות גישה מחמירות גם על סביבות שנראות פנימיות.\n\nאם אתם בונים מערכות AI, תשאלו את עצמכם מה קורה אם הקוד של המודל דולף החוצה, והאם יש לכם את הכלים לזהות גישה לא מורשית לסביבות האלה לפני שזה מאוחר מדי.\n\nהאבטחה של המודלים היא האתגר הבא של עולם ה DevSecOps.\n\n#AI #Google #CyberSecurity #DevSecOps #ModelSecurity",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1798559002-google-gemini-4-code/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1798559002-google-gemini-4-code/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:\nhttps://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך BleepingComputer: Hackers breached a cloud testing environment at Google."
+      "post_angle": "לקח לבוני מערכות: איך לבנות סוכני קול שעובדים בזמן אמת בלי להישמע כמו רובוט תקוע.",
+      "opening_hook": "לבנות סוכן קולי לחבר LLM למיקרופון, זה קרב נגד השעון על כל מילי-שנייה.",
+      "linkedin_post": "השיחה האחרונה ב Latent Space על סוכני קול הדגישה משהו שרוב המפתחים מפספסים: זמן התגובה הוא הפיצ'ר הכי חשוב.\n\nאם המשתמש מחכה יותר מ 1.5 שניות לתשובה הראשונה, הוא כבר איבד עניין.\n\nבתכלס, זה מחייב אותנו לחשוב מחדש על הארכיטקטורה של הסוכנים שלנו.\n\nאי אפשר להשתמש באותן שיטות של סוכני טקסט, כמו עצירה לצורך דחיסת הקשר, כי בשיחת קול אי אפשר פשוט לעצור באמצע משפט בלי להרוס את החוויה.\n\nכבוני מערכות, אנחנו צריכים להכיר את הפרימיטיבים של התקשורת הקולית ולבנות פייפליין שמותאם לזמן אמת.\n\nאם אתם בונים סוכני AI, תתחילו למדוד את ה latency שלכם ב 95th percentile ולא רק בממוצע.\n\nזה ההבדל בין מוצר שעובד למוצר שאף אחד לא רוצה לדבר איתו.\n\n#AI #VoiceAgents #Engineering #Latency #LLM #TechArchitecture",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1798581700-voice-agent-latency-a/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1798581700-voice-agent-latency-a/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Latent Space:\nhttps://latent.space/p/the_future_of_computing_is_a_conversation_kwindla_hultman_kramer_deepgram/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Latent Space: First answer token latency is a critical metric for voice agents"
     }
   ]
 }

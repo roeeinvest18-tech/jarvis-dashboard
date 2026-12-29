@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; connect-src 'self' https://*.workers.dev https://*.up.railway.app; object-src 'none'; base-uri 'self'; frame-ancestors 'none'">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Gemini cryptanalysis safeguards — Publish Pack</title>
+  <title>Critical RCE vulnerability in ByteDance UI-TARS AI agent — Publish Pack</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -22,24 +22,26 @@
 
       <section class="card" dir="rtl">
         <h2 style="margin:0 0 8px; font-size:1rem;">2. פוסט מוכן + תגובה ראשונה</h2>
-        <pre id="post-body">הדיון על בטיחות של מודלי שפה עבר מזיהוי הזיות לניסיון למנוע מהם להפוך לכלי קריפטאנליזה עוצמתיים.
+        <pre id="post-body">נתקלתי בפרטים על CVE-2026-81735 שפוגע ב UI-TARS, פרויקט סוכני ה AI של ByteDance, וזה שיעור חשוב לכל מי שמריץ סוכנים בסביבת הייצור.
 
-ב DeepMind החליטו להטמיע Safeguards ספציפיים ב Gemini כדי למנוע מהמודל לסייע בפיצוח אלגוריתמים קריפטוגרפיים או בהחלשת הנחות יסוד מתמטיות.
+מסתבר ששרתי MCP במערכת הזו מאזינים כברירת מחדל לכל הממשקים ברשת במקום רק ל localhost, מה שמאפשר לתוקפים להריץ פקודות shell מרחוק ללא שום אימות.
 
-המנגנון הזה מנסה לאזן בין מניעת שימוש זדוני לבין שמירה על יכולת של חוקרי אבטחה להשתמש במודל למטרות הגנה ומיגרציה ל Post-Quantum Cryptography.
+בתכלס, אם אתם מריצים סוכני AI שמבצעים פעולות על המחשב, אל תסמכו על התיעוד שאומר שהם סגורים לעצמם.
 
-בתכלס, זה אומר שהמודלים הופכים למודעים להקשר של השאילתה, מה שמחייב אותנו כמתכנני מערכות להבין איך ה Guardrails האלו משפיעים על ה Prompt Engineering שלנו.
+תמיד תבצעו וולידציה לחיבורים ברמת הרשת ותוודאו שאין גישה חיצונית לשרת ה MCP שלכם.
 
-אם אתם בונים סוכנים שנוגעים בתשתיות אבטחה, כדאי להכיר את המגבלות האלו לעומק.
+הלקח הכואב כאן הוא שהתיקון שפורסם ב GitHub לא הגיע לחבילת ה npm, מה שהשאיר אלפי התקנות חשופות גם אחרי שהקוד תוקן.
 
-#AI #Cryptography #DeepMind #CyberSecurity #LLM</pre>
+תבדקו את הגרסאות שלכם ידנית ואל תניחו שעדכון אוטומטי סגר את הפרצה.
+
+#CyberSecurity #SOC #AI #DevSecOps #Infosec</pre>
         <div class="btns" dir="ltr">
           <button type="button" id="btn-copy-post">Copy Post Text</button>
           <button type="button" class="ghost" id="btn-copy-comment">Copy 1st Comment Link</button>
         </div>
         <p style="font-size:12px; color:var(--ink2); margin:14px 0 4px;">תגובה ראשונה (לשמירה על חשיפה אורגנית):</p>
-        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך Google DeepMind:
-https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/</pre>
+        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:
+https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/</pre>
         <div id="pack-status" dir="ltr" style="font-size:13px; color:#5ec28f; min-height:20px; margin-top:8px;"></div>
       </section>
     </div>
