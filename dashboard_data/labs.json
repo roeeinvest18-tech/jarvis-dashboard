@@ -1,13 +1,29 @@
 {
-  "generated_at": "2026-12-29T15:43:24.085615+00:00",
+  "generated_at": "2026-12-29T21:51:41.162064+00:00",
   "stats": {
     "total_live": 21,
-    "saas_mvp": 0,
+    "saas_mvp": 1,
     "ecom_kit": 2,
     "job_poc": 1,
-    "content_pack": 18
+    "content_pack": 17
   },
   "builds": [
+    {
+      "id": "mvp-fair-pricing-planning-tools",
+      "slug": "mvp-fair-pricing-planning-tools",
+      "kind": "saas_mvp",
+      "track": "saas",
+      "title": "Fair-Pricing Planning Tools",
+      "summary": "A transparent planning app that allows full data export for free, with a fair payment model for advanced features only.",
+      "score": 65,
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/mvp-fair-pricing-planning-tools/",
+      "source_id": "pp-saas-fair-pricing-planning-tools",
+      "status": "live",
+      "human_gate_required": true,
+      "files_count": 5,
+      "created_at": "2026-12-29T21:51:41.136854+00:00",
+      "updated_at": "2026-12-29T21:51:41.136854+00:00"
+    },
     {
       "id": "post-post-4-1798559002-google-gemini-4-code",
       "slug": "post-post-4-1798559002-google-gemini-4-code",
@@ -327,22 +343,6 @@
       "files_count": 5,
       "created_at": "2026-12-27T14:22:36.082768+00:00",
       "updated_at": "2026-12-27T14:22:36.082768+00:00"
-    },
-    {
-      "id": "post-post-3-1798381354-kali-linux-2026-4-rel",
-      "slug": "post-post-3-1798381354-kali-linux-2026-4-rel",
-      "kind": "content_pack",
-      "track": "cyber_soc",
-      "title": "Kali Linux 2026.4 Release and Tool Upgrades",
-      "summary": "רוב האנשים ששומעים על הפצות אבטחה חושבים מיד על רשימת כלים חדשים ונוצצים שנוספים למערכת.",
-      "score": 90,
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1798381354-kali-linux-2026-4-rel/",
-      "source_id": "post-3-1798381354",
-      "status": "live",
-      "human_gate_required": true,
-      "files_count": 5,
-      "created_at": "2026-12-27T14:22:36.044967+00:00",
-      "updated_at": "2026-12-27T14:22:36.044967+00:00"
     }
   ]
 }
