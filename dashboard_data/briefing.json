@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T17:39:41.378124+00:00",
-  "date": "2026-12-28",
+  "generated_at": "2026-12-29T00:14:28.963932+00:00",
+  "date": "2026-12-29",
   "market": {
     "regime": "RISK-ON",
     "top3": [
@@ -56,13 +56,20 @@
     "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798479576-backdoor-in-debian-li/"
   },
   "painpoint": {
-    "title_en": "Custom Pet Portrait Keepsakes",
-    "title_he": "דיוקנאות חיות מחמד מותאמים אישית",
-    "validation_score": 86,
-    "weekend_mvp_verdict_en": "Day 1-5: Shopify & Printful setup. Day 6-10: AI model training. Day 11-14: Launch TikTok ads.",
-    "mvp_live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-custom-pet-portrait-keepsakes/"
+    "title_en": "Personalized Pet Memorial Keepsakes with 3D Tribute Preview",
+    "title_he": "אנדרטאות ומוצרי הנצחה מותאמים אישית לחיות מחמד עם תצוגת זיכרון תלת-ממדית",
+    "validation_score": 90,
+    "weekend_mvp_verdict_en": "Days 1-4: Build landing page and set up memorial products on Printify. Days 5-8: Build background removal automation and empathetic ad copy. Days 9-14: Launch targeted campaigns to pet loss interest groups.",
+    "mvp_live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-personalized-pet-memorial-keepsakes-wit/"
   },
   "labs_builds": [
+    {
+      "slug": "ecom-personalized-pet-memorial-keepsakes-wit",
+      "kind": "ecom_kit",
+      "title": "Personalized Pet Memorial Keepsakes with 3D Tribute Preview",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-personalized-pet-memorial-keepsakes-wit/",
+      "status": "live"
+    },
     {
       "slug": "post-post-4-1798479576-litellm-proxy-attacks",
       "kind": "content_pack",
@@ -82,13 +89,6 @@
       "kind": "content_pack",
       "title": "Anthropic Claude Desktop Privacy Backlash",
       "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1798479576-anthropic-claude-desk/",
-      "status": "live"
-    },
-    {
-      "slug": "post-post-1-1798479576-backdoor-in-debian-li",
-      "kind": "content_pack",
-      "title": "Backdoor in Debian Linux",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798479576-backdoor-in-debian-li/",
       "status": "live"
     }
   ]
