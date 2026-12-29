@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T01:28:53+00:00",
+  "generated_at": "2026-12-29T04:02:38+00:00",
   "min_sample": 20,
   "horizons_trading_days": [
     5,
@@ -8,119 +8,119 @@
   ],
   "period": {
     "first_session": "2026-07-24",
-    "last_session": "2026-12-24"
+    "last_session": "2026-12-28"
   },
   "method": "Entry at the pick session's close for the stock and SPY alike; no dividends, costs or slippage. A stock picked on several nights counts once per night, so samples overlap and are not independent.",
   "rows": [
     {
       "model_version": "lowcci-v1",
       "group": "all ranks",
-      "picks": 604,
-      "sessions": 60,
+      "picks": 614,
+      "sessions": 61,
       "first_session": "2026-09-22",
-      "last_session": "2026-12-24",
+      "last_session": "2026-12-28",
       "horizons": {
         "5": {
-          "n": 540,
-          "avg_return_pct": 0.09,
-          "avg_excess_vs_spy_pct": 0.43,
-          "beat_spy_pct": 52.4
+          "n": 560,
+          "avg_return_pct": 0.17,
+          "avg_excess_vs_spy_pct": 0.41,
+          "beat_spy_pct": 52.0
         },
         "10": {
-          "n": 500,
-          "avg_return_pct": -0.15,
-          "avg_excess_vs_spy_pct": 0.91,
-          "beat_spy_pct": 55.8
+          "n": 520,
+          "avg_return_pct": -0.06,
+          "avg_excess_vs_spy_pct": 0.76,
+          "beat_spy_pct": 54.6
         },
         "20": {
-          "n": 438,
-          "avg_return_pct": 0.47,
-          "avg_excess_vs_spy_pct": 3.18,
-          "beat_spy_pct": 63.7
+          "n": 458,
+          "avg_return_pct": 0.31,
+          "avg_excess_vs_spy_pct": 2.79,
+          "beat_spy_pct": 61.4
         }
       }
     },
     {
       "model_version": "lowcci-v1",
       "group": "rank 1-3",
-      "picks": 182,
-      "sessions": 60,
+      "picks": 185,
+      "sessions": 61,
       "first_session": "2026-09-22",
-      "last_session": "2026-12-24",
+      "last_session": "2026-12-28",
       "horizons": {
         "5": {
-          "n": 162,
-          "avg_return_pct": -0.29,
+          "n": 168,
+          "avg_return_pct": -0.19,
           "avg_excess_vs_spy_pct": 0.05,
-          "beat_spy_pct": 47.5
+          "beat_spy_pct": 47.6
         },
         "10": {
-          "n": 150,
-          "avg_return_pct": -0.75,
-          "avg_excess_vs_spy_pct": 0.31,
-          "beat_spy_pct": 54.0
+          "n": 156,
+          "avg_return_pct": -0.54,
+          "avg_excess_vs_spy_pct": 0.28,
+          "beat_spy_pct": 53.2
         },
         "20": {
-          "n": 132,
-          "avg_return_pct": 1.36,
-          "avg_excess_vs_spy_pct": 4.06,
-          "beat_spy_pct": 65.2
+          "n": 138,
+          "avg_return_pct": 1.06,
+          "avg_excess_vs_spy_pct": 3.54,
+          "beat_spy_pct": 62.3
         }
       }
     },
     {
       "model_version": "lowcci-v1",
       "group": "rank 4-6",
-      "picks": 182,
-      "sessions": 60,
+      "picks": 185,
+      "sessions": 61,
       "first_session": "2026-09-22",
-      "last_session": "2026-12-24",
+      "last_session": "2026-12-28",
       "horizons": {
         "5": {
-          "n": 162,
-          "avg_return_pct": 0.2,
-          "avg_excess_vs_spy_pct": 0.54,
-          "beat_spy_pct": 55.6
+          "n": 168,
+          "avg_return_pct": 0.27,
+          "avg_excess_vs_spy_pct": 0.51,
+          "beat_spy_pct": 54.8
         },
         "10": {
-          "n": 150,
-          "avg_return_pct": 0.14,
-          "avg_excess_vs_spy_pct": 1.2,
-          "beat_spy_pct": 56.7
+          "n": 156,
+          "avg_return_pct": 0.16,
+          "avg_excess_vs_spy_pct": 0.99,
+          "beat_spy_pct": 55.1
         },
         "20": {
-          "n": 130,
-          "avg_return_pct": -0.07,
-          "avg_excess_vs_spy_pct": 2.64,
-          "beat_spy_pct": 66.9
+          "n": 136,
+          "avg_return_pct": -0.12,
+          "avg_excess_vs_spy_pct": 2.36,
+          "beat_spy_pct": 64.0
         }
       }
     },
     {
       "model_version": "lowcci-v1",
       "group": "rank 7-10",
-      "picks": 240,
-      "sessions": 60,
+      "picks": 244,
+      "sessions": 61,
       "first_session": "2026-09-22",
-      "last_session": "2026-12-24",
+      "last_session": "2026-12-28",
       "horizons": {
         "5": {
-          "n": 216,
-          "avg_return_pct": 0.3,
-          "avg_excess_vs_spy_pct": 0.64,
-          "beat_spy_pct": 53.7
+          "n": 224,
+          "avg_return_pct": 0.36,
+          "avg_excess_vs_spy_pct": 0.61,
+          "beat_spy_pct": 53.1
         },
         "10": {
-          "n": 200,
-          "avg_return_pct": 0.09,
-          "avg_excess_vs_spy_pct": 1.15,
-          "beat_spy_pct": 56.5
+          "n": 208,
+          "avg_return_pct": 0.13,
+          "avg_excess_vs_spy_pct": 0.95,
+          "beat_spy_pct": 55.3
         },
         "20": {
-          "n": 176,
-          "avg_return_pct": 0.21,
-          "avg_excess_vs_spy_pct": 2.92,
-          "beat_spy_pct": 60.2
+          "n": 184,
+          "avg_return_pct": 0.06,
+          "avg_excess_vs_spy_pct": 2.54,
+          "beat_spy_pct": 58.7
         }
       }
     },

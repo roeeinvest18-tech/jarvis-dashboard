@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-29T00:28:33.523171+00:00",
+  "generated_at": "2026-12-29T04:02:39.473985+00:00",
   "date": "2026-12-29",
   "market": {
     "regime": "RISK-ON",
     "top3": [
       {
-        "ticker": "HST",
-        "price": 23.989999771118164,
-        "pct_sma150": 0.4118593372497225,
-        "catalyst_label": "News catalyst"
-      },
-      {
-        "ticker": "HAYW",
-        "price": 15.0600004196167,
-        "pct_sma150": 2.620714785281801,
-        "catalyst_label": "News catalyst"
-      },
-      {
         "ticker": "POOL",
-        "price": 200.7100067138672,
-        "pct_sma150": 3.883689629970983,
+        "price": 198.97999572753906,
+        "pct_sma150": 2.937334634839303,
         "catalyst_label": "Clean setup"
+      },
+      {
+        "ticker": "SPSC",
+        "price": 75.83999633789062,
+        "pct_sma150": 2.324882018182647,
+        "catalyst_label": "Clean setup"
+      },
+      {
+        "ticker": "MAS",
+        "price": 77.0999984741211,
+        "pct_sma150": 1.5041726345199602,
+        "catalyst_label": "News catalyst"
       }
     ]
   },
