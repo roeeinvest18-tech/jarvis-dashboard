@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T14:54:09.168809+00:00",
+  "generated_at": "2026-12-29T15:43:24.276238+00:00",
   "date": "2026-12-29",
   "market": {
     "regime": "RISK-ON",
@@ -32,16 +32,16 @@
   },
   "jobs": [
     {
-      "id": "jobicy-172663",
-      "title": "Chief Information Security Officer - Japan (Binance)",
-      "platform": "Jobicy (Live Cloud)",
-      "match_score": 78,
+      "id": "remoteok-1139453",
+      "title": "Implementation Engineer - Identity Threat Detection & Response (Remote, IND) (CrowdStrike)",
+      "platform": "RemoteOK (Live Cloud)",
+      "match_score": 75,
       "has_poc": false,
       "poc_live_url": ""
     },
     {
-      "id": "remoteok-1139453",
-      "title": "Implementation Engineer - Identity Threat Detection & Response (Remote, IND) (CrowdStrike)",
+      "id": "remoteok-1139530",
+      "title": "Full Stack Software Engineer (SkyCell AG)",
       "platform": "RemoteOK (Live Cloud)",
       "match_score": 75,
       "has_poc": false,
@@ -49,11 +49,11 @@
     }
   ],
   "content": {
-    "id": "post-1-1798504112",
-    "topic": "HaloPSA Halo2Shell Zero-Day",
+    "id": "post-1-1798559002",
+    "topic": "Exploitation of UI-TARS vulnerability in npm packages",
     "category": "cyber_soc",
-    "opening_hook": "כששרת ה PSA של הארגון הופך לכניסה הראשית לתוקפים, אין זמן לדיונים ארוכים.",
-    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798504112-halopsa-halo2shell-ze/"
+    "opening_hook": "לפעמים התיקון הכי קריטי נמצא בגיטהאב, אבל הוא פשוט לא מגיע לשרתים שלכם.",
+    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798559002-exploitation-of-ui-ta/"
   },
   "painpoint": {
     "title_en": "Smart Digital Planners and Wall Dashboards for Tablets and Fridges",
@@ -64,31 +64,31 @@
   },
   "labs_builds": [
     {
-      "slug": "post-post-4-1798504112-armin-ronacher-on-age",
+      "slug": "post-post-4-1798559002-google-gemini-4-code",
       "kind": "content_pack",
-      "title": "Armin Ronacher on Agentic Engineering",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1798504112-armin-ronacher-on-age/",
+      "title": "Google Gemini 4 code theft",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1798559002-google-gemini-4-code/",
       "status": "live"
     },
     {
-      "slug": "post-post-3-1798504112-blackboard-sso-breach",
+      "slug": "post-post-3-1798559002-toolshell-exploitatio",
       "kind": "content_pack",
-      "title": "Blackboard SSO Breach",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1798504112-blackboard-sso-breach/",
+      "title": "ToolShell exploitation in SharePoint",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1798559002-toolshell-exploitatio/",
       "status": "live"
     },
     {
-      "slug": "post-post-2-1798504112-google-gemini-cryptog",
+      "slug": "post-post-2-1798559002-anthropic-s-umber-fin",
       "kind": "content_pack",
-      "title": "Google Gemini Cryptography Safeguards",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1798504112-google-gemini-cryptog/",
+      "title": "Anthropic's Umber Finch data collection in Claude Desktop",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1798559002-anthropic-s-umber-fin/",
       "status": "live"
     },
     {
-      "slug": "post-post-1-1798504112-halopsa-halo2shell-ze",
+      "slug": "post-post-1-1798559002-exploitation-of-ui-ta",
       "kind": "content_pack",
-      "title": "HaloPSA Halo2Shell Zero-Day",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798504112-halopsa-halo2shell-ze/",
+      "title": "Exploitation of UI-TARS vulnerability in npm packages",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798559002-exploitation-of-ui-ta/",
       "status": "live"
     }
   ]

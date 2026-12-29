@@ -1,34 +1,14 @@
 {
-  "generated_at": "2026-12-29T00:27:03.928139+00:00",
+  "generated_at": "2026-12-29T15:42:01.633383+00:00",
   "stats": {
-    "total_scanned": 16,
-    "matched_count": 13,
-    "ai_count": 7,
-    "cyber_count": 5,
+    "total_scanned": 13,
+    "matched_count": 11,
+    "ai_count": 6,
+    "cyber_count": 4,
     "scraping_count": 0,
     "web_count": 1
   },
   "jobs": [
-    {
-      "id": "jobicy-172663",
-      "title": "Chief Information Security Officer - Japan (Binance)",
-      "platform": "Jobicy (Live Cloud)",
-      "track": "cyber_soc",
-      "url": "https://jobicy.com/jobs/172663-chief-information-security-officer-japan",
-      "posted_at": "2026-12-28",
-      "budget": "Remote / Contract",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 78,
-      "skills": [
-        "Cybersecurity",
-        "Vulnerability"
-      ],
-      "first_seen_at": "2026-12-29T00:27:03.928139+00:00",
-      "poc_blueprint": "",
-      "client_problem": "Binance needs a Chief Information Security Officer to oversee and scale blockchain security operations in Japan.",
-      "proposal_draft": "I saw you are scaling security operations for your Japan ecosystem and need leadership to handle threat mitigation and compliance. I have hands-on SOC experience and know how to build rigorous threat response frameworks. Are you primarily looking for someone with direct regulatory exposure with the JFSA?"
-    },
     {
       "id": "remoteok-1139453",
       "title": "Implementation Engineer - Identity Threat Detection & Response (Remote, IND) (CrowdStrike)",
@@ -47,8 +27,8 @@
       ],
       "first_seen_at": "2026-12-24T14:44:58.388170+00:00",
       "poc_blueprint": "",
-      "client_problem": "CrowdStrike requires an Implementation Engineer to deploy and manage Identity Threat Detection and Response solutions.",
-      "proposal_draft": "Your team needs an engineer who can quickly roll out identity threat detection pipelines across distributed environments. I build automated workflows using Python and understand log telemetry ingestion. How are you currently handling alert fatigue from noisy identity endpoints?"
+      "client_problem": "The team needs an engineer to implement and manage identity threat detection and response systems within a high-scale security environment.",
+      "proposal_draft": "I have experience with SOC operations and managing large-scale security telemetry. I can help streamline your threat detection workflows using automation scripts. Are you currently using a specific SIEM or EDR API for your identity monitoring? Best, Roee"
     },
     {
       "id": "remoteok-1139530",
@@ -68,31 +48,11 @@
       ],
       "first_seen_at": "2026-12-27T14:21:16.203894+00:00",
       "poc_blueprint": "",
-      "client_problem": "SkyCell AG needs a Full-Stack Software Engineer to build and maintain pharma cold-chain tracking software.",
-      "proposal_draft": "You need a full-stack engineer to build reliable TypeScript and Java features for regulated cold-chain visibility systems. I build responsive analytics dashboards and robust backend APIs. Are you using WebSockets for real-time temperature telemetry streaming on the frontend?"
+      "client_problem": "The company requires a full-stack engineer to build and maintain tracking dashboards and software for temperature-sensitive logistics.",
+      "proposal_draft": "I build interactive analytics dashboards and full-stack interfaces using TypeScript and modern frameworks. I can help you refine your cold-chain visibility tools for better performance. What is your current tech stack for the frontend visualization layer? Best, Roee"
     },
     {
-      "id": "wwr-537567824",
-      "title": "NetworkTigers, Inc.: Senior PHP Developer, AI-assisted (part-time contract)",
-      "platform": "WeWorkRemotely (Live Cloud)",
-      "track": "ai_automation",
-      "url": "https://weworkremotely.com/remote-jobs/networktigers-inc-senior-php-developer-ai-assisted-part-time-contract?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "posted_at": "Tue, 22 Dec 2026",
-      "budget": "Remote / Contract",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 73,
-      "skills": [
-        "Ai",
-        "Claude"
-      ],
-      "first_seen_at": "2026-12-22T14:53:08.098922+00:00",
-      "poc_blueprint": "",
-      "client_problem": "NetworkTigers needs a Senior PHP Developer to maintain and enhance an in-house enterprise ERP system.",
-      "proposal_draft": "You are looking for a senior PHP developer to add features to your Rastro inventory and shipping platform. I can help streamline backend processes and integrate custom API tools. Are you currently running unit tests through a CI/CD pipeline on deployment?"
-    },
-    {
-      "id": "wwr-654363095",
+      "id": "wwr-578974877",
       "title": "System One: Software QA / Test Automation Engineer - 2 positions - 100% remote",
       "platform": "WeWorkRemotely (Live Cloud)",
       "track": "ai_automation",
@@ -108,11 +68,11 @@
       ],
       "first_seen_at": "2026-12-28T17:38:01.697185+00:00",
       "poc_blueprint": "",
-      "client_problem": "System One needs Software QA and Test Automation Engineers to build automated testing frameworks.",
-      "proposal_draft": "You need automation engineers to design and maintain reliable software testing frameworks for federal clients. I have experience writing clean testing scripts and maintaining CI workflows. Which testing framework is currently standard across your existing repositories?"
+      "client_problem": "The client needs automated testing frameworks to support software quality assurance for government-related projects.",
+      "proposal_draft": "I have experience building automated testing pipelines and can help maintain your QA frameworks. I focus on creating reliable scripts that integrate directly into the deployment process. Do you have a preference for Playwright or Selenium in your current test suite? Best, Roee"
     },
     {
-      "id": "wwr-66648368",
+      "id": "wwr-554589879",
       "title": "Mindrift: Health Insurance Card Holder - Freelance AI Data Contributor",
       "platform": "WeWorkRemotely (Live Cloud)",
       "track": "ai_automation",
@@ -127,8 +87,8 @@
       ],
       "first_seen_at": "2026-12-26T14:02:53.238988+00:00",
       "poc_blueprint": "",
-      "client_problem": "Mindrift needs AI data contributors to evaluate and test health insurance document processing workflows.",
-      "proposal_draft": "You need specialists to evaluate and improve AI document processing outputs using real-world data samples. I regularly parse structured and unstructured text fields using custom pipelines. What is your current acceptance threshold for OCR extraction accuracy?"
+      "client_problem": "The project requires contributors to provide redacted data to help improve and evaluate AI system performance.",
+      "proposal_draft": "I understand the requirements for contributing redacted data to improve AI model training. I can assist in providing high-quality, structured inputs for your evaluation tasks. What specific data formats or redaction standards are required for this project? Best, Roee"
     },
     {
       "id": "remoteok-1139508",
@@ -149,8 +109,8 @@
       ],
       "first_seen_at": "2026-12-25T14:38:23.685483+00:00",
       "poc_blueprint": "",
-      "client_problem": "Solvative needs an AI/ML Engineer to develop and implement production-grade machine learning models.",
-      "proposal_draft": "You are looking for a hands-on engineer to build predictive analytics models and classification pipelines. I deploy machine learning endpoints using Python and FastAPI. Are you training these models using scikit-learn or deep learning frameworks?"
+      "client_problem": "The company needs an engineer to develop and deploy production-grade machine learning models and predictive analytics solutions.",
+      "proposal_draft": "I have experience building and deploying AI models that integrate into production workflows. I can help you scale your predictive analytics capabilities using Python-based automation. What is your current infrastructure for model deployment and monitoring? Best, Roee"
     },
     {
       "id": "remoteok-1139529",
@@ -169,8 +129,8 @@
       ],
       "first_seen_at": "2026-12-26T19:55:41.553735+00:00",
       "poc_blueprint": "",
-      "client_problem": "Thomson Reuters needs a Program Manager to own customer data products and AI enablement roadmaps.",
-      "proposal_draft": "You need a program manager to drive marketing technology and AI enablement roadmaps from intake to delivery. I am comfortable coordinating technical workflows and defining feature priorities. How do you currently handle stakeholder backlog ranking for data products?"
+      "client_problem": "The team needs a program manager to oversee marketing automation and customer data strategy products.",
+      "proposal_draft": "I manage AI-driven automation workflows and can help organize your product roadmap for customer data enablement. I focus on technical execution and clear documentation for complex systems. Which marketing automation platforms are you currently integrating into your data strategy? Best, Roee"
     },
     {
       "id": "remoteok-1139525",
@@ -189,8 +149,8 @@
       ],
       "first_seen_at": "2026-12-26T14:02:53.238988+00:00",
       "poc_blueprint": "",
-      "client_problem": "CrowdStrike needs a Subcontractor Manager to oversee incident response services and vendor operations.",
-      "proposal_draft": "You need someone to manage incident response subcontractors and streamline operational delivery during security events. I understand SOC triage workflows and resource allocation under pressure. How many active external response partners are you currently managing?"
+      "client_problem": "The organization needs a manager to oversee incident response services and coordinate subcontractors.",
+      "proposal_draft": "I have a background as a SOC Tier 1 Analyst and understand the operational requirements for incident response. I can help manage the technical coordination of your response services. How do you currently track subcontractor performance during active incidents? Best, Roee"
     },
     {
       "id": "remoteok-1139534",
@@ -208,8 +168,8 @@
       ],
       "first_seen_at": "2026-12-27T14:21:16.203894+00:00",
       "poc_blueprint": "",
-      "client_problem": "CrowdStrike requires a Professional Services Technical Operations Engineer focused on agentic AI solutions.",
-      "proposal_draft": "Your team needs a technical operations engineer to support agentic AI deployments in professional services. I build automated agent workflows using Python and LLM tool-calling APIs. What backend orchestration framework are you using for your agents?"
+      "client_problem": "The team needs a technical operations engineer to support the deployment and management of agentic AI systems.",
+      "proposal_draft": "I build and deploy AI agents using n8n and Python and can help manage your technical operations. I focus on creating stable environments for agentic workflows to run reliably. What framework are you using to orchestrate your AI agents? Best, Roee"
     },
     {
       "id": "remoteok-1139465",
@@ -227,8 +187,8 @@
       ],
       "first_seen_at": "2026-12-24T21:00:35.115007+00:00",
       "poc_blueprint": "",
-      "client_problem": "PetVet Care Centers needs an IT Support Specialist to handle infrastructure helpdesk requests.",
-      "proposal_draft": "You need an IT support specialist to maintain internal systems and resolve hospital network issues. I have a solid background in troubleshooting hardware, software, and endpoint security incidents. What ticketing system do your regional clinics use for triage?"
+      "client_problem": "The organization requires IT support to maintain systems and services across their network of veterinary hospitals.",
+      "proposal_draft": "I have experience in IT support and system maintenance, ensuring that critical infrastructure remains operational. I can help troubleshoot and resolve technical issues across your hospital network. What is your primary ticketing system for managing IT service requests? Best, Roee"
     },
     {
       "id": "remoteok-1139454",
@@ -246,8 +206,8 @@
       ],
       "first_seen_at": "2026-12-28T17:38:01.697185+00:00",
       "poc_blueprint": "",
-      "client_problem": "CrowdStrike needs a Vice President of AI Safety to oversee safety standards for machine learning models.",
-      "proposal_draft": "You are looking for executive leadership to establish AI safety and alignment standards across large-scale systems. I track model vulnerabilities and evaluate automated threat surfaces. What evaluation benchmarks are you currently relying on for safety testing?"
+      "client_problem": "The company needs leadership to oversee AI safety protocols and ensure secure development practices.",
+      "proposal_draft": "I combine my background as a SOC analyst with AI development to focus on secure, robust system architecture. I can help implement safety guardrails for your AI-native platform. What are the primary threat vectors you are currently prioritizing in your AI safety roadmap? Best, Roee"
     },
     {
       "id": "remoteok-1139506",
@@ -267,8 +227,8 @@
       ],
       "first_seen_at": "2026-12-29T00:27:03.928139+00:00",
       "poc_blueprint": "",
-      "client_problem": "NVIDIA needs a Senior Technical Program Manager to handle product incident response and vulnerability remediation.",
-      "proposal_draft": "You need a technical program manager to coordinate security incidents and vulnerability patching across engineering teams. I understand vulnerability lifecycles and cross-team triage. How do you track remediation SLAs across hardware and software divisions?"
+      "client_problem": "The team needs a program manager to coordinate vulnerability remediation and incident response across product lines.",
+      "proposal_draft": "I have experience in SOC operations and can help manage the technical coordination required for vulnerability remediation. I focus on clear communication and efficient tracking of security incidents. What is your current process for prioritizing vulnerabilities across your product range? Best, Roee"
     }
   ]
 }
