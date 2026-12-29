@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; connect-src 'self' https://*.workers.dev https://*.up.railway.app; object-src 'none'; base-uri 'self'; frame-ancestors 'none'">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Orlando Health ARTEX Cyberattack — Publish Pack</title>
+  <title>Blackboard SSO Breach — Publish Pack</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -22,20 +22,20 @@
 
       <section class="card" dir="rtl">
         <h2 style="margin:0 0 8px; font-size:1rem;">2. פוסט מוכן + תגובה ראשונה</h2>
-        <pre id="post-body">כשבתי חולים עוברים לעבודה ידנית עם עטים וניירות בגלל מתקפת סייבר, מבין אנליסט ה SOC כמה מהר קורסת השכבה הדיגיטלית. אירוע תקיפה של מערכות הבריאות באורלנדו על ידי כלי האוטומציה של ARTEX ממחיש בצורה חדה את הצורך בתוכניות מגירה מבצעיות בחירום. צוותי האבטחה שם נאלצו לנתק באופן יזום מערכות טכנולוגיות מרכזיות כדי להכיל את האירוע, והפעילו נהלי חירום שכללו טפסים מיוחדים ואיפוסי סיסמאות גורפים לעובדים. בפועל, מה זה אומר לצוותי ה SOC ביום־יום? זה אומר שהתרעה על חדירה או פעילות חשודה לא נגמרת רק בניתוח התראות ב SIEM, אלא דורשת יכולת תגובה מהירה שמשלבת ניתוק סגמנטים ברשת והתאוששות עבודה תחת לחץ קיצוני.
+        <pre id="post-body">עוד פריצה גלובלית שמתחילה בטעות קטנה בהגדרות ה SSO. Blackboard נאלצה להוריד את המערכת שלהם מהאוויר לאחר שגיאת קונפיגורציה ב Single Sign-On אפשרה לתוקפים גישה לסביבות של לקוחות. זה מזכיר לנו שוב שה-Identity Provider הוא נקודת התורפה הכי גדולה בארגון, ושכל רכיב בשרשרת האימות חייב להיות מוקשח ברמה הגבוהה ביותר.
 
-ההתמודדות עם תקיפות ממוקדות דורשת בחינה מתמדת של נהלי ההכלה ותקשורת שוטפת מול ספקי תוכנה כמו Epic שסייעו באספקת חומרה חלופית. האירוע הזה מוכיח שחוסן ארגוני אינו נמדד רק במערכות הגנה חכמות, אלא ביכולת של הצוותים לתפקד גם כשהכל שובת.
+בתכלס, הפתרון שהם מציעים עכשיו הוא לא משהו חדש, אלא בייסיק של אבטחת זהויות: אכיפת MFA והקפדה על כך שספקי הזהות יחתמו גם על ה SAML responses וגם על ה assertions. הרבה פעמים אנחנו משקיעים המון ב EDR ובניטור רשת, אבל שוכחים שפריצה אחת דרך ה SSO עוקפת את כל ההגנות האלה בבת אחת.
 
-איך אתם מוודאים בצוות שלכם שיש לכם תוכנית גיבוי תפעולית לתרחיש שבו מערכות המידע המרכזיות מנותקות?
+האם אתם בודקים את ה SAML configuration שלכם באופן תקופתי, או שזה משהו שמוגדר פעם אחת ונשכח?
 
-#CyberSecurity #SOC #IncidentResponse #Infosec #InformationSecurity</pre>
+#IdentitySecurity #SSO #Blackboard #CyberSecurity #MFA</pre>
         <div class="btns" dir="ltr">
           <button type="button" id="btn-copy-post">Copy Post Text</button>
           <button type="button" class="ghost" id="btn-copy-comment">Copy 1st Comment Link</button>
         </div>
         <p style="font-size:12px; color:var(--ink2); margin:14px 0 4px;">תגובה ראשונה (לשמירה על חשיפה אורגנית):</p>
         <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:
-https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/</pre>
+https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/</pre>
         <div id="pack-status" dir="ltr" style="font-size:13px; color:#5ec28f; min-height:20px; margin-top:8px;"></div>
       </section>
     </div>

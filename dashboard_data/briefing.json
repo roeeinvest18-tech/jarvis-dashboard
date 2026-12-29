@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T00:14:28.963932+00:00",
+  "generated_at": "2026-12-29T00:28:33.523171+00:00",
   "date": "2026-12-29",
   "market": {
     "regime": "RISK-ON",
@@ -32,28 +32,28 @@
   },
   "jobs": [
     {
-      "id": "arbeitnow-remote-lawyer-ai-expert-germany-455427",
-      "title": "Lawyer, AI Expert (Weekday 1)",
-      "platform": "Arbeitnow Remote (Live Cloud)",
-      "match_score": 90,
-      "has_poc": true,
-      "poc_live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/poc-arbeitnow-remote-lawyer-ai-expert-german/"
+      "id": "jobicy-172663",
+      "title": "Chief Information Security Officer - Japan (Binance)",
+      "platform": "Jobicy (Live Cloud)",
+      "match_score": 78,
+      "has_poc": false,
+      "poc_live_url": ""
     },
     {
-      "id": "wwr-234120574",
-      "title": "System One: Software QA / Test Automation Engineer - 2 positions - 100% remote",
-      "platform": "WeWorkRemotely (Live Cloud)",
-      "match_score": 87,
-      "has_poc": true,
+      "id": "remoteok-1139453",
+      "title": "Implementation Engineer - Identity Threat Detection & Response (Remote, IND) (CrowdStrike)",
+      "platform": "RemoteOK (Live Cloud)",
+      "match_score": 75,
+      "has_poc": false,
       "poc_live_url": ""
     }
   ],
   "content": {
-    "id": "post-1-1798479576",
-    "topic": "Backdoor in Debian Linux",
+    "id": "post-1-1798504112",
+    "topic": "HaloPSA Halo2Shell Zero-Day",
     "category": "cyber_soc",
-    "opening_hook": "לפעמים התיקון הכי תמים לקוד הוא בדיוק המקום שבו מסתתרת הסכנה הכי גדולה.",
-    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798479576-backdoor-in-debian-li/"
+    "opening_hook": "כששרת ה PSA של הארגון הופך לכניסה הראשית לתוקפים, אין זמן לדיונים ארוכים.",
+    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798504112-halopsa-halo2shell-ze/"
   },
   "painpoint": {
     "title_en": "Personalized Pet Memorial Keepsakes with 3D Tribute Preview",
@@ -64,31 +64,31 @@
   },
   "labs_builds": [
     {
-      "slug": "ecom-personalized-pet-memorial-keepsakes-wit",
-      "kind": "ecom_kit",
-      "title": "Personalized Pet Memorial Keepsakes with 3D Tribute Preview",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-personalized-pet-memorial-keepsakes-wit/",
+      "slug": "post-post-4-1798504112-armin-ronacher-on-age",
+      "kind": "content_pack",
+      "title": "Armin Ronacher on Agentic Engineering",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1798504112-armin-ronacher-on-age/",
       "status": "live"
     },
     {
-      "slug": "post-post-4-1798479576-litellm-proxy-attacks",
+      "slug": "post-post-3-1798504112-blackboard-sso-breach",
       "kind": "content_pack",
-      "title": "LiteLLM Proxy Attacks Mooncrack",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1798479576-litellm-proxy-attacks/",
+      "title": "Blackboard SSO Breach",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1798504112-blackboard-sso-breach/",
       "status": "live"
     },
     {
-      "slug": "post-post-3-1798479576-mistral-ai-breach",
+      "slug": "post-post-2-1798504112-google-gemini-cryptog",
       "kind": "content_pack",
-      "title": "Mistral AI Breach",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1798479576-mistral-ai-breach/",
+      "title": "Google Gemini Cryptography Safeguards",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1798504112-google-gemini-cryptog/",
       "status": "live"
     },
     {
-      "slug": "post-post-2-1798479576-anthropic-claude-desk",
+      "slug": "post-post-1-1798504112-halopsa-halo2shell-ze",
       "kind": "content_pack",
-      "title": "Anthropic Claude Desktop Privacy Backlash",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1798479576-anthropic-claude-desk/",
+      "title": "HaloPSA Halo2Shell Zero-Day",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798504112-halopsa-halo2shell-ze/",
       "status": "live"
     }
   ]
