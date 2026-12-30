@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T14:59:20.226658+00:00",
+  "generated_at": "2026-12-30T21:13:57.536744+00:00",
   "date": "2026-12-30",
   "market": {
     "regime": "RISK-ON",
@@ -56,11 +56,11 @@
     "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798642758-bunkerbuster-linux-ke/"
   },
   "painpoint": {
-    "title_en": "Personalized Family & Mom Gifts with Instant Custom Preview",
-    "title_he": "מתנות פרימיום מותאמות אישית למשפחה ולאם עם פריוויו מיידי",
-    "validation_score": 86,
-    "weekend_mvp_verdict_en": "Days 1-3: Setup top product templates in Printify. Days 4-7: Build Shopify product pages with live preview generator. Days 8-14: Launch Meta and Etsy ad campaigns for gift-seeking traffic.",
-    "mvp_live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-personalized-family-mom-gifts-with-inst/"
+    "title_en": "Emergency Shift Replacement and Staff Backup Coordination",
+    "title_he": "ניהול החלפות משמרות חירום וגיבוי עובדים",
+    "validation_score": 88,
+    "weekend_mvp_verdict_en": "Build immediately, this addresses a painful daily operational headache with high willingness to pay.",
+    "mvp_live_url": ""
   },
   "labs_builds": [
     {
