@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T21:13:57.536744+00:00",
+  "generated_at": "2026-12-30T21:48:48.530013+00:00",
   "date": "2026-12-30",
   "market": {
     "regime": "RISK-ON",
@@ -32,28 +32,28 @@
   },
   "jobs": [
     {
-      "id": "remoteok-1139563",
-      "title": "Product Manager - AI Inference & Model Serving (Mirantis)",
-      "platform": "RemoteOK (Live Cloud)",
-      "match_score": 78,
+      "id": "wwr-915432518",
+      "title": "Outmarket AI: Marketing Engineer",
+      "platform": "WeWorkRemotely (Live Cloud)",
+      "match_score": 81,
       "has_poc": false,
       "poc_live_url": ""
     },
     {
-      "id": "remoteok-1139562",
-      "title": "Product Manager, AI Inference Infrastructure (Mirantis)",
-      "platform": "RemoteOK (Live Cloud)",
-      "match_score": 75,
+      "id": "wwr-498272320",
+      "title": "Mind Computing: ETL/Data Integration Developer (Remote Opportunity)",
+      "platform": "WeWorkRemotely (Live Cloud)",
+      "match_score": 81,
       "has_poc": false,
       "poc_live_url": ""
     }
   ],
   "content": {
-    "id": "post-1-1798642758",
-    "topic": "BunkerBuster Linux kernel vulnerability",
+    "id": "post-1-1798667327",
+    "topic": "Fake IT support using SynkLoader and AzCopy for data exfiltration",
     "category": "cyber_soc",
-    "opening_hook": "לפעמים הבעיה הכי גדולה ב SOC היא לא מה שחסום, אלא מה שאתם בטוחים שחסום.",
-    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798642758-bunkerbuster-linux-ke/"
+    "opening_hook": "כששואלים אותי ב SOC מה הכי מפחיד אותי, התשובה היא לא נוזקה מתוחכמת אלא כלי לגיטימי בידיים הלא נכונות.",
+    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798667327-fake-it-support-using/"
   },
   "painpoint": {
     "title_en": "Emergency Shift Replacement and Staff Backup Coordination",
@@ -64,31 +64,31 @@
   },
   "labs_builds": [
     {
-      "slug": "post-post-4-1798642758-residential-proxy-exp",
+      "slug": "post-post-4-1798667327-lessons-from-building",
       "kind": "content_pack",
-      "title": "Residential proxy exploitation for AI scraping",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1798642758-residential-proxy-exp/",
+      "title": "Lessons from building a video advent calendar with AI tools",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1798667327-lessons-from-building/",
       "status": "live"
     },
     {
-      "slug": "post-post-3-1798642758-google-deepmind-secur",
+      "slug": "post-post-3-1798667327-the-reality-of-dkim-k",
       "kind": "content_pack",
-      "title": "Google DeepMind security breach",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1798642758-google-deepmind-secur/",
+      "title": "The reality of DKIM key strength and email security",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1798667327-the-reality-of-dkim-k/",
       "status": "live"
     },
     {
-      "slug": "post-post-2-1798642758-apache-software-found",
+      "slug": "post-post-2-1798667327-the-challenge-of-late",
       "kind": "content_pack",
-      "title": "Apache Software Foundation breach via Syncope",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1798642758-apache-software-found/",
+      "title": "The challenge of latency in voice AI agents",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1798667327-the-challenge-of-late/",
       "status": "live"
     },
     {
-      "slug": "post-post-1-1798642758-bunkerbuster-linux-ke",
+      "slug": "post-post-1-1798667327-fake-it-support-using",
       "kind": "content_pack",
-      "title": "BunkerBuster Linux kernel vulnerability",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798642758-bunkerbuster-linux-ke/",
+      "title": "Fake IT support using SynkLoader and AzCopy for data exfiltration",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798667327-fake-it-support-using/",
       "status": "live"
     }
   ]

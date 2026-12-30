@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; connect-src 'self' https://*.workers.dev https://*.up.railway.app; object-src 'none'; base-uri 'self'; frame-ancestors 'none'">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>LiteLLM Proxy Attacks Mooncrack — Publish Pack</title>
+  <title>The reality of DKIM key strength and email security — Publish Pack</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -22,24 +22,20 @@
 
       <section class="card" dir="rtl">
         <h2 style="margin:0 0 8px; font-size:1rem;">2. פוסט מוכן + תגובה ראשונה</h2>
-        <pre id="post-body">ה AI Gateway שלכם הוא לא רק צינור ל LLM, הוא שער כניסה לכל התשתית הארגונית שלכם.
+        <pre id="post-body">כולם מדברים על איך AI ישבור את ההצפנה שלנו, אבל האמת היא שהמערכות שלנו קורסות הרבה לפני שהמתמטיקה נשברת. מחקרים מראים שגם אחרי שנים של אזהרות, ארגונים עדיין משתמשים במפתחות DKIM חלשים בצורה מגוחכת. הסיבה שזה לא הוביל לקטסטרופה היא פשוטה: אף אחד לא טורח לתקוף את המפתחות האלה כי יש דרכים הרבה יותר קלות לעקוף את מנגנוני אימות המייל.
 
-הקמפיין שזוהה נגד LiteLLM proxy מראה שהתוקפים כבר לא מחפשים רק את המודל, הם מחפשים את ה Bearer tokens ואת ה Configuration files שחשופים בטעות.
+בתכלס, זה אומר שאנחנו מבזבזים יותר מדי זמן על תרחישי קיצון תיאורטיים במקום לחזק את השרשרת הכי חלשה בארגון. אם הפרוטוקולים שלכם כמו SPF ו DMARC לא מוגדרים נכון, זה לא משנה אם המפתח שלכם הוא 384 ביט או 4096 ביט. תפסיקו לרדוף אחרי הייפ של AI ותתחילו לעשות Hygiene בסיסי למערכות התקשורת שלכם.
 
-הם מריצים סריקות על נקודות קצה של ניהול מפתחות ומנסים להוציא מידע מתוך ה git/config כדי להבין איך המערכת בנויה.
+מה לדעתכם הפער הכי גדול בין מה שכתוב בספרי הלימוד למה שקורה בפועל ב SOC?
 
-בתכלס, אם אתם בונים סוכני AI, אתם חייבים להגן על ה Gateway שלכם עם אימות קפדני, להגביל הרשאות ל Endpoints של הניהול, ולוודא ששום קובץ קונפיגורציה לא נגיש מהאינטרנט.
-
-אל תתנו למערכת ה AI שלכם להפוך לנקודת התורפה הכי גדולה ב Stack שלכם.
-
-#AI #LLM #SecurityArchitecture #CyberSecurity #LiteLLM</pre>
+#CyberSecurity #Cryptography #InfoSec #EmailSecurity #RealityCheck</pre>
         <div class="btns" dir="ltr">
           <button type="button" id="btn-copy-post">Copy Post Text</button>
           <button type="button" class="ghost" id="btn-copy-comment">Copy 1st Comment Link</button>
         </div>
         <p style="font-size:12px; color:var(--ink2); margin:14px 0 4px;">תגובה ראשונה (לשמירה על חשיפה אורגנית):</p>
-        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך The Hacker News:
-https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html</pre>
+        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך Schneier on Security:
+https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html</pre>
         <div id="pack-status" dir="ltr" style="font-size:13px; color:#5ec28f; min-height:20px; margin-top:8px;"></div>
       </section>
     </div>

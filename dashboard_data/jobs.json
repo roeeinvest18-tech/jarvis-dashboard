@@ -1,109 +1,72 @@
 {
-  "generated_at": "2026-12-30T14:57:46.616584+00:00",
+  "generated_at": "2026-12-30T21:48:07.616996+00:00",
   "stats": {
-    "total_scanned": 18,
-    "matched_count": 13,
+    "total_scanned": 19,
+    "matched_count": 14,
     "ai_count": 7,
     "cyber_count": 3,
-    "scraping_count": 0,
+    "scraping_count": 1,
     "web_count": 3
   },
   "jobs": [
     {
-      "id": "remoteok-1139563",
-      "title": "Product Manager - AI Inference & Model Serving (Mirantis)",
-      "platform": "RemoteOK (Live Cloud)",
+      "id": "wwr-915432518",
+      "title": "Outmarket AI: Marketing Engineer",
+      "platform": "WeWorkRemotely (Live Cloud)",
       "track": "ai_automation",
-      "url": "https://remoteOK.com/remote-jobs/remote-product-manager-ai-inference-model-serving-mirantis-1139563",
-      "posted_at": "2026-12-29",
-      "budget": "Remote / Competitive",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 78,
-      "skills": [
-        "Ai",
-        "Automation"
-      ],
-      "first_seen_at": "2026-12-30T14:57:46.616584+00:00",
-      "poc_blueprint": "",
-      "client_problem": "Mirantis needs a product manager to own AI inference and model serving on their Kubernetes-native platform.",
-      "proposal_draft": "Hey, I saw you are scaling the AI inference and model serving infrastructure on k0rdent AI. I build custom AI pipelines and automation tools using Python and Kubernetes-compatible setups. Are you using Triton or vLLM for the core model serving layer?\n\nBest,\nRoee"
-    },
-    {
-      "id": "remoteok-1139562",
-      "title": "Product Manager, AI Inference Infrastructure (Mirantis)",
-      "platform": "RemoteOK (Live Cloud)",
-      "track": "ai_automation",
-      "url": "https://remoteOK.com/remote-jobs/remote-product-manager-ai-inference-infrastructure-mirantis-1139562",
-      "posted_at": "2026-12-29",
-      "budget": "Remote / Competitive",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 75,
-      "skills": [
-        "Ai"
-      ],
-      "first_seen_at": "2026-12-30T14:57:46.616584+00:00",
-      "poc_blueprint": "",
-      "client_problem": "Mirantis is hiring a product manager to define and scale AI inference infrastructure across distributed cloud environments.",
-      "proposal_draft": "Hey, configuring GPU infrastructure and distributed AI workloads on k0rdent AI requires robust control plane tooling. I build custom agentic workflows and automated deployment pipelines for AI applications. How are you currently handling multi-tenant GPU allocation across edge nodes?\n\nBest,\nRoee"
-    },
-    {
-      "id": "arbeitnow-forward-deployed-ai-engineer-berlin-235448",
-      "title": "Forward Deployed AI Engineer (m/w/d) (ANGEHEUERT GmbH Personalberatung)",
-      "platform": "Arbeitnow Remote (Live Cloud)",
-      "track": "ai_automation",
-      "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh-personalberatung/forward-deployed-ai-engineer-berlin-235448",
-      "posted_at": "Recent",
-      "budget": "Remote",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 75,
-      "skills": [
-        "Ai"
-      ],
-      "first_seen_at": "2026-12-30T14:57:46.616584+00:00",
-      "poc_blueprint": "",
-      "client_problem": "Angeheuert GmbH needs a forward deployed AI engineer to implement AI solutions and demonstrate their business value.",
-      "proposal_draft": "Hey, implementing practical AI solutions that drive everyday business value sounds right up my alley. I build production-ready Python workflows and custom AI agents that integrate directly into client environments. Are you deploying these client models via local containers or managed cloud APIs?\n\nBest,\nRoee"
-    },
-    {
-      "id": "jobicy-173452",
-      "title": "Data Engineer (WIN Home Inspection)",
-      "platform": "Jobicy (Live Cloud)",
-      "track": "web_dashboards",
-      "url": "https://jobicy.com/jobs/173452-data-engineer-2",
-      "posted_at": "2026-12-30",
+      "url": "https://weworkremotely.com/remote-jobs/outmarket-ai-marketing-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "posted_at": "Wed, 30 Dec 2026",
       "budget": "Remote / Contract",
       "budget_type": "remote",
       "budget_val": 0,
-      "match_score": 75,
+      "match_score": 81,
       "skills": [
-        "Analytics"
+        "Ai",
+        "Ai Agent"
       ],
-      "first_seen_at": "2026-12-30T14:57:46.616584+00:00",
+      "first_seen_at": "2026-12-30T21:48:07.616996+00:00",
       "poc_blueprint": "",
-      "client_problem": "WIN Home Inspection needs a Python data engineer to build scalable data solutions and optimize data pipelines.",
-      "proposal_draft": "Hey, optimizing data pipelines and building robust Python applications is core to my daily stack. I build custom data workflows and high-performance backend automation using Python and n8n. Are you currently using SQLAlchemy or native drivers for your database interaction layer?\n\nBest,\nRoee"
+      "client_problem": "Outmarket needs a marketing engineer to integrate AI agents and platform workflows for insurance teams.",
+      "proposal_draft": "Hey, I build custom AI automation pipelines and internal applications using Python and n8n. I can help wire up your platform workflows to handle account data smoothly. Are you handling ingestion via standard webhooks or polling legacy CRMs?\nBest,\nRoee"
     },
     {
-      "id": "remoteok-1139566",
-      "title": "Marketing Analytics Manager (Keeper Security)",
-      "platform": "RemoteOK (Live Cloud)",
-      "track": "web_dashboards",
-      "url": "https://remoteOK.com/remote-jobs/remote-marketing-analytics-manager-keeper-security-1139566",
-      "posted_at": "2026-12-29",
-      "budget": "Remote / Competitive",
+      "id": "wwr-498272320",
+      "title": "Mind Computing: ETL/Data Integration Developer (Remote Opportunity)",
+      "platform": "WeWorkRemotely (Live Cloud)",
+      "track": "scraping_data",
+      "url": "https://weworkremotely.com/remote-jobs/mind-computing-etl-data-integration-developer-remote-opportunity?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "posted_at": "Wed, 30 Dec 2026",
+      "budget": "Remote / Contract",
       "budget_type": "remote",
       "budget_val": 0,
+      "match_score": 81,
+      "skills": [
+        "Etl",
+        "Data Pipeline"
+      ],
+      "first_seen_at": "2026-12-30T21:48:07.616996+00:00",
+      "poc_blueprint": "",
+      "client_problem": "Mind Computing needs an ETL data integration developer to support VA data solutions on AWS.",
+      "proposal_draft": "Hey, I build robust data pipelines and backend integrations leveraging Python and cloud infrastructure. I can help streamline your ETL processes and data architecture on AWS. What is your current volume for daily data ingestion jobs?\nBest,\nRoee"
+    },
+    {
+      "id": "remoteok-1139578",
+      "title": "Founding Software Engineer (Neuroscale AI)",
+      "platform": "RemoteOK (Live Cloud)",
+      "track": "cyber_soc",
+      "url": "https://remoteOK.com/remote-jobs/remote-founding-software-engineer-neuroscale-ai-1139578",
+      "posted_at": "2026-12-29",
+      "budget": "$150,000-$200,000/yr",
+      "budget_type": "remote",
+      "budget_val": 200000,
       "match_score": 75,
       "skills": [
-        "Analytics"
+        "Infosec"
       ],
-      "first_seen_at": "2026-12-30T14:57:46.616584+00:00",
+      "first_seen_at": "2026-12-30T21:48:07.616996+00:00",
       "poc_blueprint": "",
-      "client_problem": "Keeper Security needs a marketing analytics manager to drive pipeline and revenue growth using cybersecurity data insights.",
-      "proposal_draft": "Hey, scaling pipeline and revenue growth through deep performance analytics requires clean metric tracking. I build interactive analytics dashboards and data tracking pipelines in Python and Next.js. What is your primary data warehouse for storing marketing attribution metrics?\n\nBest,\nRoee"
+      "client_problem": "Neuroscale AI needs a founding software engineer to build an AI recruiting platform and autonomous agents.",
+      "proposal_draft": "Hey, I build custom AI apps and autonomous agent workflows using Python and modern frontend frameworks. I can help scale your recruiting platform features from search enrichment to automated interview notes. How are you currently managing context windows across multi-step agent handoffs?\nBest,\nRoee"
     },
     {
       "id": "remoteok-1139530",
@@ -123,11 +86,31 @@
       ],
       "first_seen_at": "2026-12-27T14:21:16.203894+00:00",
       "poc_blueprint": "",
-      "client_problem": "SkyCell AG needs a full stack software engineer to build pharma cold-chain visibility and ULD tracking software.",
-      "proposal_draft": "Hey, building reliable full-stack features for regulated cold-chain and logistics tracking is crucial work. I develop clean web applications and dashboards using TypeScript and modern backend frameworks. Are you using Spring Boot on the Java side for these logistics APIs?\n\nBest,\nRoee"
+      "client_problem": "SkyCell AG needs a full stack software engineer to build cold-chain visibility and tracking software.",
+      "proposal_draft": "Hey, I build end-to-end web applications and interactive dashboards with Java and TypeScript. I can help deliver reliable tracking features for your supply chain operations. Are you using React or native UI components for the frontend telemetry views?\nBest,\nRoee"
     },
     {
-      "id": "wwr-621264228",
+      "id": "jobicy-173497",
+      "title": "Senior Fullstack Data Analyst (Growth Intelligence) (Pleo)",
+      "platform": "Jobicy (Live Cloud)",
+      "track": "web_dashboards",
+      "url": "https://jobicy.com/jobs/173497-senior-fullstack-data-analyst-growth-intelligence",
+      "posted_at": "2026-12-30",
+      "budget": "Remote / Contract",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 74,
+      "skills": [
+        "Analytics",
+        "Fullstack"
+      ],
+      "first_seen_at": "2026-12-30T21:48:07.616996+00:00",
+      "poc_blueprint": "",
+      "client_problem": "Pleo needs a senior fullstack data analyst to scale its growth intelligence and spend management platform.",
+      "proposal_draft": "Hey, I build interactive analytics dashboards and custom data pipelines to turn spend metrics into actionable insights. I can help streamline your financial reporting workflows and growth tracking. Which database backend are your core analytics queries hitting right now?\nBest,\nRoee"
+    },
+    {
+      "id": "wwr-846422779",
       "title": "System One: Software QA / Test Automation Engineer - 2 positions - 100% remote",
       "platform": "WeWorkRemotely (Live Cloud)",
       "track": "ai_automation",
@@ -143,27 +126,8 @@
       ],
       "first_seen_at": "2026-12-28T17:38:01.697185+00:00",
       "poc_blueprint": "",
-      "client_problem": "System One needs a software QA test automation engineer to design and maintain automated testing frameworks.",
-      "proposal_draft": "Hey, building reliable automated testing frameworks for federal clients requires strict compliance and attention to detail. I write robust test suites and automated validation scripts using Python. Which testing framework do you currently use for your primary automation pipelines?\n\nBest,\nRoee"
-    },
-    {
-      "id": "wwr-585601436",
-      "title": "Mindrift: Health Insurance Card Holder - Freelance AI Data Contributor",
-      "platform": "WeWorkRemotely (Live Cloud)",
-      "track": "ai_automation",
-      "url": "https://weworkremotely.com/remote-jobs/mindrift-health-insurance-card-holder-freelance-ai-data-contributor?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "posted_at": "Sat, 26 Dec 2026",
-      "budget": "Remote / Contract",
-      "budget_type": "remote",
-      "budget_val": 0,
-      "match_score": 70,
-      "skills": [
-        "Ai"
-      ],
-      "first_seen_at": "2026-12-26T14:02:53.238988+00:00",
-      "poc_blueprint": "",
-      "client_problem": "Mindrift needs freelance AI data contributors to test, evaluate, and improve AI systems using specialized documents.",
-      "proposal_draft": "Hey, evaluating and refining AI systems with domain-specific inputs is a great way to improve output accuracy. I frequently test and benchmark LLM outputs and custom prompt chains in my development work. What specific evaluation benchmarks do you use for these document tasks?\n\nBest,\nRoee"
+      "client_problem": "System One needs software QA and test automation engineers for FAA client projects.",
+      "proposal_draft": "Hey, I build automated test suites and maintain regression frameworks to ensure high application reliability. I can help scale your automated QA coverage for federal deliverables. Which testing framework do you currently rely on for CI pipelines?\nBest,\nRoee"
     },
     {
       "id": "remoteok-1139508",
@@ -184,29 +148,28 @@
       ],
       "first_seen_at": "2026-12-25T14:38:23.685483+00:00",
       "poc_blueprint": "",
-      "client_problem": "Solvative needs an AI/ML engineer to develop and implement production-grade machine learning and predictive solutions.",
-      "proposal_draft": "Hey, building production-grade ML solutions and classification algorithms is right in my wheelhouse. I build custom AI apps and predictive workflows using Python and modern ML libraries. Are you deploying these models with FastAPI containers or serverless functions?\n\nBest,\nRoee"
+      "client_problem": "Solvative needs an AI/ML engineer to build and deploy production-grade predictive and classification models.",
+      "proposal_draft": "Hey, I build production-ready machine learning solutions and integrate predictive models into web apps. I can help ship your classification pipeline with reliable Python backends. Are you serving models via FastAPI or serverless endpoints?\nBest,\nRoee"
     },
     {
-      "id": "jobicy-173402",
-      "title": "Senior Application Security Engineer (Nebius)",
-      "platform": "Jobicy (Live Cloud)",
-      "track": "cyber_soc",
-      "url": "https://jobicy.com/jobs/173402-senior-application-security-engineer-2",
-      "posted_at": "2026-12-30",
-      "budget": "Remote / Contract",
+      "id": "remoteok-1139563",
+      "title": "Product Manager - AI Inference & Model Serving (Mirantis)",
+      "platform": "RemoteOK (Live Cloud)",
+      "track": "ai_automation",
+      "url": "https://remoteOK.com/remote-jobs/remote-product-manager-ai-inference-model-serving-mirantis-1139563",
+      "posted_at": "2026-12-29",
+      "budget": "Remote / Competitive",
       "budget_type": "remote",
       "budget_val": 0,
-      "match_score": 69,
+      "match_score": 64,
       "skills": [
-        "Cybersecurity",
-        "Threat",
-        "Vulnerability"
+        "Ai",
+        "Automation"
       ],
       "first_seen_at": "2026-12-30T14:57:46.616584+00:00",
       "poc_blueprint": "",
-      "client_problem": "Nebius needs a senior application security engineer to support their full-stack AI cloud platform infrastructure.",
-      "proposal_draft": "Hey, securing large-scale GPU orchestration and AI cloud platforms is critical infrastructure work. I have a strong background as a SOC Tier 1 analyst combined with secure application development practices. Are you utilizing Kubernetes RBAC and network policies for cloud tenant isolation?\n\nBest,\nRoee"
+      "client_problem": "Mirantis needs a product manager to own AI inference and model serving infrastructure on Kubernetes.",
+      "proposal_draft": "Hey, I build and deploy containerized AI workloads and infrastructure management tools on Kubernetes. I can help define developer experiences for your model serving control planes. What is your target inference engine for GPU orchestration?\nBest,\nRoee"
     },
     {
       "id": "remoteok-1139525",
@@ -225,8 +188,46 @@
       ],
       "first_seen_at": "2026-12-26T14:02:53.238988+00:00",
       "poc_blueprint": "",
-      "client_problem": "CrowdStrike needs a subcontractor manager to oversee incident response services and distributed security operations.",
-      "proposal_draft": "Hey, managing large-scale incident response operations requires deep technical oversight and vendor coordination. As a SOC Tier 1 analyst, I understand the triage and remediation workflows needed for rapid threat containment. How many active incident response partners do you currently manage in your vendor network?\n\nBest,\nRoee"
+      "client_problem": "CrowdStrike needs a subcontractor manager to oversee incident response services and security operations.",
+      "proposal_draft": "Hey, I have hands-on SOC Tier 1 experience and understand the operational demands of incident response workflows. I can help manage triage pipelines and vendor integrations. How do you currently track subcontractor SLA compliance during critical incidents?\nBest,\nRoee"
+    },
+    {
+      "id": "remoteok-1139566",
+      "title": "Marketing Analytics Manager (Keeper Security)",
+      "platform": "RemoteOK (Live Cloud)",
+      "track": "web_dashboards",
+      "url": "https://remoteOK.com/remote-jobs/remote-marketing-analytics-manager-keeper-security-1139566",
+      "posted_at": "2026-12-29",
+      "budget": "Remote / Competitive",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 61,
+      "skills": [
+        "Analytics"
+      ],
+      "first_seen_at": "2026-12-30T14:57:46.616584+00:00",
+      "poc_blueprint": "",
+      "client_problem": "Keeper Security needs a marketing analytics manager to track performance data and drive pipeline revenue growth.",
+      "proposal_draft": "Hey, I design interactive data dashboards and track marketing performance metrics to surface clear pipeline insights. I can help consolidate your attribution data into a single operational view. Which BI tools are you currently using for pipeline reporting?\nBest,\nRoee"
+    },
+    {
+      "id": "remoteok-1139562",
+      "title": "Product Manager, AI Inference Infrastructure (Mirantis)",
+      "platform": "RemoteOK (Live Cloud)",
+      "track": "ai_automation",
+      "url": "https://remoteOK.com/remote-jobs/remote-product-manager-ai-inference-infrastructure-mirantis-1139562",
+      "posted_at": "2026-12-29",
+      "budget": "Remote / Competitive",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 61,
+      "skills": [
+        "Ai"
+      ],
+      "first_seen_at": "2026-12-30T14:57:46.616584+00:00",
+      "poc_blueprint": "",
+      "client_problem": "Mirantis needs a product manager to own AI inference infrastructure and distributed GPU workloads.",
+      "proposal_draft": "Hey, I build cloud-native applications and manage distributed infrastructure deployments across various environments. I can help scale your AI inference control plane features. Are you deploying k0rdent primarily on hyperscaler clouds or on-prem clusters?\nBest,\nRoee"
     },
     {
       "id": "remoteok-1139534",
@@ -244,8 +245,27 @@
       ],
       "first_seen_at": "2026-12-27T14:21:16.203894+00:00",
       "poc_blueprint": "",
-      "client_problem": "CrowdStrike needs a technical operations engineer to support agentic AI professional services and distributed systems.",
-      "proposal_draft": "Hey, supporting agentic AI deployments within large-scale distributed security platforms is fascinating work. I build custom AI agents and automated Python workflows that interface with complex system APIs. Are you using custom agent loops or framework libraries like LangChain for orchestration?\n\nBest,\nRoee"
+      "client_problem": "CrowdStrike needs a professional services technical operations engineer to support agentic AI security deployments.",
+      "proposal_draft": "Hey, I build custom AI agents and handle technical deployments within secure environments. I can help integrate your agentic AI security solutions for enterprise clients. What does your typical onboarding pipeline look like for new client agents?\nBest,\nRoee"
+    },
+    {
+      "id": "arbeitnow-forward-deployed-ai-engineer-berlin-235448",
+      "title": "Forward Deployed AI Engineer (m/w/d) (ANGEHEUERT GmbH Personalberatung)",
+      "platform": "Arbeitnow Remote (Live Cloud)",
+      "track": "ai_automation",
+      "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh-personalberatung/forward-deployed-ai-engineer-berlin-235448",
+      "posted_at": "Recent",
+      "budget": "Remote",
+      "budget_type": "remote",
+      "budget_val": 0,
+      "match_score": 61,
+      "skills": [
+        "Ai"
+      ],
+      "first_seen_at": "2026-12-30T14:57:46.616584+00:00",
+      "poc_blueprint": "",
+      "client_problem": "Angeheuert GmbH needs a forward deployed AI engineer to implement AI solutions and demonstrate business value.",
+      "proposal_draft": "Hey, I build custom AI applications and deploy automated workflows directly into client operations. I can help bridge the gap between technical LLM integration and daily business use cases. What is the primary tech stack your clients usually operate on?\nBest,\nRoee"
     },
     {
       "id": "remoteok-1139506",
@@ -265,8 +285,8 @@
       ],
       "first_seen_at": "2026-12-30T14:57:46.616584+00:00",
       "poc_blueprint": "",
-      "client_problem": "NVIDIA needs a technical program manager to advance their product incident response and vulnerability operations program.",
-      "proposal_draft": "Hey, coordinating vulnerability operations and product incident response across complex hardware and software is high-impact work. I bring both security analysis experience and technical program execution to engineering teams. What ticketing system do you use for tracking cross-functional vulnerability remediation?\n\nBest,\nRoee"
+      "client_problem": "NVIDIA needs a senior technical program manager to advance product incident response and vulnerability operations.",
+      "proposal_draft": "Hey, I bring hands-on SOC Tier 1 experience and a strong background in technical coordination for security workflows. I can help streamline your vulnerability remediation tracking across engineering teams. How do you currently handle escalation routing for critical product vulnerabilities?\nBest,\nRoee"
     }
   ]
 }
