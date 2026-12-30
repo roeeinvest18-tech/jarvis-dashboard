@@ -1,5 +1,5 @@
 (function () {
-  const SLUG = "ecom-custom-pet-portrait-keepsakes";
+  const SLUG = "ecom-personalized-family-mom-gifts-with-inst";
   const textIn = document.getElementById('custom-text');
   const styleIn = document.getElementById('custom-style');
   const outText = document.getElementById('preview-text');

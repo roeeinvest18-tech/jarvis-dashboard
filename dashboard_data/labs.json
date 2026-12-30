@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T22:01:46.180785+00:00",
+  "generated_at": "2026-12-30T13:59:21.676505+00:00",
   "stats": {
     "total_live": 21,
     "saas_mvp": 1,
@@ -8,6 +8,22 @@
     "content_pack": 16
   },
   "builds": [
+    {
+      "id": "ecom-personalized-family-mom-gifts-with-inst",
+      "slug": "ecom-personalized-family-mom-gifts-with-inst",
+      "kind": "ecom_kit",
+      "track": "ecommerce",
+      "title": "Personalized Family & Mom Gifts with Instant Custom Preview",
+      "summary": "Retail $49 · 69% margin · Max CAC $19",
+      "score": 86,
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-personalized-family-mom-gifts-with-inst/",
+      "source_id": "pp-ecom-personalized-family-mom-gifts-with-i",
+      "status": "live",
+      "human_gate_required": true,
+      "files_count": 6,
+      "created_at": "2026-12-30T13:59:21.655545+00:00",
+      "updated_at": "2026-12-30T13:59:21.655545+00:00"
+    },
     {
       "id": "post-post-4-1798581700-voice-agent-latency-a",
       "slug": "post-post-4-1798581700-voice-agent-latency-a",
@@ -327,22 +343,6 @@
       "files_count": 8,
       "created_at": "2026-12-28T17:39:40.879396+00:00",
       "updated_at": "2026-12-28T17:39:40.879396+00:00"
-    },
-    {
-      "id": "ecom-custom-pet-portrait-keepsakes",
-      "slug": "ecom-custom-pet-portrait-keepsakes",
-      "kind": "ecom_kit",
-      "track": "ecommerce",
-      "title": "Custom Pet Portrait Keepsakes",
-      "summary": "Retail $55 · 73% margin · Max CAC $22",
-      "score": 86,
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-custom-pet-portrait-keepsakes/",
-      "source_id": "pp-ecom-custom-pet-portrait-keepsakes",
-      "status": "live",
-      "human_gate_required": true,
-      "files_count": 6,
-      "created_at": "2026-12-28T16:01:41.622362+00:00",
-      "updated_at": "2026-12-28T16:01:41.622362+00:00"
     }
   ]
 }

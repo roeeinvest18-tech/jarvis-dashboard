@@ -1,0 +1,33 @@
+{
+  "title": "Personalized Family & Mom Gifts with Instant Custom Preview",
+  "sandbox_only": true,
+  "no_external_shop_created": true,
+  "unit_economics": {
+    "retail_usd": 49,
+    "cogs_usd": 15,
+    "platform_fee_usd": 5,
+    "net_profit_usd": 29,
+    "gross_margin_pct": 69,
+    "max_cac_usd": 19,
+    "breakeven_roas": 1.69
+  },
+  "supplier_recommendation": "Printify and Gelato for fast, high-quality production of textiles and home goods.",
+  "target_platforms": "Etsy and Shopify with Meta paid traffic.",
+  "ad_hooks_en": [
+    "Watch a raw memory turn into a custom Personalized Family & Mom Gifts with Instant Custom Preview in 15 seconds.",
+    "Why generic gifts get forgotten \u2014 and how custom Personalized Family & Mom Gifts with Instant Custom Preview stands out.",
+    "Preview your exact personalization live before it goes to print."
+  ],
+  "seo_keywords": [
+    "personalized gift for mom",
+    "custom made to order",
+    "personalized keepsake",
+    "instant preview gift"
+  ],
+  "supplier_setup_checklist": [
+    "Review prototype & unit economics manually (no store has been opened automatically).",
+    "Create draft SKU in Printify and Gelato for fast, high-quality production of textiles and home goods. and order 1 sample or verify print DPI.",
+    "Upload 4 lifestyle mockups + 15-sec live-preview screen recording.",
+    "Set retail price at $49 (Max profitable CAC: $19)."
+  ]
+}
