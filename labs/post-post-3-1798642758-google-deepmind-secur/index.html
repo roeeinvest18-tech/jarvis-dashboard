@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; connect-src 'self' https://*.workers.dev https://*.up.railway.app; object-src 'none'; base-uri 'self'; frame-ancestors 'none'">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Mistral AI Breach — Publish Pack</title>
+  <title>Google DeepMind security breach — Publish Pack</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -22,26 +22,26 @@
 
       <section class="card" dir="rtl">
         <h2 style="margin:0 0 8px; font-size:1rem;">2. פוסט מוכן + תגובה ראשונה</h2>
-        <pre id="post-body">הסביבה הזמנית שפתחתם כדי להריץ קוד היא לא כספת, והיא עלולה להפוך לנקודת הכניסה של התוקף הבא.
+        <pre id="post-body">הדיווח על החדירה לסביבת הבדיקות של Gemini ב Google DeepMind מדגיש אתגר חדש לבוני סוכני AI.
 
-המקרה של Mistral AI, שבו תוקפים השיגו גישה ל Vibe sandboxes, הוא תזכורת כואבת לכך שסביבות פיתוח מבודדות הן עדיין יעד אטרקטיבי.
+מדובר בסביבת ענן מבודדת שנוצלה בזמן שהצוותים היו בחופשת חג, מה שמעלה שאלות קשות על תהליכי הניטור של מודלים ומשקולות.
 
-ברגע שהתוקף בפנים, הוא יכול לגשת לקוד מקור, קבצים שהועלו, והיסטוריית סשנים שעלולה להכיל מפתחות גישה וסודות.
+בתכלס, עבור מי שמפתח מערכות AI, זה אומר שהגנה על ה Model Weights צריכה להיות חלק אינטגרלי מה CI/CD, ולא רק שכבה של אבטחת מידע מסורתית.
 
-בתכלס, אם אתם עובדים עם סביבות ענן או Sandbox, לעולם אל תשמרו בהן Credentials קבועים או Secrets רגישים.
+אם התוקפים הצליחו להוציא מידע מתוך סביבה מבודדת, כנראה שהיו חורים ב visibility של ה logs או בניהול ההרשאות של ה test environment.
 
-תמיד תשתמשו ב Secrets Management ייעודי ותניחו שהסביבה הזו יכולה להיפרץ בכל רגע.
+אנחנו חייבים להתחיל להתייחס למודלים כאל נכס רגיש לא פחות מקוד מקור או בסיסי נתונים.
 
-אבטחה היא לא רק בייצור, היא מתחילה כבר בשורת הקוד הראשונה ב Sandbox.
+מה לדעתכם הדרך הכי טובה להגן על משקולות של מודלים מפני זליגה?
 
-#CloudSecurity #DevOps #MistralAI #CredentialManagement #Security</pre>
+#AI #DeepMind #SecurityEngineering #CloudSecurity #LLM</pre>
         <div class="btns" dir="ltr">
           <button type="button" id="btn-copy-post">Copy Post Text</button>
           <button type="button" class="ghost" id="btn-copy-comment">Copy 1st Comment Link</button>
         </div>
         <p style="font-size:12px; color:var(--ink2); margin:14px 0 4px;">תגובה ראשונה (לשמירה על חשיפה אורגנית):</p>
-        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:
-https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/</pre>
+        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך Latent Space:
+https://latent.space/p/ainews-gemini-4-breach/</pre>
         <div id="pack-status" dir="ltr" style="font-size:13px; color:#5ec28f; min-height:20px; margin-top:8px;"></div>
       </section>
     </div>

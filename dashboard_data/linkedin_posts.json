@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T22:01:40.993843+00:00",
+  "generated_at": "2026-12-30T14:59:18.769584+00:00",
   "stats": {
     "total_drafted": 4,
     "cyber_count": 3,
@@ -7,92 +7,92 @@
   },
   "posts": [
     {
-      "id": "post-1-1798581700",
-      "topic": "Critical RCE vulnerability in ByteDance UI-TARS AI agent",
+      "id": "post-1-1798642758",
+      "topic": "BunkerBuster Linux kernel vulnerability",
       "category": "cyber_soc",
-      "source_url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+      "source_url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
       "source_platform": "BleepingComputer (Security & Incidents)",
-      "posted_at": "Updated 2026-12-29 (Auto)",
+      "posted_at": "Updated 2026-12-30 (Auto)",
       "credibility_score": "9/10",
-      "credibility_rationale": "Reported by BleepingComputer with specific CVE identifiers and technical details regarding MCP server misconfigurations.",
+      "credibility_rationale": "Reported by a reputable security news outlet with specific CVE tracking and technical explanation of the Netfilter subsystem flaw.",
       "key_takeaways": [
-        "MCP servers in UI-TARS bind to all interfaces instead of localhost",
-        "Lack of authentication allows arbitrary command execution",
-        "Patching the source code on GitHub does not automatically update the npm package"
+        "New CVE-2026-157642 allows bypassing IPv6 firewall rules.",
+        "The flaw exists in the Linux kernel Netfilter subsystem during packet reassembly.",
+        "Attackers can reach restricted services like SSH by manipulating transport header offsets."
       ],
-      "post_angle": "SOC & Ops: The danger of assuming default security configurations in AI agent frameworks.",
-      "opening_hook": "לפעמים האוטומציה הכי חכמה בצוות היא גם הדלת הכי פתוחה בשרת.",
-      "linkedin_post": "נתקלתי בפרטים על CVE-2026-81735 שפוגע ב UI-TARS, פרויקט סוכני ה AI של ByteDance, וזה שיעור חשוב לכל מי שמריץ סוכנים בסביבת הייצור.\n\nמסתבר ששרתי MCP במערכת הזו מאזינים כברירת מחדל לכל הממשקים ברשת במקום רק ל localhost, מה שמאפשר לתוקפים להריץ פקודות shell מרחוק ללא שום אימות.\n\nבתכלס, אם אתם מריצים סוכני AI שמבצעים פעולות על המחשב, אל תסמכו על התיעוד שאומר שהם סגורים לעצמם.\n\nתמיד תבצעו וולידציה לחיבורים ברמת הרשת ותוודאו שאין גישה חיצונית לשרת ה MCP שלכם.\n\nהלקח הכואב כאן הוא שהתיקון שפורסם ב GitHub לא הגיע לחבילת ה npm, מה שהשאיר אלפי התקנות חשופות גם אחרי שהקוד תוקן.\n\nתבדקו את הגרסאות שלכם ידנית ואל תניחו שעדכון אוטומטי סגר את הפרצה.\n\n#CyberSecurity #SOC #AI #DevSecOps #Infosec",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798581700-critical-rce-vulnerab/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798581700-critical-rce-vulnerab/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:\nhttps://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך BleepingComputer: MCP servers in UI-TARS bind to all interfaces instead of localhost"
+      "post_angle": "זווית מהשטח: תרחיש שבו חוקי פיירוול נראים תקינים אבל התעבורה עוברת בכל זאת.",
+      "opening_hook": "לפעמים הבעיה הכי גדולה ב SOC היא לא מה שחסום, אלא מה שאתם בטוחים שחסום.",
+      "linkedin_post": "נתקלתי לאחרונה בפרטים על BunkerBuster, חולשה ב Netfilter של לינוקס שמאפשרת לעקוף חוקי פיירוול ב IPv6.\n\nבפועל, זה אומר שתוקף יכול להגיע לשירותים פנימיים כמו SSH גם כשהפיירוול מוגדר במפורש לחסום גישה חיצונית.\n\nהבעיה נובעת מחישוב שגוי של מיקום ה header בזמן reassembly של חבילות IPv6, מה שגורם לקרנל לראות פורט יעד שונה ממה שהפיירוול בדק.\n\nבתכלס, צוותי אבטחה צריכים לוודא שרתים מעודכנים לגרסאות 6.6.166 או 6.12.123 ומעלה, כי חוקי ip6tables לבדם לא יצילו אתכם כאן.\n\nשווה לבדוק אם יש לכם שרתים חשופים ל IPv6 שעדיין רצים על קרנל ישן.\n\nהאם יצא לכם להיתקל ב bypass דומה בבדיקות חדירות לאחרונה?\n\n#CyberSecurity #LinuxSecurity #SOC #Netfilter #InfoSec",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798642758-bunkerbuster-linux-ke/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798642758-bunkerbuster-linux-ke/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:\nhttps://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך BleepingComputer: New CVE-2026-157642 allows bypassing IPv6 firewall rules."
     },
     {
-      "id": "post-2-1798581700",
-      "topic": "Chained vulnerabilities in PaperCut software",
+      "id": "post-2-1798642758",
+      "topic": "Apache Software Foundation breach via Syncope",
       "category": "cyber_soc",
-      "source_url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+      "source_url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
       "source_platform": "BleepingComputer (Security & Incidents)",
-      "posted_at": "Updated 2026-12-29 (Auto)",
+      "posted_at": "Updated 2026-12-30 (Auto)",
       "credibility_score": "9/10",
-      "credibility_rationale": "Detailed report on zero-day exploitation and vendor-confirmed vulnerability chaining.",
+      "credibility_rationale": "Official disclosure from the Apache Software Foundation regarding a specific CVE and infrastructure breach.",
       "key_takeaways": [
-        "Attackers chained up to four vulnerabilities to achieve RCE",
-        "Attacks were AI-assisted according to the vendor",
-        "Immediate patching is required for internet-facing servers"
+        "Breach originated from a publicly accessible Apache Syncope demo instance.",
+        "CVE-2026-149407 allowed command execution via the ConnId CMD connector.",
+        "Attackers accessed internal systems, backups, and credentials."
       ],
-      "post_angle": "פירוק מנגנון הנדסי: איך שרשרת של פגיעויות קטנות מובילה לפריצה מלאה.",
-      "opening_hook": "אף פעם אל תזלזלו בפגיעות אחת קטנה, כי תוקפים בדרך כלל לא צריכים רק אחת.",
-      "linkedin_post": "הדיווח האחרון על PaperCut מראה בדיוק איך נראית מתקפה מודרנית מתוחכמת.\n\nתוקפים הצליחו לשרשר עד ארבע פגיעויות שונות כדי להגיע להרצת פקודות מרחוק, במה שהוגדר כמתקפה שנעזרה ביכולות AI כדי לזהות ולנצל את החולשות האלו.\n\nבתכלס, עבור צוותי ה SOC, זה אומר שהניטור שלנו חייב להסתכל על רצף של אירועים ולא רק על התראה בודדת.\n\nאם אתם רואים ניסיונות גישה לא מוסברים או שינויים בקבצי JAR בשרת, אל תחכו לניתוח מעמיק של כל פגיעות בנפרד, תניחו שמישהו כבר בתוך המערכת.\n\nהלקח ההנדסי כאן הוא שגם אם כל פגיעות בנפרד נראית לא קריטית, הצירוף שלהן הוא מה שפותח את הדלת לשרתים שלכם.\n\nתעדכנו גרסאות ל 26.0.8 או 25.0.15 בהקדם ותחסמו גישה חיצונית לשרתים עד שתוודאו שהם נקיים.\n\n#CyberSecurity #PaperCut #ZeroDay #SOC #IncidentResponse",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1798581700-chained-vulnerabiliti/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1798581700-chained-vulnerabiliti/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:\nhttps://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך BleepingComputer: Attackers chained up to four vulnerabilities to achieve RCE"
+      "post_angle": "זווית סקפטית: האם סביבות דמו הן באמת מבודדות או שהן הדלת האחורית של הארגון?",
+      "opening_hook": "סביבות דמו ופרויקטים פתוחים הם לא רק כלי למידה, הם לעיתים קרובות הנכס הכי פגיע בארגון.",
+      "linkedin_post": "הפריצה ל Apache Software Foundation דרך דמו של Syncope היא תזכורת כואבת שסביבות פיתוח או הדגמה הן חלק מהתשתית הארגונית לכל דבר.\n\nהתוקפים ניצלו חולשת CVE-2026-149407 ב ConnId CMD connector כדי להריץ פקודות עם הרשאות של ה Syncope Core.\n\nבתכלס, אם יש לכם דמו שרץ על הרשת הארגונית או מחובר ל Identity and Access Management, הוא חייב לעבור את אותה רמת הקשחה כמו שרת פרודקשן.\n\nברגע שהם קיבלו גישה ל credentials ול backups, המשחק נגמר.\n\nאל תסמכו על זה שסביבת דמו היא מבודדת רק כי היא לא מכילה דאטה אמיתי.\n\nהאם אתם סורקים את סביבות ה Sandbox שלכם באותה תדירות שאתם סורקים את ה Production?\n\n#CyberSecurity #Apache #IAM #IncidentResponse #SOC",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1798642758-apache-software-found/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1798642758-apache-software-found/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:\nhttps://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך BleepingComputer: Breach originated from a publicly accessible Apache Syncope demo instance."
     },
     {
-      "id": "post-3-1798581700",
-      "topic": "The reality of AI model code theft at Google",
-      "category": "cyber_soc",
-      "source_url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
-      "source_platform": "The Hacker News (Cybersecurity & Threats)",
-      "posted_at": "Updated 2026-12-29 (Auto)",
-      "credibility_score": "10/10",
-      "credibility_rationale": "Official disclosure from Google security leadership regarding a specific breach.",
-      "key_takeaways": [
-        "Attackers used compromised employee credentials to access testing environments",
-        "Gemini 4 Hydrogen and Carbon code was exfiltrated",
-        "No evidence of model tampering or customer data breach"
-      ],
-      "post_angle": "זווית סקפטית: האם אנחנו מגינים על המודלים שלנו כמו שאנחנו מגינים על דאטה של לקוחות?",
-      "opening_hook": "הפריצה ל Gemini 4 היא תזכורת כואבת שהנכס הכי יקר של חברות ה AI היום הוא לא הדאטה של הלקוחות, אלא הקוד של המודל עצמו.",
-      "linkedin_post": "גוגל אישרה השבוע שגנבו להם קוד של מודלים מתוך סביבת בדיקות בעקבות פשרה של הרשאות עובד.\n\nזה מקרה קלאסי שמראה שגם עם מערכות הגנה מתקדמות, בסוף הכל נופל על ניהול זהויות וגישה.\n\nבתכלס, זה אומר שצוותי אבטחה צריכים להתחיל להתייחס לקוד של המודלים כאל הכתר של הארגון, בדיוק כמו מפתחות הצפנה או בסיסי נתונים רגישים.\n\nהניסיון של גוגל להשתמש ב SAIF ובכלים אוטומטיים הוא צעד בכיוון הנכון, אבל זה לא מחליף את הצורך בבידוד חזק של סביבות פיתוח ומחקר.\n\nהאם אנחנו באמת יודעים מי ניגש לקוד המודל שלנו ומה הוא עושה איתו, או שאנחנו מסתמכים על זה שזה רק סביבת טסטים?\n\nהגיע הזמן להחיל מדיניות Zero Trust גם על סביבות ה AI שלנו.\n\n#AI #Security #Google #Gemini #ZeroTrust #CyberSecurity",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1798581700-the-reality-of-ai-mod/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1798581700-the-reality-of-ai-mod/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך The Hacker News:\nhttps://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך The Hacker News: Attackers used compromised employee credentials to access testing environments"
-    },
-    {
-      "id": "post-4-1798581700",
-      "topic": "Voice agent latency and software primitives",
+      "id": "post-3-1798642758",
+      "topic": "Google DeepMind security breach",
       "category": "ai_agents",
-      "source_url": "https://latent.space/p/the_future_of_computing_is_a_conversation_kwindla_hultman_kramer_deepgram/",
+      "source_url": "https://latent.space/p/ainews-gemini-4-breach/",
       "source_platform": "Latent Space (AI Engineering & Agents)",
-      "posted_at": "Updated 2026-12-29 (Auto)",
-      "credibility_score": "9/10",
-      "credibility_rationale": "Expert interview with industry leaders in voice AI and latency benchmarking.",
+      "posted_at": "Updated 2026-12-30 (Auto)",
+      "credibility_score": "8/10",
+      "credibility_rationale": "Reported by Latent Space, citing Google's disclosure of an intrusion into a test environment.",
       "key_takeaways": [
-        "First answer token latency is a critical metric for voice agents",
-        "Voice agents cannot pause for context compaction like text-based agents",
-        "Pipeline architecture vs speech-to-speech models impacts user experience"
+        "Intrusion occurred in an isolated Gemini cloud hosting test environment.",
+        "Attackers exploited a vulnerability during the Christmas period.",
+        "Industry concerns raised regarding the potential exfiltration of model weights."
       ],
-      "post_angle": "לקח לבוני מערכות: איך לבנות סוכני קול שעובדים בזמן אמת בלי להישמע כמו רובוט תקוע.",
-      "opening_hook": "לבנות סוכן קולי לחבר LLM למיקרופון, זה קרב נגד השעון על כל מילי-שנייה.",
-      "linkedin_post": "השיחה האחרונה ב Latent Space על סוכני קול הדגישה משהו שרוב המפתחים מפספסים: זמן התגובה הוא הפיצ'ר הכי חשוב.\n\nאם המשתמש מחכה יותר מ 1.5 שניות לתשובה הראשונה, הוא כבר איבד עניין.\n\nבתכלס, זה מחייב אותנו לחשוב מחדש על הארכיטקטורה של הסוכנים שלנו.\n\nאי אפשר להשתמש באותן שיטות של סוכני טקסט, כמו עצירה לצורך דחיסת הקשר, כי בשיחת קול אי אפשר פשוט לעצור באמצע משפט בלי להרוס את החוויה.\n\nכבוני מערכות, אנחנו צריכים להכיר את הפרימיטיבים של התקשורת הקולית ולבנות פייפליין שמותאם לזמן אמת.\n\nאם אתם בונים סוכני AI, תתחילו למדוד את ה latency שלכם ב 95th percentile ולא רק בממוצע.\n\nזה ההבדל בין מוצר שעובד למוצר שאף אחד לא רוצה לדבר איתו.\n\n#AI #VoiceAgents #Engineering #Latency #LLM #TechArchitecture",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1798581700-voice-agent-latency-a/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1798581700-voice-agent-latency-a/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Latent Space:\nhttps://latent.space/p/the_future_of_computing_is_a_conversation_kwindla_hultman_kramer_deepgram/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Latent Space: First answer token latency is a critical metric for voice agents"
+      "post_angle": "פירוק מנגנון הנדסי: איך תוקפים מנצלים חלונות זמן שקטים כדי לחדור לסביבות מבודדות.",
+      "opening_hook": "הפריצה ל DeepMind בחג המולד מוכיחה שגם סביבות מבודדות הן רק אשליה אם האוטומציה לא מנטרת אותן נכון.",
+      "linkedin_post": "הדיווח על החדירה לסביבת הבדיקות של Gemini ב Google DeepMind מדגיש אתגר חדש לבוני סוכני AI.\n\nמדובר בסביבת ענן מבודדת שנוצלה בזמן שהצוותים היו בחופשת חג, מה שמעלה שאלות קשות על תהליכי הניטור של מודלים ומשקולות.\n\nבתכלס, עבור מי שמפתח מערכות AI, זה אומר שהגנה על ה Model Weights צריכה להיות חלק אינטגרלי מה CI/CD, ולא רק שכבה של אבטחת מידע מסורתית.\n\nאם התוקפים הצליחו להוציא מידע מתוך סביבה מבודדת, כנראה שהיו חורים ב visibility של ה logs או בניהול ההרשאות של ה test environment.\n\nאנחנו חייבים להתחיל להתייחס למודלים כאל נכס רגיש לא פחות מקוד מקור או בסיסי נתונים.\n\nמה לדעתכם הדרך הכי טובה להגן על משקולות של מודלים מפני זליגה?\n\n#AI #DeepMind #SecurityEngineering #CloudSecurity #LLM",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1798642758-google-deepmind-secur/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1798642758-google-deepmind-secur/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Latent Space:\nhttps://latent.space/p/ainews-gemini-4-breach/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Latent Space: Intrusion occurred in an isolated Gemini cloud hosting test environment."
+    },
+    {
+      "id": "post-4-1798642758",
+      "topic": "Residential proxy exploitation for AI scraping",
+      "category": "cyber_soc",
+      "source_url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "source_platform": "Krebs on Security (Threat Intelligence)",
+      "posted_at": "Updated 2026-12-30 (Auto)",
+      "credibility_score": "10/10",
+      "credibility_rationale": "Brian Krebs is a highly credible source in the cybersecurity industry with extensive investigative history.",
+      "key_takeaways": [
+        "Residential proxy services are being repurposed for AI data scraping.",
+        "Malware-infected IoT devices are used as nodes for these proxy services.",
+        "Proxy nodes were found in sensitive networks, including the White House."
+      ],
+      "post_angle": "לקח לבוני מערכות ואוטומציות: איך הכלים שאנחנו בונים כדי לאסוף דאטה הופכים למנוע של רשתות בוטים.",
+      "opening_hook": "הקשר בין בוטנטים לבין הכלכלה של ה AI הוא הרבה יותר עמוק ממה שחשבנו, וזה צריך להדאיג כל מפתח אוטומציות.",
+      "linkedin_post": "התחקיר של KrebsOnSecurity חושף איך שירותי פרוקסי ביתיים הפכו לתשתית המרכזית עבור חברות שעוסקות ב scraping לטובת אימון מודלי AI.\n\nהבעיה היא שהרבה מהצמתים האלה מגיעים ממכשירים נגועים ב malwares, כולל סטרימרים של אנדרואיד, שמשמשים כצינור אנונימי לתעבורה זדונית.\n\nבתכלס, אם אתם בונים מערכות איסוף דאטה, אתם חייבים לבדוק מאיפה מגיע ה traffic שלכם, כי אתם עלולים להשתמש בתשתית שנגנבה ממשתמשים תמימים.\n\nעניין של אתיקה, אלא סיכון אבטחה משמעותי כשצמתים כאלה מופיעים בתוך רשתות ארגוניות רגישות.\n\nהגיע הזמן שבוני ה AI יתחילו לבקש שקיפות מהספקים שלהם לגבי מקור ה IP.\n\nהאם אתם בודקים את ה reputation של ה proxy providers שלכם?\n\n#AI #DataScraping #Botnets #CyberSecurity #Automation",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1798642758-residential-proxy-exp/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1798642758-residential-proxy-exp/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Krebs on Security:\nhttps://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Krebs on Security: Residential proxy services are being repurposed for AI data scraping."
     }
   ]
 }

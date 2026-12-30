@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; connect-src 'self' https://*.workers.dev https://*.up.railway.app; object-src 'none'; base-uri 'self'; frame-ancestors 'none'">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Backdoor in Debian Linux — Publish Pack</title>
+  <title>Residential proxy exploitation for AI scraping — Publish Pack</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -22,26 +22,26 @@
 
       <section class="card" dir="rtl">
         <h2 style="margin:0 0 8px; font-size:1rem;">2. פוסט מוכן + תגובה ראשונה</h2>
-        <pre id="post-body">לפעמים התיקון הכי תמים לקוד הוא בדיוק המקום שבו מסתתרת הסכנה הכי גדולה.
+        <pre id="post-body">התחקיר של KrebsOnSecurity חושף איך שירותי פרוקסי ביתיים הפכו לתשתית המרכזית עבור חברות שעוסקות ב scraping לטובת אימון מודלי AI.
 
-גוגל חשפה לאחרונה דלת אחורית בחבילת anacron של דביאן, שהתחבאה בתוך קומיט שאמור היה לפתור באג פשוט.
+הבעיה היא שהרבה מהצמתים האלה מגיעים ממכשירים נגועים ב malwares, כולל סטרימרים של אנדרואיד, שמשמשים כצינור אנונימי לתעבורה זדונית.
 
-המנגנון אפשר לתוקף להריץ פיילוט של 4KB עם הרשאות root, וזה עבר מתחת לרדאר במשך שנה שלמה עד שהתגלה בביקורת אבטחה.
+בתכלס, אם אתם בונים מערכות איסוף דאטה, אתם חייבים לבדוק מאיפה מגיע ה traffic שלכם, כי אתם עלולים להשתמש בתשתית שנגנבה ממשתמשים תמימים.
 
-בתכלס, זה אומר שגם אם יש לנו תהליכי CI/CD מוקפדים, אנחנו חייבים להבין שקוד צד שלישי הוא נקודת תורפה משמעותית שדורשת ניטור מעמיק ולא רק סריקות אוטומטיות.
+עניין של אתיקה, אלא סיכון אבטחה משמעותי כשצמתים כאלה מופיעים בתוך רשתות ארגוניות רגישות.
 
-הלקח המרכזי כאן הוא שצריך לבחון גם את השינויים שנראים כמו תחזוקה שגרתית, כי שם בדיוק נמצא הפער שמאפשר לתוקפים להיכנס למערכת.
+הגיע הזמן שבוני ה AI יתחילו לבקש שקיפות מהספקים שלהם לגבי מקור ה IP.
 
-האם אנחנו באמת בודקים את ה Diffs של העדכונים שלנו או רק סומכים על ה Package Manager?
+האם אתם בודקים את ה reputation של ה proxy providers שלכם?
 
-#CyberSecurity #SupplyChainSecurity #Linux #SOC #DevSecOps</pre>
+#AI #DataScraping #Botnets #CyberSecurity #Automation</pre>
         <div class="btns" dir="ltr">
           <button type="button" id="btn-copy-post">Copy Post Text</button>
           <button type="button" class="ghost" id="btn-copy-comment">Copy 1st Comment Link</button>
         </div>
         <p style="font-size:12px; color:var(--ink2); margin:14px 0 4px;">תגובה ראשונה (לשמירה על חשיפה אורגנית):</p>
-        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך Schneier on Security:
-https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html</pre>
+        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך Krebs on Security:
+https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/</pre>
         <div id="pack-status" dir="ltr" style="font-size:13px; color:#5ec28f; min-height:20px; margin-top:8px;"></div>
       </section>
     </div>
