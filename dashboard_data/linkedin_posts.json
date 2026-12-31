@@ -1,98 +1,98 @@
 {
-  "generated_at": "2026-12-31T15:12:28.453163+00:00",
+  "generated_at": "2026-12-31T21:44:39.077447+00:00",
   "stats": {
     "total_drafted": 4,
-    "cyber_count": 3,
-    "ai_count": 1
+    "cyber_count": 2,
+    "ai_count": 2
   },
   "posts": [
     {
-      "id": "post-1-1798729948",
-      "topic": "חולשת זיכרון קריטית ב GnuPG דרך מפתחות OpenPGP זדוניים",
+      "id": "post-1-1798753479",
+      "topic": "The reality of AI-driven cyberattacks in state infrastructure",
       "category": "cyber_soc",
-      "source_url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
-      "source_platform": "The Hacker News (Cybersecurity & Threats)",
+      "source_url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+      "source_platform": "BleepingComputer (Security & Incidents)",
       "posted_at": "Updated 2026-12-31 (Auto)",
       "credibility_score": "9/10",
-      "credibility_rationale": "מבוסס על ניתוח עומק של חולשות אבטחה קריטיות ואימות מול דיווחי אבטחה מוכרים בתעשייה.",
+      "credibility_rationale": "Official executive order documentation and reporting on state-level emergency declarations due to confirmed cyber incidents.",
       "key_takeaways": [
-        "מפתחות OpenPGP מנופחים עלולים לגרום לפגיעות זיכרון חמורות",
-        "חובה לעדכן ספריות הצפנה באופן שוטף בצינורות ה CI/CD",
-        "אנליסטים חייבים לבדוק לעומק קבצי קונפיגורציה חיצוניים"
+        "Virginia declared a state of emergency due to AI-accelerated cyberattacks.",
+        "Attacks targeted .NET systems and state-managed case management applications.",
+        "Existing SOC response capabilities are being overwhelmed by the speed and scale of AI-driven threats."
       ],
-      "post_angle": "זווית מהשטח המתארת ניתוח לוגים ותרחיש תקיפה מול מערכות מוצפנות בארגון.",
-      "opening_hook": "כשאנליסט SOC מקבל התראה על שגיאת פיענוח מפתח, הדבר האחרון שהוא חושד בו הוא פגיעת זיכרון ברמת הספריה.",
-      "linkedin_post": "כשאנליסט SOC מקבל התראה על שגיאת פיענוח מפתח, הדבר האחרון שהוא חושד בו הוא פגיעת זיכרון ברמת הספריה.\n\nתקיפות המנצלות מפתחות OpenPGP זדוניים מראות כמה מהר תהליך אימות לגיטימי יכול להפוך לנקודת תורפה ארכיטקטונית מסוכנת.\n\nבתכלס, בפועל, מה זה אומר לצוותי הפיתוח והאבטחה ביום־יום הוא הצורך להגביל אוטומטית קבצי מפתחות נכנסים וליישם בדיקות קפדניות בכל מערכות ה CI/CD.\n\nחולשות כאלה מוכיחות שהגנה על תשתיות קריטיות דורשת הרבה מעבר לחתימות סטנדרטיות, ולכן חובה לשלב ניטור אקטיבי של ספריות צד שלישי בכל מערכת SIEM ארגונית.\n\nאיך אתם מוודאים שהמפתחות שנכנסים לרשת שלכם עוברים סינון קפדני לפני עיבוד?\n\n#CyberSecurity #SOC #GnuPG #InfoSec",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798729948/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798729948/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך The Hacker News:\nhttps://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך The Hacker News: מפתחות OpenPGP מנופחים עלולים לגרום לפגיעות זיכרון חמורות"
+      "post_angle": "SOC & Ops: Focusing on the shift from manual incident response to the necessity of automated defense layers when facing AI-speed attacks.",
+      "opening_hook": "כשמדינת וירג'יניה מכריזה על מצב חירום בגלל מתקפות סייבר מבוססות AI, זה לא עוד כותרת בעיתון, זו קריאת השכמה לכל מי שיושב ב SOC.",
+      "linkedin_post": "כשמדינת וירג'יניה מכריזה על מצב חירום בגלל מתקפות סייבר מבוססות AI, זה לא עוד כותרת בעיתון, זו קריאת השכמה לכל מי שיושב ב SOC.\n\nראינו לאחרונה פגיעה במערכות NET ובתשתיות ניהול מקרי רווחה, מה שמוכיח שהתוקפים כבר לא מחכים לנו.\n\nהם מנצלים אוטומציה כדי להגדיל את קצב המתקפה לרמה שהכלים המסורתיים שלנו פשוט לא בנויים להכיל בזמן אמת.\n\nבתכלס, זה אומר שצוותי ההגנה חייבים לעבור מניטור פסיבי לתגובה מבוססת אוטומציה אגרסיבית, כי היכולת שלנו להגיב ידנית לכל התראה כבר לא רלוונטית מול מהירות המכונה.\n\nאם הארגון שלכם עדיין מסתמך על תהליכי תגובה ידניים בלבד, אתם לא רק מאחור, אתם חשופים לשיטות עבודה שמשנות את כללי המשחק.\n\nהגיע הזמן לבחון מחדש את הכלים שלנו ולראות איך אנחנו מטמיעים הגנה חכמה שמסוגלת לעמוד בקצב הזה.\n\n#CyberSecurity #SOC #IncidentResponse #AI #InfoSec #Defense",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798753479-the-reality-of-ai-dri/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798753479-the-reality-of-ai-dri/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:\nhttps://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך BleepingComputer: Virginia declared a state of emergency due to AI-accelerated cyberattacks."
     },
     {
-      "id": "post-2-1798729948",
-      "topic": "מתקפות סייבר על תשתיות פיתוח של חברות AI מובילות",
-      "category": "cyber_soc",
-      "source_url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
-      "source_platform": "The Hacker News (Cybersecurity & Threats)",
+      "id": "post-2-1798753479",
+      "topic": "Device fingerprinting and privacy concerns in Claude Desktop",
+      "category": "ai_agents",
+      "source_url": "https://latent.space/p/ainews-declaude/",
+      "source_platform": "Latent Space (AI Engineering & Agents)",
       "posted_at": "Updated 2026-12-31 (Auto)",
       "credibility_score": "8/10",
-      "credibility_rationale": "מבוסס על דיווחים עיתונאיים ואקטואליים מחברות אבטחה מובילות לגבי ניסיונות פריצה מתקדמים.",
+      "credibility_rationale": "Technical findings reported by developers and acknowledged by Anthropic regarding specific data collection modules.",
       "key_takeaways": [
-        "תוקפים מכוונים ישירות למערכות בדיקה וסביבות פיתוח של מודלים",
-        "גנבת קוד מקור מחייבת רוויזיה מיידית של הרשאות גישה וניהול סודות",
-        "חברות נדרשות להגביר השקעה באבטחה גם על חשבון קצב פיתוח"
+        "Claude Desktop included an encrypted module called Umber Finch that performed system queries.",
+        "Data collection included device identifiers, antivirus status, and VPN usage.",
+        "Anthropic confirmed the test ran on a subset of users and is deleting the collected data."
       ],
-      "post_angle": "פירוק מנגנון הנדסי וניתוח פערים טכניים סביב אבטחת סביבות פיתוח של סוכני AI.",
-      "opening_hook": "הדיווחים על ניסיונות פריצה למערכות הבדיקה של חברות מובילות מסמנים מפנה חד באבטחת תשתיות פיתוח.",
-      "linkedin_post": "הדיווחים על ניסיונות פריצה למערכות הבדיקה של חברות מובילות מסמנים מפנה חד באבטחת תשתיות פיתוח.\n\nמתקפות המכוונות ישירות לסביבות ה Sandbox ולמודלים מתקדמים מדגישים את הקלות שבה תוקפים עוקפים בקרות היקפיות.\n\nבתכלס, בפועל, מה זה אומר לצוותי הפיתוח והאבטחה ביום־יום הוא חובה לבצע Review תכוף לכל מפתח API, להגביל הרשאות גישה ולמנוע שמירת סודות בסביבות בדיקה פתוחות.\n\nהאירועים האחרונים מלמדים שאי אפשר להסתמך עוד על בידוד בסיסי, ונדרשת שכבת הגנה הדוקה סביב כל מחזור חיים של הקוד.\n\nהאם הארגון שלכם ערוך לתרחיש שבו סביבת הפיתוח הפנימית נפגעת מבפנים?\n\n#AI #Security #DevSecOps #SOC",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1798729948/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1798729948/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך The Hacker News:\nhttps://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך The Hacker News: תוקפים מכוונים ישירות למערכות בדיקה וסביבות פיתוח של מודלים"
+      "post_angle": "פירוק מנגנון הנדסי: ניתוח של טכניקות Fingerprinting ביישומי AI והמשמעות שלהן לאבטחת קצה.",
+      "opening_hook": "האם שאלתם את עצמכם פעם מה באמת קורה מתחת למכסה המנוע של כלי ה AI שמותקנים לכם על הלפטופ?",
+      "linkedin_post": "האם שאלתם את עצמכם פעם מה באמת קורה מתחת למכסה המנוע של כלי ה AI שמותקנים לכם על הלפטופ?\n\nהמקרה האחרון של מודול Umber Finch ב Claude Desktop הוא שיעור מאלף על איך תוכנות מודרניות אוספות מידע.\n\nמדובר במנגנון שהריץ עשרות שאילתות מערכת כדי לאסוף נתונים כמו סטטוס אנטי-וירוס, שימוש ב VPN ומזהי חומרה ייחודיים.\n\nבתכלס, זה אומר שמפתחים ואנשי אבטחה צריכים להתייחס לכל כלי AI מותקן כאל נקודת קצה שדורשת ניטור הדוק, בדיוק כמו כל תוכנה אחרת בארגון.\n\nהעובדה שהמידע נאסף דרך מודול מוצפן מראה שגם כלי עבודה לגיטימיים יכולים להפתיע אותנו עם התנהגות שחורגת מהציפיות.\n\nאל תסמכו על הממשק הגרפי, תמיד תבדקו מה התהליך עושה ברקע ברמת ה OS.\n\n#AI #Privacy #EndpointSecurity #Developers #Claude #SecurityEngineering",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1798753479-device-fingerprinting/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1798753479-device-fingerprinting/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Latent Space:\nhttps://latent.space/p/ainews-declaude/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Latent Space: Claude Desktop included an encrypted module called Umber Finch that performed system queries."
     },
     {
-      "id": "post-3-1798729948",
-      "topic": "שדרוג מערך ההצפנה באנדרואיד ומעבר להגנות פוסט קוונטיות",
+      "id": "post-3-1798753479",
+      "topic": "The myth of unhackable AI models",
       "category": "cyber_soc",
-      "source_url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
-      "source_platform": "The Hacker News (Cybersecurity & Threats)",
+      "source_url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+      "source_platform": "BleepingComputer (Security & Incidents)",
       "posted_at": "Updated 2026-12-31 (Auto)",
-      "credibility_score": "8.5/10",
-      "credibility_rationale": "מבוסס על הודעות רשמיות של חברות טכנולוגיה ומעבר לתקני הצפנה עתידיים.",
+      "credibility_score": "9/10",
+      "credibility_rationale": "Direct confirmation from Anthropic CEO and Google's disclosure regarding credential-based breaches.",
       "key_takeaways": [
-        "שילוב מנגנוני מפתח היברידיים כגון X25519MLKEM768 ברשת",
-        "נטישה הדרגתית של פרוטוקולים חלשים ותעודות P-256 ישנות",
-        "היערכות מוקדמת להתקפות איסוף נתונים עתידיות בשיטת קלוט ושמור"
+        "Google confirmed a breach involving stolen code from Gemini 4 models.",
+        "Anthropic confirmed failed attempts to compromise their infrastructure.",
+        "Security is becoming the top priority for AI labs, potentially slowing down model development."
       ],
-      "post_angle": "זווית סקפטית וממוקדת Reality Check המאתגרת הנחות יסוד בשוק האבטחה.",
-      "opening_hook": "המעבר של מערכות הפעלה להצפנה פוסט קוונטית אינו עוד שדרוג תוכנה רגיל, אלא היערכות מחדש ליום שאחרי.",
-      "linkedin_post": "המעבר של מערכות הפעלה להצפנה פוסט קוונטית אינו עוד שדרוג תוכנה רגיל, אלא היערכות מחדש ליום שאחרי.\n\nההחלטה לשלב פרוטוקולים היברידיים ולדחות תעודות ישנות חושפת כמה המערכות המסורתיות פגיעות למתקפות הקלטה עתידיות.\n\nבתכלס, בפועל, מה זה אומר לצוותי הפיתוח והאבטחה ביום־יום הוא להתחיל לעדכן ספריות תקשורת באופן מיידי ולהימנע מתלות באלגוריתמים שהפכו מיושנים.\n\nארגונים שלא יבצעו את ההתאמה הנדרשת ימצאו את התעבורה שלהם חשופה לחלוטין ברגע שהטכנולוגיה תבשיל.\n\nהאם התשתית שלכם כבר ממפה את כל אלגוריתמי ההצפנה שבהם היא משתמשת?\n\n#Cryptography #CyberSecurity #Android #Infosec",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1798729948/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1798729948/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך The Hacker News:\nhttps://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך The Hacker News: שילוב מנגנוני מפתח היברידיים כגון X25519MLKEM768 ברשת"
+      "post_angle": "זווית סקפטית / Reality Check: ניפוץ האשליה שחברות ה AI חסינות מפריצות ודיון על סדרי עדיפויות של אבטחה מול פיתוח.",
+      "opening_hook": "הנחת העבודה שחברות ה AI הגדולות מוגנות בסטנדרטים של מבצר היא כנראה האשליה הכי מסוכנת בתעשייה שלנו היום.",
+      "linkedin_post": "הנחת העבודה שחברות ה AI הגדולות מוגנות בסטנדרטים של מבצר היא כנראה האשליה הכי מסוכנת בתעשייה שלנו היום.\n\nהפריצה למערכות של Google והניסיונות נגד Anthropic מוכיחים שגם מודלים מתקדמים הם בסופו של דבר קוד שרץ על שרתים, ושרתים הם יעד לגיטימי לכל תוקף עם מספיק מוטיבציה.\n\nבתכלס, זה אומר שאין קיצורי דרך באבטחת שרשרת האספקה של מודלים, וכל חברה שבונה על AI צריכה להבין שהנכס הכי יקר שלה נמצא על הכוונת.\n\nהדיבורים על האטה בפיתוח לטובת אבטחה הם לא רק הצהרות יחצ, אלא הכרה בכך שהמרוץ הטכנולוגי חסר משמעות אם הקניין הרוחני שלכם דולף החוצה.\n\nהגיע הזמן להפסיק להסתנוור מהיכולות של המודלים ולהתחיל לשאול איך אנחנו מאבטחים את הגישה אליהם.\n\n#AI #CyberSecurity #Google #Anthropic #DataSecurity #InfoSec",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1798753479-the-myth-of-unhackabl/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1798753479-the-myth-of-unhackabl/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:\nhttps://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך BleepingComputer: Google confirmed a breach involving stolen code from Gemini 4 models."
     },
     {
-      "id": "post-4-1798729948",
-      "topic": "שילוב סוכני AI בסביבות עבודה ופיתוח מוצרים",
+      "id": "post-4-1798753479",
+      "topic": "Designing secure AI-assisted development workflows",
       "category": "ai_agents",
-      "source_url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+      "source_url": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
       "source_platform": "Simon Willison (AI Agents & LLM Architecture)",
       "posted_at": "Updated 2026-12-31 (Auto)",
-      "credibility_score": "8/10",
-      "credibility_rationale": "מבוסס על סקירת כלים ואדריכלות סוכנים מתקדמת בפיתוח תוכנה.",
+      "credibility_score": "7/10",
+      "credibility_rationale": "Reflective industry commentary on the shift in software engineering roles and agency in the age of LLMs.",
       "key_takeaways": [
-        "שליטה קולית ישירה בכלי פיתוח הופכת את תהליך הייצור למהיר יותר",
-        "חיבור סוכנים למדפסות ותשתיות פיזיות דורש בקרת קלט נוקשה",
-        "שילוב LLM בתוך תהליכי אוטומציה מחייב בדיקות אמינות מורכבות"
+        "Software engineering is shifting from artisanal coding to high-level system invention.",
+        "LLMs change the way developers interact with codebases.",
+        "The need for developers to maintain agency over AI-generated outputs."
       ],
-      "post_angle": "לקח הנדסי לבוני מערכות ואוטומציות המתרגם מחקר ליישום מעשי.",
-      "opening_hook": "היכולת להפעיל כלים הנדסיים מורכבים באמצעות פקודות קוליות משנה לחלוטין את הדרך שבה אנחנו בונים אוטומציות.",
-      "linkedin_post": "היכולת להפעיל כלים הנדסיים מורכבים באמצעות פקודות קוליות משנה לחלוטין את הדרך שבה אנחנו בונים אוטומציות.\n\nכאשר סוכני AI מתחברים ישירות לסביבות פיתוח ולחומרה פיזית, הם יוצרים גשר חדש בין עולם התוכנה לעולם הממשי.\n\nבתכלס, בפועל, מה זה אומר לצוותי הפיתוח והאבטחה ביום־יום הוא שחובה להוסיף שכבת אימות וולידציה לכל פקודה שיוצאת מהמודל אל עבר המערכת המבצעת.\n\nפיתוח סוכנים חכמים דורש תכנון ארכיטקטוני מדויק כדי למנוע טעויות תפעוליות שעלולות לגרום לנזק פיזי או לפרצת אבטחה חמורה.\n\nאיך אתם מוודאים שהסוכנים האוטומטיים שלכם לא מבצעים פעולות חורגות מהרשאה?\n\n#AIAgents #Automation #Developer #Architecture",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1798729948-ai/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1798729948-ai/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Simon Willison:\nhttps://simonwillison.net/2026/Dec/30/jarvis/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Simon Willison: שליטה קולית ישירה בכלי פיתוח הופכת את תהליך הייצור למהיר יותר"
+      "post_angle": "לקח לבוני מערכות ואוטומציות: איך בונים תהליכי פיתוח שמשלבים AI בלי לאבד שליטה על הארכיטקטורה.",
+      "opening_hook": "המעבר מכתיבת קוד ידנית לניהול סוכני AI הוא לא רק שינוי בטכניקה, הוא שינוי שלם בדרך שבה אנחנו מגדירים את תפקיד המפתח.",
+      "linkedin_post": "המעבר מכתיבת קוד ידנית לניהול סוכני AI הוא לא רק שינוי בטכניקה, הוא שינוי שלם בדרך שבה אנחנו מגדירים את תפקיד המפתח.\n\nכשאנחנו בונים מערכות אוטומציה, אנחנו כבר לא רק כותבים פונקציות, אנחנו מתכננים ארכיטקטורה שצריכה להישאר מאובטחת גם כשהיא מיוצרת על ידי מודל.\n\nבתכלס, זה אומר שצוותי פיתוח חייבים להשקיע הרבה יותר ב Review של קוד שנוצר על ידי AI, כי המודל לא תמיד מבין את ההקשר האבטחתי של השרתים שלכם.\n\nהמפתח של העתיד הוא לא זה שיודע לכתוב הכי מהר, אלא זה שיודע להפעיל את הכלים האלו מבלי לאבד את השליטה על מה שקורה בפועל במערכת.\n\nאל תתנו לאוטומציה להפוך לקופסה שחורה שאתם לא מבינים מה היא מייצרת.\n\n#SoftwareEngineering #AI #Automation #DevSecOps #Innovation #Coding",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1798753479-designing-secure-ai-a/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1798753479-designing-secure-ai-a/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Simon Willison:\nhttps://simonwillison.net/2026/Dec/30/amos-wenger/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Simon Willison: Software engineering is shifting from artisanal coding to high-level system invention."
     }
   ]
 }

@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; connect-src 'self' https://*.workers.dev https://*.up.railway.app; object-src 'none'; base-uri 'self'; frame-ancestors 'none'">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Critical RCE vulnerability in ByteDance UI-TARS AI agent — Publish Pack</title>
+  <title>Designing secure AI-assisted development workflows — Publish Pack</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -22,26 +22,24 @@
 
       <section class="card" dir="rtl">
         <h2 style="margin:0 0 8px; font-size:1rem;">2. פוסט מוכן + תגובה ראשונה</h2>
-        <pre id="post-body">נתקלתי בפרטים על CVE-2026-81735 שפוגע ב UI-TARS, פרויקט סוכני ה AI של ByteDance, וזה שיעור חשוב לכל מי שמריץ סוכנים בסביבת הייצור.
+        <pre id="post-body">המעבר מכתיבת קוד ידנית לניהול סוכני AI הוא לא רק שינוי בטכניקה, הוא שינוי שלם בדרך שבה אנחנו מגדירים את תפקיד המפתח.
 
-מסתבר ששרתי MCP במערכת הזו מאזינים כברירת מחדל לכל הממשקים ברשת במקום רק ל localhost, מה שמאפשר לתוקפים להריץ פקודות shell מרחוק ללא שום אימות.
+כשאנחנו בונים מערכות אוטומציה, אנחנו כבר לא רק כותבים פונקציות, אנחנו מתכננים ארכיטקטורה שצריכה להישאר מאובטחת גם כשהיא מיוצרת על ידי מודל.
 
-בתכלס, אם אתם מריצים סוכני AI שמבצעים פעולות על המחשב, אל תסמכו על התיעוד שאומר שהם סגורים לעצמם.
+בתכלס, זה אומר שצוותי פיתוח חייבים להשקיע הרבה יותר ב Review של קוד שנוצר על ידי AI, כי המודל לא תמיד מבין את ההקשר האבטחתי של השרתים שלכם.
 
-תמיד תבצעו וולידציה לחיבורים ברמת הרשת ותוודאו שאין גישה חיצונית לשרת ה MCP שלכם.
+המפתח של העתיד הוא לא זה שיודע לכתוב הכי מהר, אלא זה שיודע להפעיל את הכלים האלו מבלי לאבד את השליטה על מה שקורה בפועל במערכת.
 
-הלקח הכואב כאן הוא שהתיקון שפורסם ב GitHub לא הגיע לחבילת ה npm, מה שהשאיר אלפי התקנות חשופות גם אחרי שהקוד תוקן.
+אל תתנו לאוטומציה להפוך לקופסה שחורה שאתם לא מבינים מה היא מייצרת.
 
-תבדקו את הגרסאות שלכם ידנית ואל תניחו שעדכון אוטומטי סגר את הפרצה.
-
-#CyberSecurity #SOC #AI #DevSecOps #Infosec</pre>
+#SoftwareEngineering #AI #Automation #DevSecOps #Innovation #Coding</pre>
         <div class="btns" dir="ltr">
           <button type="button" id="btn-copy-post">Copy Post Text</button>
           <button type="button" class="ghost" id="btn-copy-comment">Copy 1st Comment Link</button>
         </div>
         <p style="font-size:12px; color:var(--ink2); margin:14px 0 4px;">תגובה ראשונה (לשמירה על חשיפה אורגנית):</p>
-        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:
-https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/</pre>
+        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך Simon Willison:
+https://simonwillison.net/2026/Dec/30/amos-wenger/</pre>
         <div id="pack-status" dir="ltr" style="font-size:13px; color:#5ec28f; min-height:20px; margin-top:8px;"></div>
       </section>
     </div>

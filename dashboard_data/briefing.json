@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T21:20:49.251479+00:00",
+  "generated_at": "2026-12-31T21:44:41.267721+00:00",
   "date": "2026-12-31",
   "market": {
     "regime": "RISK-ON",
@@ -32,28 +32,28 @@
   },
   "jobs": [
     {
-      "id": "jobicy-173828",
-      "title": "Security Engineer, Threat Intelligence (1Password)",
-      "platform": "Jobicy (Live Cloud)",
-      "match_score": 86,
+      "id": "remoteok-1139595",
+      "title": "UI/UX Designer (Remote Opportunity) (Mind Computing)",
+      "platform": "RemoteOK (Live Cloud)",
+      "match_score": 93,
       "has_poc": true,
-      "poc_live_url": ""
+      "poc_live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/poc-remoteok-1139595-ui-ux-designer-remote-o/"
     },
     {
-      "id": "remoteok-1139587",
-      "title": "Insider Threat Investigator (Robinhood)",
-      "platform": "RemoteOK (Live Cloud)",
-      "match_score": 78,
+      "id": "jobicy-173883",
+      "title": "Project Sceptrum - Multilingual AI Coding Evaluation Specialist - Korean (Welo Global)",
+      "platform": "Jobicy (Live Cloud)",
+      "match_score": 75,
       "has_poc": false,
       "poc_live_url": ""
     }
   ],
   "content": {
-    "id": "post-1-1798729948",
-    "topic": "חולשת זיכרון קריטית ב GnuPG דרך מפתחות OpenPGP זדוניים",
+    "id": "post-1-1798753479",
+    "topic": "The reality of AI-driven cyberattacks in state infrastructure",
     "category": "cyber_soc",
-    "opening_hook": "כשאנליסט SOC מקבל התראה על שגיאת פיענוח מפתח, הדבר האחרון שהוא חושד בו הוא פגיעת זיכרון ברמת הספריה.",
-    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798729948/"
+    "opening_hook": "כשמדינת וירג'יניה מכריזה על מצב חירום בגלל מתקפות סייבר מבוססות AI, זה לא עוד כותרת בעיתון, זו קריאת השכמה לכל מי שיושב ב SOC.",
+    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798753479-the-reality-of-ai-dri/"
   },
   "painpoint": {
     "title_en": "AI-Powered Personalized Pet Memorial Keepsakes",
@@ -64,31 +64,31 @@
   },
   "labs_builds": [
     {
-      "slug": "post-post-4-1798729948-ai",
+      "slug": "post-post-4-1798753479-designing-secure-ai-a",
       "kind": "content_pack",
-      "title": "שילוב סוכני AI בסביבות עבודה ופיתוח מוצרים",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1798729948-ai/",
+      "title": "Designing secure AI-assisted development workflows",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1798753479-designing-secure-ai-a/",
       "status": "live"
     },
     {
-      "slug": "post-post-3-1798729948",
+      "slug": "post-post-3-1798753479-the-myth-of-unhackabl",
       "kind": "content_pack",
-      "title": "שדרוג מערך ההצפנה באנדרואיד ומעבר להגנות פוסט קוונטיות",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1798729948/",
+      "title": "The myth of unhackable AI models",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1798753479-the-myth-of-unhackabl/",
       "status": "live"
     },
     {
-      "slug": "post-post-2-1798729948",
+      "slug": "post-post-2-1798753479-device-fingerprinting",
       "kind": "content_pack",
-      "title": "מתקפות סייבר על תשתיות פיתוח של חברות AI מובילות",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1798729948/",
+      "title": "Device fingerprinting and privacy concerns in Claude Desktop",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1798753479-device-fingerprinting/",
       "status": "live"
     },
     {
-      "slug": "post-post-1-1798729948",
+      "slug": "post-post-1-1798753479-the-reality-of-ai-dri",
       "kind": "content_pack",
-      "title": "חולשת זיכרון קריטית ב GnuPG דרך מפתחות OpenPGP זדוניים",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798729948/",
+      "title": "The reality of AI-driven cyberattacks in state infrastructure",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798753479-the-reality-of-ai-dri/",
       "status": "live"
     }
   ]
