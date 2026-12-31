@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T15:12:30.896327+00:00",
+  "generated_at": "2026-12-31T21:20:49.251479+00:00",
   "date": "2026-12-31",
   "market": {
     "regime": "RISK-ON",
@@ -56,11 +56,11 @@
     "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798729948/"
   },
   "painpoint": {
-    "title_en": "Advanced Digital Planners & Productivity Templates for Tablets",
-    "title_he": "יומנים דיגיטליים ותבניות פריון מותאמות לטאבלטים",
+    "title_en": "AI-Powered Personalized Pet Memorial Keepsakes",
+    "title_he": "מתנות זיכרון ואנדרטה לחיות מחמד מותאמות אישית",
     "validation_score": 91,
-    "weekend_mvp_verdict_en": "Produce 5 flagship planner designs, upload to Etsy and Gumroad, publish 10 optimized Pinterest pins, and launch ad tests.",
-    "mvp_live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-advanced-digital-planners-productivity/"
+    "weekend_mvp_verdict_en": "Days 1-3: Connect Printify to Etsy and Shopify stores. Days 4-7: Integrate image customization widget. Days 8-14: Launch targeted Meta campaign aimed at pet lovers.",
+    "mvp_live_url": ""
   },
   "labs_builds": [
     {
