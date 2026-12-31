@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; connect-src 'self' https://*.workers.dev https://*.up.railway.app; object-src 'none'; base-uri 'self'; frame-ancestors 'none'">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Armin Ronacher on Agentic Engineering — Publish Pack</title>
+  <title>שילוב סוכני AI בסביבות עבודה ופיתוח מוצרים — Publish Pack</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -22,20 +22,24 @@
 
       <section class="card" dir="rtl">
         <h2 style="margin:0 0 8px; font-size:1rem;">2. פוסט מוכן + תגובה ראשונה</h2>
-        <pre id="post-body">הטכנולוגיה משתנה, והשאלה היא אם אנחנו בונים את העתיד או רק צופים בו מהצד. ארמין רונאכר העלה השבוע מחשבות על המצב של הנדסת סוכני AI, והוא צודק בנקודה אחת קריטית: המפתחים והאנשים מהקהילה הטכנית חייבים להיות חלק מהשיח הזה. אם נבחר להישאר בחוץ, אנחנו מאבדים את היכולת להשפיע על איך הכלים האלה ייראו ואיך הם יתנהגו בסביבות הייצור שלנו.
+        <pre id="post-body">היכולת להפעיל כלים הנדסיים מורכבים באמצעות פקודות קוליות משנה לחלוטין את הדרך שבה אנחנו בונים אוטומציות.
 
-בתכלס, עבור מי שבונה סוכני AI או אוטומציות, זה אומר שאי אפשר להסתמך רק על ה API של המודל. צריך לבנות ארכיטקטורה שמאפשרת שליטה, ניטור ובקרה על מה שהסוכן עושה, במיוחד כשהוא מתחיל לבצע פעולות מורכבות על הקוד או על הדאטה שלנו. זה המקום שבו הניסיון שלנו ב SOC ובפיתוח הופך לנכס, כי אנחנו יודעים איפה הדברים נוטים להישבר.
+כאשר סוכני AI מתחברים ישירות לסביבות פיתוח ולחומרה פיזית, הם יוצרים גשר חדש בין עולם התוכנה לעולם הממשי.
 
-איך אתם משלבים את עקרונות האבטחה בתוך תהליכי הפיתוח של סוכני ה AI שלכם?
+בתכלס, בפועל, מה זה אומר לצוותי הפיתוח והאבטחה ביום־יום הוא שחובה להוסיף שכבת אימות וולידציה לכל פקודה שיוצאת מהמודל אל עבר המערכת המבצעת.
 
-#AI #AgenticEngineering #SoftwareDevelopment #OpenSource #DevSecOps</pre>
+פיתוח סוכנים חכמים דורש תכנון ארכיטקטוני מדויק כדי למנוע טעויות תפעוליות שעלולות לגרום לנזק פיזי או לפרצת אבטחה חמורה.
+
+איך אתם מוודאים שהסוכנים האוטומטיים שלכם לא מבצעים פעולות חורגות מהרשאה?
+
+#AIAgents #Automation #Developer #Architecture</pre>
         <div class="btns" dir="ltr">
           <button type="button" id="btn-copy-post">Copy Post Text</button>
           <button type="button" class="ghost" id="btn-copy-comment">Copy 1st Comment Link</button>
         </div>
         <p style="font-size:12px; color:var(--ink2); margin:14px 0 4px;">תגובה ראשונה (לשמירה על חשיפה אורגנית):</p>
         <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך Simon Willison:
-https://simonwillison.net/2026/Dec/27/endings-and-beginnings/</pre>
+https://simonwillison.net/2026/Dec/30/jarvis/</pre>
         <div id="pack-status" dir="ltr" style="font-size:13px; color:#5ec28f; min-height:20px; margin-top:8px;"></div>
       </section>
     </div>

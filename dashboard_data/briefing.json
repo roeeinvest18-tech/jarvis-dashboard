@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T14:12:33.921152+00:00",
+  "generated_at": "2026-12-31T15:12:30.896327+00:00",
   "date": "2026-12-31",
   "market": {
     "regime": "RISK-ON",
@@ -32,28 +32,28 @@
   },
   "jobs": [
     {
-      "id": "wwr-915432518",
-      "title": "Outmarket AI: Marketing Engineer",
-      "platform": "WeWorkRemotely (Live Cloud)",
-      "match_score": 81,
-      "has_poc": false,
+      "id": "jobicy-173828",
+      "title": "Security Engineer, Threat Intelligence (1Password)",
+      "platform": "Jobicy (Live Cloud)",
+      "match_score": 86,
+      "has_poc": true,
       "poc_live_url": ""
     },
     {
-      "id": "wwr-498272320",
-      "title": "Mind Computing: ETL/Data Integration Developer (Remote Opportunity)",
-      "platform": "WeWorkRemotely (Live Cloud)",
-      "match_score": 81,
+      "id": "remoteok-1139587",
+      "title": "Insider Threat Investigator (Robinhood)",
+      "platform": "RemoteOK (Live Cloud)",
+      "match_score": 78,
       "has_poc": false,
       "poc_live_url": ""
     }
   ],
   "content": {
-    "id": "post-1-1798667327",
-    "topic": "Fake IT support using SynkLoader and AzCopy for data exfiltration",
+    "id": "post-1-1798729948",
+    "topic": "חולשת זיכרון קריטית ב GnuPG דרך מפתחות OpenPGP זדוניים",
     "category": "cyber_soc",
-    "opening_hook": "כששואלים אותי ב SOC מה הכי מפחיד אותי, התשובה היא לא נוזקה מתוחכמת אלא כלי לגיטימי בידיים הלא נכונות.",
-    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798667327-fake-it-support-using/"
+    "opening_hook": "כשאנליסט SOC מקבל התראה על שגיאת פיענוח מפתח, הדבר האחרון שהוא חושד בו הוא פגיעת זיכרון ברמת הספריה.",
+    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798729948/"
   },
   "painpoint": {
     "title_en": "Advanced Digital Planners & Productivity Templates for Tablets",
@@ -64,31 +64,31 @@
   },
   "labs_builds": [
     {
-      "slug": "ecom-advanced-digital-planners-productivity",
-      "kind": "ecom_kit",
-      "title": "Advanced Digital Planners & Productivity Templates for Tablets",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-advanced-digital-planners-productivity/",
+      "slug": "post-post-4-1798729948-ai",
+      "kind": "content_pack",
+      "title": "שילוב סוכני AI בסביבות עבודה ופיתוח מוצרים",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1798729948-ai/",
       "status": "live"
     },
     {
-      "slug": "post-post-4-1798667327-lessons-from-building",
+      "slug": "post-post-3-1798729948",
       "kind": "content_pack",
-      "title": "Lessons from building a video advent calendar with AI tools",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1798667327-lessons-from-building/",
+      "title": "שדרוג מערך ההצפנה באנדרואיד ומעבר להגנות פוסט קוונטיות",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1798729948/",
       "status": "live"
     },
     {
-      "slug": "post-post-3-1798667327-the-reality-of-dkim-k",
+      "slug": "post-post-2-1798729948",
       "kind": "content_pack",
-      "title": "The reality of DKIM key strength and email security",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1798667327-the-reality-of-dkim-k/",
+      "title": "מתקפות סייבר על תשתיות פיתוח של חברות AI מובילות",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1798729948/",
       "status": "live"
     },
     {
-      "slug": "post-post-2-1798667327-the-challenge-of-late",
+      "slug": "post-post-1-1798729948",
       "kind": "content_pack",
-      "title": "The challenge of latency in voice AI agents",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1798667327-the-challenge-of-late/",
+      "title": "חולשת זיכרון קריטית ב GnuPG דרך מפתחות OpenPGP זדוניים",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798729948/",
       "status": "live"
     }
   ]

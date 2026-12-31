@@ -1,98 +1,98 @@
 {
-  "generated_at": "2026-12-30T21:48:47.202450+00:00",
+  "generated_at": "2026-12-31T15:12:28.453163+00:00",
   "stats": {
     "total_drafted": 4,
-    "cyber_count": 2,
-    "ai_count": 2
+    "cyber_count": 3,
+    "ai_count": 1
   },
   "posts": [
     {
-      "id": "post-1-1798667327",
-      "topic": "Fake IT support using SynkLoader and AzCopy for data exfiltration",
+      "id": "post-1-1798729948",
+      "topic": "חולשת זיכרון קריטית ב GnuPG דרך מפתחות OpenPGP זדוניים",
       "category": "cyber_soc",
-      "source_url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
-      "source_platform": "BleepingComputer (Security & Incidents)",
-      "posted_at": "Updated 2026-12-30 (Auto)",
+      "source_url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+      "source_platform": "The Hacker News (Cybersecurity & Threats)",
+      "posted_at": "Updated 2026-12-31 (Auto)",
       "credibility_score": "9/10",
-      "credibility_rationale": "Detailed technical breakdown of an active campaign observed by Unit 42 with specific malware names and TTPs.",
+      "credibility_rationale": "מבוסס על ניתוח עומק של חולשות אבטחה קריטיות ואימות מול דיווחי אבטחה מוכרים בתעשייה.",
       "key_takeaways": [
-        "Attackers use legitimate tools like AzCopy to blend in with normal traffic",
-        "Social engineering combined with remote support tools remains a top-tier threat",
-        "Malicious installers are leveraging public blockchain networks like Sepolia for C2 communication"
+        "מפתחות OpenPGP מנופחים עלולים לגרום לפגיעות זיכרון חמורות",
+        "חובה לעדכן ספריות הצפנה באופן שוטף בצינורות ה CI/CD",
+        "אנליסטים חייבים לבדוק לעומק קבצי קונפיגורציה חיצוניים"
       ],
-      "post_angle": "SOC & Ops: Focusing on the operational reality of detecting living-off-the-land techniques in real-time.",
-      "opening_hook": "כששואלים אותי ב SOC מה הכי מפחיד אותי, התשובה היא לא נוזקה מתוחכמת אלא כלי לגיטימי בידיים הלא נכונות.",
-      "linkedin_post": "כששואלים אותי ב SOC מה הכי מפחיד אותי, התשובה היא לא נוזקה מתוחכמת אלא כלי לגיטימי בידיים הלא נכונות. ראינו לאחרונה תקיפות שבהן האקרים משתמשים ב AzCopy כדי להוציא עשרות גיגה בייט של דאטה בתוך פחות משעה וחצי. זה נראה כמו פעילות ענן סטנדרטית של מנהל מערכת, מה שהופך את הזיהוי ב SIEM למאתגר במיוחד אם אין לכם חוקים מבוססי התנהגות על נפחי העברה חריגים.\n\nבתכלס, זה אומר שצוותי ה SOC צריכים להפסיק לחפש רק את ה Signature של ה Payload ולהתחיל להסתכל על ה Context של השימוש בכלי ניהול. אם אתם רואים חשבון משתמש שמריץ פקודות AzCopy מתוך תיקיות זמניות כמו LOCALAPPDATA, זה דגל אדום בוהק. תבדקו את ה Parent Process ותוודאו שזה לא מגיע מאיזה סקריפט שהורץ בטעות במהלך שיחת תמיכה מזויפת.\n\nהאם אתם מנטרים שימוש בכלי העברת דאטה לגיטימיים בסביבות הענן שלכם?\n\n#CyberSecurity #SOC #IncidentResponse #CloudSecurity #ThreatHunting",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798667327-fake-it-support-using/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798667327-fake-it-support-using/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:\nhttps://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך BleepingComputer: Attackers use legitimate tools like AzCopy to blend in with normal traffic"
+      "post_angle": "זווית מהשטח המתארת ניתוח לוגים ותרחיש תקיפה מול מערכות מוצפנות בארגון.",
+      "opening_hook": "כשאנליסט SOC מקבל התראה על שגיאת פיענוח מפתח, הדבר האחרון שהוא חושד בו הוא פגיעת זיכרון ברמת הספריה.",
+      "linkedin_post": "כשאנליסט SOC מקבל התראה על שגיאת פיענוח מפתח, הדבר האחרון שהוא חושד בו הוא פגיעת זיכרון ברמת הספריה.\n\nתקיפות המנצלות מפתחות OpenPGP זדוניים מראות כמה מהר תהליך אימות לגיטימי יכול להפוך לנקודת תורפה ארכיטקטונית מסוכנת.\n\nבתכלס, בפועל, מה זה אומר לצוותי הפיתוח והאבטחה ביום־יום הוא הצורך להגביל אוטומטית קבצי מפתחות נכנסים וליישם בדיקות קפדניות בכל מערכות ה CI/CD.\n\nחולשות כאלה מוכיחות שהגנה על תשתיות קריטיות דורשת הרבה מעבר לחתימות סטנדרטיות, ולכן חובה לשלב ניטור אקטיבי של ספריות צד שלישי בכל מערכת SIEM ארגונית.\n\nאיך אתם מוודאים שהמפתחות שנכנסים לרשת שלכם עוברים סינון קפדני לפני עיבוד?\n\n#CyberSecurity #SOC #GnuPG #InfoSec",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798729948/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798729948/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך The Hacker News:\nhttps://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך The Hacker News: מפתחות OpenPGP מנופחים עלולים לגרום לפגיעות זיכרון חמורות"
     },
     {
-      "id": "post-2-1798667327",
-      "topic": "The challenge of latency in voice AI agents",
-      "category": "ai_agents",
-      "source_url": "https://latent.space/p/dailygram/",
-      "source_platform": "Latent Space (AI Engineering & Agents)",
-      "posted_at": "Updated 2026-12-30 (Auto)",
-      "credibility_score": "9/10",
-      "credibility_rationale": "Expert analysis from AI engineering thought leaders regarding real-time voice benchmarks and system architecture.",
-      "key_takeaways": [
-        "Targeting a first answer token within 1.5 seconds is the new gold standard for voice agents",
-        "Speech-to-speech pipelines require different architectural considerations than text-based LLMs",
-        "Handling interruptions mid-sentence is a critical UX and engineering hurdle"
-      ],
-      "post_angle": "Engineering Breakdown: Explaining the technical constraints of building responsive voice agents.",
-      "opening_hook": "אם סוכן ה AI שלכם לא עונה תוך פחות מ 1.5 שניות, המשתמש כבר איבד את הסבלנות.",
-      "linkedin_post": "אם סוכן ה AI שלכם לא עונה תוך פחות מ 1.5 שניות, המשתמש כבר איבד את הסבלנות. המעבר מבוטים מבוססי טקסט לסוכני קול בזמן אמת דורש מאיתנו לחשוב מחדש על ה Pipeline ההנדסי שלנו. הבעיה היא לא רק המודל עצמו, אלא איך אנחנו מנהלים את ה Latency בכל שלב בדרך, מהרגע שהמשתמש מסיים משפט ועד שהתשובה הראשונה נשמעת באוזניה.\n\nבתכלס, זה אומר שמפתחי סוכנים צריכים לבנות ארכיטקטורה שמאפשרת קטיעה של הזרם באמצע כדי להתמודד עם הפרעות חיצוניות. אם אתם בונים מערכת כזו, אל תנסו לדחוס את כל ה Context בכל פעם שהמשתמש עוצר לנשום, כי זה רק יוסיף עיכובים מיותרים. תתמקדו בשימוש בפרימיטיביים של תוכנה שמאפשרים זרימה רציפה בלי לעצור את הדיאלוג.\n\nאיך אתם מתמודדים עם אתגרי ה Latency במוצרים שלכם?\n\n#AIEngineering #LLM #VoiceAgents #SoftwareArchitecture #TechInnovation",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1798667327-the-challenge-of-late/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1798667327-the-challenge-of-late/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Latent Space:\nhttps://latent.space/p/dailygram/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Latent Space: Targeting a first answer token within 1.5 seconds is the new gold standard for voice agents"
-    },
-    {
-      "id": "post-3-1798667327",
-      "topic": "The reality of DKIM key strength and email security",
+      "id": "post-2-1798729948",
+      "topic": "מתקפות סייבר על תשתיות פיתוח של חברות AI מובילות",
       "category": "cyber_soc",
-      "source_url": "https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html",
-      "source_platform": "Schneier on Security (Cryptography, Security & AI)",
-      "posted_at": "Updated 2026-12-30 (Auto)",
-      "credibility_score": "10/10",
-      "credibility_rationale": "Expert analysis from Bruce Schneier, a leading authority in security and cryptography.",
+      "source_url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+      "source_platform": "The Hacker News (Cybersecurity & Threats)",
+      "posted_at": "Updated 2026-12-31 (Auto)",
+      "credibility_score": "8/10",
+      "credibility_rationale": "מבוסס על דיווחים עיתונאיים ואקטואליים מחברות אבטחה מובילות לגבי ניסיונות פריצה מתקדמים.",
       "key_takeaways": [
-        "Weak cryptographic keys are often ignored because they aren't protecting high-value targets",
-        "Systemic flaws in email protocols like SPF and DMARC often render crypto strength irrelevant",
-        "Security focus should shift from theoretical breaking of crypto to practical implementation flaws"
+        "תוקפים מכוונים ישירות למערכות בדיקה וסביבות פיתוח של מודלים",
+        "גנבת קוד מקור מחייבת רוויזיה מיידית של הרשאות גישה וניהול סודות",
+        "חברות נדרשות להגביר השקעה באבטחה גם על חשבון קצב פיתוח"
       ],
-      "post_angle": "Reality Check: Challenging the obsession with theoretical crypto-breaking while ignoring basic implementation failures.",
-      "opening_hook": "כולם מדברים על איך AI ישבור את ההצפנה שלנו, אבל האמת היא שהמערכות שלנו קורסות הרבה לפני שהמתמטיקה נשברת.",
-      "linkedin_post": "כולם מדברים על איך AI ישבור את ההצפנה שלנו, אבל האמת היא שהמערכות שלנו קורסות הרבה לפני שהמתמטיקה נשברת. מחקרים מראים שגם אחרי שנים של אזהרות, ארגונים עדיין משתמשים במפתחות DKIM חלשים בצורה מגוחכת. הסיבה שזה לא הוביל לקטסטרופה היא פשוטה: אף אחד לא טורח לתקוף את המפתחות האלה כי יש דרכים הרבה יותר קלות לעקוף את מנגנוני אימות המייל.\n\nבתכלס, זה אומר שאנחנו מבזבזים יותר מדי זמן על תרחישי קיצון תיאורטיים במקום לחזק את השרשרת הכי חלשה בארגון. אם הפרוטוקולים שלכם כמו SPF ו DMARC לא מוגדרים נכון, זה לא משנה אם המפתח שלכם הוא 384 ביט או 4096 ביט. תפסיקו לרדוף אחרי הייפ של AI ותתחילו לעשות Hygiene בסיסי למערכות התקשורת שלכם.\n\nמה לדעתכם הפער הכי גדול בין מה שכתוב בספרי הלימוד למה שקורה בפועל ב SOC?\n\n#CyberSecurity #Cryptography #InfoSec #EmailSecurity #RealityCheck",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1798667327-the-reality-of-dkim-k/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1798667327-the-reality-of-dkim-k/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Schneier on Security:\nhttps://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Schneier on Security: Weak cryptographic keys are often ignored because they aren't protecting high-value targets"
+      "post_angle": "פירוק מנגנון הנדסי וניתוח פערים טכניים סביב אבטחת סביבות פיתוח של סוכני AI.",
+      "opening_hook": "הדיווחים על ניסיונות פריצה למערכות הבדיקה של חברות מובילות מסמנים מפנה חד באבטחת תשתיות פיתוח.",
+      "linkedin_post": "הדיווחים על ניסיונות פריצה למערכות הבדיקה של חברות מובילות מסמנים מפנה חד באבטחת תשתיות פיתוח.\n\nמתקפות המכוונות ישירות לסביבות ה Sandbox ולמודלים מתקדמים מדגישים את הקלות שבה תוקפים עוקפים בקרות היקפיות.\n\nבתכלס, בפועל, מה זה אומר לצוותי הפיתוח והאבטחה ביום־יום הוא חובה לבצע Review תכוף לכל מפתח API, להגביל הרשאות גישה ולמנוע שמירת סודות בסביבות בדיקה פתוחות.\n\nהאירועים האחרונים מלמדים שאי אפשר להסתמך עוד על בידוד בסיסי, ונדרשת שכבת הגנה הדוקה סביב כל מחזור חיים של הקוד.\n\nהאם הארגון שלכם ערוך לתרחיש שבו סביבת הפיתוח הפנימית נפגעת מבפנים?\n\n#AI #Security #DevSecOps #SOC",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1798729948/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1798729948/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך The Hacker News:\nhttps://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך The Hacker News: תוקפים מכוונים ישירות למערכות בדיקה וסביבות פיתוח של מודלים"
     },
     {
-      "id": "post-4-1798667327",
-      "topic": "Lessons from building a video advent calendar with AI tools",
+      "id": "post-3-1798729948",
+      "topic": "שדרוג מערך ההצפנה באנדרואיד ומעבר להגנות פוסט קוונטיות",
+      "category": "cyber_soc",
+      "source_url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+      "source_platform": "The Hacker News (Cybersecurity & Threats)",
+      "posted_at": "Updated 2026-12-31 (Auto)",
+      "credibility_score": "8.5/10",
+      "credibility_rationale": "מבוסס על הודעות רשמיות של חברות טכנולוגיה ומעבר לתקני הצפנה עתידיים.",
+      "key_takeaways": [
+        "שילוב מנגנוני מפתח היברידיים כגון X25519MLKEM768 ברשת",
+        "נטישה הדרגתית של פרוטוקולים חלשים ותעודות P-256 ישנות",
+        "היערכות מוקדמת להתקפות איסוף נתונים עתידיות בשיטת קלוט ושמור"
+      ],
+      "post_angle": "זווית סקפטית וממוקדת Reality Check המאתגרת הנחות יסוד בשוק האבטחה.",
+      "opening_hook": "המעבר של מערכות הפעלה להצפנה פוסט קוונטית אינו עוד שדרוג תוכנה רגיל, אלא היערכות מחדש ליום שאחרי.",
+      "linkedin_post": "המעבר של מערכות הפעלה להצפנה פוסט קוונטית אינו עוד שדרוג תוכנה רגיל, אלא היערכות מחדש ליום שאחרי.\n\nההחלטה לשלב פרוטוקולים היברידיים ולדחות תעודות ישנות חושפת כמה המערכות המסורתיות פגיעות למתקפות הקלטה עתידיות.\n\nבתכלס, בפועל, מה זה אומר לצוותי הפיתוח והאבטחה ביום־יום הוא להתחיל לעדכן ספריות תקשורת באופן מיידי ולהימנע מתלות באלגוריתמים שהפכו מיושנים.\n\nארגונים שלא יבצעו את ההתאמה הנדרשת ימצאו את התעבורה שלהם חשופה לחלוטין ברגע שהטכנולוגיה תבשיל.\n\nהאם התשתית שלכם כבר ממפה את כל אלגוריתמי ההצפנה שבהם היא משתמשת?\n\n#Cryptography #CyberSecurity #Android #Infosec",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1798729948/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1798729948/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך The Hacker News:\nhttps://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך The Hacker News: שילוב מנגנוני מפתח היברידיים כגון X25519MLKEM768 ברשת"
+    },
+    {
+      "id": "post-4-1798729948",
+      "topic": "שילוב סוכני AI בסביבות עבודה ופיתוח מוצרים",
       "category": "ai_agents",
-      "source_url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+      "source_url": "https://simonwillison.net/2026/Dec/30/jarvis/",
       "source_platform": "Simon Willison (AI Agents & LLM Architecture)",
-      "posted_at": "Updated 2026-12-30 (Auto)",
-      "credibility_score": "9/10",
-      "credibility_rationale": "Practical retrospective from a well-known developer on using AI agents to streamline content production workflows.",
+      "posted_at": "Updated 2026-12-31 (Auto)",
+      "credibility_score": "8/10",
+      "credibility_rationale": "מבוסס על סקירת כלים ואדריכלות סוכנים מתקדמת בפיתוח תוכנה.",
       "key_takeaways": [
-        "AI agents can significantly reduce the friction of video editing and documentation",
-        "Iterative projects are the best way to build skills and refine AI-assisted workflows",
-        "Over-complicating feature launches by bundling them can lead to poor visibility"
+        "שליטה קולית ישירה בכלי פיתוח הופכת את תהליך הייצור למהיר יותר",
+        "חיבור סוכנים למדפסות ותשתיות פיזיות דורש בקרת קלט נוקשה",
+        "שילוב LLM בתוך תהליכי אוטומציה מחייב בדיקות אמינות מורכבות"
       ],
-      "post_angle": "Lessons for Developers: Connecting research findings to practical design decisions for automation.",
-      "opening_hook": "הדרך הכי טובה ללמוד איך להשתמש בסוכני AI היא פשוט להכריח את עצמך לייצר משהו כל יום.",
-      "linkedin_post": "הדרך הכי טובה ללמוד איך להשתמש בסוכני AI היא פשוט להכריח את עצמך לייצר משהו כל יום. כשניסיתי להוציא סדרת סרטונים על כלי פיתוח, גיליתי שסוכני AI הם לא רק כלי עזר לכתיבת קוד, אלא מנוע שיכול לקצר תהליכי עריכה ותיעוד בצורה דרמטית. הפכתי תהליך שהיה לוקח לי שעות לעבודה של חצי שעה, וזה שינה לי לגמרי את הגישה למה אפשר לבנות לבד.\n\nבתכלס, זה אומר שמפתחים צריכים להפסיק להסתכל על AI כעל משהו שרק כותב פונקציות, ולהתחיל לבנות סביבו Workflow שלם. אם אתם לא משלבים סוכנים בתוך תהליך ה CI/CD או בתיעוד האוטומטי של המערכות שלכם, אתם משאירים המון יעילות על השולחן. תתחילו בפרויקט קטן, תתמידו, ותראו איך היכולות שלכם משתפרות.\n\nאיזה תהליך פיתוח אתם מתכננים להפוך לאוטומטי בעזרת סוכני AI בחודש הקרוב?\n\n#AI #DevTools #Productivity #Automation #SoftwareEngineering",
-      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1798667327-lessons-from-building/",
-      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1798667327-lessons-from-building/card.svg",
-      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Simon Willison:\nhttps://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
-      "alt_hook": "נתון טכני שכדאי להכיר מתוך Simon Willison: AI agents can significantly reduce the friction of video editing and documentation"
+      "post_angle": "לקח הנדסי לבוני מערכות ואוטומציות המתרגם מחקר ליישום מעשי.",
+      "opening_hook": "היכולת להפעיל כלים הנדסיים מורכבים באמצעות פקודות קוליות משנה לחלוטין את הדרך שבה אנחנו בונים אוטומציות.",
+      "linkedin_post": "היכולת להפעיל כלים הנדסיים מורכבים באמצעות פקודות קוליות משנה לחלוטין את הדרך שבה אנחנו בונים אוטומציות.\n\nכאשר סוכני AI מתחברים ישירות לסביבות פיתוח ולחומרה פיזית, הם יוצרים גשר חדש בין עולם התוכנה לעולם הממשי.\n\nבתכלס, בפועל, מה זה אומר לצוותי הפיתוח והאבטחה ביום־יום הוא שחובה להוסיף שכבת אימות וולידציה לכל פקודה שיוצאת מהמודל אל עבר המערכת המבצעת.\n\nפיתוח סוכנים חכמים דורש תכנון ארכיטקטוני מדויק כדי למנוע טעויות תפעוליות שעלולות לגרום לנזק פיזי או לפרצת אבטחה חמורה.\n\nאיך אתם מוודאים שהסוכנים האוטומטיים שלכם לא מבצעים פעולות חורגות מהרשאה?\n\n#AIAgents #Automation #Developer #Architecture",
+      "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1798729948-ai/",
+      "visual_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1798729948-ai/card.svg",
+      "first_comment": "לקריאת המחקר והפירוט הטכני המלא מתוך Simon Willison:\nhttps://simonwillison.net/2026/Dec/30/jarvis/",
+      "alt_hook": "נתון טכני שכדאי להכיר מתוך Simon Willison: שליטה קולית ישירה בכלי פיתוח הופכת את תהליך הייצור למהיר יותר"
     }
   ]
 }
