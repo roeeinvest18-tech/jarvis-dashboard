@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-30T21:48:48.530013+00:00",
-  "date": "2026-12-30",
+  "generated_at": "2026-12-31T02:01:12.796277+00:00",
+  "date": "2026-12-31",
   "market": {
     "regime": "RISK-ON",
     "top3": [
       {
-        "ticker": "POOL",
-        "price": 198.97999572753906,
-        "pct_sma150": 2.937334634839303,
+        "ticker": "H",
+        "price": 180.82000732421875,
+        "pct_sma150": 0.321426139530765,
+        "catalyst_label": "News catalyst"
+      },
+      {
+        "ticker": "BSY",
+        "price": 36.5,
+        "pct_sma150": 1.7990067648279502,
         "catalyst_label": "Clean setup"
       },
       {
-        "ticker": "SPSC",
-        "price": 75.83999633789062,
-        "pct_sma150": 2.324882018182647,
-        "catalyst_label": "Clean setup"
-      },
-      {
-        "ticker": "MAS",
-        "price": 77.0999984741211,
-        "pct_sma150": 1.5041726345199602,
+        "ticker": "HD",
+        "price": 330.3599853515625,
+        "pct_sma150": 0.4839627276692491,
         "catalyst_label": "News catalyst"
       }
     ]
