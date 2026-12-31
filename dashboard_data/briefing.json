@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T02:01:12.796277+00:00",
+  "generated_at": "2026-12-31T14:12:33.921152+00:00",
   "date": "2026-12-31",
   "market": {
     "regime": "RISK-ON",
@@ -56,13 +56,20 @@
     "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798667327-fake-it-support-using/"
   },
   "painpoint": {
-    "title_en": "Emergency Shift Replacement and Staff Backup Coordination",
-    "title_he": "ניהול החלפות משמרות חירום וגיבוי עובדים",
-    "validation_score": 88,
-    "weekend_mvp_verdict_en": "Build immediately, this addresses a painful daily operational headache with high willingness to pay.",
-    "mvp_live_url": ""
+    "title_en": "Advanced Digital Planners & Productivity Templates for Tablets",
+    "title_he": "יומנים דיגיטליים ותבניות פריון מותאמות לטאבלטים",
+    "validation_score": 91,
+    "weekend_mvp_verdict_en": "Produce 5 flagship planner designs, upload to Etsy and Gumroad, publish 10 optimized Pinterest pins, and launch ad tests.",
+    "mvp_live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-advanced-digital-planners-productivity/"
   },
   "labs_builds": [
+    {
+      "slug": "ecom-advanced-digital-planners-productivity",
+      "kind": "ecom_kit",
+      "title": "Advanced Digital Planners & Productivity Templates for Tablets",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-advanced-digital-planners-productivity/",
+      "status": "live"
+    },
     {
       "slug": "post-post-4-1798667327-lessons-from-building",
       "kind": "content_pack",
@@ -82,13 +89,6 @@
       "kind": "content_pack",
       "title": "The challenge of latency in voice AI agents",
       "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1798667327-the-challenge-of-late/",
-      "status": "live"
-    },
-    {
-      "slug": "post-post-1-1798667327-fake-it-support-using",
-      "kind": "content_pack",
-      "title": "Fake IT support using SynkLoader and AzCopy for data exfiltration",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798667327-fake-it-support-using/",
       "status": "live"
     }
   ]
