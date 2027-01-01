@@ -1,0 +1,33 @@
+{
+  "title": "AI-Powered Personalized Pet Memorial Keepsakes",
+  "sandbox_only": true,
+  "no_external_shop_created": true,
+  "unit_economics": {
+    "retail_usd": 69,
+    "cogs_usd": 18,
+    "platform_fee_usd": 8,
+    "net_profit_usd": 43,
+    "gross_margin_pct": 74,
+    "max_cac_usd": 28,
+    "breakeven_roas": 1.6
+  },
+  "supplier_recommendation": "Printful or Printify (Blanket, canvas, and wooden product fulfillment)",
+  "target_platforms": "Shopify, Etsy, Meta Ads",
+  "ad_hooks_en": [
+    "Watch a raw memory turn into a custom AI-Powered Personalized Pet Memorial Keepsakes in 15 seconds.",
+    "Why generic gifts get forgotten \u2014 and how custom AI-Powered Personalized Pet Memorial Keepsakes stands out.",
+    "Preview your exact personalization live before it goes to print."
+  ],
+  "seo_keywords": [
+    "personalized pet memorial gifts",
+    "custom made to order",
+    "personalized keepsake",
+    "instant preview gift"
+  ],
+  "supplier_setup_checklist": [
+    "Review prototype & unit economics manually (no store has been opened automatically).",
+    "Create draft SKU in Printful or Printify (Blanket, canvas, and wooden product fulfillment) and order 1 sample or verify print DPI.",
+    "Upload 4 lifestyle mockups + 15-sec live-preview screen recording.",
+    "Set retail price at $69 (Max profitable CAC: $28)."
+  ]
+}
