@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; connect-src 'self' https://*.workers.dev https://*.up.railway.app; object-src 'none'; base-uri 'self'; frame-ancestors 'none'">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Apache Software Foundation breach via Syncope — Publish Pack</title>
+  <title>unkernel: Running a real Linux kernel compiled to WebAssembly — Publish Pack</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -22,26 +22,22 @@
 
       <section class="card" dir="rtl">
         <h2 style="margin:0 0 8px; font-size:1rem;">2. פוסט מוכן + תגובה ראשונה</h2>
-        <pre id="post-body">הפריצה ל Apache Software Foundation דרך דמו של Syncope היא תזכורת כואבת שסביבות פיתוח או הדגמה הן חלק מהתשתית הארגונית לכל דבר.
+        <pre id="post-body">הרצת מכונה וירטואלית מלאה לכל משימת קוד תמיד הייתה צוואר בקבוק כבד בארכיטקטורה של מערכות מבוססות סוכנים.
 
-התוקפים ניצלו חולשת CVE-2026-149407 ב ConnId CMD connector כדי להריץ פקודות עם הרשאות של ה Syncope Core.
+הפרויקט החדש unkernel מציג גישה שונה לחלוטין בכך שהוא מקמפל לינוקס אמיתי ישירות ל WebAssembly, מה שמאפשר לסיסקולס להיות מטופלות ישירות על ידי הלינוקס שרץ כקוד WASM טהור. במקום אמולציה כבדה של מחשב שלם כמו פרויקטים ישנים, מקבלים כאן מנגנון מהיר ויעיל שמריץ מעטפת מיקרו-וירטואלית בתוך מנועים כמו Wasmtime.
 
-בתכלס, אם יש לכם דמו שרץ על הרשת הארגונית או מחובר ל Identity and Access Management, הוא חייב לעבור את אותה רמת הקשחה כמו שרת פרודקשן.
+בתכלס, עבור מפתחים שבונים סוכני AI שמריצים קוד מרוחק, היכולת להרים סביבת הרצה בתוך שבריר שנייה בלי להקריב את יכולות מערכת ההפעלה פותחת אפשרויות חדשות לבניית כלי אוטומציה בטוחים.
 
-ברגע שהם קיבלו גישה ל credentials ול backups, המשחק נגמר.
+מה דעתכם, האם פתרונות מבוססי WASM עומדים להחליף את הקונטיינרים המסורתיים בהרצת קוד דינמי של סוכנים?
 
-אל תסמכו על זה שסביבת דמו היא מבודדת רק כי היא לא מכילה דאטה אמיתי.
-
-האם אתם סורקים את סביבות ה Sandbox שלכם באותה תדירות שאתם סורקים את ה Production?
-
-#CyberSecurity #Apache #IAM #IncidentResponse #SOC</pre>
+#WebAssembly #Linux #AIAgents #SoftwareArchitecture #Rust</pre>
         <div class="btns" dir="ltr">
           <button type="button" id="btn-copy-post">Copy Post Text</button>
           <button type="button" class="ghost" id="btn-copy-comment">Copy 1st Comment Link</button>
         </div>
         <p style="font-size:12px; color:var(--ink2); margin:14px 0 4px;">תגובה ראשונה (לשמירה על חשיפה אורגנית):</p>
-        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:
-https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/</pre>
+        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך Simon Willison:
+https://simonwillison.net/2026/Dec/31/unkernel/</pre>
         <div id="pack-status" dir="ltr" style="font-size:13px; color:#5ec28f; min-height:20px; margin-top:8px;"></div>
       </section>
     </div>
