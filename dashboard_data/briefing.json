@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-31T21:44:41.267721+00:00",
-  "date": "2026-12-31",
+  "generated_at": "2027-01-01T02:10:18.085904+00:00",
+  "date": "2027-01-01",
   "market": {
-    "regime": "RISK-ON",
+    "regime": "DEFENSIVE",
     "top3": [
       {
-        "ticker": "H",
-        "price": 180.82000732421875,
-        "pct_sma150": 0.321426139530765,
-        "catalyst_label": "News catalyst"
-      },
-      {
-        "ticker": "BSY",
-        "price": 36.5,
-        "pct_sma150": 1.7990067648279502,
+        "ticker": "MD",
+        "price": 27.829999923706055,
+        "pct_sma150": 2.8290614913131895,
         "catalyst_label": "Clean setup"
       },
       {
-        "ticker": "HD",
-        "price": 330.3599853515625,
-        "pct_sma150": 0.4839627276692491,
-        "catalyst_label": "News catalyst"
+        "ticker": "BSY",
+        "price": 36.16999816894531,
+        "pct_sma150": 0.8015955847452717,
+        "catalyst_label": "Clean setup"
+      },
+      {
+        "ticker": "SPSC",
+        "price": 75.87999725341797,
+        "pct_sma150": 1.9615605543196517,
+        "catalyst_label": "Clean setup"
       }
     ]
   },
