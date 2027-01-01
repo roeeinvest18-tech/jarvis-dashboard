@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; connect-src 'self' https://*.workers.dev https://*.up.railway.app; object-src 'none'; base-uri 'self'; frame-ancestors 'none'">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Fake IT support using SynkLoader and AzCopy for data exfiltration — Publish Pack</title>
+  <title>Grok 5 architecture and performance — Publish Pack</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -22,20 +22,20 @@
 
       <section class="card" dir="rtl">
         <h2 style="margin:0 0 8px; font-size:1rem;">2. פוסט מוכן + תגובה ראשונה</h2>
-        <pre id="post-body">כששואלים אותי ב SOC מה הכי מפחיד אותי, התשובה היא לא נוזקה מתוחכמת אלא כלי לגיטימי בידיים הלא נכונות. ראינו לאחרונה תקיפות שבהן האקרים משתמשים ב AzCopy כדי להוציא עשרות גיגה בייט של דאטה בתוך פחות משעה וחצי. זה נראה כמו פעילות ענן סטנדרטית של מנהל מערכת, מה שהופך את הזיהוי ב SIEM למאתגר במיוחד אם אין לכם חוקים מבוססי התנהגות על נפחי העברה חריגים.
+        <pre id="post-body">כשמדברים על מודלים של 1.8 טריליון פרמטרים, כולם מסתכלים על ה Benchmarks, אבל הסיפור האמיתי נמצא ב Power Usage וב-Stack הטכנולוגי. המעבר של Grok 5 ל Stack מבוסס C++ חדש וניצול של 220,000 מעבדי NVIDIA מראה שהתחרות היום היא לא רק על איכות המודל, אלא על היכולת להריץ חומרה קרוב לקצה גבול היכולת שלה.
 
-בתכלס, זה אומר שצוותי ה SOC צריכים להפסיק לחפש רק את ה Signature של ה Payload ולהתחיל להסתכל על ה Context של השימוש בכלי ניהול. אם אתם רואים חשבון משתמש שמריץ פקודות AzCopy מתוך תיקיות זמניות כמו LOCALAPPDATA, זה דגל אדום בוהק. תבדקו את ה Parent Process ותוודאו שזה לא מגיע מאיזה סקריפט שהורץ בטעות במהלך שיחת תמיכה מזויפת.
+בתכלס, זה אומר שבוני סוכני AI צריכים להתחיל להסתכל על ה Infrastructure כחלק בלתי נפרד מה-Model Design. הנתון של 86% ניצול הספק בכל Rack הוא לא רק מספר מרשים, הוא מראה על רמת אופטימיזציה שמאפשרת לאמן מודלים ענקיים בלוחות זמנים קצרים מאוד של 11 ימים בלבד.
 
-האם אתם מנטרים שימוש בכלי העברת דאטה לגיטימיים בסביבות הענן שלכם?
+האם אנחנו מתקרבים לנקודה שבה הנדסת תשתיות תהיה חשובה יותר מהנדסת Prompt?
 
-#CyberSecurity #SOC #IncidentResponse #CloudSecurity #ThreatHunting</pre>
+#AI #LLM #Engineering #Grok5 #Compute #MachineLearning</pre>
         <div class="btns" dir="ltr">
           <button type="button" id="btn-copy-post">Copy Post Text</button>
           <button type="button" class="ghost" id="btn-copy-comment">Copy 1st Comment Link</button>
         </div>
         <p style="font-size:12px; color:var(--ink2); margin:14px 0 4px;">תגובה ראשונה (לשמירה על חשיפה אורגנית):</p>
-        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך BleepingComputer:
-https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/</pre>
+        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך Simon Willison:
+https://simonwillison.net/2026/Dec/31/grok-5-river-1/</pre>
         <div id="pack-status" dir="ltr" style="font-size:13px; color:#5ec28f; min-height:20px; margin-top:8px;"></div>
       </section>
     </div>

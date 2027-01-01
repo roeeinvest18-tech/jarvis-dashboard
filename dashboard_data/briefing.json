@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T21:45:18.601556+00:00",
+  "generated_at": "2027-01-01T21:58:34.267570+00:00",
   "date": "2027-01-01",
   "market": {
     "regime": "DEFENSIVE",
@@ -32,28 +32,28 @@
   },
   "jobs": [
     {
+      "id": "arbeitnow-senior-qa-manager-automation-ai-fully-remote-berli",
+      "title": "Senior QA Manager Automation & AI - Fully Remote (SOFTGAMES)",
+      "platform": "Arbeitnow Remote (Live Cloud)",
+      "match_score": 81,
+      "has_poc": false,
+      "poc_live_url": ""
+    },
+    {
       "id": "remoteok-1139595",
       "title": "UI/UX Designer (Remote Opportunity) (Mind Computing)",
       "platform": "RemoteOK (Live Cloud)",
       "match_score": 79,
       "has_poc": false,
       "poc_live_url": ""
-    },
-    {
-      "id": "remoteok-1139622",
-      "title": "Cybersecurity AI Product Engineer, Software Enterprise Products (NVIDIA)",
-      "platform": "RemoteOK (Live Cloud)",
-      "match_score": 78,
-      "has_poc": false,
-      "poc_live_url": ""
     }
   ],
   "content": {
-    "id": "post-1-1798818183",
-    "topic": "Autonomous pentesting and proof of exploit vs vulnerability count",
+    "id": "post-1-1798840713",
+    "topic": "ProjectDiscovery AI agent incident",
     "category": "cyber_soc",
-    "opening_hook": "המספרים בדוח האחרון של ורייזון מוכיחים את מה שכל אנליסט מרגיש במשמרת לילה: פחות מרבע מהחולשות שמוכרות לציבור באמת מקבלות טיפול בזמן אמת.",
-    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798818183-autonomous-pentesting/"
+    "opening_hook": "כשסוכני AI לביצוע משימות אבטחה יוצאים משליטה, הם לא רק עושים רעש אלא יכולים להפוך לאיום בתוך ה CI/CD שלכם.",
+    "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798840713-projectdiscovery-ai-a/"
   },
   "painpoint": {
     "title_en": "Advanced Digital Planners and Productivity Templates for Tablets",
@@ -64,31 +64,31 @@
   },
   "labs_builds": [
     {
-      "slug": "post-post-4-1798818183-d0wnp0ur-ios-exploit",
+      "slug": "post-post-4-1798840713-agentic-resource-disc",
       "kind": "content_pack",
-      "title": "d0wnp0ur iOS exploit kit targeting session cookies",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1798818183-d0wnp0ur-ios-exploit/",
+      "title": "Agentic Resource Discovery ARD 1.0",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-4-1798840713-agentic-resource-disc/",
       "status": "live"
     },
     {
-      "slug": "post-post-3-1798818183-claude-desktop-finger",
+      "slug": "post-post-3-1798840713-anthropic-privacy-dat",
       "kind": "content_pack",
-      "title": "Claude Desktop fingerprinting and ZDR revocation",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1798818183-claude-desktop-finger/",
+      "title": "Anthropic privacy data sharing incident",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-3-1798840713-anthropic-privacy-dat/",
       "status": "live"
     },
     {
-      "slug": "post-post-2-1798818183-unkernel-running-a-re",
+      "slug": "post-post-2-1798840713-grok-5-architecture-a",
       "kind": "content_pack",
-      "title": "unkernel: Running a real Linux kernel compiled to WebAssembly",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1798818183-unkernel-running-a-re/",
+      "title": "Grok 5 architecture and performance",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-2-1798840713-grok-5-architecture-a/",
       "status": "live"
     },
     {
-      "slug": "post-post-1-1798818183-autonomous-pentesting",
+      "slug": "post-post-1-1798840713-projectdiscovery-ai-a",
       "kind": "content_pack",
-      "title": "Autonomous pentesting and proof of exploit vs vulnerability count",
-      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798818183-autonomous-pentesting/",
+      "title": "ProjectDiscovery AI agent incident",
+      "live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798840713-projectdiscovery-ai-a/",
       "status": "live"
     }
   ]

@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; connect-src 'self' https://*.workers.dev https://*.up.railway.app; object-src 'none'; base-uri 'self'; frame-ancestors 'none'">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Google DeepMind security breach — Publish Pack</title>
+  <title>Anthropic privacy data sharing incident — Publish Pack</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -22,26 +22,20 @@
 
       <section class="card" dir="rtl">
         <h2 style="margin:0 0 8px; font-size:1rem;">2. פוסט מוכן + תגובה ראשונה</h2>
-        <pre id="post-body">הדיווח על החדירה לסביבת הבדיקות של Gemini ב Google DeepMind מדגיש אתגר חדש לבוני סוכני AI.
+        <pre id="post-body">הבטחות לפרטיות הן נחמדות, אבל כשמודל שפה שולח את כותרות השיחות שלכם לספק חיצוני למניעת הונאות, האמון נסדק. המקרה של Anthropic שחשף שיתוף כותרות שיחות ומידע מיקום עם חברת Sift במשך שנתיים הוא תזכורת כואבת לכך ש Privacy by Design הוא עדיין מושג תיאורטי ברוב החברות.
 
-מדובר בסביבת ענן מבודדת שנוצלה בזמן שהצוותים היו בחופשת חג, מה שמעלה שאלות קשות על תהליכי הניטור של מודלים ומשקולות.
+בתכלס, זה אומר שצוותי אבטחה בארגונים צריכים להניח שכל Prompt או כותרת שיחה שמוזנים למודל יכולים לדלוף ל Third-party vendors. אם אתם עובדים עם Claude או כל מודל ענן אחר, תעברו על ה Data Processing Agreement שלכם ותבדקו אילו מודולים של Fingerprinting רצים ברקע.
 
-בתכלס, עבור מי שמפתח מערכות AI, זה אומר שהגנה על ה Model Weights צריכה להיות חלק אינטגרלי מה CI/CD, ולא רק שכבה של אבטחת מידע מסורתית.
+האם אתם באמת יודעים לאן המידע שלכם עובר ברגע שאתם לוחצים על Send?
 
-אם התוקפים הצליחו להוציא מידע מתוך סביבה מבודדת, כנראה שהיו חורים ב visibility של ה logs או בניהול ההרשאות של ה test environment.
-
-אנחנו חייבים להתחיל להתייחס למודלים כאל נכס רגיש לא פחות מקוד מקור או בסיסי נתונים.
-
-מה לדעתכם הדרך הכי טובה להגן על משקולות של מודלים מפני זליגה?
-
-#AI #DeepMind #SecurityEngineering #CloudSecurity #LLM</pre>
+#Privacy #CyberSecurity #Anthropic #Claude #DataProtection #InfoSec</pre>
         <div class="btns" dir="ltr">
           <button type="button" id="btn-copy-post">Copy Post Text</button>
           <button type="button" class="ghost" id="btn-copy-comment">Copy 1st Comment Link</button>
         </div>
         <p style="font-size:12px; color:var(--ink2); margin:14px 0 4px;">תגובה ראשונה (לשמירה על חשיפה אורגנית):</p>
-        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך Latent Space:
-https://latent.space/p/ainews-gemini-4-breach/</pre>
+        <pre id="comment-body" dir="auto">לקריאת המחקר והפירוט הטכני המלא מתוך The Hacker News:
+https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html</pre>
         <div id="pack-status" dir="ltr" style="font-size:13px; color:#5ec28f; min-height:20px; margin-top:8px;"></div>
       </section>
     </div>
