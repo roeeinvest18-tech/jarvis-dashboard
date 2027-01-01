@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T15:43:05.264275+00:00",
+  "generated_at": "2027-01-01T21:45:18.601556+00:00",
   "date": "2027-01-01",
   "market": {
     "regime": "DEFENSIVE",
@@ -56,11 +56,11 @@
     "pack_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/post-post-1-1798818183-autonomous-pentesting/"
   },
   "painpoint": {
-    "title_en": "AI-Powered Personalized Pet Memorial Keepsakes",
-    "title_he": "מתנות זיכרון אישיות לחיות מחמד עם מחולל פורטרטים AI",
-    "validation_score": 88,
-    "weekend_mvp_verdict_en": "Days 1-3: Build Shopify store and connect Printify products. Days 4-7: Integrate AI portrait generator app. Days 8-14: Launch targeted Meta ad campaign focused on pet loss and memorialization.",
-    "mvp_live_url": "https://roeeinvest18-tech.github.io/jarvis-dashboard/labs/ecom-ai-powered-personalized-pet-memorial-ke/"
+    "title_en": "Advanced Digital Planners and Productivity Templates for Tablets",
+    "title_he": "יומנים דיגיטליים ותבניות פרודוקטיביות לטאבלטים עם התאמה חכמה",
+    "validation_score": 91,
+    "weekend_mvp_verdict_en": "Days 1-3: Set up Gumroad and Shopify stores for digital goods. Days 4-7: Create 3 premium planner variants (student, entrepreneur, wellness). Days 8-10: Produce short TikTok demo videos. Days 11-14: Launch paid ads and secure first 10 sales.",
+    "mvp_live_url": ""
   },
   "labs_builds": [
     {
