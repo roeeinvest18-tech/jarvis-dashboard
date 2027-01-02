@@ -1,30 +1,30 @@
 {
-  "generated_at": "2027-01-01T02:10:17.822766+00:00",
-  "as_of_date": "2027-01-01",
+  "generated_at": "2027-01-02T02:16:48.075953+00:00",
+  "as_of_date": "2027-01-02",
   "notional_per_trade_usd": 1000.0,
   "max_open_per_strategy": 3,
   "strategies": {
     "overall": {
       "open_trade_count": 3,
-      "closed_count": 4,
+      "closed_count": 5,
       "wins": 3,
-      "losses": 1,
-      "win_rate_pct": 75.0,
-      "avg_r": 1.84,
-      "expectancy_r": 1.84,
-      "sim_open_usd": -13.37,
-      "sim_closed_usd": 206.67
+      "losses": 2,
+      "win_rate_pct": 60.0,
+      "avg_r": 1.26,
+      "expectancy_r": 1.26,
+      "sim_open_usd": -53.82,
+      "sim_closed_usd": 173.18
     },
     "sma150": {
       "open_trade_count": 3,
-      "closed_count": 3,
+      "closed_count": 4,
       "wins": 1,
-      "losses": 2,
-      "win_rate_pct": 33.3,
-      "avg_r": 0.64,
-      "expectancy_r": 0.64,
-      "sim_open_usd": 12.71,
-      "sim_closed_usd": 38.96
+      "losses": 3,
+      "win_rate_pct": 25.0,
+      "avg_r": 0.21,
+      "expectancy_r": 0.21,
+      "sim_open_usd": 5.11,
+      "sim_closed_usd": 5.47
     },
     "vcp": {
       "open_trade_count": 3,
@@ -34,7 +34,7 @@
       "win_rate_pct": 0.0,
       "avg_r": -1.52,
       "expectancy_r": -1.52,
-      "sim_open_usd": 2.47,
+      "sim_open_usd": -27.21,
       "sim_closed_usd": -138.94
     },
     "rs": {
@@ -45,48 +45,22 @@
       "win_rate_pct": 25.0,
       "avg_r": 0.04,
       "expectancy_r": 0.04,
-      "sim_open_usd": -21.65,
+      "sim_open_usd": -52.45,
       "sim_closed_usd": -58.76
     },
     "mean_rev": {
       "open_trade_count": 3,
-      "closed_count": 4,
+      "closed_count": 5,
       "wins": 3,
-      "losses": 1,
-      "win_rate_pct": 75.0,
-      "avg_r": 0.92,
-      "expectancy_r": 0.92,
-      "sim_open_usd": 29.23,
-      "sim_closed_usd": 107.01
+      "losses": 2,
+      "win_rate_pct": 60.0,
+      "avg_r": 0.45,
+      "expectancy_r": 0.45,
+      "sim_open_usd": 1.02,
+      "sim_closed_usd": 82.02
     }
   },
   "active_trades": [
-    {
-      "id": "overall:GO:2026-12-04",
-      "strategy": "overall",
-      "ticker": "GO",
-      "opened_at": "2026-12-04",
-      "entry": 10.75,
-      "stop": 10.41,
-      "target": 11.93,
-      "shares": 93.0233,
-      "last_price": 10.67,
-      "sim_open_usd": -7.44,
-      "r_now": -0.24
-    },
-    {
-      "id": "sma150:GO:2026-12-04",
-      "strategy": "sma150",
-      "ticker": "GO",
-      "opened_at": "2026-12-04",
-      "entry": 10.75,
-      "stop": 10.41,
-      "target": 11.93,
-      "shares": 93.0233,
-      "last_price": 10.67,
-      "sim_open_usd": -7.44,
-      "r_now": -0.24
-    },
     {
       "id": "sma150:WST:2026-12-11",
       "strategy": "sma150",
@@ -96,9 +70,9 @@
       "stop": 357.71,
       "target": 405.16,
       "shares": 2.7397,
-      "last_price": 377.15,
-      "sim_open_usd": 33.26,
-      "r_now": 1.66
+      "last_price": 375.83,
+      "sim_open_usd": 29.64,
+      "r_now": 1.48
     },
     {
       "id": "vcp:LNTH:2026-12-11",
@@ -109,9 +83,9 @@
       "stop": 100.21,
       "target": 125.52,
       "shares": 9.7991,
-      "last_price": 102.43,
-      "sim_open_usd": 3.72,
-      "r_now": 0.21
+      "last_price": 102.35,
+      "sim_open_usd": 2.94,
+      "r_now": 0.16
     },
     {
       "id": "sma150:MIDD:2026-12-12",
@@ -122,9 +96,9 @@
       "stop": 122.35,
       "target": 154.49,
       "shares": 7.6664,
-      "last_price": 128.73,
-      "sim_open_usd": -13.11,
-      "r_now": -0.21
+      "last_price": 127.24,
+      "sim_open_usd": -24.53,
+      "r_now": -0.4
     },
     {
       "id": "vcp:SOLS:2026-12-12",
@@ -135,9 +109,9 @@
       "stop": 67.32,
       "target": 85.84,
       "shares": 14.3287,
-      "last_price": 68.87,
-      "sim_open_usd": -13.18,
-      "r_now": -0.37
+      "last_price": 68.08,
+      "sim_open_usd": -24.5,
+      "r_now": -0.69
     },
     {
       "id": "rs:LTC:2026-12-15",
@@ -148,9 +122,9 @@
       "stop": 41.16,
       "target": 54.01,
       "shares": 22.9568,
-      "last_price": 44.22,
-      "sim_open_usd": 15.15,
-      "r_now": 0.28
+      "last_price": 43.31,
+      "sim_open_usd": -5.74,
+      "r_now": -0.1
     },
     {
       "id": "vcp:AVGO:2026-12-18",
@@ -161,9 +135,9 @@
       "stop": 375.43,
       "target": 478.53,
       "shares": 2.5704,
-      "last_price": 393.69,
-      "sim_open_usd": 11.93,
-      "r_now": 0.34
+      "last_price": 386.85,
+      "sim_open_usd": -5.65,
+      "r_now": -0.16
     },
     {
       "id": "overall:POOL:2026-12-22",
@@ -174,9 +148,9 @@
       "stop": 190.53,
       "target": 243.54,
       "shares": 5.0095,
-      "last_price": 196.94,
-      "sim_open_usd": -13.43,
-      "r_now": -0.29
+      "last_price": 193.12,
+      "sim_open_usd": -32.56,
+      "r_now": -0.72
     },
     {
       "id": "rs:CXW:2026-12-22",
@@ -187,9 +161,9 @@
       "stop": 30.34,
       "target": 39.82,
       "shares": 31.1429,
-      "last_price": 31.42,
-      "sim_open_usd": -21.49,
-      "r_now": -0.39
+      "last_price": 31.28,
+      "sim_open_usd": -25.85,
+      "r_now": -0.47
     },
     {
       "id": "mean_rev:RHP:2026-12-22",
@@ -200,22 +174,9 @@
       "stop": 125.03,
       "target": 140.6,
       "shares": 7.8542,
-      "last_price": 130.88,
-      "sim_open_usd": 27.96,
-      "r_now": 1.55
-    },
-    {
-      "id": "mean_rev:PNR:2026-12-22",
-      "strategy": "mean_rev",
-      "ticker": "PNR",
-      "opened_at": "2026-12-22",
-      "entry": 65.63,
-      "stop": 64.45,
-      "target": 71.41,
-      "shares": 15.2369,
-      "last_price": 64.9,
-      "sim_open_usd": -11.12,
-      "r_now": -0.62
+      "last_price": 127.87,
+      "sim_open_usd": 4.32,
+      "r_now": 0.24
     },
     {
       "id": "rs:KBR:2026-12-24",
@@ -226,9 +187,9 @@
       "stop": 35.8,
       "target": 46.97,
       "shares": 26.3992,
-      "last_price": 37.3,
-      "sim_open_usd": -15.31,
-      "r_now": -0.28
+      "last_price": 37.09,
+      "sim_open_usd": -20.86,
+      "r_now": -0.38
     },
     {
       "id": "overall:HST:2026-12-26",
@@ -239,9 +200,9 @@
       "stop": 23.41,
       "target": 26.63,
       "shares": 41.684,
-      "last_price": 24.17,
-      "sim_open_usd": 7.5,
-      "r_now": 0.31
+      "last_price": 23.48,
+      "sim_open_usd": -21.26,
+      "r_now": -0.88
     },
     {
       "id": "mean_rev:SHO:2026-12-26",
@@ -252,9 +213,48 @@
       "stop": 11.72,
       "target": 13.18,
       "shares": 82.5764,
-      "last_price": 12.26,
-      "sim_open_usd": 12.39,
-      "r_now": 0.38
+      "last_price": 12.07,
+      "sim_open_usd": -3.3,
+      "r_now": -0.1
+    },
+    {
+      "id": "overall:SPSC:2027-01-02",
+      "strategy": "overall",
+      "ticker": "SPSC",
+      "opened_at": "2027-01-02",
+      "entry": 75.16,
+      "stop": 73.66,
+      "target": 91.7,
+      "shares": 13.3049,
+      "last_price": 75.16,
+      "sim_open_usd": 0.0,
+      "r_now": 0.0
+    },
+    {
+      "id": "sma150:SPSC:2027-01-02",
+      "strategy": "sma150",
+      "ticker": "SPSC",
+      "opened_at": "2027-01-02",
+      "entry": 75.16,
+      "stop": 73.66,
+      "target": 91.7,
+      "shares": 13.3049,
+      "last_price": 75.16,
+      "sim_open_usd": 0.0,
+      "r_now": 0.0
+    },
+    {
+      "id": "mean_rev:PSA:2027-01-02",
+      "strategy": "mean_rev",
+      "ticker": "PSA",
+      "opened_at": "2027-01-02",
+      "entry": 316.56,
+      "stop": 310.86,
+      "target": 344.42,
+      "shares": 3.159,
+      "last_price": 316.56,
+      "sim_open_usd": 0.0,
+      "r_now": 0.0
     }
   ],
   "closed_trades": [
@@ -527,6 +527,51 @@
       "shares": 5.6085,
       "sim_pnl_usd": 109.98,
       "r_multiple": 3.44
+    },
+    {
+      "id": "overall:GO:2026-12-04",
+      "strategy": "overall",
+      "ticker": "GO",
+      "opened_at": "2026-12-04",
+      "closed_at": "2027-01-02",
+      "entry": 10.75,
+      "stop": 10.41,
+      "target": 11.93,
+      "exit_price": 10.39,
+      "exit_reason": "stop_hit",
+      "shares": 93.0233,
+      "sim_pnl_usd": -33.49,
+      "r_multiple": -1.06
+    },
+    {
+      "id": "sma150:GO:2026-12-04",
+      "strategy": "sma150",
+      "ticker": "GO",
+      "opened_at": "2026-12-04",
+      "closed_at": "2027-01-02",
+      "entry": 10.75,
+      "stop": 10.41,
+      "target": 11.93,
+      "exit_price": 10.39,
+      "exit_reason": "stop_hit",
+      "shares": 93.0233,
+      "sim_pnl_usd": -33.49,
+      "r_multiple": -1.06
+    },
+    {
+      "id": "mean_rev:PNR:2026-12-22",
+      "strategy": "mean_rev",
+      "ticker": "PNR",
+      "opened_at": "2026-12-22",
+      "closed_at": "2027-01-02",
+      "entry": 65.63,
+      "stop": 64.45,
+      "target": 71.41,
+      "exit_price": 63.99,
+      "exit_reason": "stop_hit",
+      "shares": 15.2369,
+      "sim_pnl_usd": -24.99,
+      "r_multiple": -1.39
     }
   ]
 }

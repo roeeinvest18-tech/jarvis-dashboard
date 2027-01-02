@@ -1,33 +1,33 @@
 {
-  "generated_at": "2027-01-01T21:58:34.267570+00:00",
-  "date": "2027-01-01",
+  "generated_at": "2027-01-02T02:16:48.331095+00:00",
+  "date": "2027-01-02",
   "market": {
-    "regime": "DEFENSIVE",
+    "regime": "RISK-ON",
     "top3": [
       {
-        "ticker": "MD",
-        "price": 27.829999923706055,
-        "pct_sma150": 2.8290614913131895,
-        "catalyst_label": "Clean setup"
-      },
-      {
-        "ticker": "BSY",
-        "price": 36.16999816894531,
-        "pct_sma150": 0.8015955847452717,
-        "catalyst_label": "Clean setup"
-      },
-      {
         "ticker": "SPSC",
-        "price": 75.87999725341797,
-        "pct_sma150": 1.9615605543196517,
+        "price": 75.16000366210938,
+        "pct_sma150": 0.7986874101970396,
         "catalyst_label": "Clean setup"
+      },
+      {
+        "ticker": "FTV",
+        "price": 63.29999923706055,
+        "pct_sma150": 3.310055451299591,
+        "catalyst_label": "News catalyst"
+      },
+      {
+        "ticker": "SHO",
+        "price": 12.069999694824219,
+        "pct_sma150": 2.0620972813004816,
+        "catalyst_label": "News catalyst"
       }
     ]
   },
   "paper_audit": {
     "best_strategy": "overall",
-    "win_rate_pct": 75.0,
-    "expectancy_r": 1.84,
+    "win_rate_pct": 60.0,
+    "expectancy_r": 1.26,
     "live_trades": 15
   },
   "jobs": [
